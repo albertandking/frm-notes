@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 2　随机变量（Random Variables）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa02.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html" class="current" aria-current="page">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-2-随机变量random-variables">QA 2　随机变量（Random Variables）</h1>
+<p>建议用时：3 小时（读讲义 90 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>区分离散型和连续型随机变量，理解 PMF、PDF、CDF 三个函数。</li>
+<li>计算期望，掌握期望的性质。</li>
+<li>掌握四个矩：均值、方差、偏度、峰度，以及它们的含义。</li>
+<li>理解分位数（quantile）、中位数和众数。</li>
+<li>掌握线性变换 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">Y = a + bX</annotation></semantics></math> 对四个矩的影响。</li>
+</ol>
+<p>考试重点是线性变换对各个矩的影响、偏度和峰度的含义，以及用概率分布算期望和方差。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-三个函数">1. 三个函数</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>函数</th>
+<th>适用</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>概率质量函数 PMF，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(x)</annotation></semantics></math></td>
+<td>离散型</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(x) = P(X = x)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>概率密度函数 PDF，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(x)</annotation></semantics></math></td>
+<td>连续型</td>
+<td>曲线下的面积是概率，单点概率为 0</td>
+</tr>
+<tr>
+<td>累积分布函数 CDF，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F(x)</annotation></semantics></math></td>
+<td>两者</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>≤</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F(x) = P(X \le x)</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>CDF 的性质：取值在 0 和 1 之间，单调不减。连续型变量的 PDF 是 CDF 的导数，区间概率为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>&lt;</mo><mi>X</mi><mo>≤</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">P(a &lt; X \le b) = F(b) - F(a) = \int_a^b f(x)\,dx</annotation></semantics></math></p>
+<h3 id="2-期望">2. 期望</h3>
+<p>离散型：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mo>∑</mo><msub><mi>x</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><mi>f</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E[X] = \sum x_i\,f(x_i)</annotation></semantics></math>；连续型：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mo>∫</mo><mi>x</mi><mspace width="0.167em"></mspace><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">E[X] = \int x\,f(x)\,dx</annotation></semantics></math>。</p>
+<p>性质：</p>
+<ul>
+<li>线性：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[a + bX] = a + b\,E[X]</annotation></semantics></math></li>
+<li>和的期望等于期望的和：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>+</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>+</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[X + Y] = E[X] + E[Y]</annotation></semantics></math>，不需要独立</li>
+<li>一般情况下 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>g</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>≠</mo><mi>g</mi><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E[g(X)] \ne g(E[X])</annotation></semantics></math>。例如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mn>1</mn><mi>/</mi><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>≠</mo><mn>1</mn><mi>/</mi><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[1/X] \ne 1/E[X]</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>≠</mo><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E[X^2] \ne (E[X])^2</annotation></semantics></math></li>
+</ul>
+<h3 id="3-四个矩">3. 四个矩</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>矩</th>
+<th>名称</th>
+<th>公式</th>
+<th>衡量什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一阶</td>
+<td>均值（mean）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\mu = E[X]</annotation></semantics></math></td>
+<td>位置</td>
+</tr>
+<tr>
+<td>二阶中心矩</td>
+<td>方差（variance）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>−</mo><msup><mi>μ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sigma^2 = E[(X-\mu)^2] = E[X^2] - \mu^2</annotation></semantics></math></td>
+<td>离散程度</td>
+</tr>
+<tr>
+<td>三阶标准化矩</td>
+<td>偏度（skewness）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>3</mn></msup><mo stretchy="false" form="postfix">]</mo><mi>/</mi><msup><mi>σ</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">E[(X-\mu)^3] / \sigma^3</annotation></semantics></math></td>
+<td>不对称程度</td>
+</tr>
+<tr>
+<td>四阶标准化矩</td>
+<td>峰度（kurtosis）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>4</mn></msup><mo stretchy="false" form="postfix">]</mo><mi>/</mi><msup><mi>σ</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">E[(X-\mu)^4] / \sigma^4</annotation></semantics></math></td>
+<td>尾部厚度</td>
+</tr>
+</tbody>
+</table></div>
+<p>标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 是方差的平方根，单位与 X 相同。</p>
+<p><strong>偏度</strong></p>
+<ul>
+<li>偏度为 0：对称（如正态分布）。</li>
+<li>正偏（右偏）：右边尾巴长，通常均值 &gt; 中位数 &gt; 众数。</li>
+<li>负偏（左偏）：左边尾巴长，通常均值 &lt; 中位数 &lt; 众数。金融资产收益率常见负偏，意味着大跌比大涨更常见。</li>
+</ul>
+<p><strong>峰度</strong></p>
+<ul>
+<li>正态分布的峰度是 3。</li>
+<li>超额峰度（excess kurtosis）= 峰度 − 3。</li>
+<li>峰度 &gt; 3 称为尖峰厚尾（leptokurtic），极端值出现的概率比正态分布大；峰度 &lt; 3 称为低峰薄尾（platykurtic）。</li>
+<li>金融收益率普遍厚尾。用正态分布假设会低估极端损失的概率，这是风险管理中反复出现的主题。</li>
+</ul>
+<h3 id="4-分位数中位数众数">4. 分位数、中位数、众数</h3>
+<ul>
+<li><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 分位数</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>q</mi><mi>α</mi></msub><annotation encoding="application/x-tex">q_\alpha</annotation></semantics></math>：满足 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>≤</mo><msub><mi>q</mi><mi>α</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">P(X \le q_\alpha) = \alpha</annotation></semantics></math> 的值，也就是 CDF 的反函数：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>α</mi></msub><mo>=</mo><msup><mi>F</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>α</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">q_\alpha = F^{-1}(\alpha)</annotation></semantics></math>。</li>
+<li><strong>中位数（median）</strong>：50% 分位数。</li>
+<li><strong>四分位距（IQR）</strong>：75% 分位数减 25% 分位数，衡量离散程度，不受极端值影响。</li>
+<li><strong>众数（mode）</strong>：概率（密度）最大的点，可以不止一个。</li>
+</ul>
+<p>分位数和后面要学的 VaR 直接相关：95% 的 VaR 就是损失分布的 95% 分位数。</p>
+<h3 id="5-线性变换">5. 线性变换</h3>
+<p>设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">Y = a + bX</annotation></semantics></math>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>量</th>
+<th>变换结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>均值</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[Y] = a + b\,E[X]</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>方差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(Y) = b^2\,\mathrm{Var}(X)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>标准差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>Y</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi>b</mi><mo stretchy="false" form="postfix">|</mo><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>X</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_Y = \lvert b \rvert\,\sigma_X</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>偏度</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b&gt;0</annotation></semantics></math> 时不变，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b&lt;0</annotation></semantics></math> 时变号</td>
+</tr>
+<tr>
+<td>峰度</td>
+<td>不变</td>
+</tr>
+</tbody>
+</table></div>
+<p>要点：平移 a 只影响均值；缩放 b 影响均值和方差；偏度只看 b 的正负；峰度完全不变。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-随机变量到底是什么">1. 随机变量到底是什么</h3>
+<p>随机变量是把“随机的结果”翻译成“数字”的规则。掷硬币的结果是正面或反面，不是数字；规定正面记 1、反面记 0，就得到一个随机变量。金融里的随机变量大多本身就是数字：明天的收益率、一年内的违约笔数、一笔贷款的损失金额。</p>
+<p>有了数字，就可以问两类问题：它通常在哪里（位置），以及它会偏离多远（离散程度和尾部）。四个矩正是按这个顺序回答的。</p>
+<h3 id="2-概率密度不是概率">2. 概率密度不是概率</h3>
+<p>离散型变量的 PMF 值就是概率，一定不超过 1。连续型变量的 PDF 值是“单位长度上的概率”，可以大于 1。例如在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>0.5</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0, 0.5]</annotation></semantics></math> 上的均匀分布，密度恒为 2，但任何区间的概率（密度乘以区间长度）都不超过 1。</p>
+<p>连续型变量只有区间才有概率，这也是为什么对连续型变量来说，问“收益率恰好等于 2%”的概率没有意义，要问“收益率低于 2%”或“落在 1% 到 3% 之间”的概率。</p>
+<h3 id="3-期望是长期平均不是最可能的值">3. 期望是“长期平均”，不是“最可能的值”</h3>
+<p>期望是把每个可能的取值按概率加权后的平均。它不一定是最可能出现的值，甚至可能是一个取不到的值：一笔贷款要么损失 0，要么损失 100，违约概率 2% 时期望损失是 2，但没有任何一笔贷款会正好损失 2。</p>
+<p>期望的意义在于大量重复：有很多笔这样的贷款时，平均每笔损失会接近 2。银行按预期损失计提拨备、给贷款定价，用的就是这个道理。</p>
+<h3 id="4-为什么-egx-ne-gex詹森不等式">4. 为什么 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>g</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>≠</mo><mi>g</mi><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E[g(X)] \ne g(E[X])</annotation></semantics></math>：詹森不等式</h3>
+<p>对弯曲的函数，“先变换再平均”和“先平均再变换”结果不同。规律是：</p>
+<ul>
+<li>g 是凸函数（向上弯，如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mi>x</mi></msup><annotation encoding="application/x-tex">e^x</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>K</mi><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(x - K, 0)</annotation></semantics></math>）时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>g</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>≥</mo><mi>g</mi><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E[g(X)] \ge g(E[X])</annotation></semantics></math>。</li>
+<li>g 是凹函数（向下弯，如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>x</mi></mrow><annotation encoding="application/x-tex">\ln x</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>x</mi></msqrt><annotation encoding="application/x-tex">\sqrt{x}</annotation></semantics></math>）时，方向相反。</li>
+</ul>
+<p>这叫詹森不等式（Jensen's inequality）。最简单的例子是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">g(x) = x^2</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E[X^2] - (E[X])^2</annotation></semantics></math> 就是方差，一定不小于 0。</p>
+<p>金融含义：</p>
+<ul>
+<li>期权的到期收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mo>−</mo><mi>K</mi><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(S - K, 0)</annotation></semantics></math> 是凸函数，所以标的波动越大，期权的期望收益越高。这是“波动率上升使期权升值”的根源。</li>
+<li>算术平均收益率总是不低于几何平均收益率，波动越大，差距越大。</li>
+</ul>
+<h3 id="5-方差计算公式的推导">5. 方差计算公式的推导</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>μ</mi><mi>X</mi><mo>+</mo><msup><mi>μ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mn>2</mn><mi>μ</mi><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>+</mo><msup><mi>μ</mi><mn>2</mn></msup><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>−</mo><msup><mi>μ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X) = E[(X - \mu)^2] = E[X^2 - 2\mu X + \mu^2] = E[X^2] - 2\mu\,E[X] + \mu^2 = E[X^2] - \mu^2</annotation></semantics></math></p>
+<p>做计算题时用右边的形式更快：先算 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[X]</annotation></semantics></math>，再算 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[X^2]</annotation></semantics></math>，相减即可。</p>
+<h3 id="6-偏度和峰度为什么没有单位">6. 偏度和峰度为什么没有单位</h3>
+<p>把 X 标准化：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mfrac><mrow><mi>X</mi><mo>−</mo><mi>μ</mi></mrow><mi>σ</mi></mfrac></mrow><annotation encoding="application/x-tex">Z = \frac{X - \mu}{\sigma}</annotation></semantics></math></p>
+<p>Z 的均值是 0，方差是 1，而且没有单位。偏度就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>Z</mi><mn>3</mn></msup><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[Z^3]</annotation></semantics></math>，峰度就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>Z</mi><mn>4</mn></msup><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[Z^4]</annotation></semantics></math>。标准化已经消除了位置和尺度的影响，所以平移和缩放都不改变偏度的大小和峰度；只有乘以负数会把分布左右翻转，使偏度变号。</p>
+<p>为什么三次方衡量不对称：三次方保留正负号，而且把大的偏离放大得更厉害。左边尾巴长，大的负偏离多，三次方之后是很大的负数，把平均值拉成负的。四次方不分正负，只看偏离有多极端，所以衡量尾部。</p>
+<h3 id="7-算例手算四个矩">7. 算例：手算四个矩</h3>
+<p>某策略的月度损益（万元）：亏 20 的概率 0.1，持平的概率 0.6，赚 10 的概率 0.3。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>取值</th>
+<th>概率</th>
+<th>离差</th>
+<th>离差²</th>
+<th>离差³</th>
+<th>离差⁴</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>−20</td>
+<td>0.1</td>
+<td>−21</td>
+<td>441</td>
+<td>−9261</td>
+<td>194481</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0.6</td>
+<td>−1</td>
+<td>1</td>
+<td>−1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>10</td>
+<td>0.3</td>
+<td>9</td>
+<td>81</td>
+<td>729</td>
+<td>6561</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>均值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-2 + 0 + 3 = 1</annotation></semantics></math></li>
+<li>方差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.1</mn><mo>×</mo><mn>441</mn><mo>+</mo><mn>0.6</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>0.3</mn><mo>×</mo><mn>81</mn><mo>=</mo><mn>69</mn></mrow><annotation encoding="application/x-tex">0.1 \times 441 + 0.6 \times 1 + 0.3 \times 81 = 69</annotation></semantics></math>，标准差 8.31</li>
+<li>三阶中心矩：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>926.1</mn><mo>−</mo><mn>0.6</mn><mo>+</mo><mn>218.7</mn><mo>=</mo><mi>−</mi><mn>708</mn></mrow><annotation encoding="application/x-tex">-926.1 - 0.6 + 218.7 = -708</annotation></semantics></math>，偏度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mi>−</mi><mn>708</mn><mi>/</mi><msup><mn>69</mn><mn>1.5</mn></msup><mo>=</mo><mi>−</mi><mn>1.24</mn></mrow><annotation encoding="application/x-tex">= -708 / 69^{1.5} = -1.24</annotation></semantics></math></li>
+<li>四阶中心矩：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>19448.1</mn><mo>+</mo><mn>0.6</mn><mo>+</mo><mn>1968.3</mn><mo>=</mo><mn>21417</mn></mrow><annotation encoding="application/x-tex">19448.1 + 0.6 + 1968.3 = 21417</annotation></semantics></math>，峰度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>21417</mn><mi>/</mi><msup><mn>69</mn><mn>2</mn></msup><mo>=</mo><mn>4.50</mn></mrow><annotation encoding="application/x-tex">= 21417 / 69^2 = 4.50</annotation></semantics></math></li>
+</ul>
+<p>这个策略大多数时候不赚不亏或小赚，偶尔大亏：偏度为负，峰度大于 3。只看均值（1）和标准差（8.31）会低估它的风险，因为风险集中在左尾。卖出期权、信用债这类“平时小赚、偶尔大亏”的头寸都有这个特征。</p>
+<h3 id="8-分位数是-var-的原型">8. 分位数是 VaR 的原型</h3>
+<p>分位数回答的问题是：有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 的概率不超过的那个值是多少。用例 2 的分布 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F(x) = x^2</annotation></semantics></math>：</p>
+<ul>
+<li>95% 分位数：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0.95</mn></mrow><annotation encoding="application/x-tex">x^2 = 0.95</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0.975</mn></mrow><annotation encoding="application/x-tex">x = 0.975</annotation></semantics></math></li>
+<li>含义：有 95% 的概率，X 不超过 0.975</li>
+</ul>
+<p>把 X 换成“组合的损失”，这句话就成了 VaR 的定义：有 95% 的把握，损失不超过某个金额。估值与风险模型那门课的第 1、2 章会专门讲 VaR，核心运算就是在损失分布上找分位数。</p>
+<h3 id="9-均值中位数众数各在什么时候用">9. 均值、中位数、众数各在什么时候用</h3>
+<ul>
+<li>分布对称时三者重合，用哪个都一样。</li>
+<li>分布有偏或有极端值时，均值会被长尾拉走。描述“典型”水平时用中位数更合适，例如收入、损失金额。</li>
+<li>但做决策时往往必须用均值：定价、计提拨备、算预期收益都要用期望，因为极端值虽然少，发生时影响很大，不能忽略。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　离散型分布的均值和方差</strong></p>
+<p>某资产的收益率分布：−10% 的概率 0.2，5% 的概率 0.5，20% 的概率 0.3。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>0.2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>0.5</mn><mo>×</mo><mn>5</mn><mo>+</mo><mn>0.3</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>6.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">E[X] = 0.2 \times (-10) + 0.5 \times 5 + 0.3 \times 20 = 6.5\%</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>0.2</mn><mo>×</mo><mn>100</mn><mo>+</mo><mn>0.5</mn><mo>×</mo><mn>25</mn><mo>+</mo><mn>0.3</mn><mo>×</mo><mn>400</mn><mo>=</mo><mn>152.5</mn></mrow><annotation encoding="application/x-tex">E[X^2] = 0.2 \times 100 + 0.5 \times 25 + 0.3 \times 400 = 152.5</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>152.5</mn><mo>−</mo><msup><mn>6.5</mn><mn>2</mn></msup><mo>=</mo><mn>110.25</mn><mo>,</mo><mspace width="1.0em"></mspace><mi>σ</mi><mo>=</mo><mn>10.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X) = 152.5 - 6.5^2 = 110.25,\quad \sigma = 10.5\%</annotation></semantics></math></p>
+<p><strong>例 2　连续型分布</strong></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">f(x) = 2x</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0 \le x \le 1</annotation></semantics></math>。</p>
+<ul>
+<li>CDF：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F(x) = x^2</annotation></semantics></math></li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>&gt;</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.25</mn><mo>=</mo><mn>0.75</mn></mrow><annotation encoding="application/x-tex">P(X &gt; 0.5) = 1 - 0.25 = 0.75</annotation></semantics></math></li>
+<li>中位数：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">x^2 = 0.5</annotation></semantics></math>，得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0.7071</mn></mrow><annotation encoding="application/x-tex">x = 0.7071</annotation></semantics></math></li>
+<li>均值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mi>x</mi><mo>⋅</mo><mn>2</mn><mi>x</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi><mo>=</mo><mn>2</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">\int_0^1 x \cdot 2x\,dx = 2/3</annotation></semantics></math></li>
+<li>方差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mn>2</mn><msup><mi>x</mi><mn>3</mn></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">E[X^2] = \int_0^1 2x^3\,dx = 1/2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo>−</mo><mn>4</mn><mi>/</mi><mn>9</mn><mo>=</mo><mn>1</mn><mi>/</mi><mn>18</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var} = 1/2 - 4/9 = 1/18</annotation></semantics></math></li>
+</ul>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>方差的缩放是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>b</mi><mn>2</mn></msup><annotation encoding="application/x-tex">b^2</annotation></semantics></math>，标准差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>b</mi><mo stretchy="false" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">\lvert b \rvert</annotation></semantics></math>，不要把负号带进去。</li>
+<li>常数 a 对方差、偏度、峰度都没有影响。</li>
+<li>峰度 3 是正态分布的基准，题目说的是“峰度”还是“超额峰度”要看清。</li>
+<li>连续型变量单点概率为 0，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>≤</mo><mi>a</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>&lt;</mo><mi>a</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(X \le a) = P(X &lt; a)</annotation></semantics></math>；离散型不成立。</li>
+<li>用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>−</mo><msup><mi>μ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E[X^2] - \mu^2</annotation></semantics></math> 算方差时，别忘了减的是均值的平方。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 的方差是 4，偏度是 0.5，峰度是 4。令 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>3</mn><mo>−</mo><mn>2</mn><mi>X</mi></mrow><annotation encoding="application/x-tex">Y = 3 - 2X</annotation></semantics></math>，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> 的标准差、偏度和峰度分别是：</p>
+<ul>
+<li>A. 4，0.5，4</li>
+<li>B. 4，−0.5，4</li>
+<li>C. 8，−0.5，16</li>
+<li>D. −4，−0.5，4</li>
+</ul>
+<p><strong>2.</strong> 某投资的收益：盈利 100 的概率 0.6，亏损 50 的概率 0.4。收益的标准差最接近：</p>
+<ul>
+<li>A. 40.0</li>
+<li>B. 61.2</li>
+<li>C. 73.5</li>
+<li>D. 5400</li>
+</ul>
+<p><strong>3.</strong> 关于收益率分布的峰度为 5，以下哪项正确？</p>
+<ul>
+<li>A. 分布是左偏的</li>
+<li>B. 超额峰度为 5</li>
+<li>C. 出现极端收益的概率比同均值同方差的正态分布大</li>
+<li>D. 分布比正态分布更平坦，尾部更薄</li>
+</ul>
+<p><strong>4.</strong> 连续型随机变量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 的 PDF 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>x</mi><mi>/</mi><mn>8</mn></mrow><annotation encoding="application/x-tex">f(x) = x/8</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">0 \le x \le 4</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>&lt;</mo><mi>X</mi><mo>≤</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(1 &lt; X \le 3)</annotation></semantics></math> 等于：</p>
+<ul>
+<li>A. 0.25</li>
+<li>B. 0.50</li>
+<li>C. 0.5625</li>
+<li>D. 0.75</li>
+</ul>
+<p><strong>5.</strong> 某分布的均值为 8%，中位数为 10%，众数为 11%。该分布最可能是：</p>
+<ul>
+<li>A. 对称分布</li>
+<li>B. 正偏分布</li>
+<li>C. 负偏分布</li>
+<li>D. 均匀分布</li>
+</ul>
+<p><strong>6.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 的均值为 5，方差为 9。令 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>2</mn><mi>X</mi><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">Y = 2X + 3</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> 的均值和方差分别是：</p>
+<ul>
+<li>A. 13，18</li>
+<li>B. 13，36</li>
+<li>C. 10，36</li>
+<li>D. 13，39</li>
+</ul>
+<p><strong>7.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 的均值为 4，方差为 9。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[X^2]</annotation></semantics></math> 等于：</p>
+<ul>
+<li>A. 13</li>
+<li>B. 16</li>
+<li>C. 25</li>
+<li>D. 97</li>
+</ul>
+<p><strong>8.</strong> 连续型随机变量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 的 CDF 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F(x) = x^2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>x</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0 \le x \le 1</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 的 90% 分位数最接近：</p>
+<ul>
+<li>A. 0.810</li>
+<li>B. 0.900</li>
+<li>C. 0.949</li>
+<li>D. 0.990</li>
+</ul>
+<p><strong>9.</strong> 对任意随机变量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>，以下哪项一定成立？</p>
+<ul>
+<li>A. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E[X^2] = (E[X])^2</annotation></semantics></math></li>
+<li>B. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>≥</mo><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E[X^2] \ge (E[X])^2</annotation></semantics></math></li>
+<li>C. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mn>1</mn><mi>/</mi><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>1</mn><mi>/</mi><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[1/X] = 1/E[X]</annotation></semantics></math></li>
+<li>D. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>a</mi><mi>X</mi><mo>+</mo><mi>b</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>a</mi><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[aX + b] = a\,E[X]</annotation></semantics></math></li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> 标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi>−</mi><mn>2</mn><mo stretchy="false" form="postfix">|</mo><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">= \lvert -2 \rvert \times 2 = 4</annotation></semantics></math>；系数为负，偏度变号为 −0.5；峰度不变。</p>
+<p><strong>2. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>60</mn><mo>−</mo><mn>20</mn><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">E[X] = 60 - 20 = 40</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>0.6</mn><mo>×</mo><mn>10000</mn><mo>+</mo><mn>0.4</mn><mo>×</mo><mn>2500</mn><mo>=</mo><mn>7000</mn></mrow><annotation encoding="application/x-tex">E[X^2] = 0.6 \times 10000 + 0.4 \times 2500 = 7000</annotation></semantics></math>；方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>7000</mn><mo>−</mo><mn>1600</mn><mo>=</mo><mn>5400</mn></mrow><annotation encoding="application/x-tex">= 7000 - 1600 = 5400</annotation></semantics></math>；标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>73.5</mn></mrow><annotation encoding="application/x-tex">= 73.5</annotation></semantics></math>。D 是方差。</p>
+<p><strong>3. C。</strong> 峰度大于 3 是尖峰厚尾，极端值概率更大。峰度不反映偏斜方向；超额峰度是 2。</p>
+<p><strong>4. B。</strong> CDF 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mi>/</mi><mn>16</mn></mrow><annotation encoding="application/x-tex">F(x) = x^2/16</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>9</mn><mi>/</mi><mn>16</mn><mo>−</mo><mn>1</mn><mi>/</mi><mn>16</mn><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">F(3) - F(1) = 9/16 - 1/16 = 0.5</annotation></semantics></math>。</p>
+<p><strong>5. C。</strong> 均值 &lt; 中位数 &lt; 众数，是负偏分布，均值被左边的长尾拉低。</p>
+<p><strong>6. B。</strong> 均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>2</mn><mo>×</mo><mn>5</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">= 2 \times 5 + 3 = 13</annotation></semantics></math>；方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msup><mn>2</mn><mn>2</mn></msup><mo>×</mo><mn>9</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">= 2^2 \times 9 = 36</annotation></semantics></math>。常数 3 不影响方差。</p>
+<p><strong>7. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mn>9</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">E[X^2] = \mathrm{Var}(X) + (E[X])^2 = 9 + 16 = 25</annotation></semantics></math>。</p>
+<p><strong>8. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">x^2 = 0.9</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><msqrt><mn>0.9</mn></msqrt><mo>=</mo><mn>0.949</mn></mrow><annotation encoding="application/x-tex">x = \sqrt{0.9} = 0.949</annotation></semantics></math>。A 是把 0.9 平方了，方向弄反。</p>
+<p><strong>9. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E[X^2] - (E[X])^2</annotation></semantics></math> 是方差，不小于 0。D 漏了常数 b。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa01.html">上一章：QA 1　概率基础</a><a class="next" href="qa03.html">下一章：QA 3　常见单变量分布</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

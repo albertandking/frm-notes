@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 12　收益率、波动率与相关性的度量（Measuring Returns, Volatility, and Correlation）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa12.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html" class="current" aria-current="page">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-12-收益率波动率与相关性的度量measuring-returns-volatility-and-correlation">QA 12　收益率、波动率与相关性的度量（Measuring Returns, Volatility, and Correlation）</h1>
+<p>建议用时：3 小时（读讲义 90 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>简单收益率和对数收益率的计算、换算和各自的优点。</li>
+<li>波动率、方差率和隐含波动率的定义。</li>
+<li>金融收益率的非正态特征，用 Jarque-Bera 检验正态性。</li>
+<li>幂律分布（power law）与厚尾。</li>
+<li>三种相关性度量：皮尔逊相关系数、斯皮尔曼秩相关、肯德尔 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>。</li>
+</ol>
+<p>考试重点是两种收益率的换算、Jarque-Bera 统计量的计算、幂律的尾部概率计算，以及线性相关与秩相关的区别。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-简单收益率和对数收益率">1. 简单收益率和对数收益率</h3>
+<p><strong>简单收益率</strong>（simple return）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>t</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>P</mi><mi>t</mi></msub><mo>−</mo><msub><mi>P</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mfrac></mrow><annotation encoding="application/x-tex">R_t = \frac{P_t - P_{t-1}}{P_{t-1}}</annotation></semantics></math></p>
+<p><strong>对数收益率</strong>（log return，也叫连续复利收益率）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>t</mi></msub><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mfrac><msub><mi>P</mi><mi>t</mi></msub><msub><mi>P</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mfrac><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">r_t = \ln\frac{P_t}{P_{t-1}} = \ln(1 + R_t)</annotation></semantics></math></p>
+<p>换算：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>t</mi></msub><mo>=</mo><msup><mi>e</mi><msub><mi>r</mi><mi>t</mi></msub></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">R_t = e^{r_t} - 1</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>简单收益率</th>
+<th>对数收益率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多期合成</td>
+<td>连乘：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">(1+R_1)(1+R_2) - 1</annotation></semantics></math></td>
+<td><strong>直接相加</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>+</mo><msub><mi>r</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">r_1 + r_2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>组合合成</td>
+<td><strong>加权平均</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msub><mi>w</mi><mi>i</mi></msub><msub><mi>R</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\sum w_i R_i</annotation></semantics></math></td>
+<td>不能加权平均</td>
+</tr>
+<tr>
+<td>取值范围</td>
+<td>不低于 −100%</td>
+<td>没有下限</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>对数收益率总是不大于简单收益率，收益率绝对值很小时两者几乎相等。</li>
+<li>对数收益率在时间上可加，所以适合做时间序列建模；简单收益率在资产之间可加，所以适合算组合收益。</li>
+<li>对数收益率没有下限，用正态分布建模时不会出现价格为负的情况。</li>
+</ul>
+<h3 id="2-波动率">2. 波动率</h3>
+<ul>
+<li><strong>波动率</strong>（volatility）：收益率的标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>。</li>
+<li><strong>方差率</strong>（variance rate）：收益率的方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>。</li>
+<li>收益率独立同分布时，方差率与时间成正比，波动率与时间的平方根成正比：</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mtext mathvariant="normal">年</mtext></msub><mo>=</mo><msub><mi>σ</mi><mtext mathvariant="normal">日</mtext></msub><mo>×</mo><msqrt><mn>252</mn></msqrt></mrow><annotation encoding="application/x-tex">\sigma_{\text{年}} = \sigma_{\text{日}} \times \sqrt{252}</annotation></semantics></math></p>
+<ul>
+<li>估计日波动率时，日均收益率很小，常直接假设为 0：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><msubsup><mi>r</mi><mi>t</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\hat{\sigma}^2 = \frac{1}{n}\sum r_t^2</annotation></semantics></math>。</li>
+<li><strong>隐含波动率</strong>（implied volatility）：把期权的市场价格代入定价模型反推出来的波动率，反映市场对未来波动的预期，是前瞻性的；历史波动率是回顾性的。</li>
+<li>VIX 指数是标普 500 指数期权隐含波动率的指数，衡量市场对未来 30 天波动的预期。</li>
+</ul>
+<h3 id="3-收益率的非正态特征">3. 收益率的非正态特征</h3>
+<p>金融收益率通常：</p>
+<ul>
+<li>负偏：大跌比大涨更常见。</li>
+<li>厚尾：峰度大于 3，极端值比正态分布预测的多。</li>
+<li>波动率聚集（volatility clustering）：大波动之后往往跟着大波动。即使每天的条件分布是正态的，波动率时高时低也会使无条件分布呈现厚尾。</li>
+</ul>
+<p><strong>Jarque-Bera 检验</strong></p>
+<p>原假设：数据服从正态分布（偏度为 0，峰度为 3）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mi>B</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><msup><mover><mi>S</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mn>6</mn></mfrac><mo>+</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mover><mi>K</mi><mo accent="true">̂</mo></mover><mo>−</mo><mn>3</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><mn>24</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">JB = (T - 1)\left(\frac{\hat{S}^2}{6} + \frac{(\hat{K} - 3)^2}{24}\right)</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>S</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat{S}</annotation></semantics></math> 是样本偏度，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>K</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat{K}</annotation></semantics></math> 是样本峰度，T 是样本量。</li>
+<li>服从自由度为 2 的卡方分布，临界值：5% 水平为 5.99，1% 水平为 9.21。</li>
+<li>统计量大于临界值则拒绝正态性。</li>
+</ul>
+<h3 id="4-幂律">4. 幂律</h3>
+<p>很多金融变量的尾部服从幂律：x 很大时，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>&gt;</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>k</mi><mspace width="0.167em"></mspace><msup><mi>x</mi><mrow><mi>−</mi><mi>α</mi></mrow></msup></mrow><annotation encoding="application/x-tex">P(X &gt; x) = k\,x^{-\alpha}</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 是尾部指数，越小尾部越厚。</li>
+<li>幂律的尾部概率按多项式速度下降，正态分布的尾部按指数速度下降，所以幂律下极端事件的概率大得多。</li>
+<li>用法：由一个已知的尾部概率求出 k，再算更极端位置的概率。</li>
+</ul>
+<h3 id="5-相关性的度量">5. 相关性的度量</h3>
+<p><strong>皮尔逊相关系数</strong>（Pearson correlation）：就是通常说的相关系数，衡量<strong>线性</strong>关系，对异常值敏感。</p>
+<p><strong>斯皮尔曼秩相关</strong>（Spearman's rank correlation）：把数据换成排名后计算的相关系数。没有并列排名时：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mi>s</mi></msub><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mn>6</mn><mo>∑</mo><msubsup><mi>d</mi><mi>i</mi><mn>2</mn></msubsup></mrow><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">\rho_s = 1 - \frac{6 \sum d_i^2}{n(n^2 - 1)}</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mi>i</mi></msub><annotation encoding="application/x-tex">d_i</annotation></semantics></math> 是第 i 个观测值在两个变量中的排名之差。</p>
+<p><strong>肯德尔 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math></strong>（Kendall's <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>）：比较所有观测值对。两个变量同方向变化的一对称为一致对（concordant），反方向的称为不一致对（discordant）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mo>=</mo><mfrac><mrow><msub><mi>n</mi><mi>c</mi></msub><mo>−</mo><msub><mi>n</mi><mi>d</mi></msub></mrow><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow></mfrac></mrow><annotation encoding="application/x-tex">\tau = \frac{n_c - n_d}{n(n-1)/2}</annotation></semantics></math></p>
+<p><strong>线性相关与秩相关的区别</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>皮尔逊</th>
+<th>斯皮尔曼、肯德尔</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>衡量</td>
+<td>线性关系</td>
+<td>单调关系</td>
+</tr>
+<tr>
+<td>异常值</td>
+<td>敏感</td>
+<td>稳健</td>
+</tr>
+<tr>
+<td>单调变换（如取对数）</td>
+<td>会改变</td>
+<td>不变</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>两个变量有严格单调但非线性的关系（如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><msup><mi>e</mi><mi>X</mi></msup></mrow><annotation encoding="application/x-tex">Y = e^X</annotation></semantics></math>）时，秩相关为 1，皮尔逊相关系数小于 1。</li>
+<li>相关系数为 0 不代表独立；相关系数只是相依性（dependence）的一个侧面。</li>
+</ul>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么需要两种收益率">1. 为什么需要两种收益率</h3>
+<p>先看一个算例：价格从 100 涨 50% 到 150，再跌 50% 到 75。</p>
+<ul>
+<li>简单收益率：+50%，−50%。加起来是 0，但实际亏了 25%。</li>
+<li>对数收益率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>1.5</mn><mo>=</mo><mn>40.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\ln 1.5 = 40.5\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.5</mn><mo>=</mo><mi>−</mi><mn>69.3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\ln 0.5 = -69.3\%</annotation></semantics></math>。加起来是 −28.8%，正好等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>75</mn><mi>/</mi><mn>100</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\ln(75/100)</annotation></semantics></math>。</li>
+</ul>
+<p>简单收益率的涨跌不对称：跌 50% 之后要涨 100% 才能回本。对数收益率是对称的：涨一倍是 +69.3%，跌一半是 −69.3%，一来一回正好抵消。所以跨时间累加时用对数收益率不会出错。</p>
+<p>但算组合收益时反过来。组合一半买 A（涨 10%）、一半买 B（跌 10%），组合的简单收益率就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>×</mo><mn>10</mn><mi>%</mi><mo>+</mo><mn>0.5</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>10</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0.5 \times 10\% + 0.5 \times (-10\%) = 0</annotation></semantics></math>，这是精确的。对数收益率做不到这种加权平均。</p>
+<p>所以规则是：<strong>跨时间用对数，跨资产用简单</strong>。日度数据下两者差别很小，哪种都行；期限长、波动大时差别明显，必须分清。</p>
+<h3 id="2-两种收益率差多少">2. 两种收益率差多少</h3>
+<p>把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\ln(1 + R)</annotation></semantics></math> 展开：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><mo stretchy="false" form="postfix">)</mo><mo>≈</mo><mi>R</mi><mo>−</mo><mfrac><msup><mi>R</mi><mn>2</mn></msup><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">r = \ln(1 + R) \approx R - \frac{R^2}{2}</annotation></semantics></math></p>
+<p>对数收益率比简单收益率小大约 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">R^2/2</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>简单收益率</th>
+<th>对数收益率</th>
+<th>差距</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1%</td>
+<td>0.995%</td>
+<td>0.005%</td>
+</tr>
+<tr>
+<td>10%</td>
+<td>9.53%</td>
+<td>0.47%</td>
+</tr>
+<tr>
+<td>50%</td>
+<td>40.5%</td>
+<td>9.5%</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-波动率的估计和年化">3. 波动率的估计和年化</h3>
+<p><strong>估计</strong>：取一段历史的日对数收益率，算样本标准差。因为日均收益率相对于日波动率非常小（比如 0.04% 对 1.2%），实务中常直接假设均值为 0，用收益率平方的平均值作为方差的估计，结果几乎一样，而且避免了均值估计不准带来的误差。</p>
+<p><strong>年化</strong>：方差按时间线性缩放，标准差按时间的平方根缩放。</p>
+<ul>
+<li>日方差 0.0001（日波动率 1%）</li>
+<li>年方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.0001</mn><mo>×</mo><mn>252</mn><mo>=</mo><mn>0.0252</mn></mrow><annotation encoding="application/x-tex">= 0.0001 \times 252 = 0.0252</annotation></semantics></math></li>
+<li>年波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msqrt><mn>0.0252</mn></msqrt><mo>=</mo><mn>15.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= \sqrt{0.0252} = 15.9\%</annotation></semantics></math>，也就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>%</mi><mo>×</mo><msqrt><mn>252</mn></msqrt></mrow><annotation encoding="application/x-tex">1\% \times \sqrt{252}</annotation></semantics></math></li>
+</ul>
+<p>用 252 而不是 365，是因为波动主要发生在交易日。</p>
+<p><strong>反过来用</strong>：年化波动率 20%，对应的月波动率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mi>%</mi><mi>/</mi><msqrt><mn>12</mn></msqrt><mo>=</mo><mn>5.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">20\%/\sqrt{12} = 5.8\%</annotation></semantics></math>，日波动率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mi>%</mi><mi>/</mi><msqrt><mn>252</mn></msqrt><mo>=</mo><mn>1.26</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">20\%/\sqrt{252} = 1.26\%</annotation></semantics></math>。</p>
+<h3 id="4-历史波动率和隐含波动率">4. 历史波动率和隐含波动率</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>历史波动率</th>
+<th>隐含波动率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源</td>
+<td>过去的收益率数据</td>
+<td>期权的市场价格</td>
+</tr>
+<tr>
+<td>方向</td>
+<td>回顾过去</td>
+<td>反映市场对未来的预期</td>
+</tr>
+<tr>
+<td>是否依赖模型</td>
+<td>不依赖</td>
+<td>依赖期权定价模型</td>
+</tr>
+</tbody>
+</table></div>
+<p>隐含波动率的求法：期权定价公式里，除了波动率之外的参数（标的价格、行权价、期限、利率）都能直接观察到。把期权的市场价格代进去，反解出让公式成立的那个波动率，就是隐含波动率。估值与风险模型那门课的 BSM 一章会具体讲。</p>
+<p>VIX 的解读：VIX 是年化的百分数。VIX 为 20，表示市场预期标普 500 指数未来 30 天的年化波动率约为 20%，折合成月度是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mi>%</mi><mi>/</mi><msqrt><mn>12</mn></msqrt><mo>=</mo><mn>5.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">20\%/\sqrt{12} = 5.8\%</annotation></semantics></math>。VIX 在市场恐慌时急剧上升，所以也被称为“恐慌指数”。</p>
+<p>隐含波动率通常高于随后实现的波动率，因为期权的卖方要求风险补偿。</p>
+<h3 id="5-厚尾有多厚">5. 厚尾有多“厚”</h3>
+<p>如果日收益率真的服从正态分布，一天之内下跌超过 5 个标准差的概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.87</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>7</mn></mrow></msup></mrow><annotation encoding="application/x-tex">2.87 \times 10^{-7}</annotation></semantics></math>，平均每 1.4 万年才出现一次。而现实中，这样的日子几十年里出现过很多次，1987 年 10 月 19 日美股单日的跌幅更是超过了 20 个标准差。</p>
+<p>所以对风险管理来说，“收益率不服从正态分布”不是一个学术细节，而是核心问题：用正态分布算出的极端损失概率，可能比实际低几个数量级。</p>
+<p>厚尾的两个来源：</p>
+<ul>
+<li>收益率每一天的分布本身就有厚尾。</li>
+<li>波动率在变化。平静期和动荡期混在一起，即使每一天都是正态的，混合后的总体也是厚尾的（参见 QA 3 的混合分布）。</li>
+</ul>
+<h3 id="6-jarque-bera-检验在检验什么">6. Jarque-Bera 检验在检验什么</h3>
+<p>正态分布的偏度是 0，峰度是 3。JB 统计量把样本偏度偏离 0 的程度和样本峰度偏离 3 的程度，各自平方后加权相加：</p>
+<ul>
+<li>偏度项除以 6，峰度项除以 24，是因为在正态分布下，样本偏度的方差约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">6/T</annotation></semantics></math>，样本峰度的方差约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24</mn><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">24/T</annotation></semantics></math>。除以之后两项都被标准化了。</li>
+<li>两个标准化的平方项相加，所以服从自由度为 2 的卡方分布。</li>
+</ul>
+<p>样本量的影响：同样的偏度和峰度，样本越大，JB 统计量越大。日度数据的样本量动辄上千，即使偏离正态不多也会被拒绝。金融收益率数据做 JB 检验，几乎总是拒绝正态性。</p>
+<h3 id="7-幂律和正态尾部的对比">7. 幂律和正态尾部的对比</h3>
+<p>正态分布的尾部概率按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><msup><mi>x</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow></msup><annotation encoding="application/x-tex">e^{-x^2/2}</annotation></semantics></math> 的速度下降，极快。幂律的尾部按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>x</mi><mrow><mi>−</mi><mi>α</mi></mrow></msup><annotation encoding="application/x-tex">x^{-\alpha}</annotation></semantics></math> 下降，慢得多。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>门槛</th>
+<th>正态分布下的概率</th>
+<th>幂律下的概率（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\alpha = 3</annotation></semantics></math>，以 2 倍标准差处对齐）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 倍标准差</td>
+<td>2.3%</td>
+<td>2.3%</td>
+</tr>
+<tr>
+<td>4 倍标准差</td>
+<td>0.003%</td>
+<td>0.28%</td>
+</tr>
+<tr>
+<td>8 倍标准差</td>
+<td>约 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>16</mn></mrow></msup></mrow><annotation encoding="application/x-tex">6 \times 10^{-16}</annotation></semantics></math></td>
+<td>0.036%</td>
+</tr>
+</tbody>
+</table></div>
+<p>门槛每翻一倍，幂律下的概率只降到原来的八分之一，而正态分布下几乎直接降到 0。幂律认为极端事件虽然少见，但远没有罕见到可以忽略。</p>
+<h3 id="8-相关和相依不是一回事">8. 相关和相依不是一回事</h3>
+<p>相关系数只是“相依”的一种度量，而且只管线性的部分。风险管理中有两个现象是相关系数描述不了的：</p>
+<ul>
+<li><strong>尾部相依</strong>：两个资产平时的相关性不高，但在极端下跌时倾向于同时大跌。</li>
+<li><strong>非线性关系</strong>：期权与标的的关系是弯曲的。</li>
+</ul>
+<p>算例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">X = 1, 2, 3, 4, 5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><msup><mi>X</mi><mn>3</mn></msup><mo>=</mo><mn>1</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>27</mn><mo>,</mo><mn>64</mn><mo>,</mo><mn>125</mn></mrow><annotation encoding="application/x-tex">Y = X^3 = 1, 8, 27, 64, 125</annotation></semantics></math>。Y 完全由 X 决定，而且严格单调。</p>
+<ul>
+<li>皮尔逊相关系数：0.943，小于 1，因为关系不是直线。</li>
+<li>斯皮尔曼秩相关和肯德尔 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>：都是 1，因为排名完全一致。</li>
+</ul>
+<h3 id="9-秩相关的计算步骤">9. 秩相关的计算步骤</h3>
+<p><strong>斯皮尔曼</strong>：</p>
+<ol type="1">
+<li>把 X 的取值从小到大排名，Y 也同样排名。</li>
+<li>算每个观测值的排名之差 d。</li>
+<li>代入公式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mstyle displaystyle="true"><mfrac><mrow><mn>6</mn><mo>∑</mo><msup><mi>d</mi><mn>2</mn></msup></mrow><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">1 - \dfrac{6\sum d^2}{n(n^2 - 1)}</annotation></semantics></math>。</li>
+</ol>
+<p><strong>肯德尔</strong>：</p>
+<ol type="1">
+<li>列出所有的观测值对，共 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">n(n-1)/2</annotation></semantics></math> 对。</li>
+<li>对每一对，看 X 的大小顺序和 Y 的大小顺序是否相同。相同是一致对，相反是不一致对。</li>
+<li>代入公式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>n</mi><mi>c</mi></msub><mo>−</mo><msub><mi>n</mi><mi>d</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(n_c - n_d)</annotation></semantics></math> 除以总对数。</li>
+</ol>
+<p>两者数值一般不同（本章例 4 中分别是 0.8 和 0.6），肯德尔 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math> 的绝对值通常更小，但两者的符号和结论一致。</p>
+<p>秩相关的用处：数据有异常值或明显不服从正态分布时，秩相关比皮尔逊相关系数更可靠；它也是二级里 copula 模型的基础。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　两种收益率</strong></p>
+<p>价格从 100 涨到 105，再跌到 99.75。</p>
+<ul>
+<li>简单收益率：+5%，−5%；两期合计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.05</mn><mo>×</mo><mn>0.95</mn><mo>−</mo><mn>1</mn><mo>=</mo><mi>−</mi><mn>0.25</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.05 \times 0.95 - 1 = -0.25\%</annotation></semantics></math></li>
+<li>对数收益率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>1.05</mn><mo>=</mo><mn>4.879</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\ln 1.05 = 4.879\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.95</mn><mo>=</mo><mi>−</mi><mn>5.129</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\ln 0.95 = -5.129\%</annotation></semantics></math>；两期合计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.250</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">-0.250\%</annotation></semantics></math>，等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>99.75</mn><mi>/</mi><mn>100</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\ln(99.75/100)</annotation></semantics></math></li>
+</ul>
+<p>简单收益率 +5% 和 −5% 不能直接相加得 0；对数收益率可以直接相加。</p>
+<p><strong>例 2　Jarque-Bera 检验</strong></p>
+<p>501 个日收益率，样本偏度 −0.4，样本峰度 4.2。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mi>B</mi><mo>=</mo><mn>500</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>0.16</mn><mn>6</mn></mfrac><mo>+</mo><mfrac><mn>1.44</mn><mn>24</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>500</mn><mo>×</mo><mn>0.0867</mn><mo>=</mo><mn>43.3</mn></mrow><annotation encoding="application/x-tex">JB = 500 \times \left(\frac{0.16}{6} + \frac{1.44}{24}\right) = 500 \times 0.0867 = 43.3</annotation></semantics></math></p>
+<p>远大于 5.99，拒绝正态性。</p>
+<p><strong>例 3　幂律</strong></p>
+<p>损失的尾部服从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\alpha = 3</annotation></semantics></math> 的幂律，已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>&gt;</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(X &gt; 2) = 1\%</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.01</mn><mo>×</mo><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>0.08</mn><mo>,</mo><mspace width="1.0em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>&gt;</mo><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.08</mn><mo>×</mo><msup><mn>4</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup><mo>=</mo><mn>0.125</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">k = 0.01 \times 2^3 = 0.08,\quad P(X &gt; 4) = 0.08 \times 4^{-3} = 0.125\%</annotation></semantics></math></p>
+<p>损失门槛翻倍，概率降到原来的八分之一。</p>
+<p><strong>例 4　秩相关</strong></p>
+<p>5 个观测值，X 的排名为 1、2、3、4、5，Y 的排名为 2、1、3、5、4。</p>
+<ul>
+<li>排名之差：−1、1、0、−1、1，平方和为 4</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mi>s</mi></msub><mo>=</mo><mn>1</mn><mo>−</mo><mstyle displaystyle="true"><mfrac><mrow><mn>6</mn><mo>×</mo><mn>4</mn></mrow><mrow><mn>5</mn><mo>×</mo><mn>24</mn></mrow></mfrac></mstyle><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">\rho_s = 1 - \dfrac{6 \times 4}{5 \times 24} = 0.8</annotation></semantics></math></li>
+<li>共 10 对，其中不一致的有 2 对（第 1、2 个和第 4、5 个），一致的 8 对：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>8</mn><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>10</mn><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">\tau = (8 - 2)/10 = 0.6</annotation></semantics></math></li>
+</ul>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>多期收益用对数收益率相加，组合收益用简单收益率加权，不要用反。</li>
+<li>对数收益率换算回简单收益率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mi>r</mi></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">e^r - 1</annotation></semantics></math>，不要忘了减 1。</li>
+<li>Jarque-Bera 公式里是<strong>超额</strong>峰度的平方，要先减 3。</li>
+<li>Jarque-Bera 的原假设是正态分布，统计量大才拒绝。</li>
+<li>幂律中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 越<strong>小</strong>尾部越厚。</li>
+<li>秩相关只看排名，对数据做单调变换不改变它的值。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某资产的简单收益率为 8%。对应的对数收益率最接近：</p>
+<ul>
+<li>A. 7.41%</li>
+<li>B. 7.70%</li>
+<li>C. 8.00%</li>
+<li>D. 8.33%</li>
+</ul>
+<p><strong>2.</strong> 某资产一年的对数收益率为 −25%。对应的简单收益率最接近：</p>
+<ul>
+<li>A. −28.8%</li>
+<li>B. −25.0%</li>
+<li>C. −22.1%</li>
+<li>D. −20.0%</li>
+</ul>
+<p><strong>3.</strong> 日波动率为 1.5%，假设一年有 252 个交易日且日收益率独立同分布。年化波动率最接近：</p>
+<ul>
+<li>A. 5.3%</li>
+<li>B. 23.8%</li>
+<li>C. 37.8%</li>
+<li>D. 378%</li>
+</ul>
+<p><strong>4.</strong> 121 个月收益率的样本偏度为 0.5，样本峰度为 3.6。在 5% 显著性水平下（临界值 5.99），Jarque-Bera 检验的结论是：</p>
+<ul>
+<li>A. 统计量为 6.8，拒绝正态性</li>
+<li>B. 统计量为 6.8，不能拒绝正态性</li>
+<li>C. 统计量为 5.0，不能拒绝正态性</li>
+<li>D. 统计量为 69.8，拒绝正态性</li>
+</ul>
+<p><strong>5.</strong> 某损失变量的尾部服从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\alpha = 2</annotation></semantics></math> 的幂律，已知损失超过 3 的概率为 2%。损失超过 6 的概率是：</p>
+<ul>
+<li>A. 0.25%</li>
+<li>B. 0.5%</li>
+<li>C. 1.0%</li>
+<li>D. 4.0%</li>
+</ul>
+<p><strong>6.</strong> 关于相关性的度量，以下哪项正确？</p>
+<ul>
+<li>A. 皮尔逊相关系数对异常值不敏感</li>
+<li>B. 对其中一个变量取对数，斯皮尔曼秩相关不变</li>
+<li>C. 皮尔逊相关系数为 0 说明两个变量独立</li>
+<li>D. 肯德尔 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math> 衡量的是线性关系的强弱</li>
+</ul>
+<p><strong>7.</strong> 股价从 50 涨到 55，再跌到 49.5。两期对数收益率之和最接近：</p>
+<ul>
+<li>A. −1.005%</li>
+<li>B. −1.000%</li>
+<li>C. 0%</li>
+<li>D. 1.000%</li>
+</ul>
+<p><strong>8.</strong> VIX 指数为 24。它隐含的标普 500 指数未来一个月的波动率最接近：</p>
+<ul>
+<li>A. 2.0%</li>
+<li>B. 6.9%</li>
+<li>C. 12.0%</li>
+<li>D. 24.0%</li>
+</ul>
+<p><strong>9.</strong> 6 个观测值在两个变量上的排名之差的平方和为 14（没有并列排名）。斯皮尔曼秩相关系数是：</p>
+<ul>
+<li>A. 0.40</li>
+<li>B. 0.60</li>
+<li>C. 0.76</li>
+<li>D. 0.93</li>
+</ul>
+<p><strong>10.</strong> 某资产的日收益率方差为 0.0001。假设一年有 252 个交易日且日收益率独立同分布，年化波动率最接近：</p>
+<ul>
+<li>A. 1.59%</li>
+<li>B. 2.52%</li>
+<li>C. 15.9%</li>
+<li>D. 25.2%</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>1.08</mn><mo>=</mo><mn>7.70</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\ln 1.08 = 7.70\%</annotation></semantics></math>。</p>
+<p><strong>2. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.25</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mi>−</mi><mn>22.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{-0.25} - 1 = -22.1\%</annotation></semantics></math>。A 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.75</mn></mrow><annotation encoding="application/x-tex">\ln 0.75</annotation></semantics></math>，把换算方向弄反了。</p>
+<p><strong>3. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mi>%</mi><mo>×</mo><msqrt><mn>252</mn></msqrt><mo>=</mo><mn>23.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.5\% \times \sqrt{252} = 23.8\%</annotation></semantics></math>。D 是直接乘以 252 的结果。</p>
+<p><strong>4. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mi>B</mi><mo>=</mo><mn>120</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.25</mn><mi>/</mi><mn>6</mn><mo>+</mo><mn>0.36</mn><mi>/</mi><mn>24</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>120</mn><mo>×</mo><mn>0.0567</mn><mo>=</mo><mn>6.8</mn><mo>&gt;</mo><mn>5.99</mn></mrow><annotation encoding="application/x-tex">JB = 120 \times (0.25/6 + 0.36/24) = 120 \times 0.0567 = 6.8 &gt; 5.99</annotation></semantics></math>。C 漏了峰度项。</p>
+<p><strong>5. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.02</mn><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>0.18</mn></mrow><annotation encoding="application/x-tex">k = 0.02 \times 3^2 = 0.18</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>&gt;</mo><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.18</mn><mi>/</mi><mn>36</mn><mo>=</mo><mn>0.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(X &gt; 6) = 0.18 / 36 = 0.5\%</annotation></semantics></math>。门槛翻倍，概率变为四分之一。</p>
+<p><strong>6. B。</strong> 取对数是单调变换，不改变排名。A、C、D 都不对：皮尔逊相关系数对异常值敏感，为 0 不代表独立；肯德尔 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math> 衡量单调关系。</p>
+<p><strong>7. A。</strong> 对数收益率可以直接相加，总和为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>49.5</mn><mi>/</mi><mn>50</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.99</mn><mo>=</mo><mi>−</mi><mn>1.005</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\ln(49.5/50) = \ln 0.99 = -1.005\%</annotation></semantics></math>。B 是两期合计的简单收益率。</p>
+<p><strong>8. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24</mn><mi>%</mi><mi>/</mi><msqrt><mn>12</mn></msqrt><mo>=</mo><mn>6.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">24\%/\sqrt{12} = 6.9\%</annotation></semantics></math>。A 是直接除以 12 的结果。</p>
+<p><strong>9. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mstyle displaystyle="true"><mfrac><mrow><mn>6</mn><mo>×</mo><mn>14</mn></mrow><mrow><mn>6</mn><mo>×</mo><mn>35</mn></mrow></mfrac></mstyle><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.4</mn><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">1 - \dfrac{6 \times 14}{6 \times 35} = 1 - 0.4 = 0.6</annotation></semantics></math>。</p>
+<p><strong>10. C。</strong> 年方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.0001</mn><mo>×</mo><mn>252</mn><mo>=</mo><mn>0.0252</mn></mrow><annotation encoding="application/x-tex">= 0.0001 \times 252 = 0.0252</annotation></semantics></math>，年波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msqrt><mn>0.0252</mn></msqrt><mo>=</mo><mn>15.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= \sqrt{0.0252} = 15.9\%</annotation></semantics></math>。B 是年方差，没有开方。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa11.html">上一章：QA 11　非平稳时间序列</a><a class="next" href="qa13.html">下一章：QA 13　模拟与自助法</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

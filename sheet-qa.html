@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数量分析公式速查｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="sheet-qa.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html" class="current" aria-current="page">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="数量分析公式速查">数量分析公式速查</h1>
+<p>数量分析 15 章的公式和关键结论汇总，供复习和冲刺时使用。每个公式的含义、推导和算例见对应章节的讲义。</p>
+<p>用法建议：一轮学习时，每学完一章先自己默写本章公式，再和这里核对；强化阶段每周通读一遍；考前只看这一页。</p>
+<h2 id="必背的临界值">必背的临界值</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>置信水平或显著性水平</th>
+<th>单尾</th>
+<th>双尾</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>90%（10%）</td>
+<td>1.28</td>
+<td>1.645</td>
+</tr>
+<tr>
+<td>95%（5%）</td>
+<td>1.645</td>
+<td>1.96</td>
+</tr>
+<tr>
+<td>99%（1%）</td>
+<td>2.326</td>
+<td>2.576</td>
+</tr>
+</tbody>
+</table></div>
+<p>经验法则：正态分布在均值上下 1、2、3 个标准差内的概率约为 68%、95%、99.7%。</p>
+<h2 id="qa-1-概率基础">QA 1　概率基础</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>加法公式</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∪</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \cup B) = P(A) + P(B) - P(A \cap B)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>条件概率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">P(A \mid B) = \dfrac{P(A \cap B)}{P(B)}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>乘法公式</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \cap B) = P(A \mid B)\,P(B)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>独立</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \cap B) = P(A)\,P(B)</annotation></semantics></math>，即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \mid B) = P(A)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>互斥</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(A \cap B) = 0</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>全概率公式</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mo>∑</mo><mi>i</mi></msub><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><msub><mi>B</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>B</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A) = \sum_i P(A \mid B_i)\,P(B_i)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>贝叶斯公式</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">P(B \mid A) = \dfrac{P(A \mid B)\,P(B)}{P(A)}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>条件独立</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo>∣</mo><mi>C</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>C</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>C</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \cap B \mid C) = P(A \mid C)\,P(B \mid C)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>至少一个发生</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">一个都不发生</mtext><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">1 - P(\text{一个都不发生})</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="qa-2-随机变量">QA 2　随机变量</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>期望</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mo>∑</mo><msub><mi>x</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><mi>f</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E[X] = \sum x_i\,f(x_i)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>方差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>−</mo><msup><mi>μ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X) = E[(X - \mu)^2] = E[X^2] - \mu^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>偏度</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>3</mn></msup><mo stretchy="false" form="postfix">]</mo><mi>/</mi><msup><mi>σ</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">E[(X - \mu)^3]/\sigma^3</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>峰度</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>4</mn></msup><mo stretchy="false" form="postfix">]</mo><mi>/</mi><msup><mi>σ</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">E[(X - \mu)^4]/\sigma^4</annotation></semantics></math>，正态分布为 3；超额峰度 = 峰度 − 3</td>
+</tr>
+<tr>
+<td>分位数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>α</mi></msub><mo>=</mo><msup><mi>F</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>α</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">q_\alpha = F^{-1}(\alpha)</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>线性变换 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">Y = a + bX</annotation></semantics></math>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>量</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>均值</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>b</mi><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">a + b\,E[X]</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>方差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">b^2\,\mathrm{Var}(X)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>标准差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>b</mi><mo stretchy="false" form="postfix">|</mo><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>X</mi></msub></mrow><annotation encoding="application/x-tex">\lvert b \rvert\,\sigma_X</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>偏度</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b &gt; 0</annotation></semantics></math> 不变，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b &lt; 0</annotation></semantics></math> 变号</td>
+</tr>
+<tr>
+<td>峰度</td>
+<td>不变</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>正偏：均值 &gt; 中位数 &gt; 众数；负偏相反。</li>
+<li>詹森不等式：g 为凸函数时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>g</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>≥</mo><mi>g</mi><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E[g(X)] \ge g(E[X])</annotation></semantics></math>。</li>
+</ul>
+<h2 id="qa-3-常见单变量分布">QA 3　常见单变量分布</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>分布</th>
+<th>概率函数或定义</th>
+<th>均值</th>
+<th>方差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>伯努利</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">P(1) = p</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p(1 - p)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>二项</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mi>n</mi><mi>k</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>p</mi><mi>k</mi></msup><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\binom{n}{k} p^k (1 - p)^{n - k}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>p</mi></mrow><annotation encoding="application/x-tex">np</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">np(1 - p)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>泊松</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><msup><mi>λ</mi><mi>k</mi></msup><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi></mrow></msup></mrow><mrow><mi>k</mi><mi>!</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\lambda^k e^{-\lambda}}{k!}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>均匀</td>
+<td>密度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mn>1</mn><mrow><mi>b</mi><mo>−</mo><mi>a</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{1}{b - a}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><mn>2</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{a + b}{2}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><mn>12</mn></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{(b - a)^2}{12}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>正态</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>X</mi><mo>−</mo><mi>μ</mi></mrow><mi>σ</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">Z = \dfrac{X - \mu}{\sigma}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>对数正态</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>X</mi><mo>∼</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>μ</mi><mo>,</mo><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\ln X \sim N(\mu, \sigma^2)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>μ</mi><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow></msup><annotation encoding="application/x-tex">e^{\mu + \sigma^2/2}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msup><mi>e</mi><msup><mi>σ</mi><mn>2</mn></msup></msup><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mn>2</mn><mi>μ</mi><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow></msup></mrow><annotation encoding="application/x-tex">(e^{\sigma^2} - 1)\,e^{2\mu + \sigma^2}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>卡方</td>
+<td>k 个标准正态变量的平方和</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">2k</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>t</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mi>/</mi><msqrt><mrow><msubsup><mi>χ</mi><mi>k</mi><mn>2</mn></msubsup><mi>/</mi><mi>k</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">Z/\sqrt{\chi^2_k/k}</annotation></semantics></math></td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mi>k</mi><mrow><mi>k</mi><mo>−</mo><mn>2</mn></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{k}{k - 2}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>F</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><msubsup><mi>χ</mi><msub><mi>k</mi><mn>1</mn></msub><mn>2</mn></msubsup><mi>/</mi><msub><mi>k</mi><mn>1</mn></msub></mrow><mrow><msubsup><mi>χ</mi><msub><mi>k</mi><mn>2</mn></msub><mn>2</mn></msubsup><mi>/</mi><msub><mi>k</mi><mn>2</mn></msub></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\chi^2_{k_1}/k_1}{\chi^2_{k_2}/k_2}</annotation></semantics></math></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>指数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>x</mi><mi>/</mi><mi>β</mi></mrow></msup></mrow><annotation encoding="application/x-tex">F(x) = 1 - e^{-x/\beta}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>β</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\beta^2</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>对数正态分布的中位数是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mi>μ</mi></msup><annotation encoding="application/x-tex">e^{\mu}</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>t</mi><mi>k</mi><mn>2</mn></msubsup><mo>∼</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>k</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">t_k^2 \sim F(1, k)</annotation></semantics></math>；t 分布的自由度越小尾部越厚。</li>
+<li>泊松分布换时间段时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 按比例缩放；指数分布具有无记忆性。</li>
+<li>正态分布反查：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>μ</mi><mo>+</mo><mi>z</mi><mi>σ</mi></mrow><annotation encoding="application/x-tex">x = \mu + z\sigma</annotation></semantics></math>。</li>
+</ul>
+<h2 id="qa-4-多元随机变量">QA 4　多元随机变量</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>协方差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mi>Y</mi><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(X, Y) = E[XY] - E[X]\,E[Y]</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>相关系数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><msub><mi>σ</mi><mi>X</mi></msub><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>Y</mi></msub></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\rho = \dfrac{\mathrm{Cov}(X, Y)}{\sigma_X\,\sigma_Y}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>线性变换后的协方差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>X</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>c</mi><mo>+</mo><mi>d</mi><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>b</mi><mi>d</mi><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(a + bX,\ c + dY) = bd\,\mathrm{Cov}(X, Y)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>线性组合的方差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>X</mi><mo>+</mo><mi>b</mi><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><msubsup><mi>σ</mi><mi>X</mi><mn>2</mn></msubsup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><msubsup><mi>σ</mi><mi>Y</mi><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(aX + bY) = a^2\sigma_X^2 + b^2\sigma_Y^2 + 2ab\,\mathrm{Cov}(X, Y)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>两资产组合方差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>p</mi><mn>2</mn></msubsup><mo>=</mo><msubsup><mi>w</mi><mn>1</mn><mn>2</mn></msubsup><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>w</mi><mn>2</mn><mn>2</mn></msubsup><msubsup><mi>σ</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><msub><mi>w</mi><mn>1</mn></msub><msub><mi>w</mi><mn>2</mn></msub><mspace width="0.167em"></mspace><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>σ</mi><mn>1</mn></msub><msub><mi>σ</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\sigma_p^2 = w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1w_2\,\rho\,\sigma_1\sigma_2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>最小方差组合权重</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>w</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msubsup><mi>σ</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow></mrow><mrow><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">w_1^* = \dfrac{\sigma_2^2 - \mathrm{Cov}}{\sigma_1^2 + \sigma_2^2 - 2\,\mathrm{Cov}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>等权重组合的方差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>n</mi></mfrac></mstyle><mo>+</mo><mstyle displaystyle="true"><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mi>n</mi></mfrac></mstyle><mspace width="0.167em"></mspace><mi>ρ</mi><mspace width="0.167em"></mspace><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\dfrac{\sigma^2}{n} + \dfrac{n - 1}{n}\,\rho\,\sigma^2</annotation></semantics></math>，n 很大时趋于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\rho\sigma^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>最小方差对冲比率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><mstyle displaystyle="true"><mfrac><msub><mi>σ</mi><mi>X</mi></msub><msub><mi>σ</mi><mi>Y</mi></msub></mfrac></mstyle></mrow><annotation encoding="application/x-tex">h^* = \rho\,\dfrac{\sigma_X}{\sigma_Y}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>条件分布</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo>∣</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><msub><mi>f</mi><mi>X</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">f(y \mid x) = \dfrac{f(x, y)}{f_X(x)}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>迭代期望</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo>∣</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E\big[E[Y \mid X]\big] = E[Y]</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>独立同分布变量之和</td>
+<td>均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>μ</mi></mrow><annotation encoding="application/x-tex">n\mu</annotation></semantics></math>，方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">n\sigma^2</annotation></semantics></math>，标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>n</mi></msqrt><mspace width="0.167em"></mspace><mi>σ</mi></mrow><annotation encoding="application/x-tex">\sqrt{n}\,\sigma</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>独立一定不相关；不相关不一定独立（联合正态分布时等价）。</li>
+<li>平方根法则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>T</mi></msub><mo>=</mo><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma_T = \sigma\sqrt{T}</annotation></semantics></math> 只适用于独立同分布的收益率。</li>
+</ul>
+<h2 id="qa-5-样本矩">QA 5　样本矩</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>样本均值</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mi>n</mi></mfrac></mstyle><mo>∑</mo><msub><mi>x</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\bar{x} = \dfrac{1}{n}\sum x_i</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>样本方差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mstyle><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">s^2 = \dfrac{1}{n - 1}\sum (x_i - \bar{x})^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>均值的标准误</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>σ</mi><msqrt><mi>n</mi></msqrt></mfrac></mstyle></mrow><annotation encoding="application/x-tex">SE = \dfrac{\sigma}{\sqrt{n}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>均方误差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>S</mi><mi>E</mi><mo>=</mo><msup><mtext mathvariant="normal">偏差</mtext><mn>2</mn></msup><mo>+</mo><mtext mathvariant="normal">方差</mtext></mrow><annotation encoding="application/x-tex">MSE = \text{偏差}^2 + \text{方差}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>中心极限定理</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>≈</mo><mi>N</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>μ</mi><mo>,</mo><mspace width="0.222em"></mspace><mstyle displaystyle="true"><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>n</mi></mfrac></mstyle><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\bar{X} \approx N\!\left(\mu,\ \dfrac{\sigma^2}{n}\right)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>年化均值</td>
+<td>月均值 × 12，日均值 × 252</td>
+</tr>
+<tr>
+<td>年化波动率</td>
+<td>月波动率 × <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>12</mn></msqrt><annotation encoding="application/x-tex">\sqrt{12}</annotation></semantics></math>，日波动率 × <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>252</mn></msqrt><annotation encoding="application/x-tex">\sqrt{252}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>年化夏普比率</td>
+<td>月夏普比率 × <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>12</mn></msqrt><annotation encoding="application/x-tex">\sqrt{12}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>除以 n 的方差估计量有偏但一致，期望为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mi>n</mi></mfrac></mstyle><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\dfrac{n - 1}{n}\sigma^2</annotation></semantics></math>。</li>
+<li>无偏：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">E[\hat{\theta}] = \theta</annotation></semantics></math>；一致：样本量趋于无穷时收敛到真实参数；BLUE：线性无偏估计量中方差最小。</li>
+</ul>
+<h2 id="qa-6-假设检验">QA 6　假设检验</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>均值的检验统计量</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>−</mo><msub><mi>μ</mi><mn>0</mn></msub></mrow><mrow><mi>s</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">t = \dfrac{\bar{x} - \mu_0}{s/\sqrt{n}}</annotation></semantics></math>，自由度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - 1</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>置信区间</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>±</mo><msub><mi>c</mi><mrow><mi>α</mi><mi>/</mi><mn>2</mn></mrow></msub><mo>×</mo><mstyle displaystyle="true"><mfrac><mi>s</mi><msqrt><mi>n</mi></msqrt></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\bar{x} \pm c_{\alpha/2} \times \dfrac{s}{\sqrt{n}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>双尾 p 值</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mo stretchy="false" form="prefix">|</mo><mi>z</mi><mo stretchy="false" form="postfix">|</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">2 \times P(Z &gt; \lvert z \rvert)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>配对的均值之差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>−</mo><mover><mi>y</mi><mo accent="true">‾</mo></mover></mrow><msqrt><mrow><mo stretchy="false" form="prefix">(</mo><msubsup><mi>s</mi><mi>X</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>s</mi><mi>Y</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><msub><mi>s</mi><mrow><mi>X</mi><mi>Y</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>n</mi></mrow></msqrt></mfrac></mstyle></mrow><annotation encoding="application/x-tex">t = \dfrac{\bar{x} - \bar{y}}{\sqrt{(s_X^2 + s_Y^2 - 2s_{XY})/n}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>多重检验</td>
+<td>至少一次错误拒绝的概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">= 1 - (1 - \alpha)^m</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math> 为真</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math> 为假</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>拒绝</td>
+<td>第一类错误，概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math></td>
+<td>正确，功效 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">1 - \beta</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>不拒绝</td>
+<td>正确，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">1 - \alpha</annotation></semantics></math></td>
+<td>第二类错误，概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>p 值小于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 则拒绝；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>μ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\mu_0</annotation></semantics></math> 落在置信区间外则拒绝。</li>
+<li>提高功效：增大样本量、提高 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>。</li>
+</ul>
+<h2 id="qa-7-线性回归">QA 7　线性回归</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>斜率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><mstyle displaystyle="true"><mfrac><msub><mi>σ</mi><mi>Y</mi></msub><msub><mi>σ</mi><mi>X</mi></msub></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\hat{\beta} = \dfrac{\mathrm{Cov}(X, Y)}{\mathrm{Var}(X)} = \rho\,\dfrac{\sigma_Y}{\sigma_X}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>截距</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>α</mi><mo accent="true">̂</mo></mover><mo>=</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo>−</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mspace width="0.167em"></mspace><mover><mi>X</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\hat{\alpha} = \bar{Y} - \hat{\beta}\,\bar{X}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>平方和分解</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mi>S</mi><mi>S</mi><mo>=</mo><mi>E</mi><mi>S</mi><mi>S</mi><mo>+</mo><mi>R</mi><mi>S</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">TSS = ESS + RSS</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>拟合优度</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>E</mi><mi>S</mi><mi>S</mi></mrow><mrow><mi>T</mi><mi>S</mi><mi>S</mi></mrow></mfrac></mstyle><mo>=</mo><mn>1</mn><mo>−</mo><mstyle displaystyle="true"><mfrac><mrow><mi>R</mi><mi>S</mi><mi>S</mi></mrow><mrow><mi>T</mi><mi>S</mi><mi>S</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">R^2 = \dfrac{ESS}{TSS} = 1 - \dfrac{RSS}{TSS}</annotation></semantics></math>，一元回归中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">R^2 = \rho^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>回归标准误</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mi>R</mi><mo>=</mo><msqrt><mstyle displaystyle="true"><mfrac><mrow><mi>R</mi><mi>S</mi><mi>S</mi></mrow><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow></mfrac></mstyle></msqrt></mrow><annotation encoding="application/x-tex">SER = \sqrt{\dfrac{RSS}{n - 2}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>斜率的标准误</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>S</mi><mi>E</mi><mi>R</mi></mrow><msqrt><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt></mfrac></mstyle></mrow><annotation encoding="application/x-tex">SE(\hat{\beta}) = \dfrac{SER}{\sqrt{\sum (X_i - \bar{X})^2}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>系数的 t 检验</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>−</mo><msub><mi>β</mi><mn>0</mn></msub></mrow><mrow><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">t = \dfrac{\hat{\beta} - \beta_0}{SE(\hat{\beta})}</annotation></semantics></math>，自由度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n - 2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>风险分解</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>i</mi><mn>2</mn></msubsup><mo>=</mo><msup><mi>β</mi><mn>2</mn></msup><msubsup><mi>σ</mi><mi>m</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mi>ε</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sigma_i^2 = \beta^2\sigma_m^2 + \sigma_\varepsilon^2</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="qa-8-多元回归">QA 8　多元回归</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>R</mi><mo accent="true">‾</mo></mover><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mstyle displaystyle="true"><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mrow><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\bar{R}^2 = 1 - (1 - R^2)\,\dfrac{n - 1}{n - k - 1}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>回归标准误</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mi>R</mi><mo>=</mo><msqrt><mstyle displaystyle="true"><mfrac><mrow><mi>R</mi><mi>S</mi><mi>S</mi></mrow><mrow><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mstyle></msqrt></mrow><annotation encoding="application/x-tex">SER = \sqrt{\dfrac{RSS}{n - k - 1}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>整体显著性 F</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>E</mi><mi>S</mi><mi>S</mi><mi>/</mi><mi>k</mi></mrow><mrow><mi>R</mi><mi>S</mi><mi>S</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msup><mi>R</mi><mn>2</mn></msup><mi>/</mi><mi>k</mi></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">F = \dfrac{ESS/k}{RSS/(n - k - 1)} = \dfrac{R^2/k}{(1 - R^2)/(n - k - 1)}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>q 个约束的 F</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>R</mi></msub><mo>−</mo><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>q</mi></mrow><mrow><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><msub><mi>k</mi><mi>U</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><msubsup><mi>R</mi><mi>U</mi><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>R</mi><mi>R</mi><mn>2</mn></msubsup><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>q</mi></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>U</mi><mn>2</mn></msubsup><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><msub><mi>k</mi><mi>U</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">F = \dfrac{(RSS_R - RSS_U)/q}{RSS_U/(n - k_U - 1)} = \dfrac{(R_U^2 - R_R^2)/q}{(1 - R_U^2)/(n - k_U - 1)}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>加入变量后 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 只增不减；调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 在新变量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>t</mi><mo stretchy="false" form="postfix">|</mo><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lvert t \rvert &gt; 1</annotation></semantics></math> 时才上升，可以为负。</li>
+<li>只有一个约束时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F = t^2</annotation></semantics></math>。</li>
+</ul>
+<h2 id="qa-9-回归诊断">QA 9　回归诊断</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>White 检验</td>
+<td>统计量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">nR^2</annotation></semantics></math>（辅助回归），服从卡方分布，两个解释变量时自由度为 5</td>
+</tr>
+<tr>
+<td>方差膨胀因子</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>I</mi><msub><mi>F</mi><mi>j</mi></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mrow><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">VIF_j = \dfrac{1}{1 - R_j^2}</annotation></semantics></math>，大于 10 为严重；标准误放大 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi>V</mi><mi>I</mi><mi>F</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{VIF}</annotation></semantics></math> 倍</td>
+</tr>
+<tr>
+<td>遗漏变量偏差</td>
+<td>系数收敛到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><mspace width="0.167em"></mspace><mi>δ</mi></mrow><annotation encoding="application/x-tex">\beta_1 + \beta_2\,\delta</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><msub><mi>X</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\delta = \dfrac{\mathrm{Cov}(X_1, X_2)}{\mathrm{Var}(X_1)}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>库克距离</td>
+<td>大于 1 说明该观测值影响过大</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>系数</th>
+<th>标准误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>异方差</td>
+<td>无偏</td>
+<td>不可靠</td>
+</tr>
+<tr>
+<td>多重共线性</td>
+<td>无偏</td>
+<td>变大</td>
+</tr>
+<tr>
+<td>遗漏变量</td>
+<td>有偏、不一致</td>
+<td>—</td>
+</tr>
+<tr>
+<td>无关变量</td>
+<td>无偏</td>
+<td>变大</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="qa-10-平稳时间序列">QA 10　平稳时间序列</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>形式</th>
+<th>均值</th>
+<th>方差</th>
+<th>ACF</th>
+<th>PACF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AR(1)</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>δ</mi><mo>+</mo><mi>ϕ</mi><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta + \phi Y_{t-1} + \varepsilon_t</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mi>δ</mi><mrow><mn>1</mn><mo>−</mo><mi>ϕ</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\delta}{1 - \phi}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mrow><mn>1</mn><mo>−</mo><msup><mi>ϕ</mi><mn>2</mn></msup></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\sigma^2}{1 - \phi^2}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mi>h</mi></msub><mo>=</mo><msup><mi>ϕ</mi><mi>h</mi></msup></mrow><annotation encoding="application/x-tex">\rho_h = \phi^h</annotation></semantics></math>，衰减</td>
+<td>1 阶后截尾</td>
+</tr>
+<tr>
+<td>MA(1)</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>μ</mi><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub><mo>+</mo><mi>θ</mi><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">Y_t = \mu + \varepsilon_t + \theta\varepsilon_{t-1}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>θ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(1 + \theta^2)\sigma^2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>θ</mi><mrow><mn>1</mn><mo>+</mo><msup><mi>θ</mi><mn>2</mn></msup></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\rho_1 = \dfrac{\theta}{1 + \theta^2}</annotation></semantics></math>，1 阶后截尾</td>
+<td>衰减</td>
+</tr>
+<tr>
+<td>ARMA(1,1)</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>δ</mi><mo>+</mo><mi>ϕ</mi><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub><mo>+</mo><mi>θ</mi><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta + \phi Y_{t-1} + \varepsilon_t + \theta\varepsilon_{t-1}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mi>δ</mi><mrow><mn>1</mn><mo>−</mo><mi>ϕ</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\delta}{1 - \phi}</annotation></semantics></math></td>
+<td>—</td>
+<td>衰减</td>
+<td>衰减</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AR(p) 的均值</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mi>δ</mi><mrow><mn>1</mn><mo>−</mo><msub><mi>ϕ</mi><mn>1</mn></msub><mo>−</mo><mi>…</mi><mo>−</mo><msub><mi>ϕ</mi><mi>p</mi></msub></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\delta}{1 - \phi_1 - \dots - \phi_p}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>AR(2) 的自相关</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><msub><mi>ϕ</mi><mn>1</mn></msub><mrow><mn>1</mn><mo>−</mo><msub><mi>ϕ</mi><mn>2</mn></msub></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\rho_1 = \dfrac{\phi_1}{1 - \phi_2}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>2</mn></msub><mo>=</mo><msub><mi>ϕ</mi><mn>1</mn></msub><msub><mi>ρ</mi><mn>1</mn></msub><mo>+</mo><msub><mi>ϕ</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\rho_2 = \phi_1\rho_1 + \phi_2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>AR(1) 的预测</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">[</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mi>h</mi></mrow></msub><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>μ</mi><mo>+</mo><msup><mi>ϕ</mi><mi>h</mi></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>t</mi></msub><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E_t[Y_{t+h}] = \mu + \phi^h (Y_t - \mu)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>半衰期</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.5</mn></mrow><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>ϕ</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">h = \dfrac{\ln 0.5}{\ln \phi}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>自相关的置信带</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mstyle displaystyle="true"><mfrac><mn>1.96</mn><msqrt><mi>T</mi></msqrt></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\pm\dfrac{1.96}{\sqrt{T}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>Box-Pierce</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mrow><mi>B</mi><mi>P</mi></mrow></msub><mo>=</mo><mi>T</mi><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>h</mi></msubsup><msubsup><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mi>i</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">Q_{BP} = T\sum_{i=1}^{h} \hat{\rho}_i^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>Ljung-Box</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mrow><mi>L</mi><mi>B</mi></mrow></msub><mo>=</mo><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>+</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>h</mi></msubsup><mstyle displaystyle="true"><mfrac><msubsup><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mi>i</mi><mn>2</mn></msubsup><mrow><mi>T</mi><mo>−</mo><mi>i</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">Q_{LB} = T(T + 2)\sum_{i=1}^{h} \dfrac{\hat{\rho}_i^2}{T - i}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>AIC</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">T\ln\hat{\sigma}^2 + 2k</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>BIC</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mo>+</mo><mi>k</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">T\ln\hat{\sigma}^2 + k\ln T</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>AR 平稳要求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>ϕ</mi><mo stretchy="false" form="postfix">|</mo><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lvert \phi \rvert &lt; 1</annotation></semantics></math>；MA 总是平稳。</li>
+<li>AIC、BIC 越小越好；BIC 的惩罚更重，选的模型不比 AIC 大。</li>
+<li>MA(q) 超过 q 步的预测值等于均值。</li>
+</ul>
+<h2 id="qa-11-非平稳时间序列">QA 11　非平稳时间序列</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>线性趋势</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>δ</mi><mn>1</mn></msub><mi>t</mi><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta_0 + \delta_1 t + \varepsilon_t</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>对数线性趋势</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>δ</mi><mn>1</mn></msub><mi>t</mi><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">\ln Y_t = \delta_0 + \delta_1 t + \varepsilon_t</annotation></semantics></math>，每期增长率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><msub><mi>δ</mi><mn>1</mn></msub></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">e^{\delta_1} - 1</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>季节性虚拟变量</td>
+<td>有截距时放 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">s - 1</annotation></semantics></math> 个</td>
+</tr>
+<tr>
+<td>随机游走</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = Y_{t-1} + \varepsilon_t</annotation></semantics></math>，方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">t\sigma^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>随机游走的 h 步预测</td>
+<td>预测值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>T</mi></msub><mo>+</mo><mi>h</mi><mi>δ</mi></mrow><annotation encoding="application/x-tex">Y_T + h\delta</annotation></semantics></math>，标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>h</mi></msqrt><mspace width="0.167em"></mspace><mi>σ</mi></mrow><annotation encoding="application/x-tex">\sqrt{h}\,\sigma</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>ADF 检验</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>γ</mi><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">\Delta Y_t = \gamma Y_{t-1} + \dots</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><mi>γ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_0: \gamma = 0</annotation></semantics></math>（有单位根），单尾</td>
+</tr>
+<tr>
+<td>预测的 95% 置信区间</td>
+<td>预测值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>1.96</mn><mo>×</mo></mrow><annotation encoding="application/x-tex">\pm 1.96 \times</annotation></semantics></math> 预测标准差</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>ADF 统计量比临界值更负才拒绝单位根；临界值比正态分布的更负。</li>
+<li>趋势平稳的序列去趋势，有单位根的序列做差分。</li>
+</ul>
+<h2 id="qa-12-收益率波动率与相关性">QA 12　收益率、波动率与相关性</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>简单收益率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>t</mi></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msub><mi>P</mi><mi>t</mi></msub><mo>−</mo><msub><mi>P</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mfrac></mstyle></mrow><annotation encoding="application/x-tex">R_t = \dfrac{P_t - P_{t-1}}{P_{t-1}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>对数收益率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>t</mi></msub><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mstyle displaystyle="true"><mfrac><msub><mi>P</mi><mi>t</mi></msub><msub><mi>P</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mfrac></mstyle><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">r_t = \ln\dfrac{P_t}{P_{t-1}} = \ln(1 + R_t)</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>t</mi></msub><mo>=</mo><msup><mi>e</mi><msub><mi>r</mi><mi>t</mi></msub></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">R_t = e^{r_t} - 1</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>Jarque-Bera</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mi>B</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mrow><mo stretchy="true" form="prefix">(</mo><mstyle displaystyle="true"><mfrac><msup><mover><mi>S</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mn>6</mn></mfrac></mstyle><mo>+</mo><mstyle displaystyle="true"><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mover><mi>K</mi><mo accent="true">̂</mo></mover><mo>−</mo><mn>3</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><mn>24</mn></mfrac></mstyle><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">JB = (T - 1)\left(\dfrac{\hat{S}^2}{6} + \dfrac{(\hat{K} - 3)^2}{24}\right)</annotation></semantics></math>，卡方分布，自由度 2</td>
+</tr>
+<tr>
+<td>幂律</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>&gt;</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>k</mi><mspace width="0.167em"></mspace><msup><mi>x</mi><mrow><mi>−</mi><mi>α</mi></mrow></msup></mrow><annotation encoding="application/x-tex">P(X &gt; x) = k\,x^{-\alpha}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>斯皮尔曼秩相关</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mi>s</mi></msub><mo>=</mo><mn>1</mn><mo>−</mo><mstyle displaystyle="true"><mfrac><mrow><mn>6</mn><mo>∑</mo><msubsup><mi>d</mi><mi>i</mi><mn>2</mn></msubsup></mrow><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\rho_s = 1 - \dfrac{6\sum d_i^2}{n(n^2 - 1)}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>肯德尔 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msub><mi>n</mi><mi>c</mi></msub><mo>−</mo><msub><mi>n</mi><mi>d</mi></msub></mrow><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\tau = \dfrac{n_c - n_d}{n(n - 1)/2}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>多期收益用对数收益率相加，组合收益用简单收益率加权。</li>
+<li>Jarque-Bera 的临界值：5% 水平 5.99，1% 水平 9.21。</li>
+<li>幂律中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 越小尾部越厚。</li>
+</ul>
+<h2 id="qa-13-模拟与自助法">QA 13　模拟与自助法</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>模拟的标准误</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>σ</mi><msqrt><mi>N</mi></msqrt></mfrac></mstyle></mrow><annotation encoding="application/x-tex">SE = \dfrac{\sigma}{\sqrt{N}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>所需模拟次数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mstyle displaystyle="true"><mfrac><mi>σ</mi><mrow><mi>S</mi><mi>E</mi></mrow></mfrac></mstyle><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">N = \left(\dfrac{\sigma}{SE}\right)^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>几何布朗运动</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mrow><mi mathvariant="normal">exp</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>μ</mi><mo>−</mo><mstyle displaystyle="true"><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mn>2</mn></mfrac></mstyle><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi><mo>+</mo><mi>σ</mi><msqrt><mi>T</mi></msqrt><mspace width="0.167em"></mspace><mi>Z</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">S_T = S_0\exp\!\left[\left(\mu - \dfrac{\sigma^2}{2}\right)T + \sigma\sqrt{T}\,Z\right]</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>对偶变量法</td>
+<td>一对结果平均后的方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mn>2</mn></mfrac></mstyle><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>ρ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\dfrac{\sigma^2}{2}(1 + \rho)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>控制变量法</td>
+<td>修正值 = 模拟值 +（控制变量的真实值 − 控制变量的模拟值）</td>
+</tr>
+<tr>
+<td>相关随机数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mn>2</mn></msub><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>z</mi><mn>1</mn></msub><mo>+</mo><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow></msqrt><mspace width="0.167em"></mspace><msub><mi>z</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\varepsilon_2 = \rho\,z_1 + \sqrt{1 - \rho^2}\,z_2</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>标准误减半需要 4 倍的模拟次数。</li>
+<li>数据有时间依赖时用循环块自助法。</li>
+</ul>
+<h2 id="qa-14-机器学习方法">QA 14　机器学习方法</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标准化</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>x</mi><mo>−</mo><mover><mi>μ</mi><mo accent="true">̂</mo></mover></mrow><mover><mi>σ</mi><mo accent="true">̂</mo></mover></mfrac></mstyle></mrow><annotation encoding="application/x-tex">z = \dfrac{x - \hat{\mu}}{\hat{\sigma}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>归一化</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mo>′</mo></msup><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>x</mi><mo>−</mo><msub><mi>x</mi><mi mathvariant="normal">min</mi></msub></mrow><mrow><msub><mi>x</mi><mi mathvariant="normal">max</mi></msub><mo>−</mo><msub><mi>x</mi><mi mathvariant="normal">min</mi></msub></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x&#39; = \dfrac{x - x_{\min}}{x_{\max} - x_{\min}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>欧氏距离</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mn>1</mn></msub><mo>−</mo><msub><mi>x</mi><mn>2</mn></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>y</mi><mn>1</mn></msub><mo>−</mo><msub><mi>y</mi><mn>2</mn></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>曼哈顿距离</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>x</mi><mn>1</mn></msub><mo>−</mo><msub><mi>x</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">|</mo><mo>+</mo><mo stretchy="false" form="prefix">|</mo><msub><mi>y</mi><mn>1</mn></msub><mo>−</mo><msub><mi>y</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">\lvert x_1 - x_2 \rvert + \lvert y_1 - y_2 \rvert</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>主成分解释的方差比例</td>
+<td>特征值 ÷ 特征值之和</td>
+</tr>
+<tr>
+<td>Q 值更新（蒙特卡洛法）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mtext mathvariant="normal">新</mtext></msub><mo>=</mo><msub><mi>Q</mi><mtext mathvariant="normal">旧</mtext></msub><mo>+</mo><mi>α</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">[</mo><mi>R</mi><mo>−</mo><msub><mi>Q</mi><mtext mathvariant="normal">旧</mtext></msub><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">Q_{\text{新}} = Q_{\text{旧}} + \alpha\,[R - Q_{\text{旧}}]</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>Q 值更新（时序差分法）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mtext mathvariant="normal">新</mtext></msub><mo>=</mo><msub><mi>Q</mi><mtext mathvariant="normal">旧</mtext></msub><mo>+</mo><mi>α</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">[</mo><mi>r</mi><mo>+</mo><mi>γ</mi><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>A</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>Q</mi><mtext mathvariant="normal">旧</mtext></msub><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">Q_{\text{新}} = Q_{\text{旧}} + \alpha\,[r + \gamma\max Q(S_{t+1}, A_{t+1}) - Q_{\text{旧}}]</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>过拟合：训练误差低、验证误差高；欠拟合：两者都高。</li>
+<li>训练集估计参数，验证集选模型和超参数，测试集只用一次。</li>
+</ul>
+<h2 id="qa-15-机器学习与预测">QA 15　机器学习与预测</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>岭回归的惩罚项</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>∑</mo><msubsup><mi>β</mi><mi>j</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\lambda\sum \beta_j^2</annotation></semantics></math>，系数缩小但不为 0</td>
+</tr>
+<tr>
+<td>LASSO 的惩罚项</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>∑</mo><mo stretchy="false" form="prefix">|</mo><msub><mi>β</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">\lambda\sum \lvert \beta_j \rvert</annotation></semantics></math>，部分系数正好为 0</td>
+</tr>
+<tr>
+<td>逻辑回归</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>y</mi></mrow></msup></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">P = \dfrac{1}{1 + e^{-y}}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mstyle displaystyle="true"><mfrac><mi>P</mi><mrow><mn>1</mn><mo>−</mo><mi>P</mi></mrow></mfrac></mstyle><mo>=</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">\ln\dfrac{P}{1 - P} = y</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>熵</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo>∑</mo><msub><mi>p</mi><mi>i</mi></msub><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><msub><mi>p</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">-\sum p_i\log_2 p_i</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>基尼系数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mo>∑</mo><msubsup><mi>p</mi><mi>i</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">1 - \sum p_i^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>信息增益</td>
+<td>划分前的熵 − 划分后各子节点熵的加权平均</td>
+</tr>
+<tr>
+<td>梯度下降</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mtext mathvariant="normal">新</mtext></msub><mo>=</mo><msub><mi>w</mi><mtext mathvariant="normal">旧</mtext></msub><mo>−</mo><mtext mathvariant="normal">学习率</mtext><mo>×</mo><mtext mathvariant="normal">梯度</mtext></mrow><annotation encoding="application/x-tex">w_{\text{新}} = w_{\text{旧}} - \text{学习率} \times \text{梯度}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>均方根误差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>M</mi><mi>S</mi><mi>E</mi><mo>=</mo><msqrt><mrow><mstyle displaystyle="true"><mfrac><mn>1</mn><mi>n</mi></mfrac></mstyle><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mover><mi>y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo>−</mo><msub><mi>y</mi><mi>i</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">RMSE = \sqrt{\dfrac{1}{n}\sum (\hat{y}_i - y_i)^2}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>准确率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>T</mi><mi>P</mi><mo>+</mo><mi>T</mi><mi>N</mi></mrow><mtext mathvariant="normal">总数</mtext></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{TP + TN}{\text{总数}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>精确率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>T</mi><mi>P</mi></mrow><mrow><mi>T</mi><mi>P</mi><mo>+</mo><mi>F</mi><mi>P</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{TP}{TP + FP}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>召回率（真正例率）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>T</mi><mi>P</mi></mrow><mrow><mi>T</mi><mi>P</mi><mo>+</mo><mi>F</mi><mi>N</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{TP}{TP + FN}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>假正例率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>F</mi><mi>P</mi></mrow><mrow><mi>F</mi><mi>P</mi><mo>+</mo><mi>T</mi><mi>N</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{FP}{FP + TN}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>F1 分数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mn>2</mn><mo>×</mo><mtext mathvariant="normal">精确率</mtext><mo>×</mo><mtext mathvariant="normal">召回率</mtext></mrow><mrow><mtext mathvariant="normal">精确率</mtext><mo>+</mo><mtext mathvariant="normal">召回率</mtext></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{2 \times \text{精确率} \times \text{召回率}}{\text{精确率} + \text{召回率}}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>逻辑回归中 x 增加 1 个单位，几率变为原来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mi>β</mi></msup><annotation encoding="application/x-tex">e^{\beta}</annotation></semantics></math> 倍。</li>
+<li>装袋法和随机森林主要降低方差，提升法主要降低偏差。</li>
+<li>AUC 为 1 是完美区分，0.5 相当于随机猜测。</li>
+</ul>
+
+</article>
+
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

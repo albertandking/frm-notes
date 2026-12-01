@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数学 4　线性代数｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="math04.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html" class="current" aria-current="page">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="数学-4-线性代数">数学 4　线性代数</h1>
+<p>建议用时：3.5 小时（读正文 160 分钟，做题 50 分钟）</p>
+<p>对应 CQF 数学预备课的“线性代数：矩阵与向量、线性方程组、特征值与特征向量”部分。这是选读内容，FRM 一级不考。</p>
+<h2 id="本篇要掌握什么">本篇要掌握什么</h2>
+<ol type="1">
+<li>向量和矩阵的加法、数乘、乘法、转置。</li>
+<li>行列式的几何含义，二阶和三阶行列式的算法，逆矩阵，用消元法解线性方程组。</li>
+<li>用矩阵写组合的收益和方差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi>μ</mi></mrow><annotation encoding="application/x-tex">w^{\mathsf T}\mu</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi mathvariant="normal">Σ</mi><mi>w</mi></mrow><annotation encoding="application/x-tex">w^{\mathsf T}\Sigma w</annotation></semantics></math>。</li>
+<li>特征值和特征向量的含义与求法，以及它和主成分分析的关系。</li>
+<li>正定矩阵的含义，为什么协方差矩阵必须是半正定的。</li>
+<li>乔列斯基分解（Cholesky decomposition）和相关随机数的生成。</li>
+</ol>
+<h2 id="正文">正文</h2>
+<h3 id="1-为什么需要矩阵">1. 为什么需要矩阵</h3>
+<p>两种资产的组合方差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>w</mi><mn>1</mn><mn>2</mn></msubsup><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>w</mi><mn>2</mn><mn>2</mn></msubsup><msubsup><mi>σ</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><msub><mi>w</mi><mn>1</mn></msub><msub><mi>w</mi><mn>2</mn></msub><msub><mi>σ</mi><mn>12</mn></msub></mrow><annotation encoding="application/x-tex">w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1w_2\sigma_{12}</annotation></semantics></math>，三项。十种资产有 55 项，一百种资产有 5050 项。矩阵是把这类“很多变量、形式相同”的运算打包书写和计算的工具。组合优化、多元回归、主成分分析、多资产的蒙特卡洛模拟，全都用矩阵表达。</p>
+<h3 id="2-向量和矩阵">2. 向量和矩阵</h3>
+<p><strong>向量</strong>是一列数，<strong>矩阵</strong>是排成行和列的一张数表。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 行 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 列的矩阵记作 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>×</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">m\times n</annotation></semantics></math> 矩阵。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0.6</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0.4</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>4</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">w = \begin{pmatrix} 0.6 \\ 0.4 \end{pmatrix}, \qquad A = \begin{pmatrix} 1 &amp; 2 \\ 3 &amp; 4 \end{pmatrix}</annotation></semantics></math></p>
+<p><strong>基本运算</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>运算</th>
+<th>规则</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>加法</td>
+<td>对应位置相加，要求两个矩阵的行数、列数都相同</td>
+</tr>
+<tr>
+<td>数乘</td>
+<td>每个元素乘以同一个数</td>
+</tr>
+<tr>
+<td>转置 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>A</mi><mi mathvariant="sans-serif">𝖳</mi></msup><annotation encoding="application/x-tex">A^{\mathsf T}</annotation></semantics></math></td>
+<td>行和列互换。列向量转置后成为行向量</td>
+</tr>
+<tr>
+<td>乘法 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math></td>
+<td>结果的第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 行第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math> 列，等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> 的第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 行与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> 的第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math> 列对应元素相乘再相加。要求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> 的列数等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> 的行数</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>矩阵乘法的例子</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>4</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="1.0em"></mspace><mi>B</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>A</mi><mi>B</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn><mo>×</mo><mn>0</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>0</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>3</mn><mo>×</mo><mn>0</mn><mo>+</mo><mn>4</mn><mo>×</mo><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>3</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>4</mn><mo>×</mo><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>4</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A = \begin{pmatrix} 1 &amp; 2 \\ 3 &amp; 4 \end{pmatrix},\quad B = \begin{pmatrix} 0 &amp; 1 \\ 1 &amp; 0 \end{pmatrix},\qquad AB = \begin{pmatrix} 1\times 0 + 2\times 1 &amp; 1\times 1 + 2\times 0 \\ 3\times 0 + 4\times 1 &amp; 3\times 1 + 4\times 0 \end{pmatrix} = \begin{pmatrix} 2 &amp; 1 \\ 4 &amp; 3 \end{pmatrix}</annotation></semantics></math></p>
+<p>而 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>4</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">BA = \begin{pmatrix} 3 &amp; 4 \\ 1 &amp; 2 \end{pmatrix}</annotation></semantics></math>。<strong>矩阵乘法不满足交换律</strong>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math> 一般不等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">BA</annotation></semantics></math>。</p>
+<p>两个向量的<strong>内积</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi>b</mi><mo>=</mo><msub><mi>a</mi><mn>1</mn></msub><msub><mi>b</mi><mn>1</mn></msub><mo>+</mo><msub><mi>a</mi><mn>2</mn></msub><msub><mi>b</mi><mn>2</mn></msub><mo>+</mo><mi>⋯</mi></mrow><annotation encoding="application/x-tex">a^{\mathsf T}b = a_1b_1 + a_2b_2 + \cdots</annotation></semantics></math>，结果是一个数。组合的期望收益率就是权重向量和期望收益率向量的内积：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi>μ</mi><mo>=</mo><msub><mi>w</mi><mn>1</mn></msub><msub><mi>μ</mi><mn>1</mn></msub><mo>+</mo><msub><mi>w</mi><mn>2</mn></msub><msub><mi>μ</mi><mn>2</mn></msub><mo>+</mo><mi>⋯</mi></mrow><annotation encoding="application/x-tex">w^{\mathsf T}\mu = w_1\mu_1 + w_2\mu_2 + \cdots</annotation></semantics></math>。</p>
+<p><strong>单位矩阵</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>：对角线上是 1，其余是 0。它相当于数字 1：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>I</mi><mo>=</mo><mi>I</mi><mi>A</mi><mo>=</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">AI = IA = A</annotation></semantics></math>。</p>
+<p><strong>怎样理解矩阵</strong>。同一个矩阵可以有三种看法，遇到不同的问题换着用：</p>
+<ul>
+<li><strong>一张表</strong>。行是观测，列是变量。500 天、10 只股票的收益率，就是一个 500 行 10 列的矩阵。</li>
+<li><strong>一组方程的系数</strong>。把方程组里的系数按位置排好。</li>
+<li><strong>一个变换</strong>。矩阵乘以向量，是把一个向量变成另一个向量：拉伸、旋转或者压扁。</li>
+</ul>
+<p><strong>矩阵乘法为什么这样定义</strong>。按第三种看法，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math> 表示“先做 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> 的变换，再做 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> 的变换”。两个变换接连做，一般与先后顺序有关（先穿袜子再穿鞋，和先穿鞋再穿袜子，结果不同），所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi><mo>≠</mo><mi>B</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">AB \ne BA</annotation></semantics></math> 是很自然的。</p>
+<p>按第一种看法更直接：收益率矩阵 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>（每行是一天，每列是一只股票）乘以权重向量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>，得到的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>w</mi></mrow><annotation encoding="application/x-tex">Rw</annotation></semantics></math> 是组合每天的收益率。乘法规则里的“对应元素相乘再相加”，就是把各股票的收益率按权重加权求和。</p>
+<h3 id="3-行列式和逆矩阵">3. 行列式和逆矩阵</h3>
+<p>二阶矩阵 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mi>a</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>b</mi></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>c</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>d</mi></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A = \begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix}</annotation></semantics></math> 的<strong>行列式</strong>是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mi>A</mi><mo>=</mo><mi>a</mi><mi>d</mi><mo>−</mo><mi>b</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">\det A = ad - bc</annotation></semantics></math></p>
+<p><strong>逆矩阵</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">A^{-1}</annotation></semantics></math> 是满足 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>=</mo><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>A</mi><mo>=</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">AA^{-1} = A^{-1}A = I</annotation></semantics></math> 的矩阵，相当于“倒数”。二阶矩阵的逆是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>=</mo><mfrac><mn>1</mn><mrow><mi>a</mi><mi>d</mi><mo>−</mo><mi>b</mi><mi>c</mi></mrow></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mi>d</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mi>b</mi></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>−</mi><mi>c</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>a</mi></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A^{-1} = \frac{1}{ad - bc}\begin{pmatrix} d &amp; -b \\ -c &amp; a \end{pmatrix}</annotation></semantics></math></p>
+<p>主对角线上的两个数对调，另外两个数变号，再除以行列式。</p>
+<p>行列式等于 0 时，逆矩阵不存在，这样的矩阵叫奇异矩阵。含义是矩阵的两行（或两列）成比例，信息有重复。金融里的例子：两种资产完全相关时，协方差矩阵是奇异的；回归里的完全多重共线性（<a href="qa09.html">QA 9</a>）也是这种情况，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>X</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi>X</mi></mrow><annotation encoding="application/x-tex">X^{\mathsf T}X</annotation></semantics></math> 不可逆，系数求不出来。</p>
+<p><strong>例</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A = \begin{pmatrix} 2 &amp; 1 \\ 1 &amp; 3 \end{pmatrix}</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mi>A</mi><mo>=</mo><mn>6</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\det A = 6 - 1 = 5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A^{-1} = \dfrac{1}{5}\begin{pmatrix} 3 &amp; -1 \\ -1 &amp; 2 \end{pmatrix}</annotation></semantics></math>。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" class="fg" role="img" aria-label="单位正方形经矩阵变换成平行四边形，面积由 1 变为 5">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="130" y1="312" x2="354" y2="312"/>
+<line class="fg-grid" x1="130" y1="312" x2="130" y2="54.400000000000034"/>
+<text class="fg-tick" x="130" y="329" text-anchor="middle">0</text>
+<line class="fg-grid" x1="130" y1="256" x2="354" y2="256"/>
+<line class="fg-grid" x1="186" y1="312" x2="186" y2="54.400000000000034"/>
+<text class="fg-tick" x="186" y="329" text-anchor="middle">1</text>
+<text class="fg-tick" x="122" y="260" text-anchor="end">1</text>
+<line class="fg-grid" x1="130" y1="200" x2="354" y2="200"/>
+<line class="fg-grid" x1="242" y1="312" x2="242" y2="54.400000000000034"/>
+<text class="fg-tick" x="242" y="329" text-anchor="middle">2</text>
+<text class="fg-tick" x="122" y="204" text-anchor="end">2</text>
+<line class="fg-grid" x1="130" y1="144" x2="354" y2="144"/>
+<line class="fg-grid" x1="298" y1="312" x2="298" y2="54.400000000000034"/>
+<text class="fg-tick" x="298" y="329" text-anchor="middle">3</text>
+<text class="fg-tick" x="122" y="148" text-anchor="end">3</text>
+<line class="fg-grid" x1="130" y1="88" x2="354" y2="88"/>
+<line class="fg-grid" x1="354" y1="312" x2="354" y2="54.400000000000034"/>
+<text class="fg-tick" x="354" y="329" text-anchor="middle">4</text>
+<text class="fg-tick" x="122" y="92" text-anchor="end">4</text>
+<line class="fg-axis" x1="130" y1="312" x2="354" y2="312"/>
+<line class="fg-axis" x1="130" y1="312" x2="130" y2="54.400000000000034"/>
+<path class="fg-wash fg-f2" d="M130,312 L242,256 L298,88 L186,144 Z"/><path class="fg-line fg-s2" d="M130,312 L242,256 L298,88 L186,144 Z"/>
+<path class="fg-wash fg-f1" d="M130,312 L186,312 L186,256 L130,256 Z"/><path class="fg-line fg-s1" d="M130,312 L186,312 L186,256 L130,256 Z"/>
+<circle class="fg-dot fg-f2" cx="242" cy="256" r="5"/>
+<circle class="fg-dot fg-f2" cx="186" cy="144" r="5"/>
+<text class="fg-lab" x="252" y="260">第一列 (2, 1)：原来的 (1, 0) 被送到这里</text>
+<text class="fg-lab" x="182" y="130" text-anchor="middle">第二列 (1, 3)</text>
+<text class="fg-lab" x="308" y="92">平行四边形面积 = 行列式 = 5</text>
+<line class="fg-line fg-s1" x1="58" y1="14" x2="76" y2="14"/>
+<text class="fg-lab" x="82" y="18">变换前：边长 1 的正方形</text>
+<line class="fg-line fg-s2" x1="244" y1="14" x2="262" y2="14"/>
+<text class="fg-lab" x="268" y="18">变换后：平行四边形</text>
+</svg>
+<figcaption>图 1　矩阵把图形变形。蓝色是变换前边长为 1 的正方形，橙色是它被上例的矩阵 A 变换之后的平行四边形。矩阵的两列正好是平行四边形的两条边，面积由 1 变成 5，就是行列式的值。</figcaption>
+</figure>
+<p><strong>怎样理解行列式</strong>。行列式是变换的“面积放大倍数”。图 1 中，矩阵 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> 把面积为 1 的正方形变成面积为 5 的平行四边形，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mi>A</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\det A = 5</annotation></semantics></math>。</p>
+<p>由此可以直接理解三件事：</p>
+<ul>
+<li><strong>行列式为 0 时没有逆矩阵</strong>。两列成比例时，平行四边形被压扁成一条线段，面积为 0。平面被压成了一条线，很多不同的点被压到同一个位置，没法再还原，所以变换不可逆。</li>
+<li><strong>逆矩阵是“还原”的变换</strong>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">A^{-1}</annotation></semantics></math> 把平行四边形变回正方形，面积缩小为原来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">1/5</annotation></semantics></math>，所以公式里要除以行列式。</li>
+<li><strong>行列式接近 0 时，求逆不稳定</strong>。平行四边形很扁时，还原需要把它朝某个方向猛烈拉伸，数据里很小的误差会被放大很多倍。两种资产高度相关时，协方差矩阵就是这种情况，这是组合优化的结果对输入非常敏感的数学原因。</li>
+</ul>
+<h3 id="4-线性方程组">4. 线性方程组</h3>
+<p>方程组</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>5</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">2x + y = 5, \qquad x + 3y = 10</annotation></semantics></math></p>
+<p>可以写成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi mathvariant="bold-italic">𝒙</mi><mo>=</mo><mi mathvariant="bold-italic">𝒃</mi></mrow><annotation encoding="application/x-tex">A\mathbf{x} = \mathbf{b}</annotation></semantics></math>，其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A = \begin{pmatrix} 2 &amp; 1 \\ 1 &amp; 3 \end{pmatrix}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold-italic">𝒃</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>5</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>10</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathbf{b} = \begin{pmatrix} 5 \\ 10 \end{pmatrix}</annotation></semantics></math>。两边左乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">A^{-1}</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold-italic">𝒙</mi><mo>=</mo><msup><mi>A</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi mathvariant="bold-italic">𝒃</mi><mo>=</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>5</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>10</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>5</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>15</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathbf{x} = A^{-1}\mathbf{b} = \frac{1}{5}\begin{pmatrix} 3 &amp; -1 \\ -1 &amp; 2 \end{pmatrix}\begin{pmatrix} 5 \\ 10 \end{pmatrix} = \frac{1}{5}\begin{pmatrix} 5 \\ 15 \end{pmatrix} = \begin{pmatrix} 1 \\ 3 \end{pmatrix}</annotation></semantics></math></p>
+<p>即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">y = 3</annotation></semantics></math>。</p>
+<p>金融里解线性方程组的场合很多：用几只债券复制一组现金流、由付息债券的价格推算出折现因子（<a href="vrm09.html">VRM 9</a>）、多元回归的系数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>X</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi>X</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup><msup><mi>X</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi>y</mi></mrow><annotation encoding="application/x-tex">\hat\beta = (X^{\mathsf T}X)^{-1}X^{\mathsf T}y</annotation></semantics></math>（<a href="qa08.html">QA 8</a>）、用几种工具对冲几个关键利率的风险敞口（<a href="vrm13.html">VRM 13</a>）。</p>
+<h3 id="5-用矩阵写组合方差">5. 用矩阵写组合方差</h3>
+<p>把各资产的方差和协方差排成<strong>协方差矩阵</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Σ</mi><annotation encoding="application/x-tex">\Sigma</annotation></semantics></math>：对角线上是方差，其余位置是协方差。它是对称矩阵，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">Σ</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mo>=</mo><mi mathvariant="normal">Σ</mi></mrow><annotation encoding="application/x-tex">\Sigma^{\mathsf T} = \Sigma</annotation></semantics></math>。组合的方差是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>p</mi><mn>2</mn></msubsup><mo>=</mo><msup><mi>w</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi mathvariant="normal">Σ</mi><mspace width="0.167em"></mspace><mi>w</mi></mrow><annotation encoding="application/x-tex">\sigma_p^2 = w^{\mathsf T}\Sigma\,w</annotation></semantics></math></p>
+<p><strong>算例</strong>：资产 1 的波动率 20%，资产 2 的波动率 30%，相关系数 0.25。协方差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.25</mn><mo>×</mo><mn>0.2</mn><mo>×</mo><mn>0.3</mn><mo>=</mo><mn>0.015</mn></mrow><annotation encoding="application/x-tex">0.25\times 0.2\times 0.3 = 0.015</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Σ</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0.04</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.015</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0.015</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.09</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>w</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0.6</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0.4</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Sigma = \begin{pmatrix} 0.04 &amp; 0.015 \\ 0.015 &amp; 0.09 \end{pmatrix}, \qquad w = \begin{pmatrix} 0.6 \\ 0.4 \end{pmatrix}</annotation></semantics></math></p>
+<p>先算 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Σ</mi><mi>w</mi></mrow><annotation encoding="application/x-tex">\Sigma w</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Σ</mi><mi>w</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0.04</mn><mo>×</mo><mn>0.6</mn><mo>+</mo><mn>0.015</mn><mo>×</mo><mn>0.4</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0.015</mn><mo>×</mo><mn>0.6</mn><mo>+</mo><mn>0.09</mn><mo>×</mo><mn>0.4</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0.030</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0.045</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Sigma w = \begin{pmatrix} 0.04\times 0.6 + 0.015\times 0.4 \\ 0.015\times 0.6 + 0.09\times 0.4 \end{pmatrix} = \begin{pmatrix} 0.030 \\ 0.045 \end{pmatrix}</annotation></semantics></math></p>
+<p>再与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> 做内积：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.6</mn><mo>×</mo><mn>0.030</mn><mo>+</mo><mn>0.4</mn><mo>×</mo><mn>0.045</mn><mo>=</mo><mn>0.036</mn></mrow><annotation encoding="application/x-tex">0.6\times 0.030 + 0.4\times 0.045 = 0.036</annotation></semantics></math>。组合波动率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>0.036</mn></msqrt><mo>=</mo><mn>18.97</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sqrt{0.036} = 18.97\%</annotation></semantics></math>。</p>
+<p>这和直接用公式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.36</mn><mo>×</mo><mn>0.04</mn><mo>+</mo><mn>0.16</mn><mo>×</mo><mn>0.09</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.24</mn><mo>×</mo><mn>0.015</mn><mo>=</mo><mn>0.036</mn></mrow><annotation encoding="application/x-tex">0.36\times 0.04 + 0.16\times 0.09 + 2\times 0.24\times 0.015 = 0.036</annotation></semantics></math> 的结果相同。矩阵写法的好处是资产再多，公式还是这一个。</p>
+<p>中间结果 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Σ</mi><mi>w</mi></mrow><annotation encoding="application/x-tex">\Sigma w</annotation></semantics></math> 也有含义：它的每个分量是该资产与整个组合的协方差，除以组合方差就是该资产相对于组合的贝塔，边际风险贡献和成分 VaR 都由它算出。</p>
+<p><strong>最小方差组合的矩阵形式</strong>。<a href="math02.html">数学 2</a> 用拉格朗日乘数法求过两资产的最小方差组合。写成矩阵，一阶条件是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi mathvariant="normal">Σ</mi><mi>w</mi><mo>=</mo><mi>λ</mi><mn mathvariant="bold">𝟏</mn></mrow><annotation encoding="application/x-tex">2\Sigma w = \lambda\mathbf{1}</annotation></semantics></math>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn mathvariant="bold">𝟏</mn><annotation encoding="application/x-tex">\mathbf{1}</annotation></semantics></math> 是元素全为 1 的向量），所以</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>∝</mo><msup><mi mathvariant="normal">Σ</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mn mathvariant="bold">𝟏</mn></mrow><annotation encoding="application/x-tex">w \propto \Sigma^{-1}\mathbf{1}</annotation></semantics></math></p>
+<p>再缩放到权重之和为 1。用上面的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Σ</mi><annotation encoding="application/x-tex">\Sigma</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mi mathvariant="normal">Σ</mi><mo>=</mo><mn>0.0036</mn><mo>−</mo><mn>0.000225</mn><mo>=</mo><mn>0.003375</mn></mrow><annotation encoding="application/x-tex">\det\Sigma = 0.0036 - 0.000225 = 0.003375</annotation></semantics></math>，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">Σ</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mn mathvariant="bold">𝟏</mn><mo>=</mo><mfrac><mn>1</mn><mn>0.003375</mn></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0.09</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>0.015</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>0.015</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0.04</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mn>0.003375</mn></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0.075</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0.025</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Sigma^{-1}\mathbf{1} = \frac{1}{0.003375}\begin{pmatrix} 0.09 &amp; -0.015 \\ -0.015 &amp; 0.04 \end{pmatrix}\begin{pmatrix} 1 \\ 1 \end{pmatrix} = \frac{1}{0.003375}\begin{pmatrix} 0.075 \\ 0.025 \end{pmatrix}</annotation></semantics></math></p>
+<p>两个分量之比是 3 比 1，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.75</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0.25</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">w = (0.75,\ 0.25)</annotation></semantics></math>，与<a href="math02.html">数学 2</a> 的结果一致。这个公式对任意多种资产都成立。</p>
+<p><strong>这个公式在分散化上的含义</strong>。把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi mathvariant="normal">Σ</mi><mi>w</mi></mrow><annotation encoding="application/x-tex">w^{\mathsf T}\Sigma w</annotation></semantics></math> 展开，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 种资产一共有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>n</mi><mn>2</mn></msup><annotation encoding="application/x-tex">n^2</annotation></semantics></math> 项：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 个方差项和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>−</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">n^2 - n</annotation></semantics></math> 个协方差项。10 种资产时是 10 个方差项、90 个协方差项；100 种资产时是 100 个方差项、9900 个协方差项。资产越多，组合的风险越是由协方差决定，单个资产自身的方差越不重要。这就是“分散化能消除个别风险、消除不了共同风险”的数学表达（<a href="frm05.html">FRM 5</a>）。</p>
+<h3 id="6-特征值和特征向量">6. 特征值和特征向量</h3>
+<p>矩阵乘以向量，一般会同时改变向量的方向和长度。但对某些特殊的向量，矩阵只改变它的长度，不改变方向：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mspace width="0.167em"></mspace><mi>v</mi><mo>=</mo><mi>λ</mi><mspace width="0.167em"></mspace><mi>v</mi></mrow><annotation encoding="application/x-tex">A\,v = \lambda\,v</annotation></semantics></math></p>
+<p>这样的非零向量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> 叫<strong>特征向量</strong>（eigenvector），对应的倍数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 叫<strong>特征值</strong>（eigenvalue）。</p>
+<p><strong>求法</strong>。上式移项得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>−</mo><mi>λ</mi><mi>I</mi><mo stretchy="false" form="postfix">)</mo><mi>v</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(A - \lambda I)v = 0</annotation></semantics></math>。要有非零解，必须 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>−</mo><mi>λ</mi><mi>I</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\det(A - \lambda I) = 0</annotation></semantics></math>。对二阶矩阵，这是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 的二次方程：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>λ</mi><mn>2</mn></msup><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>d</mi><mo stretchy="false" form="postfix">)</mo><mi>λ</mi><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>d</mi><mo>−</mo><mi>b</mi><mi>c</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\lambda^2 - (a + d)\lambda + (ad - bc) = 0</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">a + d</annotation></semantics></math> 是对角线元素之和，叫矩阵的<strong>迹</strong>（trace）。由此得到两条有用的性质：特征值之和等于迹，特征值之积等于行列式。</p>
+<p><strong>例一</strong>：相关系数矩阵 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>ρ</mi></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>ρ</mi></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\begin{pmatrix} 1 &amp; \rho \\ \rho &amp; 1 \end{pmatrix}</annotation></semantics></math>。特征方程 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(1 - \lambda)^2 - \rho^2 = 0</annotation></semantics></math>，解得</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>特征值</th>
+<th>特征向量</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mi>ρ</mi></mrow><annotation encoding="application/x-tex">1 + \rho</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">(1,\ 1)/\sqrt{2}</annotation></semantics></math></td>
+<td>两种资产同涨同跌</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow><annotation encoding="application/x-tex">1 - \rho</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">(1,\ -1)/\sqrt{2}</annotation></semantics></math></td>
+<td>两种资产一涨一跌</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">\rho = 0.6</annotation></semantics></math> 时，特征值是 1.6 和 0.4，和为 2（等于迹）。第一个方向解释了总方差的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.6</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>80</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.6/2 = 80\%</annotation></semantics></math>。</p>
+<p><strong>例二</strong>：上一节的协方差矩阵 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Σ</mi><annotation encoding="application/x-tex">\Sigma</annotation></semantics></math>。迹为 0.13，行列式为 0.003375，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mfrac><mrow><mn>0.13</mn><mo>±</mo><msqrt><mrow><msup><mn>0.13</mn><mn>2</mn></msup><mo>−</mo><mn>4</mn><mo>×</mo><mn>0.003375</mn></mrow></msqrt></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>0.13</mn><mo>±</mo><mn>0.0583</mn></mrow><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">\lambda = \frac{0.13 \pm\sqrt{0.13^2 - 4\times 0.003375}}{2} = \frac{0.13 \pm 0.0583}{2}</annotation></semantics></math></p>
+<p>特征值是 0.0942 和 0.0358。第一个特征值占迹的 72.4%，对应的特征向量是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.267</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0.964</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0.267,\ 0.964)</annotation></semantics></math>，主要由波动更大的资产 2 构成。</p>
+<p><strong>和主成分分析的关系</strong>。主成分分析（principal component analysis，PCA，见 <a href="qa14.html">QA 14</a>）做的事情，就是求协方差矩阵（或相关系数矩阵）的特征值和特征向量：</p>
+<ul>
+<li>特征向量是主成分的方向，各特征向量互相垂直，代表互不相关的风险来源。</li>
+<li>特征值是数据在该方向上的方差。特征值占总和的比例，就是该主成分解释的方差比例。</li>
+</ul>
+<p>收益率曲线的变动，前三个主成分通常能解释绝大部分方差，对应水平、斜率和曲度的变化（<a href="vrm13.html">VRM 13</a>）。CQF 模块 6 讲 HJM 模型时，用的正是对远期利率曲线做主成分分解。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 372" class="fg" role="img" aria-label="相关系数 0.6 的两种资产的收益率散点和两个主成分方向">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-axis" x1="170.0" y1="178.0" x2="470.0" y2="178.0"/>
+<line class="fg-axis" x1="320.0" y1="328.0" x2="320.0" y2="28.0"/>
+<line class="fg-axis" x1="195.0" y1="178.0" x2="195.0" y2="182.0"/>
+<text class="fg-tick" x="195.0" y="195.0" text-anchor="middle">-3</text>
+<line class="fg-axis" x1="316.0" y1="303.0" x2="320.0" y2="303.0"/>
+<text class="fg-tick" x="312.0" y="307.0" text-anchor="end">-3</text>
+<line class="fg-axis" x1="236.7" y1="178.0" x2="236.7" y2="182.0"/>
+<text class="fg-tick" x="236.7" y="195.0" text-anchor="middle">-2</text>
+<line class="fg-axis" x1="316.0" y1="261.3" x2="320.0" y2="261.3"/>
+<text class="fg-tick" x="312.0" y="265.3" text-anchor="end">-2</text>
+<line class="fg-axis" x1="278.3" y1="178.0" x2="278.3" y2="182.0"/>
+<text class="fg-tick" x="278.3" y="195.0" text-anchor="middle">-1</text>
+<line class="fg-axis" x1="316.0" y1="219.7" x2="320.0" y2="219.7"/>
+<text class="fg-tick" x="312.0" y="223.7" text-anchor="end">-1</text>
+<line class="fg-axis" x1="361.7" y1="178.0" x2="361.7" y2="182.0"/>
+<text class="fg-tick" x="361.7" y="195.0" text-anchor="middle">1</text>
+<line class="fg-axis" x1="316.0" y1="136.3" x2="320.0" y2="136.3"/>
+<text class="fg-tick" x="312.0" y="140.3" text-anchor="end">1</text>
+<line class="fg-axis" x1="403.3" y1="178.0" x2="403.3" y2="182.0"/>
+<text class="fg-tick" x="403.3" y="195.0" text-anchor="middle">2</text>
+<line class="fg-axis" x1="316.0" y1="94.7" x2="320.0" y2="94.7"/>
+<text class="fg-tick" x="312.0" y="98.7" text-anchor="end">2</text>
+<line class="fg-axis" x1="445.0" y1="178.0" x2="445.0" y2="182.0"/>
+<text class="fg-tick" x="445.0" y="195.0" text-anchor="middle">3</text>
+<line class="fg-axis" x1="316.0" y1="53.0" x2="320.0" y2="53.0"/>
+<text class="fg-tick" x="312.0" y="57.0" text-anchor="end">3</text>
+<text class="fg-tick" x="476.0" y="182.0">资产 1</text>
+<text class="fg-tick" x="320.0" y="20.0" text-anchor="middle">资产 2</text>
+<circle class="fg-cloud" cx="323.9" cy="134.0" r="2"/>
+<circle class="fg-cloud" cx="281.2" cy="168.2" r="2"/>
+<circle class="fg-cloud" cx="309.2" cy="193.2" r="2"/>
+<circle class="fg-cloud" cx="399.2" cy="125.3" r="2"/>
+<circle class="fg-cloud" cx="318.2" cy="154.8" r="2"/>
+<circle class="fg-cloud" cx="367.0" cy="150.9" r="2"/>
+<circle class="fg-cloud" cx="344.5" cy="195.8" r="2"/>
+<circle class="fg-cloud" cx="304.7" cy="201.8" r="2"/>
+<circle class="fg-cloud" cx="264.5" cy="261.6" r="2"/>
+<circle class="fg-cloud" cx="252.2" cy="226.6" r="2"/>
+<circle class="fg-cloud" cx="312.8" cy="193.0" r="2"/>
+<circle class="fg-cloud" cx="322.9" cy="220.8" r="2"/>
+<circle class="fg-cloud" cx="316.7" cy="172.1" r="2"/>
+<circle class="fg-cloud" cx="351.3" cy="187.4" r="2"/>
+<circle class="fg-cloud" cx="303.3" cy="255.2" r="2"/>
+<circle class="fg-cloud" cx="299.0" cy="263.8" r="2"/>
+<circle class="fg-cloud" cx="260.9" cy="176.8" r="2"/>
+<circle class="fg-cloud" cx="228.3" cy="206.4" r="2"/>
+<circle class="fg-cloud" cx="333.7" cy="180.2" r="2"/>
+<circle class="fg-cloud" cx="339.1" cy="148.9" r="2"/>
+<circle class="fg-cloud" cx="363.6" cy="159.5" r="2"/>
+<circle class="fg-cloud" cx="295.3" cy="213.0" r="2"/>
+<circle class="fg-cloud" cx="278.9" cy="204.2" r="2"/>
+<circle class="fg-cloud" cx="287.3" cy="162.0" r="2"/>
+<circle class="fg-cloud" cx="242.1" cy="261.2" r="2"/>
+<circle class="fg-cloud" cx="280.3" cy="271.6" r="2"/>
+<circle class="fg-cloud" cx="399.3" cy="210.7" r="2"/>
+<circle class="fg-cloud" cx="308.2" cy="202.6" r="2"/>
+<circle class="fg-cloud" cx="389.0" cy="202.8" r="2"/>
+<circle class="fg-cloud" cx="364.7" cy="175.6" r="2"/>
+<circle class="fg-cloud" cx="313.5" cy="204.2" r="2"/>
+<circle class="fg-cloud" cx="346.7" cy="199.9" r="2"/>
+<circle class="fg-cloud" cx="316.7" cy="168.2" r="2"/>
+<circle class="fg-cloud" cx="396.7" cy="212.2" r="2"/>
+<circle class="fg-cloud" cx="383.5" cy="108.3" r="2"/>
+<circle class="fg-cloud" cx="299.9" cy="179.9" r="2"/>
+<circle class="fg-cloud" cx="300.6" cy="134.8" r="2"/>
+<circle class="fg-cloud" cx="328.7" cy="179.9" r="2"/>
+<circle class="fg-cloud" cx="310.5" cy="190.4" r="2"/>
+<circle class="fg-cloud" cx="312.6" cy="211.7" r="2"/>
+<circle class="fg-cloud" cx="405.8" cy="190.2" r="2"/>
+<circle class="fg-cloud" cx="313.9" cy="169.2" r="2"/>
+<circle class="fg-cloud" cx="311.5" cy="188.0" r="2"/>
+<circle class="fg-cloud" cx="333.8" cy="137.4" r="2"/>
+<circle class="fg-cloud" cx="301.3" cy="201.6" r="2"/>
+<circle class="fg-cloud" cx="400.9" cy="111.8" r="2"/>
+<circle class="fg-cloud" cx="278.9" cy="125.2" r="2"/>
+<circle class="fg-cloud" cx="352.3" cy="178.2" r="2"/>
+<circle class="fg-cloud" cx="271.1" cy="197.4" r="2"/>
+<circle class="fg-cloud" cx="285.3" cy="234.1" r="2"/>
+<circle class="fg-cloud" cx="266.0" cy="227.3" r="2"/>
+<circle class="fg-cloud" cx="366.1" cy="164.8" r="2"/>
+<circle class="fg-cloud" cx="259.6" cy="191.9" r="2"/>
+<circle class="fg-cloud" cx="322.7" cy="148.2" r="2"/>
+<circle class="fg-cloud" cx="370.1" cy="153.6" r="2"/>
+<circle class="fg-cloud" cx="314.0" cy="183.1" r="2"/>
+<circle class="fg-cloud" cx="272.7" cy="184.1" r="2"/>
+<circle class="fg-cloud" cx="377.2" cy="137.9" r="2"/>
+<circle class="fg-cloud" cx="310.1" cy="192.6" r="2"/>
+<circle class="fg-cloud" cx="287.5" cy="224.3" r="2"/>
+<circle class="fg-cloud" cx="303.3" cy="216.1" r="2"/>
+<circle class="fg-cloud" cx="301.8" cy="241.5" r="2"/>
+<circle class="fg-cloud" cx="334.6" cy="167.6" r="2"/>
+<circle class="fg-cloud" cx="272.0" cy="283.4" r="2"/>
+<circle class="fg-cloud" cx="319.7" cy="141.4" r="2"/>
+<circle class="fg-cloud" cx="289.4" cy="212.4" r="2"/>
+<circle class="fg-cloud" cx="296.3" cy="170.4" r="2"/>
+<circle class="fg-cloud" cx="281.8" cy="168.0" r="2"/>
+<circle class="fg-cloud" cx="307.4" cy="154.8" r="2"/>
+<circle class="fg-cloud" cx="321.4" cy="184.9" r="2"/>
+<circle class="fg-cloud" cx="258.4" cy="237.9" r="2"/>
+<circle class="fg-cloud" cx="309.1" cy="162.5" r="2"/>
+<circle class="fg-cloud" cx="330.2" cy="195.1" r="2"/>
+<circle class="fg-cloud" cx="337.1" cy="134.8" r="2"/>
+<circle class="fg-cloud" cx="313.8" cy="196.3" r="2"/>
+<circle class="fg-cloud" cx="303.6" cy="160.8" r="2"/>
+<circle class="fg-cloud" cx="342.4" cy="195.5" r="2"/>
+<circle class="fg-cloud" cx="335.6" cy="184.6" r="2"/>
+<circle class="fg-cloud" cx="288.7" cy="155.5" r="2"/>
+<circle class="fg-cloud" cx="354.2" cy="181.6" r="2"/>
+<circle class="fg-cloud" cx="323.3" cy="159.3" r="2"/>
+<circle class="fg-cloud" cx="293.4" cy="198.0" r="2"/>
+<circle class="fg-cloud" cx="347.8" cy="221.0" r="2"/>
+<circle class="fg-cloud" cx="333.6" cy="145.2" r="2"/>
+<circle class="fg-cloud" cx="341.0" cy="210.1" r="2"/>
+<circle class="fg-cloud" cx="333.3" cy="198.8" r="2"/>
+<circle class="fg-cloud" cx="343.7" cy="143.6" r="2"/>
+<circle class="fg-cloud" cx="329.0" cy="198.1" r="2"/>
+<circle class="fg-cloud" cx="295.4" cy="164.3" r="2"/>
+<circle class="fg-cloud" cx="282.6" cy="183.9" r="2"/>
+<circle class="fg-cloud" cx="341.3" cy="174.5" r="2"/>
+<circle class="fg-cloud" cx="419.8" cy="115.8" r="2"/>
+<circle class="fg-cloud" cx="409.4" cy="191.5" r="2"/>
+<circle class="fg-cloud" cx="226.5" cy="201.4" r="2"/>
+<circle class="fg-cloud" cx="346.5" cy="172.5" r="2"/>
+<circle class="fg-cloud" cx="317.8" cy="242.8" r="2"/>
+<circle class="fg-cloud" cx="293.8" cy="228.2" r="2"/>
+<circle class="fg-cloud" cx="310.8" cy="154.0" r="2"/>
+<circle class="fg-cloud" cx="322.2" cy="164.3" r="2"/>
+<circle class="fg-cloud" cx="290.9" cy="210.0" r="2"/>
+<circle class="fg-cloud" cx="324.7" cy="184.6" r="2"/>
+<circle class="fg-cloud" cx="372.7" cy="175.6" r="2"/>
+<circle class="fg-cloud" cx="398.8" cy="163.4" r="2"/>
+<circle class="fg-cloud" cx="364.2" cy="177.3" r="2"/>
+<circle class="fg-cloud" cx="388.7" cy="132.2" r="2"/>
+<circle class="fg-cloud" cx="336.6" cy="143.2" r="2"/>
+<circle class="fg-cloud" cx="293.5" cy="228.6" r="2"/>
+<circle class="fg-cloud" cx="235.6" cy="188.0" r="2"/>
+<circle class="fg-cloud" cx="291.0" cy="215.1" r="2"/>
+<circle class="fg-cloud" cx="318.7" cy="112.5" r="2"/>
+<circle class="fg-cloud" cx="248.0" cy="212.9" r="2"/>
+<circle class="fg-cloud" cx="303.5" cy="170.2" r="2"/>
+<circle class="fg-cloud" cx="245.0" cy="236.2" r="2"/>
+<circle class="fg-cloud" cx="355.0" cy="105.0" r="2"/>
+<circle class="fg-cloud" cx="386.5" cy="166.6" r="2"/>
+<circle class="fg-cloud" cx="322.3" cy="180.3" r="2"/>
+<circle class="fg-cloud" cx="262.6" cy="260.4" r="2"/>
+<circle class="fg-cloud" cx="351.5" cy="150.9" r="2"/>
+<circle class="fg-cloud" cx="314.1" cy="141.0" r="2"/>
+<circle class="fg-cloud" cx="278.3" cy="185.5" r="2"/>
+<circle class="fg-cloud" cx="320.4" cy="179.7" r="2"/>
+<circle class="fg-cloud" cx="340.4" cy="159.9" r="2"/>
+<circle class="fg-cloud" cx="331.1" cy="162.5" r="2"/>
+<circle class="fg-cloud" cx="400.8" cy="139.9" r="2"/>
+<circle class="fg-cloud" cx="362.2" cy="132.4" r="2"/>
+<circle class="fg-cloud" cx="305.4" cy="160.2" r="2"/>
+<circle class="fg-cloud" cx="284.3" cy="160.8" r="2"/>
+<circle class="fg-cloud" cx="286.3" cy="214.6" r="2"/>
+<circle class="fg-cloud" cx="333.5" cy="142.2" r="2"/>
+<circle class="fg-cloud" cx="357.8" cy="125.5" r="2"/>
+<circle class="fg-cloud" cx="311.4" cy="215.0" r="2"/>
+<circle class="fg-cloud" cx="342.9" cy="154.2" r="2"/>
+<circle class="fg-cloud" cx="280.3" cy="169.4" r="2"/>
+<circle class="fg-cloud" cx="328.3" cy="204.9" r="2"/>
+<circle class="fg-cloud" cx="338.4" cy="211.1" r="2"/>
+<circle class="fg-cloud" cx="283.4" cy="186.5" r="2"/>
+<circle class="fg-cloud" cx="255.1" cy="215.7" r="2"/>
+<circle class="fg-cloud" cx="263.7" cy="187.2" r="2"/>
+<circle class="fg-cloud" cx="289.7" cy="190.1" r="2"/>
+<circle class="fg-cloud" cx="257.4" cy="227.0" r="2"/>
+<circle class="fg-cloud" cx="359.5" cy="139.1" r="2"/>
+<circle class="fg-cloud" cx="243.4" cy="193.2" r="2"/>
+<circle class="fg-cloud" cx="357.2" cy="168.2" r="2"/>
+<circle class="fg-cloud" cx="379.0" cy="177.9" r="2"/>
+<circle class="fg-cloud" cx="316.4" cy="143.0" r="2"/>
+<circle class="fg-cloud" cx="374.6" cy="102.6" r="2"/>
+<circle class="fg-cloud" cx="274.4" cy="264.7" r="2"/>
+<circle class="fg-cloud" cx="336.3" cy="215.9" r="2"/>
+<circle class="fg-cloud" cx="314.5" cy="224.0" r="2"/>
+<circle class="fg-cloud" cx="364.2" cy="124.7" r="2"/>
+<circle class="fg-cloud" cx="343.2" cy="163.5" r="2"/>
+<circle class="fg-cloud" cx="321.9" cy="186.8" r="2"/>
+<circle class="fg-cloud" cx="336.0" cy="160.1" r="2"/>
+<circle class="fg-cloud" cx="339.1" cy="180.8" r="2"/>
+<circle class="fg-cloud" cx="399.1" cy="121.1" r="2"/>
+<circle class="fg-cloud" cx="378.1" cy="98.8" r="2"/>
+<circle class="fg-cloud" cx="283.4" cy="256.2" r="2"/>
+<circle class="fg-cloud" cx="372.4" cy="159.5" r="2"/>
+<circle class="fg-cloud" cx="323.4" cy="184.6" r="2"/>
+<circle class="fg-cloud" cx="325.4" cy="214.4" r="2"/>
+<circle class="fg-cloud" cx="315.7" cy="196.0" r="2"/>
+<circle class="fg-cloud" cx="319.4" cy="256.2" r="2"/>
+<circle class="fg-cloud" cx="354.2" cy="146.4" r="2"/>
+<circle class="fg-cloud" cx="248.0" cy="245.6" r="2"/>
+<circle class="fg-cloud" cx="321.3" cy="156.3" r="2"/>
+<circle class="fg-cloud" cx="320.0" cy="131.9" r="2"/>
+<circle class="fg-cloud" cx="320.9" cy="210.8" r="2"/>
+<circle class="fg-cloud" cx="291.8" cy="170.1" r="2"/>
+<circle class="fg-cloud" cx="294.4" cy="165.3" r="2"/>
+<circle class="fg-cloud" cx="362.5" cy="132.9" r="2"/>
+<circle class="fg-cloud" cx="362.4" cy="158.4" r="2"/>
+<circle class="fg-cloud" cx="319.6" cy="198.0" r="2"/>
+<circle class="fg-cloud" cx="294.6" cy="245.4" r="2"/>
+<circle class="fg-cloud" cx="296.9" cy="227.6" r="2"/>
+<circle class="fg-cloud" cx="260.5" cy="208.8" r="2"/>
+<circle class="fg-cloud" cx="338.9" cy="178.0" r="2"/>
+<circle class="fg-cloud" cx="377.0" cy="112.4" r="2"/>
+<circle class="fg-cloud" cx="363.5" cy="172.0" r="2"/>
+<circle class="fg-cloud" cx="257.8" cy="196.7" r="2"/>
+<circle class="fg-cloud" cx="332.8" cy="146.1" r="2"/>
+<circle class="fg-cloud" cx="337.4" cy="125.6" r="2"/>
+<circle class="fg-cloud" cx="308.0" cy="162.9" r="2"/>
+<circle class="fg-cloud" cx="282.7" cy="277.4" r="2"/>
+<circle class="fg-cloud" cx="301.5" cy="139.1" r="2"/>
+<circle class="fg-cloud" cx="250.2" cy="186.0" r="2"/>
+<circle class="fg-cloud" cx="291.7" cy="208.3" r="2"/>
+<circle class="fg-cloud" cx="321.8" cy="169.8" r="2"/>
+<circle class="fg-cloud" cx="279.4" cy="198.1" r="2"/>
+<circle class="fg-cloud" cx="338.5" cy="139.1" r="2"/>
+<circle class="fg-cloud" cx="288.6" cy="145.1" r="2"/>
+<circle class="fg-cloud" cx="399.5" cy="49.8" r="2"/>
+<circle class="fg-cloud" cx="264.1" cy="205.8" r="2"/>
+<circle class="fg-cloud" cx="242.5" cy="211.9" r="2"/>
+<circle class="fg-cloud" cx="343.1" cy="202.4" r="2"/>
+<circle class="fg-cloud" cx="253.9" cy="211.4" r="2"/>
+<circle class="fg-cloud" cx="346.2" cy="188.7" r="2"/>
+<circle class="fg-cloud" cx="309.1" cy="268.7" r="2"/>
+<circle class="fg-cloud" cx="290.5" cy="190.8" r="2"/>
+<circle class="fg-cloud" cx="326.3" cy="121.4" r="2"/>
+<circle class="fg-cloud" cx="272.4" cy="281.6" r="2"/>
+<circle class="fg-cloud" cx="338.8" cy="186.4" r="2"/>
+<circle class="fg-cloud" cx="331.9" cy="146.9" r="2"/>
+<circle class="fg-cloud" cx="345.0" cy="114.9" r="2"/>
+<circle class="fg-cloud" cx="376.4" cy="199.7" r="2"/>
+<circle class="fg-cloud" cx="317.4" cy="112.9" r="2"/>
+<circle class="fg-cloud" cx="303.0" cy="155.9" r="2"/>
+<circle class="fg-cloud" cx="317.7" cy="193.4" r="2"/>
+<circle class="fg-cloud" cx="386.0" cy="103.7" r="2"/>
+<circle class="fg-cloud" cx="309.8" cy="153.9" r="2"/>
+<circle class="fg-cloud" cx="265.3" cy="235.0" r="2"/>
+<circle class="fg-cloud" cx="357.6" cy="154.1" r="2"/>
+<circle class="fg-cloud" cx="275.7" cy="189.6" r="2"/>
+<circle class="fg-cloud" cx="333.7" cy="126.9" r="2"/>
+<circle class="fg-cloud" cx="359.9" cy="163.3" r="2"/>
+<circle class="fg-cloud" cx="299.8" cy="194.7" r="2"/>
+<circle class="fg-cloud" cx="310.4" cy="135.0" r="2"/>
+<circle class="fg-cloud" cx="386.2" cy="93.1" r="2"/>
+<circle class="fg-cloud" cx="335.8" cy="176.7" r="2"/>
+<circle class="fg-cloud" cx="357.6" cy="167.1" r="2"/>
+<ellipse class="fg-ref" fill="none" cx="320.0" cy="178.0" rx="105.4" ry="52.7" transform="rotate(-45 320.0 178.0)"/>
+<line class="fg-line fg-s1" x1="320.0" y1="178.0" x2="394.5" y2="103.5"/>
+<line class="fg-line fg-s2" x1="320.0" y1="178.0" x2="282.7" y2="140.7"/>
+<circle class="fg-dot fg-f1" cx="394.5" cy="103.5" r="5"/>
+<circle class="fg-dot fg-f2" cx="282.7" cy="140.7" r="5"/>
+<text class="fg-lab" x="404.5" y="97.5">方向 (1, 1)，特征值 1.6：同涨同跌</text>
+<text class="fg-lab" x="270.7" y="126.7" text-anchor="end">方向 (−1, 1)，特征值 0.4：一涨一跌</text>
+<line class="fg-line fg-s1" x1="58" y1="360" x2="76" y2="360"/>
+<text class="fg-lab" x="82" y="364">第一主成分</text>
+<line class="fg-line fg-s2" x1="164" y1="360" x2="182" y2="360"/>
+<text class="fg-lab" x="188" y="364">第二主成分</text>
+</svg>
+<figcaption>图 2　相关系数为 0.6 的两种资产的标准化收益率（灰点是模拟出的 220 个样本）。数据云呈椭圆形，蓝线和橙线是椭圆的长轴和短轴，也就是两个特征向量的方向；轴的长度与特征值的平方根成正比。</figcaption>
+</figure>
+<p><strong>怎样理解特征向量</strong>。矩阵作为变换，会把大多数向量既拉长又转向。特征向量是那些只被拉长、不被转向的特殊方向，特征值是拉长的倍数。找到了这些方向，一个复杂的变换就拆成了“沿几个互相垂直的方向各自伸缩”，问题变得简单。</p>
+<p><strong>对协方差矩阵来说</strong>，特征向量就是数据云的主轴（图 2）：</p>
+<ul>
+<li>第一个特征向量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1, 1)</annotation></semantics></math> 指向数据散得最开的方向。两种资产正相关，所以数据主要沿着“同涨同跌”的方向分布，这个方向上的方差是 1.6。</li>
+<li>第二个特征向量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(-1, 1)</annotation></semantics></math> 与第一个垂直，是“一涨一跌”的方向，方差只有 0.4。</li>
+<li>两个方向上的波动互不相关。原来两种相关的资产，换一个角度看，变成了两个不相关的风险来源：一个是共同的涨跌，一个是相对的强弱。</li>
+</ul>
+<p>主成分分析做的就是这种“换坐标轴”。资产多的时候，往往前几个方向就占了总方差的大部分。例如几十个期限的利率，实际上主要由水平、斜率、曲度三个方向在驱动，用三个数就能概括一条曲线的变动。</p>
+<h3 id="7-正定矩阵">7. 正定矩阵</h3>
+<p>对称矩阵 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Σ</mi><annotation encoding="application/x-tex">\Sigma</annotation></semantics></math> 如果对任意非零向量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> 都有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi mathvariant="normal">Σ</mi><mi>w</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w^{\mathsf T}\Sigma w &gt; 0</annotation></semantics></math>，叫<strong>正定矩阵</strong>；如果只能保证 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ge 0</annotation></semantics></math>，叫<strong>半正定矩阵</strong>。</p>
+<p>协方差矩阵必须是半正定的，因为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi mathvariant="normal">Σ</mi><mi>w</mi></mrow><annotation encoding="application/x-tex">w^{\mathsf T}\Sigma w</annotation></semantics></math> 是组合的方差，方差不能为负。</p>
+<p>判断办法：对称矩阵正定，当且仅当所有特征值都大于 0。</p>
+<p>这在实务里是个真实的问题。相关系数矩阵如果不是从同一段完整数据里估计出来的，比如各对资产用了不同的样本期、缺失数据各自处理，或者做压力测试时手工改了几个相关系数，就可能不是半正定的。这时会算出负的组合方差，模拟也无法进行，需要先把矩阵修正到最接近的半正定矩阵。</p>
+<p><strong>一个不合法的相关系数矩阵</strong>。设三种资产两两之间的相关系数都是 −0.9。两两来看这没有问题，但三个放在一起就矛盾了：A 与 B 强烈反向，B 与 C 强烈反向，那么 A 与 C 应当同向，不可能也是 −0.9。</p>
+<p>用数字验证：三种资产的波动率都是 1，等权重持有，组合方差是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi mathvariant="normal">Σ</mi><mi>w</mi><mo>=</mo><mfrac><mn>1</mn><mn>9</mn></mfrac><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>6</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.9</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>0.267</mn></mrow><annotation encoding="application/x-tex">w^{\mathsf T}\Sigma w = \frac{1}{9}\,(3\times 1 + 6\times(-0.9)) = -0.267</annotation></semantics></math></p>
+<p>方差为负，不可能。这个矩阵的最小特征值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.9</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>0.8</mn></mrow><annotation encoding="application/x-tex">1 + 2\times(-0.9) = -0.8</annotation></semantics></math>，是负的。一般地，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 种资产两两相关系数相同时，这个相关系数不能低于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mstyle displaystyle="true"><mfrac><mn>1</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-\dfrac{1}{n - 1}</annotation></semantics></math>；三种资产时下限是 −0.5。</p>
+<h3 id="8-乔列斯基分解和相关随机数">8. 乔列斯基分解和相关随机数</h3>
+<p>正定矩阵 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Σ</mi><annotation encoding="application/x-tex">\Sigma</annotation></semantics></math> 可以分解成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Σ</mi><mo>=</mo><mi>L</mi><msup><mi>L</mi><mi mathvariant="sans-serif">𝖳</mi></msup></mrow><annotation encoding="application/x-tex">\Sigma = LL^{\mathsf T}</annotation></semantics></math>，其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> 是下三角矩阵（对角线右上方全为 0）。这叫乔列斯基分解，相当于给矩阵“开平方”。</p>
+<p>对二阶相关系数矩阵：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>ρ</mi></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>ρ</mi></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>L</mi><msup><mi>L</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>L</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>ρ</mi></mtd><mtd columnalign="center" style="text-align: center"><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow></msqrt></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\begin{pmatrix} 1 &amp; \rho \\ \rho &amp; 1 \end{pmatrix} = LL^{\mathsf T}, \qquad L = \begin{pmatrix} 1 &amp; 0 \\ \rho &amp; \sqrt{1 - \rho^2} \end{pmatrix}</annotation></semantics></math></p>
+<p><strong>用途：生成相关的随机数</strong>。设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mn>1</mn></msub><annotation encoding="application/x-tex">z_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mn>2</mn></msub><annotation encoding="application/x-tex">z_2</annotation></semantics></math> 是独立的标准正态随机数，令 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>L</mi><mi>z</mi></mrow><annotation encoding="application/x-tex">x = Lz</annotation></semantics></math>，即</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><msub><mi>z</mi><mn>1</mn></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>z</mi><mn>1</mn></msub><mo>+</mo><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow></msqrt><mspace width="0.167em"></mspace><msub><mi>z</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">x_1 = z_1, \qquad x_2 = \rho\,z_1 + \sqrt{1 - \rho^2}\,z_2</annotation></semantics></math></p>
+<p>则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mn>2</mn></msub><annotation encoding="application/x-tex">x_2</annotation></semantics></math> 都是标准正态的，相关系数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>。验证：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>ρ</mi><mn>2</mn></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(x_2) = \rho^2 + (1 - \rho^2) = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mn>1</mn></msub><mo>,</mo><msub><mi>x</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>ρ</mi></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(x_1, x_2) = \rho</annotation></semantics></math>。</p>
+<p><strong>算例</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">\rho = 0.6</annotation></semantics></math>，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">\sqrt{1 - \rho^2} = 0.8</annotation></semantics></math>。抽到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mn>1</mn></msub><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">z_1 = 0.5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mn>2</mn></msub><mo>=</mo><mi>−</mi><mn>1.0</mn></mrow><annotation encoding="application/x-tex">z_2 = -1.0</annotation></semantics></math>，得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">x_1 = 0.5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>0.6</mn><mo>×</mo><mn>0.5</mn><mo>+</mo><mn>0.8</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1.0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>0.5</mn></mrow><annotation encoding="application/x-tex">x_2 = 0.6\times 0.5 + 0.8\times(-1.0) = -0.5</annotation></semantics></math>。</p>
+<p>这就是 <a href="qa13.html">QA 13</a> 里模拟相关资产价格的方法。资产有几十上百种时，写不出简单的公式，但做法完全一样：对协方差矩阵做乔列斯基分解，用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> 乘以独立的随机数向量。</p>
+<p><strong>乔列斯基分解在做什么</strong>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>z</mi><mn>1</mn></msub><mo>+</mo><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow></msqrt><mspace width="0.167em"></mspace><msub><mi>z</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">x_2 = \rho\,z_1 + \sqrt{1 - \rho^2}\,z_2</annotation></semantics></math> 可以这样读：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mn>2</mn></msub><annotation encoding="application/x-tex">x_2</annotation></semantics></math> 的一部分来自和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> 共同的因素 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mn>1</mn></msub><annotation encoding="application/x-tex">z_1</annotation></semantics></math>，占的比重是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>；另一部分来自它自己独有的因素 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mn>2</mn></msub><annotation encoding="application/x-tex">z_2</annotation></semantics></math>。系数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{1 - \rho^2}</annotation></semantics></math> 是为了让 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mn>2</mn></msub><annotation encoding="application/x-tex">x_2</annotation></semantics></math> 的方差仍然等于 1。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 越接近 1，共同因素占得越多，两者越同步。</p>
+<p>这和单因子模型是同一个结构：把市场因子记作 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mn>1</mn></msub><annotation encoding="application/x-tex">z_1</annotation></semantics></math>，个股的收益率等于贝塔乘以市场因子，加上个股自己的特有波动（<a href="frm06.html">FRM 6</a>）。信用组合模型里用一个共同因子生成相关的违约，用的也是这个式子。</p>
+<h3 id="9-三阶行列式与消元法">9. 三阶行列式与消元法</h3>
+<p>前面为了看清原理，只算了二阶矩阵。这一节补上三阶的手算方法。更大的矩阵道理相同，实际都交给计算机。</p>
+<p><strong>三阶行列式</strong>。按第一行展开：每个元素乘以“划掉它所在的行和列之后剩下的二阶行列式”，符号按正、负、正交替：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mi>a</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>b</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>c</mi></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>d</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>e</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>f</mi></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>g</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>h</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>k</mi></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>a</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>e</mi><mi>k</mi><mo>−</mo><mi>f</mi><mi>h</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>b</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>d</mi><mi>k</mi><mo>−</mo><mi>f</mi><mi>g</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>c</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>d</mi><mi>h</mi><mo>−</mo><mi>e</mi><mi>g</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\det\begin{pmatrix} a &amp; b &amp; c \\ d &amp; e &amp; f \\ g &amp; h &amp; k \end{pmatrix} = a\,(ek - fh) - b\,(dk - fg) + c\,(dh - eg)</annotation></semantics></math></p>
+<p>例：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>×</mo><mn>2</mn><mo>−</mo><mn>1</mn><mo>×</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>1</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>×</mo><mn>2</mn><mo>−</mo><mn>1</mn><mo>×</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>0</mn><mo>=</mo><mn>10</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">\det\begin{pmatrix} 2 &amp; 1 &amp; 0 \\ 1 &amp; 3 &amp; 1 \\ 0 &amp; 1 &amp; 2 \end{pmatrix} = 2\,(3\times 2 - 1\times 1) - 1\,(1\times 2 - 1\times 0) + 0 = 10 - 2 = 8</annotation></semantics></math></p>
+<p>几何含义和二阶时一样，只是从面积变成了体积：三阶行列式是变换对体积的放大倍数。</p>
+<p><strong>消元法</strong>。解方程组的通用办法是高斯消元法（Gaussian elimination）：用一个方程去消掉其他方程里的某个未知数，逐步把方程组化成“阶梯形”，再从最后一个方程往回代。计算机解线性方程组用的就是它，一般不去求逆矩阵。</p>
+<p>例：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>+</mo><mi>y</mi><mo>+</mo><mi>z</mi><mo>=</mo><mn>6</mn><mo>,</mo><mspace width="2.0em"></mspace><mn>2</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>−</mo><mi>z</mi><mo>=</mo><mn>1</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>x</mi><mo>−</mo><mi>y</mi><mo>+</mo><mn>2</mn><mi>z</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x + y + z = 6, \qquad 2x + y - z = 1, \qquad x - y + 2z = 5</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>操作</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>第二式减去第一式的 2 倍，消去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>y</mi><mo>−</mo><mn>3</mn><mi>z</mi><mo>=</mo><mi>−</mi><mn>11</mn></mrow><annotation encoding="application/x-tex">-y - 3z = -11</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>2</td>
+<td>第三式减去第一式，消去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mi>y</mi><mo>+</mo><mi>z</mi><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-2y + z = -1</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>3</td>
+<td>步骤 2 的结果减去步骤 1 的结果的 2 倍，消去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mi>z</mi><mo>=</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">7z = 21</annotation></semantics></math>，得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">z = 3</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>4</td>
+<td>把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">z = 3</annotation></semantics></math> 代回步骤 1 的结果</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>y</mi><mo>−</mo><mn>9</mn><mo>=</mo><mi>−</mi><mn>11</mn></mrow><annotation encoding="application/x-tex">-y - 9 = -11</annotation></semantics></math>，得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y = 2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>5</td>
+<td>把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math> 代回第一式</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>6</mn><mo>−</mo><mn>2</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x = 6 - 2 - 3 = 1</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>验证：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2\times 1 + 2 - 3 = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">1 - 2 + 2\times 3 = 5</annotation></semantics></math>，都成立。</p>
+<p><strong>金融里的例子：从债券价格推算折现因子</strong>。1 年期零息债券的价格是 97（面值 100）；2 年期债券每年付息 5，价格是 101。设 1 年、2 年的折现因子为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>2</mn></msub><annotation encoding="application/x-tex">d_2</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mspace width="0.167em"></mspace><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mn>97</mn><mo>,</mo><mspace width="2.0em"></mspace><mn>5</mn><mspace width="0.167em"></mspace><msub><mi>d</mi><mn>1</mn></msub><mo>+</mo><mn>105</mn><mspace width="0.167em"></mspace><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mn>101</mn></mrow><annotation encoding="application/x-tex">100\,d_1 = 97, \qquad 5\,d_1 + 105\,d_2 = 101</annotation></semantics></math></p>
+<p>这个方程组本身已经是阶梯形：由第一式得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mn>0.97</mn></mrow><annotation encoding="application/x-tex">d_1 = 0.97</annotation></semantics></math>，代入第二式得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>101</mn><mo>−</mo><mn>4.85</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>105</mn><mo>=</mo><mn>0.9157</mn></mrow><annotation encoding="application/x-tex">d_2 = (101 - 4.85)/105 = 0.9157</annotation></semantics></math>。逐个期限往后推的做法，就是 <a href="vrm09.html">VRM 9</a> 里由债券价格求折现因子的方法，本质上是在做回代。</p>
+<p><strong>方程的个数和未知数的个数</strong>。方程比未知数少，解有无穷多个（信息不够）；方程比未知数多，一般没有同时满足所有方程的解（信息互相矛盾）。后一种情形下，退而求“误差平方和最小”的解，就是最小二乘法，回归系数的公式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>X</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi>X</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup><msup><mi>X</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi>y</mi></mrow><annotation encoding="application/x-tex">\hat\beta = (X^{\mathsf T}X)^{-1}X^{\mathsf T}y</annotation></semantics></math> 由此而来。</p>
+<h2 id="常见误区">常见误区</h2>
+<ol type="1">
+<li><strong>以为矩阵乘法可以交换。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi><mo>≠</mo><mi>B</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">AB \ne BA</annotation></semantics></math>。做推导时乘在左边还是右边不能随意调换。</li>
+<li><strong>不检查维数就相乘。</strong> 左边矩阵的列数必须等于右边矩阵的行数。</li>
+<li><strong>求二阶逆矩阵时忘了除以行列式。</strong> 对调、变号之后，还要除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>d</mi><mo>−</mo><mi>b</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">ad - bc</annotation></semantics></math>。</li>
+<li><strong>把组合方差写成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi mathvariant="normal">Σ</mi></mrow><annotation encoding="application/x-tex">w^{\mathsf T}\Sigma</annotation></semantics></math> 或 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Σ</mi><mi>w</mi></mrow><annotation encoding="application/x-tex">\Sigma w</annotation></semantics></math>。</strong> 这两个是向量。方差是数，要写成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>w</mi><mi mathvariant="sans-serif">𝖳</mi></msup><mi mathvariant="normal">Σ</mi><mi>w</mi></mrow><annotation encoding="application/x-tex">w^{\mathsf T}\Sigma w</annotation></semantics></math>。</li>
+<li><strong>认为随便填一组相关系数就能构成相关系数矩阵。</strong> 必须半正定。三种资产两两相关系数为 −0.9 就是不可能的。</li>
+<li><strong>混淆特征值和它解释的方差比例。</strong> 比例是该特征值除以所有特征值之和。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A = \begin{pmatrix} 2 &amp; 0 \\ 1 &amp; 3 \end{pmatrix}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>4</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">B = \begin{pmatrix} 1 &amp; 4 \\ 2 &amp; 1 \end{pmatrix}</annotation></semantics></math>。乘积 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math> 的第 1 行第 2 列的元素是：</p>
+<ul>
+<li>A. 0</li>
+<li>B. 4</li>
+<li>C. 7</li>
+<li>D. 8</li>
+</ul>
+<p><strong>2.</strong> 矩阵 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>4</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\begin{pmatrix} 4 &amp; 2 \\ 1 &amp; 3 \end{pmatrix}</annotation></semantics></math> 的行列式是：</p>
+<ul>
+<li>A. 5</li>
+<li>B. 10</li>
+<li>C. 12</li>
+<li>D. 14</li>
+</ul>
+<p><strong>3.</strong> 两种资产的波动率分别为 10% 和 20%，相关系数为 0.5。两种资产各占 50% 的组合，波动率最接近：</p>
+<ul>
+<li>A. 11.2%</li>
+<li>B. 13.2%</li>
+<li>C. 15.0%</li>
+<li>D. 17.5%</li>
+</ul>
+<p><strong>4.</strong> 矩阵 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\begin{pmatrix} 2 &amp; 1 \\ 1 &amp; 2 \end{pmatrix}</annotation></semantics></math> 的两个特征值是：</p>
+<ul>
+<li>A. 1 和 2</li>
+<li>B. 1 和 3</li>
+<li>C. 2 和 2</li>
+<li>D. 3 和 4</li>
+</ul>
+<p><strong>5.</strong> 用乔列斯基分解生成相关系数为 0.8 的两个标准正态随机数。抽到的独立标准正态随机数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mn>1</mn></msub><mo>=</mo><mn>1.0</mn></mrow><annotation encoding="application/x-tex">z_1 = 1.0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mn>2</mn></msub><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">z_2 = 0.5</annotation></semantics></math>，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mn>2</mn></msub><annotation encoding="application/x-tex">x_2</annotation></semantics></math> 等于：</p>
+<ul>
+<li>A. 0.50</li>
+<li>B. 0.80</li>
+<li>C. 1.10</li>
+<li>D. 1.20</li>
+</ul>
+<p><strong>6.</strong> 两种资产的相关系数为 0.5。对它们的相关系数矩阵做主成分分析，第一主成分解释的方差比例是：</p>
+<ul>
+<li>A. 50%</li>
+<li>B. 67%</li>
+<li>C. 75%</li>
+<li>D. 100%</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. D。</strong> 第 1 行第 2 列等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> 的第 1 行 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(2,\ 0)</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> 的第 2 列 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(4,\ 1)</annotation></semantics></math> 的内积：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>4</mn><mo>+</mo><mn>0</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2\times 4 + 0\times 1 = 8</annotation></semantics></math>。完整的乘积是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>8</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>7</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>7</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\begin{pmatrix} 2 &amp; 8 \\ 7 &amp; 7 \end{pmatrix}</annotation></semantics></math>。C 是第 2 行的元素；B 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> 中原来位置的元素。</p>
+<p><strong>2. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>3</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">4\times 3 - 2\times 1 = 10</annotation></semantics></math>。D 把减号写成了加号；C 只算了主对角线的乘积。</p>
+<p><strong>3. B。</strong> 方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.25</mn><mo>×</mo><mn>0.01</mn><mo>+</mo><mn>0.25</mn><mo>×</mo><mn>0.04</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.25</mn><mo>×</mo><mn>0.5</mn><mo>×</mo><mn>0.1</mn><mo>×</mo><mn>0.2</mn><mo>=</mo><mn>0.0025</mn><mo>+</mo><mn>0.01</mn><mo>+</mo><mn>0.005</mn><mo>=</mo><mn>0.0175</mn></mrow><annotation encoding="application/x-tex">= 0.25\times 0.01 + 0.25\times 0.04 + 2\times 0.25\times 0.5\times 0.1\times 0.2 = 0.0025 + 0.01 + 0.005 = 0.0175</annotation></semantics></math>，波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>0.0175</mn></msqrt><mo>=</mo><mn>13.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sqrt{0.0175} = 13.2\%</annotation></semantics></math>。A 漏了协方差项（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>0.0125</mn></msqrt><annotation encoding="application/x-tex">\sqrt{0.0125}</annotation></semantics></math>）；C 是波动率的简单平均，只在相关系数为 1 时成立；D 把方差 0.0175 直接当成了波动率。</p>
+<p><strong>4. B。</strong> 迹为 4，行列式为 3，特征方程 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>λ</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>λ</mi><mo>+</mo><mn>3</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\lambda^2 - 4\lambda + 3 = 0</annotation></semantics></math>，根为 1 和 3。也可以直接套用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mi>a</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>b</mi></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>b</mi></mtd><mtd columnalign="center" style="text-align: center"><mi>a</mi></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\begin{pmatrix} a &amp; b \\ b &amp; a \end{pmatrix}</annotation></semantics></math> 的结论：特征值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a + b</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>−</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a - b</annotation></semantics></math>。</p>
+<p><strong>5. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>z</mi><mn>1</mn></msub><mo>+</mo><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow></msqrt><mspace width="0.167em"></mspace><msub><mi>z</mi><mn>2</mn></msub><mo>=</mo><mn>0.8</mn><mo>×</mo><mn>1.0</mn><mo>+</mo><mn>0.6</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>1.10</mn></mrow><annotation encoding="application/x-tex">x_2 = \rho\,z_1 + \sqrt{1 - \rho^2}\,z_2 = 0.8\times 1.0 + 0.6\times 0.5 = 1.10</annotation></semantics></math>。B 漏了第二项；D 把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{1 - \rho^2}</annotation></semantics></math> 错用成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>，算成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mo>×</mo><mn>1.0</mn><mo>+</mo><mn>0.8</mn><mo>×</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">0.8\times 1.0 + 0.8\times 0.5</annotation></semantics></math>；A 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mn>2</mn></msub><annotation encoding="application/x-tex">z_2</annotation></semantics></math> 本身。</p>
+<p><strong>6. C。</strong> 特征值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mi>ρ</mi><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">1 + \rho = 1.5</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">1 - \rho = 0.5</annotation></semantics></math>，第一主成分的比例是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>75</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.5/2 = 75\%</annotation></semantics></math>。A 是把相关系数当成了比例；D 只在完全相关时成立。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="math03.html">上一篇：数学 3　微分方程与复数</a><a class="next" href="math05.html">下一篇：数学 5　概率统计补充</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

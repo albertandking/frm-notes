@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 9　回归诊断（Regression Diagnostics）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa09.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html" class="current" aria-current="page">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-9-回归诊断regression-diagnostics">QA 9　回归诊断（Regression Diagnostics）</h1>
+<p>建议用时：3 小时（读讲义 100 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>异方差的后果、检验方法和处理办法。</li>
+<li>多重共线性的表现和识别。</li>
+<li>遗漏变量偏差产生的条件和方向。</li>
+<li>加入无关变量的后果，以及偏差与方差的权衡。</li>
+<li>识别异常值。</li>
+<li>模型选择方法，以及 OLS 是 BLUE 的条件。</li>
+</ol>
+<p>这一章以概念题为主，计算很少。考试喜欢问“某个问题会不会导致系数有偏”“会不会导致标准误不可靠”，建议把下面的总表背熟。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-异方差heteroskedasticity">1. 异方差（heteroskedasticity）</h3>
+<p>误差项的方差随解释变量变化。金融数据中很常见，例如大公司和小公司收益的波动程度不同。</p>
+<p><strong>后果</strong></p>
+<ul>
+<li>系数估计仍然<strong>无偏、一致</strong>。</li>
+<li>标准误的常规算法不再正确，t 检验和 F 检验的结论不可靠。</li>
+<li>OLS 不再是最有效的估计量。</li>
+</ul>
+<p><strong>检验：White 检验</strong></p>
+<ol type="1">
+<li>做原回归，得到残差。</li>
+<li>用残差的平方对所有解释变量、它们的平方和交叉乘积做回归。</li>
+<li>原假设是同方差。统计量为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">nR^2</annotation></semantics></math>（第二步回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>），服从卡方分布，自由度等于第二步回归中解释变量的个数。两个解释变量时自由度为 5。</li>
+<li>统计量大于临界值则拒绝同方差。</li>
+</ol>
+<p><strong>处理</strong></p>
+<ul>
+<li>使用异方差稳健标准误（heteroskedasticity-robust standard errors，也叫 White 标准误）。系数不变，只修正标准误。这是最常用的办法。</li>
+<li>加权最小二乘法（WLS）：给方差大的观测值较小的权重。</li>
+<li>对变量做变换，例如取对数。</li>
+</ul>
+<h3 id="2-多重共线性multicollinearity">2. 多重共线性（multicollinearity）</h3>
+<p>解释变量之间高度相关，但不是完全相关。</p>
+<p><strong>后果</strong></p>
+<ul>
+<li>系数估计仍然无偏。</li>
+<li>系数的标准误变大，t 统计量变小，系数对样本的微小变化很敏感，符号可能反常。</li>
+</ul>
+<p><strong>典型表现</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 很高、F 检验显著，但各个系数的 t 检验都不显著。</p>
+<p><strong>识别：方差膨胀因子</strong>（variance inflation factor，VIF）</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>I</mi><msub><mi>F</mi><mi>j</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup></mrow></mfrac></mrow><annotation encoding="application/x-tex">VIF_j = \frac{1}{1 - R_j^2}</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">R_j^2</annotation></semantics></math> 是用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 对其他所有解释变量做回归得到的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>。一般认为 VIF 超过 10 说明共线性严重。</p>
+<p><strong>处理</strong>：去掉其中一个高度相关的变量，或者不处理（如果目的只是预测而不是解释单个系数）。</p>
+<p>完全共线性是另一回事：一个变量是其他变量的精确线性组合，OLS 无法估计。典型例子是虚拟变量陷阱。</p>
+<h3 id="3-遗漏变量偏差omitted-variable-bias">3. 遗漏变量偏差（omitted variable bias）</h3>
+<p>同时满足两个条件时，遗漏变量会使系数估计<strong>有偏且不一致</strong>：</p>
+<ol type="1">
+<li>被遗漏的变量对 Y 有影响。</li>
+<li>被遗漏的变量与模型中的解释变量相关。</li>
+</ol>
+<p>偏差的方向：设真实模型为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>α</mi><mo>+</mo><msub><mi>β</mi><mn>1</mn></msub><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><msub><mi>X</mi><mn>2</mn></msub><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">Y = \alpha + \beta_1 X_1 + \beta_2 X_2 + \varepsilon</annotation></semantics></math>，遗漏 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 后，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 的系数估计值收敛到：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><mspace width="0.167em"></mspace><mi>δ</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>δ</mi><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><msub><mi>X</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">\beta_1 + \beta_2\,\delta,\quad \delta = \frac{\mathrm{Cov}(X_1, X_2)}{\mathrm{Var}(X_1)}</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\beta_2</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math> 同号时高估，异号时低估。增大样本量不能消除这种偏差。</p>
+<h3 id="4-加入无关变量extraneous-variable">4. 加入无关变量（extraneous variable）</h3>
+<p>模型中加入了对 Y 没有影响的变量：</p>
+<ul>
+<li>系数估计仍然无偏、一致。</li>
+<li>标准误变大，估计精度下降；如果无关变量与其他解释变量相关，损失更明显。</li>
+</ul>
+<h3 id="5-偏差与方差的权衡bias-variance-tradeoff">5. 偏差与方差的权衡（bias-variance tradeoff）</h3>
+<ul>
+<li>模型太小：可能遗漏变量，偏差大，但估计的方差小。</li>
+<li>模型太大：偏差小，但估计的方差大，样本外预测差。</li>
+</ul>
+<p><strong>模型选择方法</strong></p>
+<ul>
+<li><strong>从一般到特殊</strong>（general-to-specific）：先放入所有候选变量，去掉 t 统计量绝对值最小的不显著变量，重新估计，重复到所有变量都显著。</li>
+<li><strong>m 折交叉验证</strong>（m-fold cross-validation）：把样本分成 m 份，轮流用其中 m−1 份估计、剩下 1 份检验，选择样本外残差平方和最小的模型。它直接以样本外预测效果为标准。</li>
+</ul>
+<h3 id="6-异常值outliers">6. 异常值（outliers）</h3>
+<p>个别极端观测值可能对回归结果有很大影响。</p>
+<p><strong>库克距离</strong>（Cook's distance）：去掉第 j 个观测值后重新回归，比较所有拟合值的变化。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>j</mi></msub><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>i</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mi>j</mi><mo stretchy="false" form="postfix">)</mo></mrow></msubsup><mo>−</mo><msub><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>k</mi><mspace width="0.167em"></mspace><msup><mi>s</mi><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">D_j = \frac{\sum_{i=1}^{n} \left(\hat{Y}_i^{(-j)} - \hat{Y}_i\right)^2}{k\,s^2}</annotation></semantics></math></p>
+<p>其中 k 是系数个数，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>s</mi><mn>2</mn></msup><annotation encoding="application/x-tex">s^2</annotation></semantics></math> 是原回归的残差方差估计。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>j</mi></msub><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D_j &gt; 1</annotation></semantics></math> 说明该观测值影响过大，应当检查。</p>
+<h3 id="7-残差图">7. 残差图</h3>
+<p>把残差对解释变量或拟合值作图，是最直观的诊断方法：</p>
+<ul>
+<li>理想情况是残差在 0 上下随机分布，没有规律。</li>
+<li>残差的离散程度随 X 变化，呈喇叭形：异方差。</li>
+<li>残差呈曲线形状：函数形式设定有误，可能需要加入平方项。</li>
+<li>个别点远离其他点：异常值。</li>
+</ul>
+<h3 id="8-ols-是-blue-的条件">8. OLS 是 BLUE 的条件</h3>
+<p>高斯—马尔可夫定理：在线性、误差项条件均值为 0、同方差、误差项互不相关的条件下，OLS 是最优线性无偏估计量（BLUE）。</p>
+<ul>
+<li>存在异方差时，OLS 仍无偏，但不再是“最优”，WLS 更有效。</li>
+<li>BLUE 只在<strong>线性无偏</strong>估计量中比较；如果误差项还服从正态分布，OLS 在所有无偏估计量中都是最有效的。</li>
+</ul>
+<h2 id="总表">总表</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>系数估计</th>
+<th>标准误</th>
+<th>识别</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>异方差</td>
+<td>无偏、一致</td>
+<td>不可靠</td>
+<td>White 检验、残差图</td>
+<td>稳健标准误、WLS</td>
+</tr>
+<tr>
+<td>多重共线性</td>
+<td>无偏</td>
+<td>变大</td>
+<td>VIF 大于 10；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 高而 t 小</td>
+<td>去掉变量</td>
+</tr>
+<tr>
+<td>遗漏变量</td>
+<td><strong>有偏、不一致</strong></td>
+<td>—</td>
+<td>经济理论判断</td>
+<td>加入该变量</td>
+</tr>
+<tr>
+<td>无关变量</td>
+<td>无偏、一致</td>
+<td>变大</td>
+<td>t 检验不显著</td>
+<td>去掉变量</td>
+</tr>
+<tr>
+<td>异常值</td>
+<td>可能被扭曲</td>
+<td>—</td>
+<td>库克距离大于 1</td>
+<td>检查数据，去掉或保留并说明</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么要做诊断">1. 为什么要做诊断</h3>
+<p>软件总能算出一组回归系数和 t 统计量，但这些数字是否可信，取决于模型的假设是否成立。诊断就是检查假设。做诊断时始终问两个问题：</p>
+<ol type="1">
+<li><strong>系数本身对不对</strong>（有没有偏）。偏了的话，样本再大也没用。</li>
+<li><strong>标准误对不对</strong>。标准误错了，系数可能没问题，但 t 检验和置信区间都不能信。</li>
+</ol>
+<p>本章的每一个问题都可以归到这两类里。遗漏变量属于第一类，最严重；异方差属于第二类；多重共线性和无关变量两类都不属于，它们只是让估计变得不精确。</p>
+<h3 id="2-异方差为什么让标准误出错">2. 异方差为什么让标准误出错</h3>
+<p>常规的标准误公式假设所有观测值的误差方差相同，于是用一个统一的残差方差来代表全部数据的噪声水平。如果实际上某些区域（比如 X 很大时）噪声特别大，这个统一的数字就不对了，算出的标准误可能偏大也可能偏小，金融数据中通常是偏小，导致 t 统计量虚高，把本来不显著的系数判为显著。</p>
+<p>系数估计为什么不受影响：OLS 的无偏性只要求误差的条件均值为 0，不涉及误差的方差。噪声大小不均匀，不会让直线系统性地偏向某一边。</p>
+<p><strong>White 检验算例</strong>：200 个观测值，两个解释变量。把残差的平方对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>X</mi><mn>1</mn><mn>2</mn></msubsup><annotation encoding="application/x-tex">X_1^2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>X</mi><mn>2</mn><mn>2</mn></msubsup><annotation encoding="application/x-tex">X_2^2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><msub><mi>X</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">X_1X_2</annotation></semantics></math> 做辅助回归，得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.06</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.06</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>200</mn><mo>×</mo><mn>0.06</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">nR^2 = 200 \times 0.06 = 12</annotation></semantics></math></p>
+<p>自由度为 5 的卡方分布在 5% 水平下的临界值是 11.07。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>&gt;</mo><mn>11.07</mn></mrow><annotation encoding="application/x-tex">12 &gt; 11.07</annotation></semantics></math>，拒绝同方差，应改用稳健标准误。</p>
+<p>检验的思路：如果误差方差真的与解释变量无关，那么解释变量对残差平方就不该有任何解释力，辅助回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 应接近 0。</p>
+<h3 id="3-多重共线性信息不够分">3. 多重共线性：信息不够分</h3>
+<p>两个解释变量高度相关时，数据里它们总是一起变动，很难分清 Y 的变动该归功于谁。结果是：</p>
+<ul>
+<li>两个系数的估计都很不稳定，换一批样本可能差别很大，甚至符号都变。</li>
+<li>标准误很大，单个系数不显著。</li>
+<li>但两个变量合起来的解释力不受影响，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 和 F 检验依然漂亮，预测也依然可用。</li>
+</ul>
+<p>方差膨胀因子的含义：系数的方差是没有共线性时的 VIF 倍，标准误是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi>V</mi><mi>I</mi><mi>F</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{VIF}</annotation></semantics></math> 倍。VIF 为 10 时，标准误放大到约 3.2 倍。</p>
+<p>例子：同时用 2 年期和 3 年期国债收益率的变动来解释债券组合的收益。两个收益率几乎同步变动，单个系数没有意义，但两者合在一起能很好地解释组合收益。</p>
+<h3 id="4-去掉变量的两难">4. 去掉变量的两难</h3>
+<p>处理共线性的常用办法是去掉其中一个变量。但如果被去掉的变量确实对 Y 有影响，这就人为制造了遗漏变量偏差，而且因为它与留下的变量高度相关，偏差会很大。</p>
+<p>所以两种问题之间需要权衡：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>保留两个高度相关的变量</th>
+<th>去掉其中一个</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>系数的偏差</td>
+<td>无偏</td>
+<td>可能有偏</td>
+</tr>
+<tr>
+<td>系数的精度</td>
+<td>低</td>
+<td>高</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果关心的是单个系数的含义，共线性是个问题；如果只关心预测，可以不处理。</p>
+<h3 id="5-遗漏变量偏差的金融例子">5. 遗漏变量偏差的金融例子</h3>
+<p>回到上一章的例子：基金重仓小盘股，回归时只放了市场因子，遗漏了规模因子。</p>
+<ul>
+<li>条件一：规模因子影响基金收益（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta_2 &gt; 0</annotation></semantics></math>）。成立。</li>
+<li>条件二：规模因子与市场因子相关（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\delta \ne 0</annotation></semantics></math>）。通常成立。</li>
+</ul>
+<p>两个条件都满足，市场贝塔的估计有偏。同时，截距也会吸收一部分被遗漏因子的平均收益，表现为虚假的阿尔法。这就是为什么评价基金经理时用多因子模型而不只用 CAPM。</p>
+<p>偏差方向的判断口诀：遗漏变量对 Y 的影响方向，乘以它与模型内变量的相关方向。同号高估，异号低估。</p>
+<h3 id="6-偏差方差权衡">6. 偏差—方差权衡</h3>
+<p>模型该放多少个变量，没有标准答案，只有权衡：</p>
+<ul>
+<li>变量太少：可能遗漏重要因素，系数有偏；但每个系数估计得精确。</li>
+<li>变量太多：不容易遗漏，偏差小；但每个系数都估计不准，样本外预测变差，因为模型把样本里的偶然规律也学进去了。</li>
+</ul>
+<p>QA 5 讲过均方误差等于偏差的平方加方差，这里是同一个道理。两种模型选择方法各有侧重：从一般到特殊依靠样本内的显著性检验；交叉验证直接比较样本外的预测误差，更能防止过拟合。</p>
+<p><strong>m 折交叉验证的步骤</strong>（以 5 折为例）：</p>
+<ol type="1">
+<li>把样本随机分成 5 份。</li>
+<li>留出第 1 份，用其余 4 份估计模型，再用这个模型预测第 1 份，记录预测误差。</li>
+<li>轮流留出第 2、3、4、5 份，重复上一步。</li>
+<li>把 5 次的预测误差平方加总。</li>
+<li>对每个候选模型都这样做，选总误差最小的。</li>
+</ol>
+<h3 id="7-异常值怎么处理">7. 异常值怎么处理</h3>
+<p>发现库克距离大于 1 的观测值后，先查原因：</p>
+<ul>
+<li>数据录入错误：改正或删除。</li>
+<li>真实发生的极端事件（如 2008 年 10 月的市场）：不能简单删除。对风险管理来说，极端值恰恰是最重要的信息。可以分别报告包含和不包含该观测值的结果，说明结论对它是否敏感。</li>
+</ul>
+<p>另一种做法是缩尾（winsorization）：把超过某个分位数的极端值替换成该分位数的值，既保留了观测值，又限制了它的影响。</p>
+<h3 id="8-诊断的顺序">8. 诊断的顺序</h3>
+<p>拿到一个回归结果，可以按下面的顺序检查：</p>
+<ol type="1">
+<li>从经济逻辑出发，有没有遗漏重要变量？</li>
+<li>画残差图，有没有曲线形状（函数形式不对）、喇叭形（异方差）、离群点？</li>
+<li>做 White 检验。有异方差就改用稳健标准误。</li>
+<li>看 VIF。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 高而 t 都不显著时尤其要看。</li>
+<li>算库克距离，检查有影响的观测值。</li>
+<li>用交叉验证比较候选模型的样本外表现。</li>
+</ol>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　VIF</strong></p>
+<p>用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 对其他解释变量回归得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.90</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.90</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>I</mi><mi>F</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>−</mo><mn>0.90</mn></mrow></mfrac><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">VIF = \frac{1}{1 - 0.90} = 10</annotation></semantics></math></p>
+<p>达到了共线性严重的门槛。如果 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.80</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.80</annotation></semantics></math>，则 VIF 为 5。</p>
+<p><strong>例 2　遗漏变量偏差的方向</strong></p>
+<p>真实模型中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\beta_1 = 2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\beta_2 = 3</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 回归的斜率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\delta = 0.5</annotation></semantics></math>。遗漏 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 后，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 的系数估计值收敛到：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>3.5</mn></mrow><annotation encoding="application/x-tex">2 + 3 \times 0.5 = 3.5</annotation></semantics></math></p>
+<p>高估了 1.5。直观解释：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 上升时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 往往也上升，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 对 Y 的正向影响被错误地记到了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 头上。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>异方差和多重共线性都<strong>不会</strong>使系数有偏；只有遗漏变量才会。</li>
+<li>异方差影响的是标准误，稳健标准误不改变系数估计值。</li>
+<li>遗漏变量要同时满足两个条件才造成偏差；遗漏的变量如果与模型内变量不相关，系数仍然无偏。</li>
+<li>White 检验的原假设是同方差，拒绝才说明有异方差。</li>
+<li>多重共线性是“高度相关”，完全共线性是“精确线性关系”，后者根本无法估计。</li>
+<li>加入无关变量不造成偏差，代价是精度下降。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 回归的误差项存在异方差，但分析师使用了常规的 OLS 标准误。以下哪项正确？</p>
+<ul>
+<li>A. 系数估计有偏，t 检验不可靠</li>
+<li>B. 系数估计无偏，t 检验可靠</li>
+<li>C. 系数估计无偏，t 检验不可靠</li>
+<li>D. 系数估计有偏，t 检验可靠</li>
+</ul>
+<p><strong>2.</strong> 用解释变量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 对模型中其他解释变量做回归，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 为 0.95。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 的方差膨胀因子是：</p>
+<ul>
+<li>A. 1.05</li>
+<li>B. 5</li>
+<li>C. 10</li>
+<li>D. 20</li>
+</ul>
+<p><strong>3.</strong> 以下哪种情况会导致遗漏变量偏差？</p>
+<ul>
+<li>A. 被遗漏的变量对 Y 有影响，但与模型中的解释变量不相关</li>
+<li>B. 被遗漏的变量与模型中的解释变量相关，但对 Y 没有影响</li>
+<li>C. 被遗漏的变量对 Y 有影响，且与模型中的解释变量相关</li>
+<li>D. 模型中加入了一个对 Y 没有影响的变量</li>
+</ul>
+<p><strong>4.</strong> 真实模型为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>α</mi><mo>+</mo><msub><mi>β</mi><mn>1</mn></msub><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><msub><mi>X</mi><mn>2</mn></msub><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">Y = \alpha + \beta_1 X_1 + \beta_2 X_2 + \varepsilon</annotation></semantics></math>，其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta_2 &lt; 0</annotation></semantics></math>，且 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 正相关。如果回归中遗漏了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\beta_1</annotation></semantics></math> 的估计会：</p>
+<ul>
+<li>A. 被高估</li>
+<li>B. 被低估</li>
+<li>C. 无偏</li>
+<li>D. 无法判断，取决于样本量</li>
+</ul>
+<p><strong>5.</strong> 某个观测值的库克距离为 2.3。最合理的做法是：</p>
+<ul>
+<li>A. 认为模型存在异方差，改用稳健标准误</li>
+<li>B. 认为该观测值对回归结果影响过大，检查该数据点</li>
+<li>C. 认为模型存在多重共线性，去掉一个解释变量</li>
+<li>D. 不需要处理，库克距离大于 1 是正常的</li>
+</ul>
+<p><strong>6.</strong> 关于 m 折交叉验证，以下哪项正确？</p>
+<ul>
+<li>A. 它选择样本内 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 最高的模型</li>
+<li>B. 它根据样本外预测误差选择模型</li>
+<li>C. 它用来检验误差项是否同方差</li>
+<li>D. 它要求从最大的模型开始逐个去掉不显著的变量</li>
+</ul>
+<p><strong>7.</strong> 回归有 150 个观测值和 2 个解释变量。White 检验的辅助回归得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.05</annotation></semantics></math>，自由度为 5 的卡方分布在 5% 水平下的临界值为 11.07。结论是：</p>
+<ul>
+<li>A. 统计量为 7.5，拒绝同方差</li>
+<li>B. 统计量为 7.5，不能拒绝同方差</li>
+<li>C. 统计量为 0.05，不能拒绝同方差</li>
+<li>D. 统计量为 15.0，拒绝同方差</li>
+</ul>
+<p><strong>8.</strong> 某解释变量的方差膨胀因子为 4。与不存在共线性的情形相比，该变量系数的标准误是原来的：</p>
+<ul>
+<li>A. 0.25 倍</li>
+<li>B. 2 倍</li>
+<li>C. 4 倍</li>
+<li>D. 16 倍</li>
+</ul>
+<p><strong>9.</strong> 在回归中加入一个对被解释变量没有影响的变量，最可能的后果是：</p>
+<ul>
+<li>A. 其他系数的估计有偏</li>
+<li>B. 其他系数的估计仍然无偏，但标准误可能变大</li>
+<li>C. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 下降</li>
+<li>D. 误差项出现异方差</li>
+</ul>
+<p><strong>10.</strong> 把残差对拟合值作图，发现残差的离散程度随拟合值增大而明显增大，呈喇叭形。最可能的问题和合适的处理是：</p>
+<ul>
+<li>A. 多重共线性，去掉一个解释变量</li>
+<li>B. 遗漏变量，加入新的解释变量</li>
+<li>C. 异方差，使用稳健标准误</li>
+<li>D. 异常值，删除残差最大的观测值</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 异方差不影响系数的无偏性，但使常规标准误失效。</p>
+<p><strong>2. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.95</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">1 / (1 - 0.95) = 20</annotation></semantics></math>。</p>
+<p><strong>3. C。</strong> 两个条件必须同时满足。D 是无关变量，不造成偏差。</p>
+<p><strong>4. B。</strong> 偏差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mspace width="0.167em"></mspace><mi>δ</mi></mrow><annotation encoding="application/x-tex">\beta_2\,\delta</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta_2 &lt; 0</annotation></semantics></math> 而 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\delta &gt; 0</annotation></semantics></math>，乘积为负，所以低估。样本量不影响偏差。</p>
+<p><strong>5. B。</strong> 库克距离大于 1 说明该观测值影响过大。</p>
+<p><strong>6. B。</strong> 交叉验证以样本外残差平方和为标准。D 描述的是从一般到特殊的方法。</p>
+<p><strong>7. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>150</mn><mo>×</mo><mn>0.05</mn><mo>=</mo><mn>7.5</mn><mo>&lt;</mo><mn>11.07</mn></mrow><annotation encoding="application/x-tex">nR^2 = 150 \times 0.05 = 7.5 &lt; 11.07</annotation></semantics></math>，不能拒绝同方差。</p>
+<p><strong>8. B。</strong> 方差是 4 倍，标准误是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{4} = 2</annotation></semantics></math> 倍。</p>
+<p><strong>9. B。</strong> 无关变量不造成偏差，代价是精度下降。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 不会因为加入变量而下降。</p>
+<p><strong>10. C。</strong> 残差的离散程度随拟合值变化是异方差的典型表现。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa08.html">上一章：QA 8　多元回归</a><a class="next" href="qa10.html">下一章：QA 10　平稳时间序列</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

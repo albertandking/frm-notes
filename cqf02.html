@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>专题 2　BSM 偏微分方程的推导（Deriving the Black-Scholes-Merton Equation）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="cqf02.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html" class="current" aria-current="page">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="专题-2-bsm-偏微分方程的推导deriving-the-black-scholes-merton-equation">专题 2　BSM 偏微分方程的推导（Deriving the Black-Scholes-Merton Equation）</h1>
+<p>建议用时：3 小时（读正文 140 分钟，做题 40 分钟）</p>
+<p>对应 CQF 模块 3“股票与外汇”的开头部分。需要先读<a href="cqf01.html">专题 1</a>，并学完 <a href="vrm15.html">VRM 15 BSM 模型</a> 和 <a href="vrm16.html">VRM 16 期权的希腊字母</a>。这是选读内容，FRM 一级不考。</p>
+<h2 id="本篇要掌握什么">本篇要掌握什么</h2>
+<ol type="1">
+<li>用“期权加股票”构造无风险组合，推导出 BSM 偏微分方程。</li>
+<li>说清楚为什么股票的期望收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 不出现在方程里。</li>
+<li>把方程读成希腊字母之间的关系：Theta、Gamma 和 Delta 互相制约。</li>
+<li>理解同一个方程怎样对应不同的产品：差别只在终值条件和边界条件。</li>
+<li>Delta 对冲之后的损益由什么决定：实际波动率与定价所用波动率之差。</li>
+<li>方程的假设在现实中哪里不成立，后果是什么。</li>
+</ol>
+<h2 id="数学准备">数学准备</h2>
+<h3 id="1-偏导数偏微分方程和期权的希腊字母">1. 偏导数、偏微分方程和期权的希腊字母</h3>
+<p>偏导数和全微分见<a href="math02.html">数学 2</a> 第 6、7 节，偏微分方程的含义和热传导方程的例子见<a href="math03.html">数学 3</a> 第 8 节。这里只留下本篇要用的两点：</p>
+<ul>
+<li>期权价格 V(S, t) 是股价 S 和时间 t 的函数，<a href="vrm16.html">VRM 16</a> 里的希腊字母就是它的偏导数：Delta 是 ∂V/∂S，Gamma 是 ∂²V/∂S²，Theta 是 ∂V/∂t。</li>
+<li>偏微分方程要配上终值条件和边界条件才能确定唯一的解。本篇只要求会推导方程、读懂方程，并能把一个给定的函数代进去验证它是不是解。</li>
+</ul>
+<h3 id="2-专题-1-的两个结果">2. 专题 1 的两个结果</h3>
+<ul>
+<li>股价服从几何布朗运动：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>S</mi><mo>=</mo><mi>μ</mi><mi>S</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>+</mo><mi>σ</mi><mi>S</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">dS = \mu S\,dt + \sigma S\,dW</annotation></semantics></math>，按乘法表 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>d</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">(dS)^2 = \sigma^2 S^2\,dt</annotation></semantics></math>。</li>
+<li>伊藤引理：对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mo>,</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">V(S, t)</annotation></semantics></math>，</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>V</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>t</mi></mrow></mfrac><mo>+</mo><mi>μ</mi><mi>S</mi><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi>V</mi></mrow><mrow><mi>∂</mi><msup><mi>S</mi><mn>2</mn></msup></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>t</mi><mo>+</mo><mi>σ</mi><mi>S</mi><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac><mspace width="0.167em"></mspace><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">dV = \left(\frac{\partial V}{\partial t} + \mu S\frac{\partial V}{\partial S} + \frac{1}{2}\sigma^2 S^2\frac{\partial^2 V}{\partial S^2}\right)dt + \sigma S\frac{\partial V}{\partial S}\,dW</annotation></semantics></math></p>
+<h2 id="正文">正文</h2>
+<h3 id="1-思路">1. 思路</h3>
+<p><a href="vrm14.html">VRM 14</a> 的二叉树定价用的是这样一个办法：买入期权，同时卖出若干股股票，选好股数，使得股价不论涨跌，组合的价值都一样。组合没有风险，就只能赚无风险利率，由此反推出期权的价格。</p>
+<p>BSM 的推导是同一个办法的连续时间版本。能这样做的原因在专题 1 里已经埋下了：期权价格 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math> 的随机部分是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>S</mi><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">\sigma S\frac{\partial V}{\partial S}dW</annotation></semantics></math>，股价的随机部分是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>S</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">\sigma S\,dW</annotation></semantics></math>，两者用的是<strong>同一个</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">dW</annotation></semantics></math>。只有一个随机源，就可以用一种资产把另一种资产的随机性完全抵消。</p>
+<h3 id="2-假设">2. 假设</h3>
+<p>与 <a href="vrm15.html">VRM 15</a> 第 4 节相同，这里列出推导中实际用到的几条：</p>
+<ol type="1">
+<li>股价服从几何布朗运动，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 为常数。</li>
+<li>可以连续交易，随时调整持仓。</li>
+<li>没有交易成本和税，股票可以无限细分，可以无限制卖空。</li>
+<li>无风险利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 为常数，借贷利率相同。</li>
+<li>期权存续期内股票不付股息。</li>
+<li>市场上没有无风险套利机会。</li>
+</ol>
+<p>每一步用到哪条假设，推导中会标出来。</p>
+<h3 id="3-推导">3. 推导</h3>
+<p><strong>第一步：构造组合。</strong> 买入 1 份期权，卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 股股票（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 待定）。组合的价值是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Π</mi><mo>=</mo><mi>V</mi><mo>−</mo><mi mathvariant="normal">Δ</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\Pi = V - \Delta S</annotation></semantics></math></p>
+<p><strong>第二步：写出组合价值的变动。</strong> 在一小段时间 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">dt</annotation></semantics></math> 内持仓 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 保持不变，所以</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi mathvariant="normal">Π</mi><mo>=</mo><mi>d</mi><mi>V</mi><mo>−</mo><mi mathvariant="normal">Δ</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">d\Pi = dV - \Delta\,dS</annotation></semantics></math></p>
+<p>把伊藤引理给出的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">dV</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>S</mi><mo>=</mo><mi>μ</mi><mi>S</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>+</mo><mi>σ</mi><mi>S</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">dS = \mu S\,dt + \sigma S\,dW</annotation></semantics></math> 代入，按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">dt</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">dW</annotation></semantics></math> 分别整理：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi mathvariant="normal">Π</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>t</mi></mrow></mfrac><mo>+</mo><mi>μ</mi><mi>S</mi><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi>V</mi></mrow><mrow><mi>∂</mi><msup><mi>S</mi><mn>2</mn></msup></mrow></mfrac><mo>−</mo><mi>μ</mi><mi>S</mi><mi mathvariant="normal">Δ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>t</mi><mo>+</mo><mi>σ</mi><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac><mo>−</mo><mi mathvariant="normal">Δ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">d\Pi = \left(\frac{\partial V}{\partial t} + \mu S\frac{\partial V}{\partial S} + \frac{1}{2}\sigma^2 S^2\frac{\partial^2 V}{\partial S^2} - \mu S\Delta\right)dt + \sigma S\left(\frac{\partial V}{\partial S} - \Delta\right)dW</annotation></semantics></math></p>
+<p><strong>第三步：消去随机项。</strong> 取</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\Delta = \frac{\partial V}{\partial S}</annotation></semantics></math></p>
+<p>则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">dW</annotation></semantics></math> 的系数为 0。同时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">dt</annotation></semantics></math> 项里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mi>S</mi><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\mu S\frac{\partial V}{\partial S}</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>μ</mi><mi>S</mi><mi mathvariant="normal">Δ</mi></mrow><annotation encoding="application/x-tex">-\mu S\Delta</annotation></semantics></math> 也恰好抵消。剩下</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi mathvariant="normal">Π</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>t</mi></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi>V</mi></mrow><mrow><mi>∂</mi><msup><mi>S</mi><mn>2</mn></msup></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">d\Pi = \left(\frac{\partial V}{\partial t} + \frac{1}{2}\sigma^2 S^2\frac{\partial^2 V}{\partial S^2}\right)dt</annotation></semantics></math></p>
+<p>右边没有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">dW</annotation></semantics></math>，组合在这一瞬间是无风险的。这一步用到假设 2 和 3：要让组合一直无风险，就得随着 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>V</mi><mi>/</mi><mi>∂</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\partial V/\partial S</annotation></semantics></math> 的变化不断调整股数。</p>
+<p><strong>第四步：无套利。</strong> 无风险的组合只能赚无风险利率（假设 4 和 6），否则可以套利：收益率高于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 就借钱买入这个组合，低于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 就卖空它、把钱存起来。所以</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi mathvariant="normal">Π</mi><mo>=</mo><mi>r</mi><mi mathvariant="normal">Π</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>=</mo><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>V</mi><mo>−</mo><mi>S</mi><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">d\Pi = r\Pi\,dt = r\left(V - S\frac{\partial V}{\partial S}\right)dt</annotation></semantics></math></p>
+<p><strong>第五步：两式相等。</strong> 令第三步和第四步的右边相等，约去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">dt</annotation></semantics></math>，移项：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>t</mi></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi>V</mi></mrow><mrow><mi>∂</mi><msup><mi>S</mi><mn>2</mn></msup></mrow></mfrac><mo>+</mo><mi>r</mi><mi>S</mi><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac><mo>−</mo><mi>r</mi><mi>V</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{\partial V}{\partial t} + \frac{1}{2}\sigma^2 S^2\frac{\partial^2 V}{\partial S^2} + rS\frac{\partial V}{\partial S} - rV = 0</annotation></semantics></math></p>
+<p>这就是 BSM 偏微分方程。</p>
+<h3 id="4-方程里没有-mu">4. 方程里没有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math></h3>
+<p>推导的第三步里，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 和随机项一起被消掉了。方程里只剩 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>。</p>
+<p>含义是：两个投资者对这只股票的期望收益率看法完全不同，一个认为年化 30%，一个认为年化 −10%，只要他们对波动率的看法一致，算出的期权价格就相同。原因是期权的风险可以用股票对冲掉，对冲之后的组合与股票涨跌无关，“股票预期会涨多少”就不再影响定价。</p>
+<p><a href="vrm15.html">VRM 15</a> 第 7 节提到过这一点，现在看到了它的来源。既然 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 不影响价格，定价时就可以把它换成任何方便的数；换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 最方便，这就是风险中性定价，专题 3 会从这里讲起。</p>
+<p>要注意，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 不影响的是期权的<strong>价格</strong>，不是期权的<strong>收益</strong>。持有一份不对冲的看涨期权，赚不赚钱当然取决于股票涨不涨。</p>
+<h3 id="5-把方程读成希腊字母的关系">5. 把方程读成希腊字母的关系</h3>
+<p>把偏导数换成希腊字母：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">Γ</mi><mo>+</mo><mi>r</mi><mi>S</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mo>−</mo><mi>r</mi><mi>V</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Theta + \frac{1}{2}\sigma^2 S^2\,\Gamma + rS\,\Delta - rV = 0</annotation></semantics></math></p>
+<p>任何一个由同一标的的衍生品组成的头寸，它的 Theta、Gamma、Delta 和价值都必须满足这个关系，三个希腊字母不能各自随意取值。</p>
+<p><strong>用 BSM 公式的数值验证。</strong> 取 <a href="vrm15.html">VRM 15</a> 常用的参数：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">S = 100</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">K = 100</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 5\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 20\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">T = 1</annotation></semantics></math> 年的欧式看涨期权。由 BSM 公式，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mn>0.35</mn></mrow><annotation encoding="application/x-tex">d_1 = 0.35</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mn>0.15</mn></mrow><annotation encoding="application/x-tex">d_2 = 0.15</annotation></semantics></math>，</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>量</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>期权价格 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math></td>
+<td>10.4506</td>
+</tr>
+<tr>
+<td>Delta</td>
+<td>0.6368</td>
+</tr>
+<tr>
+<td>Gamma</td>
+<td>0.018762</td>
+</tr>
+<tr>
+<td>Theta（按年）</td>
+<td>−6.4140</td>
+</tr>
+</tbody>
+</table></div>
+<p>代入方程的四项：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>计算</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Θ</mi><annotation encoding="application/x-tex">\Theta</annotation></semantics></math></td>
+<td></td>
+<td>−6.4140</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">Γ</mi></mrow><annotation encoding="application/x-tex">\frac{1}{2}\sigma^2 S^2\,\Gamma</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>×</mo><mn>0.04</mn><mo>×</mo><mn>10000</mn><mo>×</mo><mn>0.018762</mn></mrow><annotation encoding="application/x-tex">0.5\times 0.04\times 10000\times 0.018762</annotation></semantics></math></td>
+<td>+3.7524</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mi>S</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi></mrow><annotation encoding="application/x-tex">rS\,\Delta</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.05</mn><mo>×</mo><mn>100</mn><mo>×</mo><mn>0.6368</mn></mrow><annotation encoding="application/x-tex">0.05\times 100\times 0.6368</annotation></semantics></math></td>
+<td>+3.1842</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>r</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">-rV</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.05</mn><mo>×</mo><mn>10.4506</mn></mrow><annotation encoding="application/x-tex">-0.05\times 10.4506</annotation></semantics></math></td>
+<td>−0.5225</td>
+</tr>
+<tr>
+<td>合计</td>
+<td></td>
+<td>0.0000</td>
+</tr>
+</tbody>
+</table></div>
+<p>四项之和为 0，BSM 公式确实是方程的解。同样参数的看跌期权（价格 5.5735，Delta −0.3632，Gamma 相同，Theta −1.6579）代进去也是 0。</p>
+<p><strong>Theta 与 Gamma 的此消彼长。</strong> 对一个 Delta 中性的组合（上面的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Π</mi><mo>=</mo><mi>V</mi><mo>−</mo><mi mathvariant="normal">Δ</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\Pi = V - \Delta S</annotation></semantics></math>，价值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10.4506</mn><mo>−</mo><mn>63.68</mn><mo>=</mo><mi>−</mi><mn>53.23</mn></mrow><annotation encoding="application/x-tex">10.4506 - 63.68 = -53.23</annotation></semantics></math>），方程变成</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">Γ</mi><mo>=</mo><mi>r</mi><mi mathvariant="normal">Π</mi></mrow><annotation encoding="application/x-tex">\Theta + \frac{1}{2}\sigma^2 S^2\,\Gamma = r\Pi</annotation></semantics></math></p>
+<p>右边是组合价值的利息，通常不大。所以大体上 <strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>≈</mo><mi>−</mi><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mi mathvariant="normal">Γ</mi></mrow><annotation encoding="application/x-tex">\Theta \approx -\frac{1}{2}\sigma^2 S^2\Gamma</annotation></semantics></math>：Gamma 为正的头寸，Theta 必然为负</strong>。买入期权得到正的 Gamma（股价大幅波动时赚钱），代价是每天损失时间价值；卖出期权每天收时间价值，代价是承担负的 Gamma。这就是 <a href="vrm16.html">VRM 16</a> 里“Gamma 和 Theta 符号相反”的来历。</p>
+<h3 id="6-一个方程多种产品">6. 一个方程，多种产品</h3>
+<p>推导过程中没有用到“<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math> 是看涨期权”这个信息。所以，<strong>任何价格只依赖于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 的衍生品都满足同一个方程</strong>。不同产品的区别只在附加条件。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>产品</th>
+<th>到期时的价值（终值条件）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>欧式看涨期权</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(S_T - K,\ 0)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>欧式看跌期权</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(K - S_T,\ 0)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>远期合约多头</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T - K</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>现金或无价值看涨期权（<a href="fmp15.html">FMP 15</a>）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &gt; K</annotation></semantics></math> 时为固定金额，否则为 0</td>
+</tr>
+</tbody>
+</table></div>
+<p>方程是从到期日往回解的：到期日的价值已知，方程告诉我们价值怎样随着时间倒推回来。这和二叉树从末端节点往回推是同一个逻辑，<a href="vrm14.html">VRM 14</a> 的二叉树可以看成这个方程的一种数值解法（专题 8 的有限差分法是另一种）。</p>
+<p><strong>验证几个简单的解。</strong> 把函数的偏导数代入方程，看是否等于 0。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>候选函数</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>V</mi><mi>/</mi><mi>∂</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\partial V/\partial t</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>V</mi><mi>/</mi><mi>∂</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\partial V/\partial S</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi>V</mi><mi>/</mi><mi>∂</mi><msup><mi>S</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\partial^2 V/\partial S^2</annotation></semantics></math></th>
+<th>代入结果</th>
+<th>是否为解</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>股票本身 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>S</mi></mrow><annotation encoding="application/x-tex">V = S</annotation></semantics></math></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>+</mo><mn>0</mn><mo>+</mo><mi>r</mi><mi>S</mi><mo>−</mo><mi>r</mi><mi>S</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0 + 0 + rS - rS = 0</annotation></semantics></math></td>
+<td>是</td>
+</tr>
+<tr>
+<td>存款 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>r</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">V = e^{rt}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><msup><mi>e</mi><mrow><mi>r</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">re^{rt}</annotation></semantics></math></td>
+<td>0</td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><msup><mi>e</mi><mrow><mi>r</mi><mi>t</mi></mrow></msup><mo>−</mo><mi>r</mi><msup><mi>e</mi><mrow><mi>r</mi><mi>t</mi></mrow></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">re^{rt} - re^{rt} = 0</annotation></semantics></math></td>
+<td>是</td>
+</tr>
+<tr>
+<td>远期多头 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>S</mi><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>−</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">V = S - Ke^{-r(T-t)}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>r</mi><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>−</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">-rKe^{-r(T-t)}</annotation></semantics></math></td>
+<td>1</td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>r</mi><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>−</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow></msup><mo>+</mo><mi>r</mi><mi>S</mi><mo>−</mo><mi>r</mi><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>−</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-rKe^{-r(T-t)} + rS - r(S - Ke^{-r(T-t)}) = 0</annotation></semantics></math></td>
+<td>是</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><msup><mi>S</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">V = S^2</annotation></semantics></math></td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>S</mi></mrow><annotation encoding="application/x-tex">2S</annotation></semantics></math></td>
+<td>2</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>r</mi><msup><mi>S</mi><mn>2</mn></msup><mo>−</mo><mi>r</mi><msup><mi>S</mi><mn>2</mn></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>σ</mi><mn>2</mn></msup><mo>+</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo><msup><mi>S</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sigma^2 S^2 + 2rS^2 - rS^2 = (\sigma^2 + r)S^2</annotation></semantics></math></td>
+<td>否</td>
+</tr>
+</tbody>
+</table></div>
+<p>前三个都是可以交易的资产或合约，理应满足方程。最后一个不满足，说明“到期前任何时刻都值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>S</mi><mn>2</mn></msup><annotation encoding="application/x-tex">S^2</annotation></semantics></math>”的合约不可能以无套利的价格存在。</p>
+<p>欧式看涨期权的解就是 BSM 公式。求解的办法是通过变量代换把方程化成物理学里的热传导方程，这部分 CQF 课程里会讲，这里略过。</p>
+<h3 id="7-delta-对冲之后赚的是什么">7. Delta 对冲之后赚的是什么</h3>
+<p>设你买入期权并做了 Delta 对冲。接下来一小段时间 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math> 内，股价变动 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\Delta S</annotation></semantics></math>。组合价值的变动是（泰勒展开到二阶，Delta 项已经对冲掉）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi mathvariant="normal">Π</mi><mo>≈</mo><mi mathvariant="normal">Θ</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>t</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi mathvariant="normal">Γ</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\Delta\Pi \approx \Theta\,\Delta t + \frac{1}{2}\Gamma\,(\Delta S)^2</annotation></semantics></math></p>
+<p>用上一节的近似关系 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>≈</mo><mi>−</mi><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mi mathvariant="normal">Γ</mi></mrow><annotation encoding="application/x-tex">\Theta \approx -\frac{1}{2}\sigma^2 S^2\Gamma</annotation></semantics></math> 替换 Theta（忽略利息项）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi mathvariant="normal">Π</mi><mo>≈</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi mathvariant="normal">Γ</mi><msup><mi>S</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">[</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>S</mi></mrow><mi>S</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>t</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\Delta\Pi \approx \frac{1}{2}\Gamma S^2\left[\left(\frac{\Delta S}{S}\right)^2 - \sigma^2\,\Delta t\right]</annotation></semantics></math></p>
+<p>方括号里是两项之差：</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><mi>/</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(\Delta S/S)^2</annotation></semantics></math>：这段时间<strong>实际</strong>发生的收益率的平方，也就是实际方差。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\sigma^2\,\Delta t</annotation></semantics></math>：定价时所用的波动率（隐含波动率）对应的方差。</li>
+</ul>
+<p><strong>结论：Delta 对冲后的损益，取决于实际波动与隐含波动之差，权重是 Gamma。</strong> 买入期权并对冲，是在做多波动率：实际波动超过隐含波动就赚钱，不足就亏钱，与股价涨跌的方向无关。</p>
+<p><strong>盈亏平衡点。</strong> 令方括号为 0，得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><mo stretchy="false" form="postfix">|</mo><mi>/</mi><mi>S</mi><mo>=</mo><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\lvert\Delta S\rvert / S = \sigma\sqrt{\Delta t}</annotation></semantics></math>。当天的涨跌幅恰好等于隐含波动率折算成的日波动率时，不赚不亏。</p>
+<p><strong>数值算例。</strong> 沿用上面的期权（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">S = 100</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Γ</mi><mo>=</mo><mn>0.018762</mn></mrow><annotation encoding="application/x-tex">\Gamma = 0.018762</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 20\%</annotation></semantics></math>），持有一天（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>252</mn></mrow><annotation encoding="application/x-tex">\Delta t = 1/252</annotation></semantics></math>）。盈亏平衡的涨跌幅是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.20</mn><mo>×</mo><msqrt><mrow><mn>1</mn><mi>/</mi><mn>252</mn></mrow></msqrt><mo>=</mo><mn>1.26</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.20\times\sqrt{1/252} = 1.26\%</annotation></semantics></math>，即 1.26 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>当天股价变动</th>
+<th>公式算出的损益</th>
+<th>用 BSM 公式重新估值的精确损益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>不动</td>
+<td>−0.0149</td>
+<td>−0.0149</td>
+</tr>
+<tr>
+<td>上涨 1%</td>
+<td>−0.0055</td>
+<td></td>
+</tr>
+<tr>
+<td>上涨 1.26%</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr>
+<td>上涨 2%</td>
+<td>+0.0226</td>
+<td>+0.0215</td>
+</tr>
+<tr>
+<td>下跌 2%</td>
+<td>+0.0226</td>
+<td>+0.0239</td>
+</tr>
+<tr>
+<td>上涨 3%</td>
+<td>+0.0695</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>精确损益是把一天后的股价和剩余期限代入 BSM 公式重新算价，减去对冲头寸的损益和资金成本得到的。公式的结果与它很接近，差别来自被忽略的三阶项。涨 2% 和跌 2% 都赚钱，这正是做多 Gamma 的特征。</p>
+<p>把每天的损益加起来，就得到整个对冲期间的总损益：它是每天“实际方差减隐含方差”按 Gamma 加权的累加。这里用到的“把收益率的平方加起来”，就是专题 1 里的已实现方差。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="买入期权并做 Delta 对冲后，一天的损益与股价涨跌幅的关系" data-plot="58,616,46,296,-4,4" data-x="涨跌幅|2|%" data-y="4|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="239.2" x2="616" y2="239.2"/>
+<text class="fg-tick" x="50" y="243.2" text-anchor="end">0.00</text>
+<line class="fg-grid" x1="58" y1="182.4" x2="616" y2="182.4"/>
+<text class="fg-tick" x="50" y="186.4" text-anchor="end">0.05</text>
+<line class="fg-grid" x1="58" y1="125.5" x2="616" y2="125.5"/>
+<text class="fg-tick" x="50" y="129.5" text-anchor="end">0.10</text>
+<line class="fg-grid" x1="58" y1="68.7" x2="616" y2="68.7"/>
+<text class="fg-tick" x="50" y="72.7" text-anchor="end">0.15</text>
+<line class="fg-ref" x1="58" y1="239.2" x2="616" y2="239.2"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">-4%</text>
+<line class="fg-axis" x1="127.8" y1="296" x2="127.8" y2="300"/>
+<text class="fg-tick" x="127.8" y="314" text-anchor="middle">-3%</text>
+<line class="fg-axis" x1="197.5" y1="296" x2="197.5" y2="300"/>
+<text class="fg-tick" x="197.5" y="314" text-anchor="middle">-2%</text>
+<line class="fg-axis" x1="267.2" y1="296" x2="267.2" y2="300"/>
+<text class="fg-tick" x="267.2" y="314" text-anchor="middle">-1%</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">0%</text>
+<line class="fg-axis" x1="406.8" y1="296" x2="406.8" y2="300"/>
+<text class="fg-tick" x="406.8" y="314" text-anchor="middle">1%</text>
+<line class="fg-axis" x1="476.5" y1="296" x2="476.5" y2="300"/>
+<text class="fg-tick" x="476.5" y="314" text-anchor="middle">2%</text>
+<line class="fg-axis" x1="546.2" y1="296" x2="546.2" y2="300"/>
+<text class="fg-tick" x="546.2" y="314" text-anchor="middle">3%</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">4%</text>
+<path class="fg-line fg-s1" d="M58.0,85.5 L60.3,88.4 L62.7,91.2 L65.0,94.0 L67.3,96.7 L69.6,99.5 L72.0,102.2 L74.3,104.9 L76.6,107.5 L78.9,110.2 L81.3,112.8 L83.6,115.4 L85.9,117.9 L88.2,120.5 L90.6,123.0 L92.9,125.5 L95.2,128.0 L97.5,130.4 L99.9,132.9 L102.2,135.3 L104.5,137.7 L106.8,140.0 L109.2,142.3 L111.5,144.7 L113.8,146.9 L116.1,149.2 L118.5,151.4 L120.8,153.7 L123.1,155.8 L125.4,158.0 L127.8,160.2 L130.1,162.3 L132.4,164.4 L134.7,166.5 L137.1,168.5 L139.4,170.5 L141.7,172.5 L144.0,174.5 L146.3,176.5 L148.7,178.4 L151.0,180.3 L153.3,182.2 L155.6,184.0 L158.0,185.9 L160.3,187.7 L162.6,189.5 L164.9,191.2 L167.3,193.0 L169.6,194.7 L171.9,196.4 L174.2,198.1 L176.6,199.7 L178.9,201.3 L181.2,202.9 L183.5,204.5 L185.9,206.1 L188.2,207.6 L190.5,209.1 L192.9,210.6 L195.2,212.0 L197.5,213.5 L199.8,214.9 L202.2,216.3 L204.5,217.6 L206.8,219.0 L209.1,220.3 L211.5,221.6 L213.8,222.8 L216.1,224.1 L218.4,225.3 L220.8,226.5 L223.1,227.7 L225.4,228.8 L227.7,229.9 L230.1,231.0 L232.4,232.1 L234.7,233.2 L237.0,234.2 L239.3,235.2 L241.7,236.2 L244.0,237.2 L246.3,238.1 L248.7,239.0 L251.0,239.9 L253.3,240.8 L255.6,241.6 L257.9,242.4 L260.3,243.2 L262.6,244.0 L264.9,244.7 L267.2,245.4 L269.6,246.1 L271.9,246.8 L274.2,247.5 L276.6,248.1 L278.9,248.7 L281.2,249.3 L283.5,249.8 L285.9,250.4 L288.2,250.9 L290.5,251.4 L292.8,251.8 L295.1,252.3 L297.5,252.7 L299.8,253.1 L302.1,253.4 L304.4,253.8 L306.8,254.1 L309.1,254.4 L311.4,254.7 L313.8,254.9 L316.1,255.1 L318.4,255.3 L320.7,255.5 L323.1,255.7 L325.4,255.8 L327.7,255.9 L330.0,256.0 L332.3,256.1 L334.7,256.1 L337.0,256.1 L339.3,256.1 L341.6,256.1 L344.0,256.0 L346.3,255.9 L348.6,255.8 L350.9,255.7 L353.3,255.5 L355.6,255.3 L357.9,255.1 L360.2,254.9 L362.6,254.7 L364.9,254.4 L367.2,254.1 L369.6,253.8 L371.9,253.4 L374.2,253.1 L376.5,252.7 L378.8,252.3 L381.2,251.8 L383.5,251.4 L385.8,250.9 L388.1,250.4 L390.5,249.8 L392.8,249.3 L395.1,248.7 L397.4,248.1 L399.8,247.5 L402.1,246.8 L404.4,246.1 L406.8,245.4 L409.1,244.7 L411.4,244.0 L413.7,243.2 L416.1,242.4 L418.4,241.6 L420.7,240.8 L423.0,239.9 L425.4,239.0 L427.7,238.1 L430.0,237.2 L432.3,236.2 L434.7,235.2 L437.0,234.2 L439.3,233.2 L441.6,232.1 L443.9,231.0 L446.3,229.9 L448.6,228.8 L450.9,227.7 L453.2,226.5 L455.6,225.3 L457.9,224.1 L460.2,222.8 L462.6,221.6 L464.9,220.3 L467.2,219.0 L469.5,217.6 L471.9,216.3 L474.2,214.9 L476.5,213.5 L478.8,212.0 L481.1,210.6 L483.5,209.1 L485.8,207.6 L488.1,206.1 L490.4,204.5 L492.8,202.9 L495.1,201.3 L497.4,199.7 L499.8,198.1 L502.1,196.4 L504.4,194.7 L506.7,193.0 L509.1,191.2 L511.4,189.5 L513.7,187.7 L516.0,185.9 L518.3,184.0 L520.7,182.2 L523.0,180.3 L525.3,178.4 L527.6,176.5 L530.0,174.5 L532.3,172.5 L534.6,170.5 L537.0,168.5 L539.3,166.5 L541.6,164.4 L543.9,162.3 L546.2,160.2 L548.6,158.0 L550.9,155.8 L553.2,153.7 L555.5,151.4 L557.9,149.2 L560.2,146.9 L562.5,144.7 L564.9,142.3 L567.2,140.0 L569.5,137.7 L571.8,135.3 L574.1,132.9 L576.5,130.4 L578.8,128.0 L581.1,125.5 L583.5,123.0 L585.8,120.5 L588.1,117.9 L590.4,115.4 L592.8,112.8 L595.1,110.2 L597.4,107.5 L599.7,104.9 L602.0,102.2 L604.4,99.5 L606.7,96.7 L609.0,94.0 L611.4,91.2 L613.7,88.4 L616.0,85.5" data-name="Delta 对冲后的损益" data-v="0.1352,0.1302,0.1254,0.1206,0.1159,0.1112,0.1067,0.1022,0.0978,0.0936,0.0893,0.0852,0.0812,0.0772,0.0733,0.0695,0.0658,0.0622,0.0587,0.0552,0.0518,0.0485,0.0453,0.0422,0.0391,0.0362,0.0333,0.0305,0.0278,0.0252,0.0226,0.0202,0.0178,0.0155,0.0133,0.0112,0.0091,0.0072,0.0053,0.0035,0.0018,0.0002,-0.0014,-0.0028,-0.0042,-0.0055,-0.0067,-0.0078,-0.0089,-0.0098,-0.0107,-0.0115,-0.0122,-0.0128,-0.0134,-0.0138,-0.0142,-0.0145,-0.0147,-0.0148,-0.0149,-0.0148,-0.0147,-0.0145,-0.0142,-0.0138,-0.0134,-0.0128,-0.0122,-0.0115,-0.0107,-0.0098,-0.0089,-0.0078,-0.0067,-0.0055,-0.0042,-0.0028,-0.0014,0.0002,0.0018,0.0035,0.0053,0.0072,0.0091,0.0112,0.0133,0.0155,0.0178,0.0202,0.0226,0.0252,0.0278,0.0305,0.0333,0.0362,0.0391,0.0422,0.0453,0.0485,0.0518,0.0552,0.0587,0.0622,0.0658,0.0695,0.0733,0.0772,0.0812,0.0852,0.0893,0.0936,0.0978,0.1022,0.1067,0.1112,0.1159,0.1206,0.1254,0.1302,0.1352"/>
+<circle class="fg-dot fg-f1" cx="424.9" cy="239.2" r="5"><title>盈亏平衡 ±1.26%</title></circle>
+<text class="fg-lab" x="434.9" y="227.2" text-anchor="start">盈亏平衡 ±1.26%</text>
+<circle class="fg-dot fg-f1" cx="249.1" cy="239.2" r="5"><title></title></circle>
+<circle class="fg-dot fg-f1" cx="337.0" cy="256.1" r="5"><title>股价不动：−0.0149（时间价值的损耗）</title></circle>
+<text class="fg-lab" x="337.0" y="282.1" text-anchor="middle">股价不动：−0.0149（时间价值的损耗）</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">当天股价涨跌幅</text>
+<text class="fg-tick" x="8" y="34">对冲后一天的损益（元）</text>
+</svg>
+<figcaption>图 1　买入期权并做 Delta 对冲后，持有一天的损益与当天股价涨跌幅的关系（上面的算例：S = 100，Gamma = 0.018762，隐含波动率 20%）。曲线是开口向上的抛物线：涨跌幅超过 1.26% 就赚钱，不动则亏掉时间价值。把鼠标移到图上可以读出各涨跌幅下的损益。</figcaption>
+</figure>
+<p>图 1 的两个要点：曲线关于 0 对称，涨和跌赚得一样多，这就是“与方向无关”；最低点在 0，亏的是时间价值，两个盈亏平衡点之间的区域就是“实际波动小于隐含波动”的区域。</p>
+<p><strong>回到推导。</strong> 如果实际波动率恰好等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>，那么由 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>d</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">(dS)^2 = \sigma^2 S^2\,dt</annotation></semantics></math>，方括号在连续对冲的极限下恒为 0，对冲后的组合没有任何随机损益。这正是推导第三步的结论。也就是说，BSM 方程成立的前提，是定价用的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 就是股价未来实际的波动率。</p>
+<h3 id="8-推广">8. 推广</h3>
+<p>推导稍作修改，就能得到 <a href="vrm15.html">VRM 15</a> 里其他几个公式对应的方程。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>标的</th>
+<th>方程</th>
+<th>改动的原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>连续股息率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> 的股票或股指</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>t</mi></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi>V</mi></mrow><mrow><mi>∂</mi><msup><mi>S</mi><mn>2</mn></msup></mrow></mfrac><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi>S</mi><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac><mo>−</mo><mi>r</mi><mi>V</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{\partial V}{\partial t} + \frac{1}{2}\sigma^2 S^2\frac{\partial^2 V}{\partial S^2} + (r - q)S\frac{\partial V}{\partial S} - rV = 0</annotation></semantics></math></td>
+<td>卖空的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 股股票要支付股息，组合每单位时间多流出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mi mathvariant="normal">Δ</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">q\Delta S</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>外汇</td>
+<td>同上，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> 换成外币利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>f</mi></msub><annotation encoding="application/x-tex">r_f</annotation></semantics></math></td>
+<td>持有外币可以赚外币利率，相当于股息</td>
+</tr>
+<tr>
+<td>期货</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>t</mi></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>F</mi><mn>2</mn></msup><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi>V</mi></mrow><mrow><mi>∂</mi><msup><mi>F</mi><mn>2</mn></msup></mrow></mfrac><mo>−</mo><mi>r</mi><mi>V</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{\partial V}{\partial t} + \frac{1}{2}\sigma^2 F^2\frac{\partial^2 V}{\partial F^2} - rV = 0</annotation></semantics></math></td>
+<td>建立期货头寸不需要付出本金，相当于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">q = r</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>这三个方程的解分别是 Merton 公式、外汇期权公式和 Black 模型。</p>
+<h3 id="9-假设不成立时会怎样">9. 假设不成立时会怎样</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>假设</th>
+<th>现实</th>
+<th>后果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>连续对冲</td>
+<td>只能隔一段时间调整一次</td>
+<td>对冲有误差。对冲次数增加到 4 倍，误差的标准差大约减半（见附录的模拟）</td>
+</tr>
+<tr>
+<td>没有交易成本</td>
+<td>每次调仓都有买卖价差和手续费</td>
+<td>对冲越频繁成本越高，实务上要在对冲误差和交易成本之间取舍</td>
+</tr>
+<tr>
+<td>波动率为常数</td>
+<td>波动率会变，而且事先不知道</td>
+<td>对冲损益取决于实际波动率（第 7 节）；不同行权价的期权隐含波动率不同，出现波动率微笑（专题 9）</td>
+</tr>
+<tr>
+<td>股价连续变动</td>
+<td>有跳空：隔夜消息、涨跌停、停牌</td>
+<td>跳空时来不及调整对冲，卖出期权的一方可能遭受大额损失</td>
+</tr>
+<tr>
+<td>可以自由卖空</td>
+<td>卖空受限制，融券成本高</td>
+<td>需要卖空股票才能对冲的头寸（如买入看涨期权）难以执行，期权价格可能偏离理论值</td>
+</tr>
+</tbody>
+</table></div>
+<p>最后一行在国内市场尤其明显，可以对照<a href="china.html">《国内实务对照》</a>里 VRM 15 和 VRM 16 的一行。</p>
+<p>尽管假设都不严格成立，BSM 方程仍然是整个衍生品定价的基准：市场用它把期权价格换算成隐含波动率来报价，更复杂的模型（局部波动率、随机波动率、跳跃扩散）都是在它的基础上放松某一条假设。</p>
+<h2 id="常见误区">常见误区</h2>
+<ol type="1">
+<li><strong>认为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 不出现是因为假设了投资者风险中性。</strong> 推导里没有对投资者的风险偏好做任何假设。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 消失是因为风险被对冲掉了，风险中性定价是这个结论的推论，不是前提。</li>
+<li><strong>认为对冲组合“永远”无风险。</strong> 它只在一瞬间无风险。股价一动，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>V</mi><mi>/</mi><mi>∂</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\partial V/\partial S</annotation></semantics></math> 就变了，必须重新调整股数。</li>
+<li><strong>把方程只当作看涨期权的方程。</strong> 它对所有只依赖 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 的衍生品都成立，产品的区别在终值条件和边界条件。</li>
+<li><strong>认为 Delta 对冲之后就没有损益了。</strong> 对冲掉的是方向风险。剩下的损益取决于实际波动率和定价所用波动率之差。</li>
+<li><strong>记反 Theta 和 Gamma 的关系。</strong> Delta 中性时，正 Gamma 对应负 Theta。买期权的人付时间价值，换来的是股价大幅波动时的收益。</li>
+<li><strong>认为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 不影响期权价格，所以也不影响持有期权的收益。</strong> 前半句对，后半句错。不对冲地持有期权，收益当然取决于股价的实际走势。</li>
+</ol>
+<h2 id="附录用-python-模拟离散对冲可选">附录：用 Python 模拟离散对冲（可选）</h2>
+<p>下面的代码只用 Python 标准库。它模拟卖出一份看涨期权并按 BSM 的 Delta 定期对冲，到期时统计损益。运行需要一两分钟。</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> statistics <span class="im">import</span> NormalDist</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>N <span class="op">=</span> NormalDist().cdf</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>S0, K, r, sigma, T <span class="op">=</span> <span class="fl">100.0</span>, <span class="fl">100.0</span>, <span class="fl">0.05</span>, <span class="fl">0.20</span>, <span class="fl">1.0</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> call(S, t):</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    <span class="co">&quot;&quot;&quot;BSM 看涨期权的价格和 Delta，t 为剩余期限。&quot;&quot;&quot;</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    d1 <span class="op">=</span> (math.log(S <span class="op">/</span> K) <span class="op">+</span> (r <span class="op">+</span> sigma <span class="op">**</span> <span class="dv">2</span> <span class="op">/</span> <span class="dv">2</span>) <span class="op">*</span> t) <span class="op">/</span> (sigma <span class="op">*</span> math.sqrt(t))</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>    d2 <span class="op">=</span> d1 <span class="op">-</span> sigma <span class="op">*</span> math.sqrt(t)</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> S <span class="op">*</span> N(d1) <span class="op">-</span> K <span class="op">*</span> math.exp(<span class="op">-</span>r <span class="op">*</span> t) <span class="op">*</span> N(d2), N(d1)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> hedge_error(steps, paths, real_sigma<span class="op">=</span><span class="fl">0.20</span>, mu<span class="op">=</span><span class="fl">0.10</span>):</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    <span class="co">&quot;&quot;&quot;卖出一份看涨期权，按 BSM 的 Delta 离散对冲，返回到期损益的均值和标准差。&quot;&quot;&quot;</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>    random.seed(<span class="dv">42</span>)</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    dt <span class="op">=</span> T <span class="op">/</span> steps</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>    results <span class="op">=</span> []</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> _ <span class="kw">in</span> <span class="bu">range</span>(paths):</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>        S <span class="op">=</span> S0</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>        price, delta <span class="op">=</span> call(S, T)</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>        cash <span class="op">=</span> price <span class="op">-</span> delta <span class="op">*</span> S            <span class="co"># 收到期权费，买入 delta 股</span></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">1</span>, steps <span class="op">+</span> <span class="dv">1</span>):</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>            z <span class="op">=</span> random.gauss(<span class="dv">0</span>, <span class="dv">1</span>)</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>            S <span class="op">*=</span> math.exp((mu <span class="op">-</span> real_sigma <span class="op">**</span> <span class="dv">2</span> <span class="op">/</span> <span class="dv">2</span>) <span class="op">*</span> dt <span class="op">+</span> real_sigma <span class="op">*</span> math.sqrt(dt) <span class="op">*</span> z)</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>            cash <span class="op">*=</span> math.exp(r <span class="op">*</span> dt)        <span class="co"># 现金按无风险利率计息</span></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> i <span class="op">&lt;</span> steps:</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>                new_delta <span class="op">=</span> call(S, T <span class="op">-</span> i <span class="op">*</span> dt)[<span class="dv">1</span>]</span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>                cash <span class="op">-=</span> (new_delta <span class="op">-</span> delta) <span class="op">*</span> S</span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>                delta <span class="op">=</span> new_delta</span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>        results.append(cash <span class="op">+</span> delta <span class="op">*</span> S <span class="op">-</span> <span class="bu">max</span>(S <span class="op">-</span> K, <span class="fl">0.0</span>))</span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a>    mean <span class="op">=</span> <span class="bu">sum</span>(results) <span class="op">/</span> paths</span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a>    sd <span class="op">=</span> math.sqrt(<span class="bu">sum</span>((x <span class="op">-</span> mean) <span class="op">**</span> <span class="dv">2</span> <span class="cf">for</span> x <span class="kw">in</span> results) <span class="op">/</span> (paths <span class="op">-</span> <span class="dv">1</span>))</span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> mean, sd</span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f&quot;期权价格 = </span><span class="sc">{</span>call(S0, T)[<span class="dv">0</span>]<span class="sc">:.4f}</span><span class="ss">&quot;</span>)</span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> steps <span class="kw">in</span> (<span class="dv">12</span>, <span class="dv">52</span>, <span class="dv">252</span>, <span class="dv">1008</span>):</span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a>    mean, sd <span class="op">=</span> hedge_error(steps, <span class="dv">2000</span>)</span>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f&quot;对冲 </span><span class="sc">{</span>steps<span class="sc">:&gt;4}</span><span class="ss"> 次：损益均值 </span><span class="sc">{</span>mean<span class="sc">:+.3f}</span><span class="ss">，标准差 </span><span class="sc">{</span>sd<span class="sc">:.3f}</span><span class="ss">&quot;</span>)</span>
+<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a>mean, sd <span class="op">=</span> hedge_error(<span class="dv">252</span>, <span class="dv">2000</span>, mu<span class="op">=</span><span class="fl">0.30</span>)</span>
+<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f&quot;股价漂移率改成 30%：损益均值 </span><span class="sc">{</span>mean<span class="sc">:+.3f}</span><span class="ss">，标准差 </span><span class="sc">{</span>sd<span class="sc">:.3f}</span><span class="ss">&quot;</span>)</span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>mean, sd <span class="op">=</span> hedge_error(<span class="dv">252</span>, <span class="dv">2000</span>, real_sigma<span class="op">=</span><span class="fl">0.30</span>)</span>
+<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f&quot;实际波动率是 30%：损益均值 </span><span class="sc">{</span>mean<span class="sc">:+.3f}</span><span class="ss">，标准差 </span><span class="sc">{</span>sd<span class="sc">:.3f}</span><span class="ss">&quot;</span>)</span></code></pre></div>
+<p>我运行得到的输出（Python 版本不同时数值会略有出入）：</p>
+<pre><code>期权价格 = 10.4506
+对冲   12 次：损益均值 -0.004，标准差 1.830
+对冲   52 次：损益均值 -0.022，标准差 0.949
+对冲  252 次：损益均值 -0.009，标准差 0.434
+对冲 1008 次：损益均值 -0.003，标准差 0.224
+股价漂移率改成 30%：损益均值 -0.020，标准差 0.344
+实际波动率是 30%：损益均值 -3.905，标准差 1.943</code></pre>
+<p>三个结论，分别对应正文的三处：</p>
+<ul>
+<li><strong>对冲越频繁，误差越小</strong>（第 9 节）。损益的均值始终接近 0，说明收到的期权费恰好够支付对冲的成本；标准差随对冲次数增加而下降，次数变成 4 倍时大约减半。每月对冲一次时，标准差 1.83 相当于期权费的 18%；每天对冲时降到 4%。</li>
+<li><strong>股价的漂移率不影响结果</strong>（第 4 节）。把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 从 10% 改成 30%，损益均值仍然接近 0。</li>
+<li><strong>实际波动率才是关键</strong>（第 7 节）。按 20% 的波动率卖出期权并对冲，实际波动率却是 30%，平均亏损 3.9。按 30% 波动率算，这份期权值 14.23，比收到的 10.45 多 3.78，亏损的量级正好与这个差额相当。</li>
+</ul>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 在 BSM 偏微分方程的推导中，组合 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Π</mi><mo>=</mo><mi>V</mi><mo>−</mo><mi mathvariant="normal">Δ</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\Pi = V - \Delta S</annotation></semantics></math> 里取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mi>∂</mi><mi>V</mi><mi>/</mi><mi>∂</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\Delta = \partial V/\partial S</annotation></semantics></math>，目的是：</p>
+<ul>
+<li>A. 使组合的价值为零</li>
+<li>B. 消去组合价值变动中的随机项 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">dW</annotation></semantics></math></li>
+<li>C. 使组合的 Gamma 为零</li>
+<li>D. 使组合的 Theta 为零</li>
+</ul>
+<p><strong>2.</strong> 下列参数中，不出现在 BSM 偏微分方程里的是：</p>
+<ul>
+<li>A. 无风险利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math></li>
+<li>B. 波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math></li>
+<li>C. 股票的期望收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math></li>
+<li>D. 股价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math></li>
+</ul>
+<p><strong>3.</strong> 某期权头寸的价值为 6，Delta 为 0.55，Gamma 为 0.03，标的股价为 60，无风险利率为 4%，波动率为 30%，股票不付股息。根据 BSM 偏微分方程，该头寸的 Theta（按年）最接近：</p>
+<ul>
+<li>A. −3.78</li>
+<li>B. −4.86</li>
+<li>C. −5.94</li>
+<li>D. −6.42</li>
+</ul>
+<p><strong>4.</strong> 交易员买入期权并做了 Delta 对冲，头寸的 Gamma 为正。标的股价为 50，期权的隐含波动率为 25%，一年按 252 个交易日计。忽略利息，要使当天的对冲损益为正，股价当天的变动幅度至少要超过：</p>
+<ul>
+<li>A. 0.05 元</li>
+<li>B. 0.79 元</li>
+<li>C. 1.57 元</li>
+<li>D. 12.50 元</li>
+</ul>
+<p><strong>5.</strong> 股票不付股息。下列函数中，满足 BSM 偏微分方程的是：</p>
+<ul>
+<li>A. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>S</mi></mrow><annotation encoding="application/x-tex">V = S</annotation></semantics></math></li>
+<li>B. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><msup><mi>S</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">V = S^2</annotation></semantics></math></li>
+<li>C. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">V = K</annotation></semantics></math>（常数）</li>
+<li>D. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">V = e^{-rt}</annotation></semantics></math></li>
+</ul>
+<p><strong>6.</strong> 交易员以 20% 的隐含波动率买入一份看涨期权，并按这个波动率每天做 Delta 对冲。期权存续期内，标的的实际波动率是 28%，而股价到期时与期初基本持平。这笔交易的损益最可能是：</p>
+<ul>
+<li>A. 亏损，因为股价没有上涨，看涨期权到期没有价值</li>
+<li>B. 盈利，因为实际波动率高于买入时的隐含波动率</li>
+<li>C. 接近于零，因为 Delta 对冲消除了全部风险</li>
+<li>D. 无法判断，因为不知道股票的期望收益率</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> 取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mi>∂</mi><mi>V</mi><mi>/</mi><mi>∂</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\Delta = \partial V/\partial S</annotation></semantics></math> 后，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">dW</annotation></semantics></math> 的系数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>∂</mi><mi>V</mi><mi>/</mi><mi>∂</mi><mi>S</mi><mo>−</mo><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sigma S(\partial V/\partial S - \Delta)</annotation></semantics></math> 为 0，组合在这一瞬间无风险，才能令它的收益率等于无风险利率。对冲后组合的 Gamma 和 Theta 都不为 0，价值也不为 0。</p>
+<p><strong>2. C。</strong> 方程是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>t</mi></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi>V</mi></mrow><mrow><mi>∂</mi><msup><mi>S</mi><mn>2</mn></msup></mrow></mfrac><mo>+</mo><mi>r</mi><mi>S</mi><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac><mo>−</mo><mi>r</mi><mi>V</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{\partial V}{\partial t} + \frac{1}{2}\sigma^2 S^2\frac{\partial^2 V}{\partial S^2} + rS\frac{\partial V}{\partial S} - rV = 0</annotation></semantics></math>，其中有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>，没有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 在选定 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 时和随机项一起被消去了。</p>
+<p><strong>3. C。</strong> 由 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mi mathvariant="normal">Γ</mi><mo>+</mo><mi>r</mi><mi>S</mi><mi mathvariant="normal">Δ</mi><mo>−</mo><mi>r</mi><mi>V</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Theta + \frac{1}{2}\sigma^2 S^2\Gamma + rS\Delta - rV = 0</annotation></semantics></math>，得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>=</mo><mi>r</mi><mi>V</mi><mo>−</mo><mi>r</mi><mi>S</mi><mi mathvariant="normal">Δ</mi><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mi mathvariant="normal">Γ</mi><mo>=</mo><mn>0.04</mn><mo>×</mo><mn>6</mn><mo>−</mo><mn>0.04</mn><mo>×</mo><mn>60</mn><mo>×</mo><mn>0.55</mn><mo>−</mo><mn>0.5</mn><mo>×</mo><mn>0.09</mn><mo>×</mo><mn>3600</mn><mo>×</mo><mn>0.03</mn><mo>=</mo><mn>0.24</mn><mo>−</mo><mn>1.32</mn><mo>−</mo><mn>4.86</mn><mo>=</mo><mi>−</mi><mn>5.94</mn></mrow><annotation encoding="application/x-tex">\Theta = rV - rS\Delta - \frac{1}{2}\sigma^2 S^2\Gamma = 0.04\times 6 - 0.04\times 60\times 0.55 - 0.5\times 0.09\times 3600\times 0.03 = 0.24 - 1.32 - 4.86 = -5.94</annotation></semantics></math>。B 只算了 Gamma 项；D 把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">rV</annotation></semantics></math> 的符号弄反了；A 把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">rV</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mi>S</mi><mi mathvariant="normal">Δ</mi></mrow><annotation encoding="application/x-tex">rS\Delta</annotation></semantics></math> 两项的符号都弄反了。</p>
+<p><strong>4. B。</strong> 盈亏平衡的变动幅度是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt><mo>=</mo><mn>50</mn><mo>×</mo><mn>0.25</mn><mo>×</mo><msqrt><mrow><mn>1</mn><mi>/</mi><mn>252</mn></mrow></msqrt><mo>=</mo><mn>0.79</mn></mrow><annotation encoding="application/x-tex">S\sigma\sqrt{\Delta t} = 50\times 0.25\times\sqrt{1/252} = 0.79</annotation></semantics></math> 元。A 是用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math> 而不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{\Delta t}</annotation></semantics></math> 折算的结果；D 是年波动对应的金额；C 是把结果乘了 2。</p>
+<p><strong>5. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>S</mi></mrow><annotation encoding="application/x-tex">V = S</annotation></semantics></math> 时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>V</mi><mi>/</mi><mi>∂</mi><mi>S</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\partial V/\partial S = 1</annotation></semantics></math>，其余偏导数为 0，代入得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mi>S</mi><mo>−</mo><mi>r</mi><mi>S</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">rS - rS = 0</annotation></semantics></math>。股票本身是可交易资产，理应满足方程。B 代入得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msup><mi>σ</mi><mn>2</mn></msup><mo>+</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo><msup><mi>S</mi><mn>2</mn></msup><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(\sigma^2 + r)S^2 \ne 0</annotation></semantics></math>；C 代入得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>r</mi><mi>K</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-rK \ne 0</annotation></semantics></math>（到期前恒值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 的资产不存在，未来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 元今天只值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>−</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">Ke^{-r(T-t)}</annotation></semantics></math>）；D 代入得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mi>r</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>t</mi></mrow></msup><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-2re^{-rt} \ne 0</annotation></semantics></math>，满足方程的是存款 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>r</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{rt}</annotation></semantics></math>。</p>
+<p><strong>6. B。</strong> Delta 对冲后的损益约为每天 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi mathvariant="normal">Γ</mi><msup><mi>S</mi><mn>2</mn></msup><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><mi>/</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mi mathvariant="normal">Δ</mi><mi>t</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\frac{1}{2}\Gamma S^2[(\Delta S/S)^2 - \sigma^2\Delta t]</annotation></semantics></math> 的累加。买入期权 Gamma 为正，实际波动率（28%）高于定价所用的波动率（20%），累加结果为正。A 忽略了对冲头寸在股价来回波动中“高抛低吸”赚到的钱；C 只在实际波动率等于隐含波动率时成立；D 不对，期望收益率不影响对冲后的损益。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="cqf01.html">上一篇：专题 1　布朗运动与伊藤引理</a><span></span></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

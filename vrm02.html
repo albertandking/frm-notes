@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 2　VaR 的计算与应用（Calculating and Applying VaR）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm02.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html" class="current" aria-current="page">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-2-var-的计算与应用calculating-and-applying-var">VRM 2　VaR 的计算与应用（Calculating and Applying VaR）</h1>
+<p>建议用时：3.5 小时（读讲义 120 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>区分线性组合（linear portfolio）与非线性组合（nonlinear portfolio），知道它们对 VaR 计算方法的要求有什么不同。</li>
+<li>历史模拟法（historical simulation）的步骤，从排序后的损失中读出 VaR 和 ES，说出它的优缺点。</li>
+<li>delta-normal 法：用头寸对风险因子的敏感度和风险因子的正态分布计算 VaR，包括股票、期权、债券和两资产组合。</li>
+<li>delta-normal 法用于期权时的偏差方向，以及 delta-gamma 近似怎样修正。</li>
+<li>蒙特卡洛法（Monte Carlo simulation）与完全重估值（full revaluation）的步骤和适用场合。</li>
+<li>VaR 在持有期和置信水平之间的换算。</li>
+<li>最坏情景分析（worst-case scenario analysis）回答什么问题。</li>
+<li>相关性失效（correlation breakdown）的含义，压力 VaR（stressed VaR）的做法。</li>
+</ol>
+<p>考试重点是三种方法的比较、历史模拟法读数、delta-normal 和 delta-gamma 的计算。计算题先看清：置信水平、持有期、头寸是多头还是空头、题目要的是单个头寸还是组合的 VaR。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-从风险因子到损益分布">1. 从风险因子到损益分布</h3>
+<p>组合的价值取决于若干风险因子（risk factor）：股价、利率、汇率、波动率等。计算 VaR 分两步：</p>
+<ol type="1">
+<li>确定风险因子在持有期内可能怎样变动（历史上实际发生过的变动，或者假设一个分布）。</li>
+<li>把风险因子的变动换算成组合价值的变动，得到损益分布，再取分位数。</li>
+</ol>
+<p>第二步的难易取决于组合是线性的还是非线性的。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>线性组合</th>
+<th>非线性组合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>定义</td>
+<td>组合价值的变动与风险因子的变动成正比</td>
+<td>组合价值的变动与风险因子的变动不成正比</td>
+</tr>
+<tr>
+<td>例子</td>
+<td>股票、外汇现货、远期、期货；债券在利率小幅变动时近似线性</td>
+<td>期权，含期权的债券，抵押贷款支持证券</td>
+</tr>
+<tr>
+<td>风险因子正态时，损益分布</td>
+<td>也是正态</td>
+<td>不是正态，有偏</td>
+</tr>
+<tr>
+<td>第二步怎么做</td>
+<td>乘以敏感度（delta）即可</td>
+<td>需要 delta-gamma 近似或完全重估值</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-历史模拟法">2. 历史模拟法</h3>
+<p>假设明天风险因子的变动，是从过去一段时间实际发生过的日变动中随机抽取的一个。不对分布的形状做任何假设。</p>
+<p>步骤：</p>
+<ol type="1">
+<li>收集各风险因子最近 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N + 1</annotation></semantics></math> 天的数据，得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> 组日变动（通常用百分比变动）。</li>
+<li>把每一组历史变动施加到今天的风险因子上，得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> 个“明天的情景”。第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 个情景下风险因子的取值为</li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mrow><mrow><mtext mathvariant="normal">情景 </mtext><mspace width="0.333em"></mspace></mrow><mi>i</mi></mrow></msub><mo>=</mo><msub><mi>v</mi><mtext mathvariant="normal">今天</mtext></msub><mo>×</mo><mfrac><msub><mi>v</mi><mi>i</mi></msub><msub><mi>v</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub></mfrac></mrow><annotation encoding="application/x-tex">v_{\text{情景 } i} = v_{\text{今天}} \times \frac{v_i}{v_{i-1}}</annotation></semantics></math></p>
+<ol start="3" type="1">
+<li>在每个情景下对今天的组合重新估值，减去今天的价值，得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> 个损益。</li>
+<li>把损失从大到小排序。置信水平为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 的 VaR 是第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(1 - \alpha)</annotation></semantics></math> 大的损失；ES 是比 VaR 更大的那些损失的平均值。</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math></th>
+<th>置信水平</th>
+<th>VaR 取第几大的损失</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>500</td>
+<td>99%</td>
+<td>第 5 大</td>
+</tr>
+<tr>
+<td>500</td>
+<td>95%</td>
+<td>第 25 大</td>
+</tr>
+<tr>
+<td>250</td>
+<td>99%</td>
+<td>第 2.5 大，取第 2 大与第 3 大之间（题目通常会选能整除的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>）</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>优点</th>
+<th>缺点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>不假设分布，自动包含厚尾和偏度</td>
+<td>完全依赖所选的历史窗口，未来不一定像过去</td>
+</tr>
+<tr>
+<td>不需要估计波动率和相关系数</td>
+<td>窗口内每一天权重相同，对当前波动率的变化反应慢</td>
+</tr>
+<tr>
+<td>对非线性头寸可以直接重估值</td>
+<td>窗口内没出现过的事件，它不会考虑</td>
+</tr>
+<tr>
+<td>容易解释</td>
+<td>高置信水平下只靠少数几个观测值，估计误差大；大额损失移出窗口时 VaR 会突然跳变</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-delta-normal-法">3. delta-normal 法</h3>
+<p>假设风险因子的变动服从（多元）正态分布，并且组合价值的变动是风险因子变动的线性函数。线性组合下组合的损益也服从正态分布，只要算出标准差就行了。这种方法也叫方差—协方差法（variance-covariance approach）。</p>
+<p>单个风险因子：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">VaR</mtext><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi>δ</mi><mo stretchy="false" form="postfix">|</mo><mo>×</mo><msub><mtext mathvariant="normal">VaR</mtext><mtext mathvariant="normal">风险因子</mtext></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mtext mathvariant="normal">VaR</mtext><mtext mathvariant="normal">风险因子</mtext></msub><mo>=</mo><msub><mi>z</mi><mi>α</mi></msub><mspace width="0.167em"></mspace><mi>σ</mi><mo>×</mo><mtext mathvariant="normal">风险因子的水平</mtext></mrow><annotation encoding="application/x-tex">\text{VaR} = \lvert\delta\rvert \times \text{VaR}_{\text{风险因子}}, \qquad \text{VaR}_{\text{风险因子}} = z_\alpha\,\sigma \times \text{风险因子的水平}</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math> 是头寸价值对风险因子的敏感度。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>头寸</th>
+<th>风险因子</th>
+<th>VaR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>股票，市值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math></td>
+<td>股价，日波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mi>α</mi></msub><mspace width="0.167em"></mspace><mi>σ</mi><mspace width="0.167em"></mspace><mi>V</mi></mrow><annotation encoding="application/x-tex">z_\alpha\,\sigma\,V</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>期权，标的股价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>，Delta 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math>，对应 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 股</td>
+<td>股价</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="postfix">|</mo><mspace width="0.167em"></mspace><msub><mi>z</mi><mi>α</mi></msub><mspace width="0.167em"></mspace><mi>σ</mi><mspace width="0.167em"></mspace><mi>S</mi></mrow><annotation encoding="application/x-tex">n\,\lvert\Delta\rvert\,z_\alpha\,\sigma\,S</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>债券，市值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>，修正久期 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math></td>
+<td>收益率，日波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>y</mi></msub><annotation encoding="application/x-tex">\sigma_y</annotation></semantics></math>（绝对变动）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mspace width="0.167em"></mspace><mi>P</mi><mspace width="0.167em"></mspace><msub><mi>z</mi><mi>α</mi></msub><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>y</mi></msub></mrow><annotation encoding="application/x-tex">D\,P\,z_\alpha\,\sigma_y</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>多个头寸的组合，设第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 个头寸的金额为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>a</mi><mi>i</mi></msub><annotation encoding="application/x-tex">a_i</annotation></semantics></math>，日波动率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\sigma_i</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>P</mi></msub><mo>=</mo><msqrt><mrow><munder><mo>∑</mo><mi>i</mi></munder><munder><mo>∑</mo><mi>j</mi></munder><msub><mi>ρ</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mspace width="0.167em"></mspace><msub><mi>a</mi><mi>i</mi></msub><msub><mi>a</mi><mi>j</mi></msub><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>i</mi></msub><msub><mi>σ</mi><mi>j</mi></msub></mrow></msqrt><mo>,</mo><mspace width="2.0em"></mspace><msub><mtext mathvariant="normal">VaR</mtext><mi>P</mi></msub><mo>=</mo><msub><mi>z</mi><mi>α</mi></msub><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_P = \sqrt{\sum_i\sum_j \rho_{ij}\,a_i a_j\,\sigma_i\sigma_j}, \qquad \text{VaR}_P = z_\alpha\,\sigma_P</annotation></semantics></math></p>
+<p>两个头寸时，可以直接用各自的 VaR 合成：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mi>P</mi></msub><mo>=</mo><msqrt><mrow><msubsup><mtext mathvariant="normal">VaR</mtext><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mtext mathvariant="normal">VaR</mtext><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mtext mathvariant="normal">VaR</mtext><mn>1</mn></msub><msub><mtext mathvariant="normal">VaR</mtext><mn>2</mn></msub></mrow></msqrt></mrow><annotation encoding="application/x-tex">\text{VaR}_P = \sqrt{\text{VaR}_1^2 + \text{VaR}_2^2 + 2\rho\,\text{VaR}_1\text{VaR}_2}</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho = 1</annotation></semantics></math> 时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mi>P</mi></msub><mo>=</mo><msub><mtext mathvariant="normal">VaR</mtext><mn>1</mn></msub><mo>+</mo><msub><mtext mathvariant="normal">VaR</mtext><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\text{VaR}_P = \text{VaR}_1 + \text{VaR}_2</annotation></semantics></math>，叫做未分散的 VaR（undiversified VaR）；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho &lt; 1</annotation></semantics></math> 时组合 VaR 小于它，差额是分散化收益。</p>
+<h3 id="4-delta-gamma-近似">4. delta-gamma 近似</h3>
+<p>期权价值与标的价格的关系是弯曲的。在 Delta 之外再加上二阶项 Gamma（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Γ</mi><annotation encoding="application/x-tex">\Gamma</annotation></semantics></math>）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>P</mi><mo>≈</mo><mi mathvariant="normal">Δ</mi><mo>×</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mspace width="0.167em"></mspace><mi mathvariant="normal">Γ</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\Delta P \approx \Delta \times \Delta S + \frac{1}{2}\,\Gamma\,(\Delta S)^2</annotation></semantics></math></p>
+<p>把标的资产的 VaR（记为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mtext mathvariant="normal">VaR</mtext><mi>S</mi></msub><annotation encoding="application/x-tex">\text{VaR}_S</annotation></semantics></math>，按每单位标的计）代入，得到每单位期权的 VaR：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>头寸</th>
+<th>Gamma 的符号</th>
+<th>VaR</th>
+<th>与 delta-normal 相比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>期权多头（买入看涨或看跌）</td>
+<td>正</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="postfix">|</mo><mspace width="0.167em"></mspace><msub><mtext mathvariant="normal">VaR</mtext><mi>S</mi></msub><mo>−</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mspace width="0.167em"></mspace><mi mathvariant="normal">Γ</mi><mspace width="0.167em"></mspace><msubsup><mtext mathvariant="normal">VaR</mtext><mi>S</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\lvert\Delta\rvert\,\text{VaR}_S - \dfrac{1}{2}\,\Gamma\,\text{VaR}_S^2</annotation></semantics></math></td>
+<td>delta-normal <strong>高估</strong>风险</td>
+</tr>
+<tr>
+<td>期权空头（卖出看涨或看跌）</td>
+<td>负</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="postfix">|</mo><mspace width="0.167em"></mspace><msub><mtext mathvariant="normal">VaR</mtext><mi>S</mi></msub><mo>+</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="postfix">|</mo><mspace width="0.167em"></mspace><msubsup><mtext mathvariant="normal">VaR</mtext><mi>S</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\lvert\Delta\rvert\,\text{VaR}_S + \dfrac{1}{2}\,\lvert\Gamma\rvert\,\text{VaR}_S^2</annotation></semantics></math></td>
+<td>delta-normal <strong>低估</strong>风险</td>
+</tr>
+</tbody>
+</table></div>
+<p>债券的对应形式是久期加凸度（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> 为凸度，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mtext mathvariant="normal">VaR</mtext><mi>y</mi></msub><annotation encoding="application/x-tex">\text{VaR}_y</annotation></semantics></math> 为收益率的 VaR）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mtext mathvariant="normal">债券</mtext></msub><mo>=</mo><mi>D</mi><mspace width="0.167em"></mspace><mi>P</mi><mspace width="0.167em"></mspace><msub><mtext mathvariant="normal">VaR</mtext><mi>y</mi></msub><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mspace width="0.167em"></mspace><mi>C</mi><mspace width="0.167em"></mspace><mi>P</mi><mspace width="0.167em"></mspace><msubsup><mtext mathvariant="normal">VaR</mtext><mi>y</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\text{VaR}_{\text{债券}} = D\,P\,\text{VaR}_y - \frac{1}{2}\,C\,P\,\text{VaR}_y^2</annotation></semantics></math></p>
+<p>正的 Gamma 和正的凸度都对持有人有利，所以修正项是减去的。</p>
+<h3 id="5-蒙特卡洛法与完全重估值">5. 蒙特卡洛法与完全重估值</h3>
+<p><strong>完全重估值</strong>是指在每个情景下，用定价模型把组合重新算一遍价值，而不是用 Delta、Gamma 去近似。历史模拟法和蒙特卡洛法通常都采用完全重估值。</p>
+<p>蒙特卡洛法的步骤：</p>
+<ol type="1">
+<li>为风险因子选定随机过程和分布，估计参数（波动率、相关系数等）。</li>
+<li>用随机数生成一组风险因子在持有期末的取值。多个风险因子相关时，要生成相关的随机数（数量分析的模拟一章讲过）。</li>
+<li>在这组取值下对组合完全重估值，算出损益。</li>
+<li>重复第 2、3 步很多次（如 10,000 次），得到损益的模拟分布。</li>
+<li>排序后取分位数得到 VaR，尾部取平均得到 ES。</li>
+</ol>
+<h3 id="6-三种方法的比较">6. 三种方法的比较</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>delta-normal 法</th>
+<th>历史模拟法</th>
+<th>蒙特卡洛法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对分布的假设</td>
+<td>正态</td>
+<td>无（用历史经验分布）</td>
+<td>任意，由使用者指定</td>
+</tr>
+<tr>
+<td>估值方式</td>
+<td>局部估值（用 Delta）</td>
+<td>完全重估值</td>
+<td>完全重估值</td>
+</tr>
+<tr>
+<td>能否处理非线性</td>
+<td>不能（除非加 Gamma 修正）</td>
+<td>能</td>
+<td>能</td>
+</tr>
+<tr>
+<td>能否反映厚尾</td>
+<td>不能</td>
+<td>能（限于历史上出现过的）</td>
+<td>能（取决于所选分布）</td>
+</tr>
+<tr>
+<td>计算量</td>
+<td>小</td>
+<td>中</td>
+<td>大</td>
+</tr>
+<tr>
+<td>主要风险</td>
+<td>低估厚尾和期权风险</td>
+<td>历史窗口不具代表性</td>
+<td>模型风险，分布和参数设错</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-持有期和置信水平的换算">7. 持有期和置信水平的换算</h3>
+<p>假设各日的收益率独立同分布且均值为零，方差与时间成正比，标准差与时间的平方根成正比：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mrow><mi>T</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 天</mtext></mrow></mrow></msub><mo>=</mo><msub><mtext mathvariant="normal">VaR</mtext><mrow><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 天</mtext></mrow></mrow></msub><mo>×</mo><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">\text{VaR}_{T \text{ 天}} = \text{VaR}_{1 \text{ 天}} \times \sqrt{T}</annotation></semantics></math></p>
+<p>正态分布下，不同置信水平的 VaR 之比等于分位数之比：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mrow><mn>99</mn><mi>%</mi></mrow></msub><mo>=</mo><msub><mtext mathvariant="normal">VaR</mtext><mrow><mn>95</mn><mi>%</mi></mrow></msub><mo>×</mo><mfrac><mn>2.326</mn><mn>1.645</mn></mfrac></mrow><annotation encoding="application/x-tex">\text{VaR}_{99\%} = \text{VaR}_{95\%} \times \frac{2.326}{1.645}</annotation></semantics></math></p>
+<p>这两个换算只在正态、独立同分布的假设下成立。VRM 3 会讲到，波动率有均值回归时平方根法则会有偏差。</p>
+<h3 id="8-最坏情景分析相关性失效与压力-var">8. 最坏情景分析、相关性失效与压力 VaR</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>概念</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>最坏情景分析</td>
+<td>不问“损失超过某个数的概率”，而问“在未来 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> 个交易日里，最坏的那一天会有多坏”，研究最坏结果本身的分布</td>
+</tr>
+<tr>
+<td>相关性失效</td>
+<td>市场承压时，平时相关性不高的资产同时下跌，相关系数向 1 靠拢，按平时相关系数算出的分散化收益消失</td>
+</tr>
+<tr>
+<td>压力 VaR</td>
+<td>用历史上一段显著承压的时期（通常取连续 12 个月，如 2008 年前后）的数据作为情景，对当前组合计算 VaR</td>
+</tr>
+<tr>
+<td>压力测试</td>
+<td>设定具体的极端情景（历史的或假想的），直接计算组合在该情景下的损失，不涉及概率</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么-var-有好几种算法">1. 为什么 VaR 有好几种算法</h3>
+<p>VRM 1 假设损失分布是已知的。现实中没人把分布交到你手上，手里只有两样东西：今天的头寸，和风险因子的历史数据。从这两样东西得到损益分布，要回答两个问题，每个问题有“省事”和“费事”两种答法：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>省事的答法</th>
+<th>费事的答法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>风险因子明天怎么变？</td>
+<td>假设正态分布，只估计波动率和相关系数</td>
+<td>用历史上真实的变动，或自己设计分布来模拟</td>
+</tr>
+<tr>
+<td>风险因子变了，组合价值怎么变？</td>
+<td>乘以 Delta（局部估值）</td>
+<td>用定价模型重新算（完全重估值）</td>
+</tr>
+</tbody>
+</table></div>
+<p>delta-normal 法两个问题都选省事的答法，速度最快，但两个假设都可能出错。历史模拟法和蒙特卡洛法在两个问题上都选费事的答法，区别在于情景来自历史还是来自模型。没有哪种方法在所有场合都最好，所以银行往往同时使用，并互相印证。</p>
+<h3 id="2-完整算例历史模拟法">2. 完整算例：历史模拟法</h3>
+<p><strong>情景怎么构造</strong>。假设组合只持有一只股指基金，今天指数为 4,000 点。历史数据中第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">i - 1</annotation></semantics></math> 天和第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 天的指数分别是 3,900 点和 3,861 点，这一天的变动是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>,</mo><mn>861</mn><mi>/</mi><mn>3</mn><mo>,</mo><mn>900</mn><mo>−</mo><mn>1</mn><mo>=</mo><mi>−</mi><mn>1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">3{,}861/3{,}900 - 1 = -1\%</annotation></semantics></math>。把它施加到今天：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>,</mo><mn>000</mn><mo>×</mo><mfrac><mrow><mn>3</mn><mo>,</mo><mn>861</mn></mrow><mrow><mn>3</mn><mo>,</mo><mn>900</mn></mrow></mfrac><mo>=</mo><mn>3</mn><mo>,</mo><mn>960</mn></mrow><annotation encoding="application/x-tex">4{,}000 \times \frac{3{,}861}{3{,}900} = 3{,}960</annotation></semantics></math></p>
+<p>第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 个情景就是“明天指数为 3,960 点”。注意用的是历史的<strong>百分比变动</strong>，不是历史的指数水平本身，也不是点数变动：历史上指数在 3,900 点附近，直接搬过来没有意义。</p>
+<p><strong>读出 VaR 和 ES</strong>。某组合今天价值 1 亿元，用最近 501 天的数据构造了 500 个情景。重估值后，损失最大的 6 个情景如下（万元）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>损失</td>
+<td>412</td>
+<td>365</td>
+<td>338</td>
+<td>301</td>
+<td>286</td>
+<td>270</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>1 天 99% VaR：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mo>×</mo><mn>1</mn><mi>%</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">500 \times 1\% = 5</annotation></semantics></math>，取第 5 大的损失，286 万元。</li>
+<li>1 天 99% ES：比 VaR 更大的 4 个损失的平均值，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>412</mn><mo>+</mo><mn>365</mn><mo>+</mo><mn>338</mn><mo>+</mo><mn>301</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>4</mn><mo>=</mo><mn>354</mn></mrow><annotation encoding="application/x-tex">(412 + 365 + 338 + 301)/4 = 354</annotation></semantics></math> 万元。</li>
+</ul>
+<p>这是最常见的取法。有的教材把 VaR 取为第 5 大与第 6 大之间的值，或者把第 5 大的损失也计入 ES 的平均（得 340.4 万元）。题目没有特别说明时，按“VaR 是第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(1 - \alpha)</annotation></semantics></math> 大的损失，ES 是比它更大的损失的平均”来做。</p>
+<p><strong>这个结果有多可靠</strong>。99% VaR 只由第 5 大的那个观测值决定，ES 只由 4 个观测值决定。如果换一个 500 天的窗口，这几个数可能变化很大。这就是历史模拟法在高置信水平下的估计误差问题：置信水平越高、窗口越短，尾部的观测值越少。延长窗口能增加尾部数据，但会引入更久远、与当前市场关系更弱的数据，这是一对矛盾。</p>
+<p><strong>窗口效应</strong>。假设 500 天前恰好是一次暴跌日，损失排第 1。明天这一天移出窗口，VaR 会从第 5 大变成原来的第 6 大（270 万元），一天之内下降了 16 万元，而组合和市场都没有变化。这种由数据进出窗口引起的跳变，叫幽灵效应（ghosting effect）。</p>
+<p>对历史模拟法的常见改进：给近期的情景更高的权重（权重按时间指数衰减）；按当前波动率与历史波动率之比放大或缩小历史变动。这两种改进都是为了让结果更快地反映当前的市场状态，VRM 3 讲波动率估计时会再提到。</p>
+<h3 id="3-完整算例两资产组合的-delta-normal-var">3. 完整算例：两资产组合的 delta-normal VaR</h3>
+<p>组合持有股票 A 600 万元、股票 B 400 万元。A 的日波动率为 1.5%，B 的日波动率为 2%，相关系数为 0.3。求 1 天 99% VaR（单尾，均值取零）。</p>
+<p><strong>第一步，各头寸的日标准差（金额）</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>600</mn><mo>×</mo><mn>1.5</mn><mi>%</mi><mo>=</mo><mn>9</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow><mo>,</mo><mspace width="2.0em"></mspace><mn>400</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>=</mo><mn>8</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">600 \times 1.5\% = 9 \text{ 万元}, \qquad 400 \times 2\% = 8 \text{ 万元}</annotation></semantics></math></p>
+<p><strong>第二步，组合的日标准差</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>P</mi></msub><mo>=</mo><msqrt><mrow><msup><mn>9</mn><mn>2</mn></msup><mo>+</mo><msup><mn>8</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.3</mn><mo>×</mo><mn>9</mn><mo>×</mo><mn>8</mn></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>81</mn><mo>+</mo><mn>64</mn><mo>+</mo><mn>43.2</mn></mrow></msqrt><mo>=</mo><msqrt><mn>188.2</mn></msqrt><mo>=</mo><mn>13.72</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\sigma_P = \sqrt{9^2 + 8^2 + 2 \times 0.3 \times 9 \times 8} = \sqrt{81 + 64 + 43.2} = \sqrt{188.2} = 13.72 \text{ 万元}</annotation></semantics></math></p>
+<p><strong>第三步，乘以分位数</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mi>P</mi></msub><mo>=</mo><mn>2.326</mn><mo>×</mo><mn>13.72</mn><mo>=</mo><mn>31.91</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{VaR}_P = 2.326 \times 13.72 = 31.91 \text{ 万元}</annotation></semantics></math></p>
+<p><strong>分散化收益</strong>。两个头寸单独的 VaR 分别是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.326</mn><mo>×</mo><mn>9</mn><mo>=</mo><mn>20.93</mn></mrow><annotation encoding="application/x-tex">2.326 \times 9 = 20.93</annotation></semantics></math> 万元和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.326</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>18.61</mn></mrow><annotation encoding="application/x-tex">2.326 \times 8 = 18.61</annotation></semantics></math> 万元，合计 39.54 万元（未分散的 VaR）。组合 VaR 比它少 7.63 万元。用各自的 VaR 直接合成，结果相同：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><msup><mn>20.93</mn><mn>2</mn></msup><mo>+</mo><msup><mn>18.61</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.3</mn><mo>×</mo><mn>20.93</mn><mo>×</mo><mn>18.61</mn></mrow></msqrt><mo>=</mo><mn>31.91</mn></mrow><annotation encoding="application/x-tex">\sqrt{20.93^2 + 18.61^2 + 2 \times 0.3 \times 20.93 \times 18.61} = 31.91</annotation></semantics></math></p>
+<p>如果有一个头寸是空头，把它的金额记为负数代入公式即可，交叉项会变号：两只正相关的股票一多一空，风险相互抵消一部分。</p>
+<h3 id="4-期权和债券的-delta-normal-var">4. 期权和债券的 delta-normal VaR</h3>
+<p><strong>期权</strong>。某投资者持有 10,000 份看涨期权，每份对应 1 股。标的股价 50 元，日波动率 2%，期权的 Delta 为 0.6。求 1 天 95% VaR。</p>
+<p>股票每股的 VaR：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mi>S</mi></msub><mo>=</mo><mn>1.645</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>×</mo><mn>50</mn><mo>=</mo><mn>1.645</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{VaR}_S = 1.645 \times 2\% \times 50 = 1.645 \text{ 元}</annotation></semantics></math></p>
+<p>期权头寸的 VaR：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.6</mn><mo>×</mo><mn>1.645</mn><mo>=</mo><mn>9</mn><mo>,</mo><mn>870</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">10{,}000 \times 0.6 \times 1.645 = 9{,}870 \text{ 元}</annotation></semantics></math></p>
+<p>道理：Delta 为 0.6，股价跌 1 元，每份期权大约跌 0.6 元。期权头寸相当于 6,000 股股票，这个“等价股数”乘以每股的 VaR 就是期权的 VaR。看跌期权的 Delta 为负，公式里取绝对值：看跌期权多头在股价上涨时亏损，而正态分布对称，上涨和下跌 1.645 元的概率相同。</p>
+<p><strong>债券</strong>。某债券组合市值 1,000 万元，修正久期为 6，收益率的日波动率为 6 个基点。求 1 天 99% VaR。</p>
+<p>收益率的 VaR（最坏情形下收益率上升的幅度）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mi>y</mi></msub><mo>=</mo><mn>2.326</mn><mo>×</mo><mn>0.0006</mn><mo>=</mo><mn>0.0013956</mn></mrow><annotation encoding="application/x-tex">\text{VaR}_y = 2.326 \times 0.0006 = 0.0013956</annotation></semantics></math></p>
+<p>债券组合的 VaR：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>×</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.0013956</mn><mo>=</mo><mn>8.37</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">6 \times 1{,}000 \times 0.0013956 = 8.37 \text{ 万元}</annotation></semantics></math></p>
+<p>如果凸度为 50，修正项是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>50</mn><mo>×</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>×</mo><msup><mn>0.0013956</mn><mn>2</mn></msup><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">\frac{1}{2} \times 50 \times 1{,}000 \times 0.0013956^2 = 0.05</annotation></semantics></math> 万元，VaR 降为 8.32 万元。普通债券在日频变动下凸度的影响很小，所以前面说债券“近似线性”。</p>
+<p>注意收益率波动率的两种给法：6 个基点是收益率的<strong>绝对</strong>变动的标准差，可以直接用。如果题目给的是收益率的百分比波动率（如“收益率水平为 4%，日波动率为 1.5%”），要先乘以收益率水平，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>%</mi><mo>×</mo><mn>1.5</mn><mi>%</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">4\% \times 1.5\% = 6</annotation></semantics></math> 个基点。</p>
+<h3 id="5-完整算例delta-近似错在哪里">5. 完整算例：delta 近似错在哪里</h3>
+<p>用一个具体的期权看三种算法的差别。某看涨期权：标的股价 100 元，执行价 100 元，无风险利率 3%（连续复利），年波动率 25%，剩余期限 0.5 年。按布莱克—斯科尔斯—默顿公式，期权价值 7.76 元，Delta 为 0.569，Gamma 为 0.0222。（期权定价公式在本科目后面的章节讲，这里只用结果。）</p>
+<p>股价的 99% VaR：1 天为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.326</mn><mo>×</mo><mn>25</mn><mi>%</mi><mo>×</mo><msqrt><mrow><mn>1</mn><mi>/</mi><mn>252</mn></mrow></msqrt><mo>×</mo><mn>100</mn><mo>=</mo><mn>3.66</mn></mrow><annotation encoding="application/x-tex">2.326 \times 25\% \times \sqrt{1/252} \times 100 = 3.66</annotation></semantics></math> 元，10 天为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.66</mn><mo>×</mo><msqrt><mn>10</mn></msqrt><mo>=</mo><mn>11.58</mn></mrow><annotation encoding="application/x-tex">3.66 \times \sqrt{10} = 11.58</annotation></semantics></math> 元。</p>
+<p><strong>期权多头</strong>（股价下跌时亏损，忽略期间的时间价值损耗）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>持有期</th>
+<th>股价下跌</th>
+<th>完全重估值</th>
+<th>delta 近似</th>
+<th>delta-gamma 近似</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 天</td>
+<td>3.66 元</td>
+<td>1.93 元</td>
+<td>2.08 元</td>
+<td>1.93 元</td>
+</tr>
+<tr>
+<td>10 天</td>
+<td>11.58 元</td>
+<td>5.04 元</td>
+<td>6.59 元</td>
+<td>5.10 元</td>
+</tr>
+</tbody>
+</table></div>
+<p>以 1 天为例：delta 近似为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.569</mn><mo>×</mo><mn>3.66</mn><mo>=</mo><mn>2.08</mn></mrow><annotation encoding="application/x-tex">0.569 \times 3.66 = 2.08</annotation></semantics></math>；delta-gamma 近似为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.08</mn><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>0.0222</mn><mo>×</mo><msup><mn>3.66</mn><mn>2</mn></msup><mo>=</mo><mn>2.08</mn><mo>−</mo><mn>0.15</mn><mo>=</mo><mn>1.93</mn></mrow><annotation encoding="application/x-tex">2.08 - \frac{1}{2} \times 0.0222 \times 3.66^2 = 2.08 - 0.15 = 1.93</annotation></semantics></math>；完全重估值是把股价 96.34 元代入定价公式，得到期权价值 5.83 元，损失 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7.76</mn><mo>−</mo><mn>5.83</mn><mo>=</mo><mn>1.93</mn></mrow><annotation encoding="application/x-tex">7.76 - 5.83 = 1.93</annotation></semantics></math> 元。</p>
+<p><strong>期权空头</strong>（股价上涨时亏损）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>持有期</th>
+<th>股价上涨</th>
+<th>完全重估值</th>
+<th>delta 近似</th>
+<th>delta-gamma 近似</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 天</td>
+<td>3.66 元</td>
+<td>2.23 元</td>
+<td>2.08 元</td>
+<td>2.23 元</td>
+</tr>
+<tr>
+<td>10 天</td>
+<td>11.58 元</td>
+<td>7.93 元</td>
+<td>6.59 元</td>
+<td>8.08 元</td>
+</tr>
+</tbody>
+</table></div>
+<p>从这两张表可以读出四个结论：</p>
+<ol type="1">
+<li>delta 近似对多头高估损失（2.08 对 1.93），对空头低估损失（2.08 对 2.23）。对风险管理来说，低估比高估危险得多。</li>
+<li>持有期越长、标的变动越大，delta 近似越差：10 天时多头被高估了约 31%，空头被低估了约 17%。</li>
+<li>加上 Gamma 后，1 天的结果与完全重估值几乎相同；10 天时仍有小的偏差，因为更高阶的项开始起作用。</li>
+<li>完全重估值最准确，代价是每个情景都要运行定价模型。组合里有成千上万个期权、情景有上万个时，计算量很大，这是 delta-gamma 近似存在的理由。</li>
+</ol>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="股价变动时期权价值的变动：完全重估值、delta 近似和 delta-gamma 近似" data-plot="58,616,46,296,-15,15" data-x="股价变动|2|" data-y="2|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="284.1" x2="616" y2="284.1"/>
+<text class="fg-tick" x="50" y="288.1" text-anchor="end">-8</text>
+<line class="fg-grid" x1="58" y1="236.5" x2="616" y2="236.5"/>
+<text class="fg-tick" x="50" y="240.5" text-anchor="end">-4</text>
+<line class="fg-grid" x1="58" y1="188.9" x2="616" y2="188.9"/>
+<text class="fg-tick" x="50" y="192.9" text-anchor="end">0</text>
+<line class="fg-grid" x1="58" y1="141.2" x2="616" y2="141.2"/>
+<text class="fg-tick" x="50" y="145.2" text-anchor="end">4</text>
+<line class="fg-grid" x1="58" y1="93.6" x2="616" y2="93.6"/>
+<text class="fg-tick" x="50" y="97.6" text-anchor="end">8</text>
+<line class="fg-grid" x1="58" y1="46.0" x2="616" y2="46.0"/>
+<text class="fg-tick" x="50" y="50.0" text-anchor="end">12</text>
+<line class="fg-ref" x1="58" y1="188.9" x2="616" y2="188.9"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">-15</text>
+<line class="fg-axis" x1="151.0" y1="296" x2="151.0" y2="300"/>
+<text class="fg-tick" x="151.0" y="314" text-anchor="middle">-10</text>
+<line class="fg-axis" x1="244.0" y1="296" x2="244.0" y2="300"/>
+<text class="fg-tick" x="244.0" y="314" text-anchor="middle">-5</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">0</text>
+<line class="fg-axis" x1="430.0" y1="296" x2="430.0" y2="300"/>
+<text class="fg-tick" x="430.0" y="314" text-anchor="middle">5</text>
+<line class="fg-axis" x1="523.0" y1="296" x2="523.0" y2="300"/>
+<text class="fg-tick" x="523.0" y="314" text-anchor="middle">10</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">15</text>
+<path class="fg-line fg-s2" d="M58.0,290.5 L60.3,289.6 L62.6,288.8 L65.0,287.9 L67.3,287.1 L69.6,286.2 L72.0,285.4 L74.3,284.5 L76.6,283.7 L78.9,282.8 L81.2,282.0 L83.6,281.2 L85.9,280.3 L88.2,279.5 L90.5,278.6 L92.9,277.8 L95.2,276.9 L97.5,276.1 L99.8,275.2 L102.2,274.4 L104.5,273.5 L106.8,272.7 L109.2,271.8 L111.5,271.0 L113.8,270.1 L116.1,269.3 L118.5,268.4 L120.8,267.6 L123.1,266.8 L125.4,265.9 L127.8,265.1 L130.1,264.2 L132.4,263.4 L134.7,262.5 L137.1,261.7 L139.4,260.8 L141.7,260.0 L144.0,259.1 L146.3,258.3 L148.7,257.4 L151.0,256.6 L153.3,255.7 L155.6,254.9 L158.0,254.1 L160.3,253.2 L162.6,252.4 L164.9,251.5 L167.3,250.7 L169.6,249.8 L171.9,249.0 L174.2,248.1 L176.6,247.3 L178.9,246.4 L181.2,245.6 L183.6,244.7 L185.9,243.9 L188.2,243.0 L190.5,242.2 L192.8,241.4 L195.2,240.5 L197.5,239.7 L199.8,238.8 L202.2,238.0 L204.5,237.1 L206.8,236.3 L209.1,235.4 L211.5,234.6 L213.8,233.7 L216.1,232.9 L218.4,232.0 L220.8,231.2 L223.1,230.3 L225.4,229.5 L227.7,228.7 L230.1,227.8 L232.4,227.0 L234.7,226.1 L237.0,225.3 L239.3,224.4 L241.7,223.6 L244.0,222.7 L246.3,221.9 L248.7,221.0 L251.0,220.2 L253.3,219.3 L255.6,218.5 L257.9,217.6 L260.3,216.8 L262.6,216.0 L264.9,215.1 L267.2,214.3 L269.6,213.4 L271.9,212.6 L274.2,211.7 L276.6,210.9 L278.9,210.0 L281.2,209.2 L283.5,208.3 L285.9,207.5 L288.2,206.6 L290.5,205.8 L292.8,204.9 L295.1,204.1 L297.5,203.3 L299.8,202.4 L302.1,201.6 L304.4,200.7 L306.8,199.9 L309.1,199.0 L311.4,198.2 L313.8,197.3 L316.1,196.5 L318.4,195.6 L320.7,194.8 L323.1,193.9 L325.4,193.1 L327.7,192.2 L330.0,191.4 L332.3,190.6 L334.7,189.7 L337.0,188.9 L339.3,188.0 L341.6,187.2 L344.0,186.3 L346.3,185.5 L348.6,184.6 L350.9,183.8 L353.3,182.9 L355.6,182.1 L357.9,181.2 L360.2,180.4 L362.6,179.5 L364.9,178.7 L367.2,177.8 L369.6,177.0 L371.9,176.2 L374.2,175.3 L376.5,174.5 L378.8,173.6 L381.2,172.8 L383.5,171.9 L385.8,171.1 L388.1,170.2 L390.5,169.4 L392.8,168.5 L395.1,167.7 L397.4,166.8 L399.8,166.0 L402.1,165.1 L404.4,164.3 L406.8,163.5 L409.1,162.6 L411.4,161.8 L413.7,160.9 L416.1,160.1 L418.4,159.2 L420.7,158.4 L423.0,157.5 L425.4,156.7 L427.7,155.8 L430.0,155.0 L432.3,154.1 L434.7,153.3 L437.0,152.4 L439.3,151.6 L441.6,150.8 L443.9,149.9 L446.3,149.1 L448.6,148.2 L450.9,147.4 L453.2,146.5 L455.6,145.7 L457.9,144.8 L460.2,144.0 L462.6,143.1 L464.9,142.3 L467.2,141.4 L469.5,140.6 L471.9,139.7 L474.2,138.9 L476.5,138.1 L478.8,137.2 L481.1,136.4 L483.5,135.5 L485.8,134.7 L488.1,133.8 L490.4,133.0 L492.8,132.1 L495.1,131.3 L497.4,130.4 L499.8,129.6 L502.1,128.7 L504.4,127.9 L506.7,127.0 L509.1,126.2 L511.4,125.4 L513.7,124.5 L516.0,123.7 L518.3,122.8 L520.7,122.0 L523.0,121.1 L525.3,120.3 L527.6,119.4 L530.0,118.6 L532.3,117.7 L534.6,116.9 L537.0,116.0 L539.3,115.2 L541.6,114.3 L543.9,113.5 L546.2,112.7 L548.6,111.8 L550.9,111.0 L553.2,110.1 L555.5,109.3 L557.9,108.4 L560.2,107.6 L562.5,106.7 L564.9,105.9 L567.2,105.0 L569.5,104.2 L571.8,103.3 L574.1,102.5 L576.5,101.6 L578.8,100.8 L581.1,100.0 L583.5,99.1 L585.8,98.3 L588.1,97.4 L590.4,96.6 L592.8,95.7 L595.1,94.9 L597.4,94.0 L599.7,93.2 L602.0,92.3 L604.4,91.5 L606.7,90.6 L609.0,89.8 L611.4,88.9 L613.7,88.1 L616.0,87.2" data-name="delta 近似" data-v="-8.54,-8.39,-8.25,-8.11,-7.97,-7.82,-7.68,-7.54,-7.40,-7.25,-7.11,-6.97,-6.83,-6.69,-6.54,-6.40,-6.26,-6.12,-5.97,-5.83,-5.69,-5.55,-5.41,-5.26,-5.12,-4.98,-4.84,-4.69,-4.55,-4.41,-4.27,-4.13,-3.98,-3.84,-3.70,-3.56,-3.41,-3.27,-3.13,-2.99,-2.84,-2.70,-2.56,-2.42,-2.28,-2.13,-1.99,-1.85,-1.71,-1.56,-1.42,-1.28,-1.14,-1.00,-0.85,-0.71,-0.57,-0.43,-0.28,-0.14,0.00,0.14,0.28,0.43,0.57,0.71,0.85,1.00,1.14,1.28,1.42,1.56,1.71,1.85,1.99,2.13,2.28,2.42,2.56,2.70,2.84,2.99,3.13,3.27,3.41,3.56,3.70,3.84,3.98,4.13,4.27,4.41,4.55,4.69,4.84,4.98,5.12,5.26,5.41,5.55,5.69,5.83,5.97,6.12,6.26,6.40,6.54,6.69,6.83,6.97,7.11,7.25,7.40,7.54,7.68,7.82,7.97,8.11,8.25,8.39,8.54"/>
+<path class="fg-line fg-s3" d="M58.0,260.7 L60.3,260.4 L62.6,260.0 L65.0,259.7 L67.3,259.3 L69.6,258.9 L72.0,258.6 L74.3,258.2 L76.6,257.8 L78.9,257.4 L81.2,257.0 L83.6,256.6 L85.9,256.2 L88.2,255.8 L90.5,255.4 L92.9,255.0 L95.2,254.6 L97.5,254.2 L99.8,253.7 L102.2,253.3 L104.5,252.9 L106.8,252.4 L109.2,252.0 L111.5,251.6 L113.8,251.1 L116.1,250.7 L118.5,250.2 L120.8,249.7 L123.1,249.3 L125.4,248.8 L127.8,248.3 L130.1,247.9 L132.4,247.4 L134.7,246.9 L137.1,246.4 L139.4,245.9 L141.7,245.4 L144.0,244.9 L146.3,244.4 L148.7,243.9 L151.0,243.4 L153.3,242.9 L155.6,242.3 L158.0,241.8 L160.3,241.3 L162.6,240.7 L164.9,240.2 L167.3,239.7 L169.6,239.1 L171.9,238.6 L174.2,238.0 L176.6,237.5 L178.9,236.9 L181.2,236.3 L183.6,235.7 L185.9,235.2 L188.2,234.6 L190.5,234.0 L192.8,233.4 L195.2,232.8 L197.5,232.2 L199.8,231.6 L202.2,231.0 L204.5,230.4 L206.8,229.8 L209.1,229.2 L211.5,228.6 L213.8,227.9 L216.1,227.3 L218.4,226.7 L220.8,226.0 L223.1,225.4 L225.4,224.7 L227.7,224.1 L230.1,223.4 L232.4,222.8 L234.7,222.1 L237.0,221.4 L239.3,220.8 L241.7,220.1 L244.0,219.4 L246.3,218.7 L248.7,218.1 L251.0,217.4 L253.3,216.7 L255.6,216.0 L257.9,215.3 L260.3,214.6 L262.6,213.8 L264.9,213.1 L267.2,212.4 L269.6,211.7 L271.9,210.9 L274.2,210.2 L276.6,209.5 L278.9,208.7 L281.2,208.0 L283.5,207.2 L285.9,206.5 L288.2,205.7 L290.5,205.0 L292.8,204.2 L295.1,203.4 L297.5,202.7 L299.8,201.9 L302.1,201.1 L304.4,200.3 L306.8,199.5 L309.1,198.7 L311.4,197.9 L313.8,197.1 L316.1,196.3 L318.4,195.5 L320.7,194.7 L323.1,193.9 L325.4,193.0 L327.7,192.2 L330.0,191.4 L332.3,190.5 L334.7,189.7 L337.0,188.9 L339.3,188.0 L341.6,187.2 L344.0,186.3 L346.3,185.4 L348.6,184.6 L350.9,183.7 L353.3,182.8 L355.6,182.0 L357.9,181.1 L360.2,180.2 L362.6,179.3 L364.9,178.4 L367.2,177.5 L369.6,176.6 L371.9,175.7 L374.2,174.8 L376.5,173.9 L378.8,172.9 L381.2,172.0 L383.5,171.1 L385.8,170.2 L388.1,169.2 L390.5,168.3 L392.8,167.3 L395.1,166.4 L397.4,165.4 L399.8,164.5 L402.1,163.5 L404.4,162.6 L406.8,161.6 L409.1,160.6 L411.4,159.6 L413.7,158.7 L416.1,157.7 L418.4,156.7 L420.7,155.7 L423.0,154.7 L425.4,153.7 L427.7,152.7 L430.0,151.7 L432.3,150.7 L434.7,149.7 L437.0,148.6 L439.3,147.6 L441.6,146.6 L443.9,145.5 L446.3,144.5 L448.6,143.5 L450.9,142.4 L453.2,141.4 L455.6,140.3 L457.9,139.2 L460.2,138.2 L462.6,137.1 L464.9,136.0 L467.2,135.0 L469.5,133.9 L471.9,132.8 L474.2,131.7 L476.5,130.6 L478.8,129.5 L481.1,128.4 L483.5,127.3 L485.8,126.2 L488.1,125.1 L490.4,124.0 L492.8,122.9 L495.1,121.7 L497.4,120.6 L499.8,119.5 L502.1,118.3 L504.4,117.2 L506.7,116.0 L509.1,114.9 L511.4,113.7 L513.7,112.6 L516.0,111.4 L518.3,110.3 L520.7,109.1 L523.0,107.9 L525.3,106.7 L527.6,105.5 L530.0,104.4 L532.3,103.2 L534.6,102.0 L537.0,100.8 L539.3,99.6 L541.6,98.4 L543.9,97.1 L546.2,95.9 L548.6,94.7 L550.9,93.5 L553.2,92.3 L555.5,91.0 L557.9,89.8 L560.2,88.5 L562.5,87.3 L564.9,86.0 L567.2,84.8 L569.5,83.5 L571.8,82.3 L574.1,81.0 L576.5,79.7 L578.8,78.5 L581.1,77.2 L583.5,75.9 L585.8,74.6 L588.1,73.3 L590.4,72.0 L592.8,70.7 L595.1,69.4 L597.4,68.1 L599.7,66.8 L602.0,65.5 L604.4,64.2 L606.7,62.9 L609.0,61.5 L611.4,60.2 L613.7,58.9 L616.0,57.5" data-name="delta-gamma 近似" data-v="-6.04,-5.98,-5.92,-5.85,-5.79,-5.73,-5.66,-5.59,-5.52,-5.45,-5.38,-5.30,-5.23,-5.15,-5.08,-5.00,-4.92,-4.83,-4.75,-4.67,-4.58,-4.49,-4.40,-4.31,-4.22,-4.13,-4.03,-3.94,-3.84,-3.74,-3.64,-3.54,-3.44,-3.34,-3.23,-3.12,-3.01,-2.90,-2.79,-2.68,-2.57,-2.45,-2.34,-2.22,-2.10,-1.98,-1.86,-1.73,-1.61,-1.48,-1.35,-1.22,-1.09,-0.96,-0.83,-0.69,-0.56,-0.42,-0.28,-0.14,0.00,0.14,0.29,0.43,0.58,0.73,0.88,1.03,1.18,1.34,1.49,1.65,1.81,1.97,2.13,2.29,2.45,2.62,2.79,2.95,3.12,3.29,3.47,3.64,3.81,3.99,4.17,4.35,4.53,4.71,4.89,5.08,5.26,5.45,5.64,5.83,6.02,6.21,6.41,6.60,6.80,7.00,7.20,7.40,7.60,7.81,8.01,8.22,8.43,8.64,8.85,9.06,9.27,9.49,9.70,9.92,10.14,10.36,10.58,10.81,11.03"/>
+<path class="fg-line fg-s1" d="M58.0,259.5 L60.3,259.2 L62.6,258.8 L65.0,258.5 L67.3,258.1 L69.6,257.8 L72.0,257.4 L74.3,257.1 L76.6,256.7 L78.9,256.3 L81.2,255.9 L83.6,255.6 L85.9,255.2 L88.2,254.8 L90.5,254.4 L92.9,254.0 L95.2,253.6 L97.5,253.2 L99.8,252.8 L102.2,252.4 L104.5,252.0 L106.8,251.5 L109.2,251.1 L111.5,250.7 L113.8,250.3 L116.1,249.8 L118.5,249.4 L120.8,248.9 L123.1,248.5 L125.4,248.0 L127.8,247.6 L130.1,247.1 L132.4,246.7 L134.7,246.2 L137.1,245.7 L139.4,245.2 L141.7,244.8 L144.0,244.3 L146.3,243.8 L148.7,243.3 L151.0,242.8 L153.3,242.3 L155.6,241.8 L158.0,241.3 L160.3,240.8 L162.6,240.2 L164.9,239.7 L167.3,239.2 L169.6,238.7 L171.9,238.1 L174.2,237.6 L176.6,237.0 L178.9,236.5 L181.2,235.9 L183.6,235.4 L185.9,234.8 L188.2,234.2 L190.5,233.7 L192.8,233.1 L195.2,232.5 L197.5,231.9 L199.8,231.3 L202.2,230.7 L204.5,230.2 L206.8,229.5 L209.1,228.9 L211.5,228.3 L213.8,227.7 L216.1,227.1 L218.4,226.5 L220.8,225.8 L223.1,225.2 L225.4,224.6 L227.7,223.9 L230.1,223.3 L232.4,222.6 L234.7,222.0 L237.0,221.3 L239.3,220.7 L241.7,220.0 L244.0,219.3 L246.3,218.6 L248.7,218.0 L251.0,217.3 L253.3,216.6 L255.6,215.9 L257.9,215.2 L260.3,214.5 L262.6,213.8 L264.9,213.1 L267.2,212.3 L269.6,211.6 L271.9,210.9 L274.2,210.2 L276.6,209.4 L278.9,208.7 L281.2,208.0 L283.5,207.2 L285.9,206.5 L288.2,205.7 L290.5,204.9 L292.8,204.2 L295.1,203.4 L297.5,202.6 L299.8,201.9 L302.1,201.1 L304.4,200.3 L306.8,199.5 L309.1,198.7 L311.4,197.9 L313.8,197.1 L316.1,196.3 L318.4,195.5 L320.7,194.7 L323.1,193.9 L325.4,193.0 L327.7,192.2 L330.0,191.4 L332.3,190.5 L334.7,189.7 L337.0,188.9 L339.3,188.0 L341.6,187.2 L344.0,186.3 L346.3,185.4 L348.6,184.6 L350.9,183.7 L353.3,182.8 L355.6,182.0 L357.9,181.1 L360.2,180.2 L362.6,179.3 L364.9,178.4 L367.2,177.5 L369.6,176.6 L371.9,175.7 L374.2,174.8 L376.5,173.9 L378.8,173.0 L381.2,172.0 L383.5,171.1 L385.8,170.2 L388.1,169.3 L390.5,168.3 L392.8,167.4 L395.1,166.4 L397.4,165.5 L399.8,164.5 L402.1,163.6 L404.4,162.6 L406.8,161.7 L409.1,160.7 L411.4,159.7 L413.7,158.7 L416.1,157.8 L418.4,156.8 L420.7,155.8 L423.0,154.8 L425.4,153.8 L427.7,152.8 L430.0,151.8 L432.3,150.8 L434.7,149.8 L437.0,148.8 L439.3,147.8 L441.6,146.8 L443.9,145.7 L446.3,144.7 L448.6,143.7 L450.9,142.7 L453.2,141.6 L455.6,140.6 L457.9,139.5 L460.2,138.5 L462.6,137.4 L464.9,136.4 L467.2,135.3 L469.5,134.3 L471.9,133.2 L474.2,132.1 L476.5,131.1 L478.8,130.0 L481.1,128.9 L483.5,127.8 L485.8,126.8 L488.1,125.7 L490.4,124.6 L492.8,123.5 L495.1,122.4 L497.4,121.3 L499.8,120.2 L502.1,119.1 L504.4,118.0 L506.7,116.9 L509.1,115.8 L511.4,114.6 L513.7,113.5 L516.0,112.4 L518.3,111.3 L520.7,110.1 L523.0,109.0 L525.3,107.9 L527.6,106.7 L530.0,105.6 L532.3,104.5 L534.6,103.3 L537.0,102.2 L539.3,101.0 L541.6,99.9 L543.9,98.7 L546.2,97.5 L548.6,96.4 L550.9,95.2 L553.2,94.0 L555.5,92.9 L557.9,91.7 L560.2,90.5 L562.5,89.3 L564.9,88.1 L567.2,87.0 L569.5,85.8 L571.8,84.6 L574.1,83.4 L576.5,82.2 L578.8,81.0 L581.1,79.8 L583.5,78.6 L585.8,77.4 L588.1,76.2 L590.4,75.0 L592.8,73.7 L595.1,72.5 L597.4,71.3 L599.7,70.1 L602.0,68.9 L604.4,67.6 L606.7,66.4 L609.0,65.2 L611.4,63.9 L613.7,62.7 L616.0,61.5" data-name="完全重估值" data-v="-5.94,-5.88,-5.82,-5.76,-5.70,-5.63,-5.57,-5.51,-5.44,-5.37,-5.30,-5.23,-5.16,-5.08,-5.01,-4.93,-4.86,-4.78,-4.70,-4.61,-4.53,-4.45,-4.36,-4.27,-4.18,-4.09,-4.00,-3.91,-3.81,-3.72,-3.62,-3.52,-3.42,-3.32,-3.21,-3.11,-3.00,-2.89,-2.78,-2.67,-2.56,-2.44,-2.33,-2.21,-2.09,-1.97,-1.85,-1.73,-1.60,-1.48,-1.35,-1.22,-1.09,-0.96,-0.83,-0.69,-0.56,-0.42,-0.28,-0.14,0.00,0.14,0.29,0.43,0.58,0.73,0.88,1.03,1.18,1.34,1.49,1.65,1.80,1.96,2.12,2.28,2.45,2.61,2.78,2.94,3.11,3.28,3.45,3.62,3.79,3.97,4.14,4.32,4.50,4.67,4.85,5.03,5.22,5.40,5.58,5.77,5.95,6.14,6.33,6.52,6.71,6.90,7.09,7.28,7.48,7.67,7.87,8.06,8.26,8.46,8.66,8.86,9.06,9.26,9.47,9.67,9.87,10.08,10.29,10.49,10.70"/>
+<text class="fg-lab" x="67.3" y="75.8" text-anchor="start">曲线向上弯：下跌时跌得比直线少，</text>
+<text class="fg-lab" x="67.3" y="91.8" text-anchor="start">上涨时涨得比直线多</text>
+<text class="fg-lab" x="606.7" y="260.3" text-anchor="end">delta 近似是切线</text>
+<line class="fg-line fg-s2" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">delta 近似</text>
+<line class="fg-line fg-s3" x1="168" y1="12" x2="186" y2="12"/>
+<text class="fg-lab" x="192" y="16">delta-gamma 近似</text>
+<line class="fg-line fg-s1" x1="319" y1="12" x2="337" y2="12"/>
+<text class="fg-lab" x="343" y="16">完全重估值</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">股价变动（元）</text>
+<text class="fg-tick" x="8" y="34">期权价值变动（元）</text>
+</svg>
+<figcaption>图 1　股价变动时期权价值的变动。蓝线是完全重估值，橙线是 delta 近似（切线），青线是 delta-gamma 近似。把鼠标移到图上可以比较三种算法在任一股价变动下的结果。</figcaption>
+</figure>
+<p>图 1 把两张表画在了一起。橙色的直线在原点与蓝色的曲线相切，离原点越远，两者分得越开；青线在正负 10 元以内与蓝线几乎重合。期权多头的亏损看图的左半边，空头的亏损看右半边（把纵轴的符号反过来）。</p>
+<p><strong>为什么多头高估、空头低估</strong>。期权价值对股价的曲线是向上弯的（凸的）。股价下跌时，Delta 随之变小，期权跌得越来越慢，实际损失小于按初始 Delta 推算的损失；股价上涨时，Delta 变大，期权涨得越来越快。多头两头占便宜，空头两头吃亏。</p>
+<p><strong>分布的形状</strong>。即使股价变动是对称的正态分布，期权头寸的损益分布也不对称：</p>
+<ul>
+<li>期权多头（正 Gamma）：损失有限、盈利拉长，损益分布<strong>右偏</strong>（正偏）。</li>
+<li>期权空头（负 Gamma）：盈利有限、损失拉长，损益分布<strong>左偏</strong>（负偏）。</li>
+</ul>
+<p>delta-normal 法把损益当成对称的正态分布，自然看不到这种偏斜。delta-gamma 近似得到的损益分布也不再是正态分布，核心概念第 4 节那个“把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mtext mathvariant="normal">VaR</mtext><mi>S</mi></msub><annotation encoding="application/x-tex">\text{VaR}_S</annotation></semantics></math> 直接代入”的公式只适用于单个期权这种损益随标的单调变化的头寸。对于损益不单调的组合（例如同时买入看涨和看跌期权的跨式组合，最坏的情形是股价不动），就必须用模拟加完全重估值。</p>
+<h3 id="6-蒙特卡洛法的直观理解和代价">6. 蒙特卡洛法的直观理解和代价</h3>
+<p>蒙特卡洛法相当于“自己造历史”：历史模拟法只有过去几百天的真实情景，蒙特卡洛法可以按设定的分布生成任意多个情景，其中可以包含历史上没出现过的情形，可以用厚尾分布，也可以让波动率随时间变化。</p>
+<p>以一个只含一只股票和它的期权的组合为例，求 10 天 VaR：</p>
+<ol type="1">
+<li>假设股价服从几何布朗运动，由年波动率算出 10 天的波动率。</li>
+<li>抽一个标准正态随机数，算出 10 天后的股价。</li>
+<li>用期权定价模型算出 10 天后（剩余期限少了 10 天）每个期权的价值，加总得到组合价值，减去今天的价值。</li>
+<li>重复 10,000 次，把 10,000 个损益排序，第 100 大的损失就是 99% VaR。</li>
+</ol>
+<p>代价有两个。一是计算量：模拟结果的标准误与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msqrt><mi>N</mi></msqrt></mrow><annotation encoding="application/x-tex">1/\sqrt{N}</annotation></semantics></math> 成正比（数量分析的模拟一章讲过），精度要提高 10 倍，次数要增加 100 倍，每次都要对整个组合重估值。二是模型风险：情景是从假设的分布里生成的，分布或参数设错了，结果再精确也没有意义。如果假设的仍是常数波动率的正态分布，蒙特卡洛法只解决了非线性问题，并没有解决厚尾问题。</p>
+<h3 id="7-时间换算的算例和前提">7. 时间换算的算例和前提</h3>
+<p>某组合 1 天 95% VaR 为 100 万元。假设日收益率独立同分布、服从均值为零的正态分布，求 10 天 99% VaR。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><msqrt><mn>10</mn></msqrt><mo>×</mo><mfrac><mn>2.326</mn><mn>1.645</mn></mfrac><mo>=</mo><mn>100</mn><mo>×</mo><mn>3.162</mn><mo>×</mo><mn>1.414</mn><mo>=</mo><mn>447.1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">100 \times \sqrt{10} \times \frac{2.326}{1.645} = 100 \times 3.162 \times 1.414 = 447.1 \text{ 万元}</annotation></semantics></math></p>
+<p>平方根法则来自方差的可加性：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 天的收益率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 个日收益率之和，独立时方差相加，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>T</mi><mn>2</mn></msubsup><mo>=</mo><mi>T</mi><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sigma_T^2 = T\sigma_1^2</annotation></semantics></math>，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>T</mi></msub><mo>=</mo><msub><mi>σ</mi><mn>1</mn></msub><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma_T = \sigma_1\sqrt{T}</annotation></semantics></math>。它在以下情形会出错：</p>
+<ul>
+<li>日收益率正自相关（趋势）时，真实的多日风险比平方根法则算出的大；负自相关（均值回归）时则较小。</li>
+<li>当前波动率高于长期水平并会回落时，平方根法则高估多日风险；反之低估（见 VRM 3）。</li>
+<li>持有期内头寸会变化，或者期权临近到期时，简单的缩放不适用。</li>
+</ul>
+<h3 id="8-最坏情景分析">8. 最坏情景分析</h3>
+<p>VaR 说的是“平均每 100 天有 1 天损失超过 VaR”。但管理者常问的是另一个问题：未来 100 个交易日里，最坏的那一天会亏多少？</p>
+<p>这是两个不同的随机变量。前者是单日损失的分位数，后者是 100 个单日损失中的最大值。假设日收益率独立，服从均值为零、标准差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 的正态分布，可以算出 100 天里最坏一天的分布：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>损失（以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 为单位）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 天 99% VaR</td>
+<td>2.33</td>
+</tr>
+<tr>
+<td>100 天里最坏一天损失的中位数</td>
+<td>2.46</td>
+</tr>
+<tr>
+<td>100 天里最坏一天损失的 99% 分位数</td>
+<td>3.72</td>
+</tr>
+</tbody>
+</table></div>
+<p>算法：100 天里每一天的损失都不超过 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> 的概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi mathvariant="normal">Φ</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mi>/</mi><mi>σ</mi><mo stretchy="false" form="postfix">)</mo><msup><mo stretchy="false" form="postfix">]</mo><mn>100</mn></msup></mrow><annotation encoding="application/x-tex">[\Phi(x/\sigma)]^{100}</annotation></semantics></math>。令它等于 0.5，解出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Φ</mi><mo>=</mo><mn>0.9931</mn></mrow><annotation encoding="application/x-tex">\Phi = 0.9931</annotation></semantics></math>，对应 2.46 个标准差；令它等于 0.99，解出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Φ</mi><mo>=</mo><mn>0.9999</mn></mrow><annotation encoding="application/x-tex">\Phi = 0.9999</annotation></semantics></math>，对应 3.72 个标准差。</p>
+<p>解读：在 100 天里，最坏一天的损失有一半的可能超过 2.46 个标准差，这与 99% VaR 相近并不意外，因为 100 天里本来就预期有 1 天突破 VaR。但如果想有 99% 的把握覆盖住这 100 天里最坏的一天，需要的资本是 3.72 个标准差，比 VaR 高 60%。最坏情景分析提醒管理者：VaR 是“经常会被突破”的数，按 VaR 准备资本并不能保证撑过最坏的日子。它是 VaR 的补充，实际中通常用模拟来做。</p>
+<h3 id="9-相关性失效与压力下的-var">9. 相关性失效与压力下的 VaR</h3>
+<p>沿用第 3 节的两只股票。平时相关系数为 0.3，组合的 1 天 99% VaR 为 31.91 万元。假设危机中相关系数升到 0.9，波动率暂时不变：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>P</mi></msub><mo>=</mo><msqrt><mrow><mn>81</mn><mo>+</mo><mn>64</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.9</mn><mo>×</mo><mn>9</mn><mo>×</mo><mn>8</mn></mrow></msqrt><mo>=</mo><msqrt><mn>274.6</mn></msqrt><mo>=</mo><mn>16.57</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow><mo>,</mo><mspace width="2.0em"></mspace><msub><mtext mathvariant="normal">VaR</mtext><mi>P</mi></msub><mo>=</mo><mn>2.326</mn><mo>×</mo><mn>16.57</mn><mo>=</mo><mn>38.54</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\sigma_P = \sqrt{81 + 64 + 2 \times 0.9 \times 9 \times 8} = \sqrt{274.6} = 16.57 \text{ 万元}, \qquad \text{VaR}_P = 2.326 \times 16.57 = 38.54 \text{ 万元}</annotation></semantics></math></p>
+<p>VaR 上升了 21%，几乎等于未分散的 VaR（39.54 万元）。现实中危机时波动率也会同时上升，如果两只股票的波动率各翻一倍，VaR 会是 77 万元，是平时的 2.4 倍。</p>
+<p>这就是相关性失效：分散化在最需要它的时候消失。原因是危机中所有风险资产受同一个因素支配，即投资者集体抛售、流动性枯竭。平时驱动各资产的那些各不相同的因素，这时都退居次要。</p>
+<p>两个历史例子：</p>
+<ul>
+<li><strong>1998 年长期资本管理公司（LTCM）</strong>。它的头寸分布在多个国家、多种资产上，按历史相关系数看高度分散。俄罗斯债务违约后，全球投资者同时逃向高质量资产，它所有的“买入低流动性资产、卖出高流动性资产”的头寸一起亏损，相关性接近 1。</li>
+<li><strong>2007～2008 年金融危机</strong>。危机前几年市场异常平静，用这段数据算出的 VaR 很低。2007 年下半年起，许多银行的交易账户在一年里突破 VaR 的次数远多于模型预期。</li>
+</ul>
+<p>监管的应对是压力 VaR：不管最近的市场多平静，银行都要另外用历史上一段显著承压的 12 个月的数据，对<strong>当前的组合</strong>算一次 VaR（方法通常是历史模拟法），并为它计提资本。压力 VaR 与普通 VaR 的差别只在情景取自哪个时期；用同样的做法也可以得到压力 ES。它与压力测试的区别是：压力 VaR 仍然是一个带置信水平的分位数，压力测试则是给定一个具体情景直接算损失，不涉及概率。</p>
+<h3 id="10-与其他章节的联系">10. 与其他章节的联系</h3>
+<ul>
+<li><strong>VRM 1</strong>：本章算出的损益分布，用上一章的定义取分位数和尾部均值。</li>
+<li><strong>VRM 3</strong>：delta-normal 法和蒙特卡洛法里的波动率、相关系数怎样估计和更新，是下一章的主题。</li>
+<li><strong>本科目后面的章节</strong>：期权的 Delta 和 Gamma 来自期权定价和希腊字母两部分；债券的久期和凸度来自固定收益部分。本章只把它们当作已知的敏感度来用。</li>
+<li><strong>数量分析</strong>：多元正态分布下线性组合的方差、模拟方法和标准误，都已讲过。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　历史模拟法读数</strong></p>
+<p>某组合用 400 个历史情景做历史模拟。损失最大的 6 个情景依次为（万元）：190、165、150、138、120、115。求 1 天 99% 的 VaR 和 ES。</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>400</mn><mo>×</mo><mn>1</mn><mi>%</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">400 \times 1\% = 4</annotation></semantics></math>，VaR 是第 4 大的损失，138 万元。ES 是比它更大的 3 个损失的平均值：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">ES</mtext><mo>=</mo><mfrac><mrow><mn>190</mn><mo>+</mo><mn>165</mn><mo>+</mo><mn>150</mn></mrow><mn>3</mn></mfrac><mo>=</mo><mn>168.3</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{ES} = \frac{190 + 165 + 150}{3} = 168.3 \text{ 万元}</annotation></semantics></math></p>
+<p><strong>例 2　卖出期权的 delta-gamma VaR</strong></p>
+<p>沿用深入理解第 4 节的期权：标的股价 50 元，日波动率 2%，Delta 为 0.6。再给出 Gamma 为 0.08。某交易员<strong>卖出</strong>了 10,000 份。求 1 天 95% VaR。</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mi>S</mi></msub><mo>=</mo><mn>1.645</mn></mrow><annotation encoding="application/x-tex">\text{VaR}_S = 1.645</annotation></semantics></math> 元。空头的 Gamma 为负，修正项是加上的：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>,</mo><mn>000</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.6</mn><mo>×</mo><mn>1.645</mn><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>0.08</mn><mo>×</mo><msup><mn>1.645</mn><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>10</mn><mo>,</mo><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.987</mn><mo>+</mo><mn>0.108</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>10</mn><mo>,</mo><mn>952</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">10{,}000 \times \left(0.6 \times 1.645 + \frac{1}{2} \times 0.08 \times 1.645^2\right) = 10{,}000 \times (0.987 + 0.108) = 10{,}952 \text{ 元}</annotation></semantics></math></p>
+<p>如果是买入 10,000 份，VaR 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>,</mo><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.987</mn><mo>−</mo><mn>0.108</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>8</mn><mo>,</mo><mn>788</mn></mrow><annotation encoding="application/x-tex">10{,}000 \times (0.987 - 0.108) = 8{,}788</annotation></semantics></math> 元。delta-normal 法对两者给出同一个数 9,870 元。</p>
+<p><strong>例 3　持有期换算</strong></p>
+<p>某组合的 1 天 99% VaR 为 200 万元。在独立同分布的正态假设下，10 天 99% VaR 为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mo>×</mo><msqrt><mn>10</mn></msqrt><mo>=</mo><mn>632.5</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">200 \times \sqrt{10} = 632.5 \text{ 万元}</annotation></semantics></math></p>
+<p>注意是乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>10</mn></msqrt><mo>=</mo><mn>3.162</mn></mrow><annotation encoding="application/x-tex">\sqrt{10} = 3.162</annotation></semantics></math>，不是乘以 10。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>历史模拟法用的是历史的<strong>变动</strong>（通常是百分比变动）施加到今天的水平上，不是直接用历史的水平。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> 个情景、置信水平 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>，VaR 取第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(1 - \alpha)</annotation></semantics></math> 大的损失。500 个情景的 99% VaR 是第 5 大，不是第 1 大，也不是第 495 大的“收益”。</li>
+<li>期权的 delta-normal VaR 要乘以 Delta。直接用标的资产的 VaR 会严重高估。</li>
+<li>Gamma 修正的方向：期权<strong>多头</strong>减去 Gamma 项，<strong>空头</strong>加上 Gamma 项。不论看涨还是看跌，买入期权的 Gamma 都是正的。</li>
+<li>delta-normal 法对期权多头是高估风险，对期权空头是低估风险，不要笼统地说“低估”。</li>
+<li>组合 VaR 不是各头寸 VaR 的简单相加，除非相关系数为 1。算两资产组合时别漏掉交叉项里的系数 2。</li>
+<li>持有期换算乘的是时间的<strong>平方根</strong>；同时换置信水平时，再乘以两个分位数之比。两个换算都依赖正态和独立同分布的假设。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某银行用 300 个历史情景计算 VaR。损失最大的 6 个情景依次为（万元）：95、82、76、70、61、55。按历史模拟法，1 天 99% VaR 是：</p>
+<ul>
+<li>A. 61 万元</li>
+<li>B. 70 万元</li>
+<li>C. 76 万元</li>
+<li>D. 95 万元</li>
+</ul>
+<p><strong>2.</strong> 某投资者持有 20,000 份看涨期权，每份对应 1 股。标的股价为 80 元，日波动率为 1.5%，期权的 Delta 为 0.45。用 delta-normal 法，1 天 99% VaR（单尾）最接近：</p>
+<ul>
+<li>A. 17,766 元</li>
+<li>B. 25,121 元</li>
+<li>C. 55,824 元</li>
+<li>D. 79,440 元</li>
+</ul>
+<p><strong>3.</strong> 某投资者<strong>买入</strong>了 10,000 份看涨期权，每份对应 1 股。期权的 Delta 为 0.5，Gamma 为 0.05。标的股票每股的 1 天 99% VaR 为 2 元。用 delta-gamma 近似，该头寸的 1 天 99% VaR 是：</p>
+<ul>
+<li>A. 9,000 元</li>
+<li>B. 10,000 元</li>
+<li>C. 11,000 元</li>
+<li>D. 12,000 元</li>
+</ul>
+<p><strong>4.</strong> 某组合由两个头寸构成，它们单独的 1 天 95% VaR 分别为 30 万元和 40 万元，两者收益率的相关系数为 0.5。在 delta-normal 法下，组合的 1 天 95% VaR 最接近：</p>
+<ul>
+<li>A. 36.1 万元</li>
+<li>B. 50.0 万元</li>
+<li>C. 60.8 万元</li>
+<li>D. 70.0 万元</li>
+</ul>
+<p><strong>5.</strong> 某债券组合市值 5,000 万元，修正久期为 4.5。收益率日变动的标准差为 5 个基点。忽略凸度，1 天 95% VaR（单尾）最接近：</p>
+<ul>
+<li>A. 11.3 万元</li>
+<li>B. 18.5 万元</li>
+<li>C. 26.2 万元</li>
+<li>D. 58.5 万元</li>
+</ul>
+<p><strong>6.</strong> 以下哪个组合最不适合用 delta-normal 法计算 VaR？</p>
+<ul>
+<li>A. 由 50 只大盘股构成的股票组合</li>
+<li>B. 用外汇远期对冲了汇率风险的外国股票组合</li>
+<li>C. 短久期的国债组合</li>
+<li>D. 卖出临近到期的平值看涨期权和看跌期权构成的组合</li>
+</ul>
+<p><strong>7.</strong> 与历史模拟法相比，蒙特卡洛法的主要优点是：</p>
+<ul>
+<li>A. 可以生成历史上没有出现过的情景，并可自行指定风险因子的分布</li>
+<li>B. 不需要对风险因子的分布做任何假设</li>
+<li>C. 计算量更小</li>
+<li>D. 不存在模型风险</li>
+</ul>
+<p><strong>8.</strong> 某组合的 1 天 95% VaR 为 100 万元。假设日收益率独立同分布且服从均值为零的正态分布，10 天 99% VaR 最接近：</p>
+<ul>
+<li>A. 141.4 万元</li>
+<li>B. 316.2 万元</li>
+<li>C. 447.1 万元</li>
+<li>D. 1,414.0 万元</li>
+</ul>
+<p><strong>9.</strong> 某交易台的组合主要由<strong>卖出</strong>的期权构成。如果用 delta-normal 法计算它的 VaR，结果最可能：</p>
+<ul>
+<li>A. 低估风险，因为空头的负 Gamma 使标的价格大幅变动时的损失超过按 Delta 推算的水平</li>
+<li>B. 高估风险，因为空头的负 Gamma 使标的价格大幅变动时的损失小于按 Delta 推算的水平</li>
+<li>C. 准确，因为 Delta 已经反映了期权的全部价格风险</li>
+<li>D. 高估风险，因为期权空头收到的权利金可以抵消损失</li>
+</ul>
+<p><strong>10.</strong> 关于相关性失效，以下哪项正确？</p>
+<ul>
+<li>A. 它指危机时各类资产的相关系数趋近于零，分散化效果增强</li>
+<li>B. 它只影响历史模拟法，不影响 delta-normal 法</li>
+<li>C. 它使按平时数据估计的 VaR 高估了危机时的风险</li>
+<li>D. 它指危机时风险资产的相关性显著上升，按平时相关系数算出的分散化收益不再成立</li>
+</ul>
+<p><strong>11.</strong> 关于压力 VaR，以下哪项正确？</p>
+<ul>
+<li>A. 它是把普通 VaR 乘以一个固定的监管乘数得到的</li>
+<li>B. 它用历史上一段显著承压时期的市场数据，对当前的组合计算 VaR</li>
+<li>C. 它对危机时期银行当时持有的组合计算 VaR</li>
+<li>D. 它给出的是某个特定假想情景下的损失，不涉及置信水平</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>300</mn><mo>×</mo><mn>1</mn><mi>%</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">300 \times 1\% = 3</annotation></semantics></math>，取第 3 大的损失 76 万元。D 是最大损失，对应的置信水平远高于 99%；B 和 A 分别是第 4、第 5 大的损失。</p>
+<p><strong>2. B。</strong> 每股的 VaR 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.326</mn><mo>×</mo><mn>1.5</mn><mi>%</mi><mo>×</mo><mn>80</mn><mo>=</mo><mn>2.791</mn></mrow><annotation encoding="application/x-tex">2.326 \times 1.5\% \times 80 = 2.791</annotation></semantics></math> 元，期权头寸的 VaR 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.45</mn><mo>×</mo><mn>2.791</mn><mo>=</mo><mn>25</mn><mo>,</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">20{,}000 \times 0.45 \times 2.791 = 25{,}121</annotation></semantics></math> 元。C 没有乘 Delta，把期权当成了股票；A 用了 95% 的分位数 1.645；D 多乘了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>10</mn></msqrt><annotation encoding="application/x-tex">\sqrt{10}</annotation></semantics></math>。</p>
+<p><strong>3. A。</strong> 多头的 Gamma 为正，修正项是减去的：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>,</mo><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo>×</mo><mn>2</mn><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>0.05</mn><mo>×</mo><msup><mn>2</mn><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>10</mn><mo>,</mo><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>9</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">10{,}000 \times (0.5 \times 2 - \frac{1}{2} \times 0.05 \times 2^2) = 10{,}000 \times (1 - 0.1) = 9{,}000</annotation></semantics></math> 元。B 是 delta-normal 的结果；C 把修正项加了上去，那是空头的 VaR；D 加了修正项且漏掉了系数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>1</mn><mn>2</mn></mfrac><annotation encoding="application/x-tex">\frac{1}{2}</annotation></semantics></math>。</p>
+<p><strong>4. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><msup><mn>30</mn><mn>2</mn></msup><mo>+</mo><msup><mn>40</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.5</mn><mo>×</mo><mn>30</mn><mo>×</mo><mn>40</mn></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>3</mn><mo>,</mo><mn>700</mn></mrow></msqrt><mo>=</mo><mn>60.8</mn></mrow><annotation encoding="application/x-tex">\sqrt{30^2 + 40^2 + 2 \times 0.5 \times 30 \times 40} = \sqrt{3{,}700} = 60.8</annotation></semantics></math> 万元。D 是直接相加，只在相关系数为 1 时成立；B 是相关系数为 0 时的结果；A 把交叉项的符号弄反了。</p>
+<p><strong>5. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.5</mn><mo>×</mo><mn>5</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>1.645</mn><mo>×</mo><mn>0.0005</mn><mo>=</mo><mn>18.5</mn></mrow><annotation encoding="application/x-tex">4.5 \times 5{,}000 \times 1.645 \times 0.0005 = 18.5</annotation></semantics></math> 万元。A 没有乘分位数，只是一个标准差的损失；C 用了 99% 的分位数；D 多乘了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>10</mn></msqrt><annotation encoding="application/x-tex">\sqrt{10}</annotation></semantics></math>。</p>
+<p><strong>6. D。</strong> 卖出跨式组合的 Delta 接近零，但负 Gamma 很大，临近到期时尤其如此。delta-normal 法会给出接近零的 VaR，而股价向任一方向大幅变动都会造成大额损失。A、B、C 都是线性或近似线性的组合。</p>
+<p><strong>7. A。</strong> 蒙特卡洛法的情景由设定的分布生成，不限于历史上出现过的变动。B 说的是历史模拟法的特点；C 错，蒙特卡洛法的计算量最大；D 错，它依赖所选的分布和参数，模型风险正是它的主要缺点。</p>
+<p><strong>8. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><msqrt><mn>10</mn></msqrt><mo>×</mo><mn>2.326</mn><mi>/</mi><mn>1.645</mn><mo>=</mo><mn>447.1</mn></mrow><annotation encoding="application/x-tex">100 \times \sqrt{10} \times 2.326/1.645 = 447.1</annotation></semantics></math> 万元。B 只换算了持有期；A 只换算了置信水平；D 把持有期乘了 10 而不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>10</mn></msqrt><annotation encoding="application/x-tex">\sqrt{10}</annotation></semantics></math>。</p>
+<p><strong>9. A。</strong> 期权空头的 Gamma 为负：标的价格朝不利方向变动时，Delta 的绝对值变大，损失加速扩大。delta-normal 法只用初始 Delta，所以低估风险。B 把方向说反了。D 错：权利金是已经收到的现金，不影响头寸价值随标的价格变动的幅度。</p>
+<p><strong>10. D。</strong> 危机时风险资产同时下跌，相关系数向 1 靠拢。A 把方向说反了。B 错：delta-normal 法直接使用相关系数，受影响最大；历史模拟法如果窗口内没有危机时期，同样受影响。C 错：是低估。</p>
+<p><strong>11. B。</strong> 压力 VaR 的情景来自历史上的压力时期，但组合是当前的组合。C 错在组合。A 错：它是单独计算的，不是普通 VaR 的倍数。D 描述的是压力测试，压力 VaR 仍然是带置信水平的分位数。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm01.html">上一章：VRM 1　金融风险的度量</a><a class="next" href="vrm03.html">下一章：VRM 3　波动率的度量与监控</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>估值与风险模型公式速查｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="sheet-vrm.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html" class="current" aria-current="page">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="估值与风险模型公式速查">估值与风险模型公式速查</h1>
+<p>估值与风险模型 16 章的公式和关键结论汇总，供复习和冲刺时使用。每个公式的含义、推导和算例见对应章节的讲义。</p>
+<p>常用分位数：单尾 95% 为 1.645，单尾 99% 为 2.326。除特别说明外，利率为连续复利。</p>
+<h2 id="vrm-1-金融风险的度量">VRM 1　金融风险的度量</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>正态分布下的 VaR</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>a</mi><mi>R</mi><mo>=</mo><msub><mi>z</mi><mi>α</mi></msub><mspace width="0.167em"></mspace><mi>σ</mi><mspace width="0.167em"></mspace><mi>V</mi></mrow><annotation encoding="application/x-tex">VaR = z_\alpha\,\sigma\,V</annotation></semantics></math>（均值为零时）</td>
+</tr>
+<tr>
+<td>含均值的 VaR</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>a</mi><mi>R</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>z</mi><mi>α</mi></msub><mspace width="0.167em"></mspace><mi>σ</mi><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>V</mi></mrow><annotation encoding="application/x-tex">VaR = (z_\alpha\,\sigma - \mu)\,V</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>预期亏损（ES）</td>
+<td>损失超过 VaR 时的平均损失</td>
+</tr>
+<tr>
+<td>正态分布下的 ES</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>S</mi><mo>=</mo><mi>σ</mi><mspace width="0.167em"></mspace><mstyle displaystyle="true"><mfrac><mrow><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>z</mi><mi>α</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mn>1</mn><mo>−</mo><mi>α</mi></mrow></mfrac></mstyle><mspace width="0.167em"></mspace><mi>V</mi></mrow><annotation encoding="application/x-tex">ES = \sigma\,\dfrac{\phi(z_\alpha)}{1 - \alpha}\,V</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>一致性风险度量的四条公理：单调性、平移不变性、正齐次性、次可加性。</li>
+<li>VaR 不满足次可加性；ES 满足全部四条。</li>
+<li>离散分布的 VaR：累计概率首次达到或超过置信水平处的损失。</li>
+</ul>
+<h2 id="vrm-2-var-的计算与应用">VRM 2　VaR 的计算与应用</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>历史模拟法</td>
+<td>N 个情景，取第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(1 - \alpha)</annotation></semantics></math> 大的损失</td>
+</tr>
+<tr>
+<td>delta-normal（期权）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>a</mi><mi>R</mi><mo>≈</mo><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="postfix">|</mo><mo>×</mo><mi>V</mi><mi>a</mi><msub><mi>R</mi><mtext mathvariant="normal">标的</mtext></msub></mrow><annotation encoding="application/x-tex">VaR \approx \lvert \Delta \rvert \times VaR_{\text{标的}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>delta-normal（债券）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>a</mi><mi>R</mi><mo>≈</mo><mi>D</mi><mo>×</mo><mi>P</mi><mo>×</mo><msub><mi>z</mi><mi>α</mi></msub><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>y</mi></msub></mrow><annotation encoding="application/x-tex">VaR \approx D \times P \times z_\alpha\,\sigma_y</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>delta-gamma（期权多头）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>a</mi><mi>R</mi><mo>≈</mo><mi mathvariant="normal">Δ</mi><mo>×</mo><mi>V</mi><mi>a</mi><msub><mi>R</mi><mi>S</mi></msub><mo>−</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi mathvariant="normal">Γ</mi><mo>×</mo><mi>V</mi><mi>a</mi><msubsup><mi>R</mi><mi>S</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">VaR \approx \Delta \times VaR_S - \dfrac{1}{2}\Gamma \times VaR_S^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>delta-gamma（期权空头）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>a</mi><mi>R</mi><mo>≈</mo><mi mathvariant="normal">Δ</mi><mo>×</mo><mi>V</mi><mi>a</mi><msub><mi>R</mi><mi>S</mi></msub><mo>+</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi mathvariant="normal">Γ</mi><mo>×</mo><mi>V</mi><mi>a</mi><msubsup><mi>R</mi><mi>S</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">VaR \approx \Delta \times VaR_S + \dfrac{1}{2}\Gamma \times VaR_S^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>两头寸的组合 VaR</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi>V</mi><mi>a</mi><msubsup><mi>R</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>V</mi><mi>a</mi><msubsup><mi>R</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mi>ρ</mi><mspace width="0.167em"></mspace><mi>V</mi><mi>a</mi><msub><mi>R</mi><mn>1</mn></msub><mi>V</mi><mi>a</mi><msub><mi>R</mi><mn>2</mn></msub></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{VaR_1^2 + VaR_2^2 + 2\rho\,VaR_1VaR_2}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>持有期换算</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>a</mi><msub><mi>R</mi><mi>T</mi></msub><mo>=</mo><mi>V</mi><mi>a</mi><msub><mi>R</mi><mn>1</mn></msub><mo>×</mo><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">VaR_T = VaR_1 \times \sqrt{T}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>置信水平换算</td>
+<td>乘以两个分位数之比，如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.326</mn><mi>/</mi><mn>1.645</mn></mrow><annotation encoding="application/x-tex">2.326/1.645</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>线性组合用 delta-normal 法；含期权的非线性组合用完全重估值、蒙特卡洛法或历史模拟法。</li>
+<li>delta-normal 法对期权空头低估风险，对期权多头高估风险。</li>
+<li>压力 VaR：用历史压力时期的数据对当前组合计算 VaR。</li>
+</ul>
+<h2 id="vrm-3-波动率的度量与监控">VRM 3　波动率的度量与监控</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EWMA</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mi>λ</mi><mspace width="0.167em"></mspace><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>u</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sigma_n^2 = \lambda\,\sigma_{n-1}^2 + (1 - \lambda)\,u_{n-1}^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>GARCH(1,1)</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mi>ω</mi><mo>+</mo><mi>α</mi><mspace width="0.167em"></mspace><msubsup><mi>u</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mi>β</mi><mspace width="0.167em"></mspace><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sigma_n^2 = \omega + \alpha\,u_{n-1}^2 + \beta\,\sigma_{n-1}^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>长期方差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>L</mi></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>ω</mi><mrow><mn>1</mn><mo>−</mo><mi>α</mi><mo>−</mo><mi>β</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">V_L = \dfrac{\omega}{1 - \alpha - \beta}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>GARCH 的多步预测</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>+</mo><mi>t</mi></mrow><mn>2</mn></msubsup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><msub><mi>V</mi><mi>L</mi></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>α</mi><mo>+</mo><mi>β</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>t</mi></msup><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>−</mo><msub><mi>V</mi><mi>L</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E[\sigma_{n+t}^2] = V_L + (\alpha + \beta)^t\,(\sigma_n^2 - V_L)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>协方差的 EWMA</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mi>o</mi><msub><mi>v</mi><mi>n</mi></msub><mo>=</mo><mi>λ</mi><mspace width="0.167em"></mspace><mi>c</mi><mi>o</mi><msub><mi>v</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>x</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><msub><mi>y</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">cov_n = \lambda\,cov_{n-1} + (1 - \lambda)\,x_{n-1}y_{n-1}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>RiskMetrics 取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.94</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.94</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 越大，对新信息的反应越慢。</li>
+<li>EWMA 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\omega = 0</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta = 1</annotation></semantics></math> 的 GARCH，没有均值回复。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">\alpha + \beta</annotation></semantics></math> 越接近 1，波动率冲击的持续性越强；要求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta &lt; 1</annotation></semantics></math>。</li>
+<li>波动率时变使无条件分布呈厚尾。</li>
+</ul>
+<h2 id="vrm-4-外部与内部信用评级">VRM 4　外部与内部信用评级</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 t 年的无条件违约概率</td>
+<td>第 t 年累计违约概率 − 第 t−1 年累计违约概率</td>
+</tr>
+<tr>
+<td>第 t 年的条件违约概率</td>
+<td>无条件违约概率 ÷ 第 t−1 年末的存活概率</td>
+</tr>
+<tr>
+<td>风险率（违约强度）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></td>
+<td>存活概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">= e^{-\lambda t}</annotation></semantics></math>，累计违约概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">= 1 - e^{-\lambda t}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>多期迁移</td>
+<td>两年迁移矩阵 = 一年迁移矩阵自乘</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>投资级：BBB−（Baa3）及以上。</li>
+<li>时点评级反映当前状况，波动大；跨周期评级更稳定，是外部评级机构的做法。</li>
+</ul>
+<h2 id="vrm-5-国家风险">VRM 5　国家风险</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主权利差与违约概率</td>
+<td>利差 ≈ 违约概率 ×（1 − 回收率）</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>国家风险的来源：经济增长周期、政治风险、法律制度、经济结构。</li>
+<li>外币债务违约更常见；本币债务也可能违约。</li>
+<li>主权评级的问题：调整滞后、存在偏向、易受羊群效应影响。</li>
+</ul>
+<h2 id="vrm-6-信用风险的度量">VRM 6　信用风险的度量</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>预期损失</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>L</mi><mo>=</mo><mi>P</mi><mi>D</mi><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">EL = PD \times LGD \times EAD</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>单笔贷款损失的标准差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mi>P</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo></mrow></msqrt><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">\sqrt{PD(1 - PD)} \times LGD \times EAD</annotation></semantics></math>（LGD 为常数时）</td>
+</tr>
+<tr>
+<td>两笔贷款的组合</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>p</mi></msub><mo>=</mo><msqrt><mrow><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>σ</mi><mn>1</mn></msub><msub><mi>σ</mi><mn>2</mn></msub></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sigma_p = \sqrt{\sigma_1^2 + \sigma_2^2 + 2\rho\,\sigma_1\sigma_2}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>n 笔相同贷款的组合</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>p</mi></msub><mo>=</mo><mi>σ</mi><msqrt><mrow><mi>n</mi><mo>+</mo><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>ρ</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sigma_p = \sigma\sqrt{n + n(n - 1)\rho}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>Vasicek 最坏情形违约率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>C</mi><mi>D</mi><mi>R</mi><mo>=</mo><mi>N</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mstyle displaystyle="true"><mfrac><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msqrt><mi>ρ</mi></msqrt><mspace width="0.167em"></mspace><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>α</mi><mo stretchy="false" form="postfix">)</mo></mrow><msqrt><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow></msqrt></mfrac></mstyle><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">WCDR = N\!\left(\dfrac{N^{-1}(PD) + \sqrt{\rho}\,N^{-1}(\alpha)}{\sqrt{1 - \rho}}\right)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>监管资本</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>W</mi><mi>C</mi><mi>D</mi><mi>R</mi><mo>−</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">(WCDR - PD) \times LGD \times EAD</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>欧拉分配</td>
+<td>各部分的风险贡献之和等于总风险</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>经济资本覆盖非预期损失；预期损失由定价和拨备覆盖。</li>
+<li>组合的预期损失可以直接相加，非预期损失不能。</li>
+</ul>
+<h2 id="vrm-7-操作风险">VRM 7　操作风险</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基本指标法</td>
+<td>过去三年中总收入为正的年份的平均值 × 15%</td>
+</tr>
+<tr>
+<td>标准法</td>
+<td>八条业务线的总收入分别乘以 12%、15% 或 18% 后相加</td>
+</tr>
+<tr>
+<td>新标准法</td>
+<td>资本 = 业务指标部分 × 内部损失乘数</td>
+</tr>
+<tr>
+<td>损失分布法</td>
+<td>频率用泊松分布，程度用对数正态分布，用蒙特卡洛模拟合成</td>
+</tr>
+<tr>
+<td>幂律</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>&gt;</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>K</mi><mspace width="0.167em"></mspace><msup><mi>x</mi><mrow><mi>−</mi><mi>α</mi></mrow></msup></mrow><annotation encoding="application/x-tex">P(X &gt; x) = K\,x^{-\alpha}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>操作风险包括法律风险，不包括战略风险和声誉风险。</li>
+<li>七类事件：内部欺诈，外部欺诈，就业制度和工作场所安全，客户、产品和业务活动，实物资产损坏，业务中断和系统故障，执行、交割和流程管理。</li>
+<li>工具：风险与控制自评估、关键风险指标、情景分析、内外部损失数据。</li>
+</ul>
+<h2 id="vrm-8-压力测试">VRM 8　压力测试</h2>
+<ul>
+<li>压力测试关注极端但可能发生的情景，通常不给概率，是 VaR 和 ES 的补充。</li>
+<li>情景来源：历史情景、假设情景、监管指定情景。</li>
+<li>反向压力测试：从机构无法存续的结果出发倒推情景。</li>
+<li>治理：董事会和高管负最终责任，要有书面政策、独立验证和内部审计。</li>
+</ul>
+<h2 id="vrm-910-定价惯例贴现与利率">VRM 9～10　定价惯例、贴现与利率</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>全价</td>
+<td>净价 + 应计利息</td>
+</tr>
+<tr>
+<td>折现因子与即期利率（半年复利）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>z</mi><mi>t</mi></msub><mi>/</mi><mn>2</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>2</mn><mi>t</mi></mrow></msup></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">d(t) = \dfrac{1}{(1 + z_t/2)^{2t}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>远期利率（半年复利）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mstyle displaystyle="true"><mfrac><mi>f</mi><mn>2</mn></mfrac></mstyle><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>+</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\left(1 + \dfrac{f}{2}\right) = \dfrac{d(t)}{d(t + 0.5)}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>平价利率（半年付息）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>2</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mo>∑</mo><mi>d</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>t</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">c = \dfrac{2\,(1 - d(T))}{\sum d(t_i)}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>一价定律</td>
+<td>现金流相同的资产价格相同，否则买低卖高套利</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>曲线向上倾斜时：远期利率 &gt; 即期利率 &gt; 平价利率。</li>
+<li>用票息债券逐期剥离可求出折现因子。</li>
+</ul>
+<h2 id="vrm-11-债券收益率与回报的计算">VRM 11　债券收益率与回报的计算</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>已实现回报率</td>
+<td>（期末价格 + 票息 − 期初价格）÷ 期初价格</td>
+</tr>
+<tr>
+<td>到期收益率</td>
+<td>使现金流现值等于价格的单一折现率</td>
+</tr>
+<tr>
+<td>永续年金</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>c</mi><mi>/</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">P = c/y</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>利差</td>
+<td>加在基准利率上、使现值等于市场价格的常数</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>票息率高于收益率则溢价，低于则折价；收益率不变时价格向面值收敛。</li>
+<li>实现到期收益率的前提：持有到期，票息按到期收益率再投资。</li>
+<li>回报分解：carry-roll-down、利率变动、利差变动。</li>
+</ul>
+<h2 id="vrm-12-久期凸性与-dv01-的应用">VRM 12　久期、凸性与 DV01 的应用</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DV01</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mstyle displaystyle="true"><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>P</mi></mrow><mrow><mn>10000</mn><mo>×</mo><mi mathvariant="normal">Δ</mi><mi>y</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">-\dfrac{\Delta P}{10000 \times \Delta y}</annotation></semantics></math>，即收益率下降 1 个基点时价格上升的金额</td>
+</tr>
+<tr>
+<td>有效久期</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msub><mi>P</mi><mo>−</mo></msub><mo>−</mo><msub><mi>P</mi><mo>+</mo></msub></mrow><mrow><mn>2</mn><mspace width="0.167em"></mspace><msub><mi>P</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>y</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">D = \dfrac{P_- - P_+}{2\,P_0\,\Delta y}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>有效凸性</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msub><mi>P</mi><mo>−</mo></msub><mo>+</mo><msub><mi>P</mi><mo>+</mo></msub><mo>−</mo><mn>2</mn><msub><mi>P</mi><mn>0</mn></msub></mrow><mrow><msub><mi>P</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>y</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">C = \dfrac{P_- + P_+ - 2P_0}{P_0\,(\Delta y)^2}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>修正久期</td>
+<td>麦考利久期 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>÷</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>y</mi><mi>/</mi><mi>m</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\div (1 + y/m)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>DV01 与久期</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>V</mi><mn>01</mn><mo>=</mo><mi>D</mi><mo>×</mo><mi>P</mi><mi>/</mi><mn>10000</mn></mrow><annotation encoding="application/x-tex">DV01 = D \times P/10000</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>价格变动</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>P</mi></mrow><mi>P</mi></mfrac></mstyle><mo>≈</mo><mi>−</mi><mi>D</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>y</mi><mo>+</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>C</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>y</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\dfrac{\Delta P}{P} \approx -D\,\Delta y + \dfrac{1}{2}C(\Delta y)^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>组合久期</td>
+<td>各债券久期按市值加权平均</td>
+</tr>
+<tr>
+<td>DV01 对冲</td>
+<td>对冲面值 = 被对冲面值 × <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>V</mi><msub><mn>01</mn><mtext mathvariant="normal">被对冲</mtext></msub><mi>/</mi><mi>D</mi><mi>V</mi><msub><mn>01</mn><mtext mathvariant="normal">对冲工具</mtext></msub></mrow><annotation encoding="application/x-tex">DV01_{\text{被对冲}}/DV01_{\text{对冲工具}}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>久期相同时，杠铃组合的凸性高于子弹组合，收益率通常更低。</li>
+<li>可赎回债券在利率较低时呈负凸性。</li>
+</ul>
+<h2 id="vrm-13-非平行期限结构变动">VRM 13　非平行期限结构变动</h2>
+<ul>
+<li>主成分分析的三个因子：水平、斜率、曲率，水平因子的解释力最强。</li>
+<li>关键利率 01（KR01）：某个关键利率变动 1 个基点、相邻关键利率之间线性过渡时的价格变动。</li>
+<li>各 KR01 之和近似等于 DV01。</li>
+<li>套保：有几个关键利率就需要几种工具，解方程使每个关键利率的敞口为零。</li>
+<li>远期分段 01：把远期利率曲线分段，每段移动 1 个基点。</li>
+</ul>
+<h2 id="vrm-14-二叉树">VRM 14　二叉树</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>上涨和下跌因子</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt></mrow></msup></mrow><annotation encoding="application/x-tex">u = e^{\sigma\sqrt{\Delta t}}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>1</mn><mi>/</mi><mi>u</mi></mrow><annotation encoding="application/x-tex">d = 1/u</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>风险中性概率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msup><mi>e</mi><mrow><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><mo>−</mo><mi>d</mi></mrow><mrow><mi>u</mi><mo>−</mo><mi>d</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">p = \dfrac{e^{r\Delta t} - d}{u - d}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>期权价值</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">[</mo><mi>p</mi><mspace width="0.167em"></mspace><msub><mi>f</mi><mi>u</mi></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>f</mi><mi>d</mi></msub><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">f = e^{-r\Delta t}\,[p\,f_u + (1 - p)\,f_d]</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>Delta</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msub><mi>f</mi><mi>u</mi></msub><mo>−</mo><msub><mi>f</mi><mi>d</mi></msub></mrow><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>u</mi><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mi>d</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\Delta = \dfrac{f_u - f_d}{S_0u - S_0d}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>股息率 q</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><mo>−</mo><mi>d</mi></mrow><mrow><mi>u</mi><mo>−</mo><mi>d</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">p = \dfrac{e^{(r - q)\Delta t} - d}{u - d}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>外汇</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><msub><mi>r</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">)</mo><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><mo>−</mo><mi>d</mi></mrow><mrow><mi>u</mi><mo>−</mo><mi>d</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">p = \dfrac{e^{(r - r_f)\Delta t} - d}{u - d}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>期货</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>1</mn><mo>−</mo><mi>d</mi></mrow><mrow><mi>u</mi><mo>−</mo><mi>d</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">p = \dfrac{1 - d}{u - d}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>美式期权：每个节点取“继续持有的价值”和“立即行权的价值”中较大者。</li>
+<li>定价与股票的真实预期收益率无关。</li>
+</ul>
+<h2 id="vrm-15-bsm-模型">VRM 15　BSM 模型</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>看涨期权</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">c = S_0N(d_1) - Ke^{-rT}N(d_2)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>看跌期权</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p = Ke^{-rT}N(-d_2) - S_0N(-d_1)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>2</mn></msub><annotation encoding="application/x-tex">d_2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">d_1 = \dfrac{\ln(S_0/K) + (r + \sigma^2/2)T}{\sigma\sqrt{T}}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><msub><mi>d</mi><mn>1</mn></msub><mo>−</mo><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">d_2 = d_1 - \sigma\sqrt{T}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>连续复利收益率的期望</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\mu - \sigma^2/2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>已知现金股息</td>
+<td>把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>P</mi><mi>V</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">股息</mtext><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_0 - PV(\text{股息})</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>连续股息率 q</td>
+<td>把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0e^{-qT}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>外汇期权</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><msub><mi>r</mi><mi>f</mi></msub></mrow><annotation encoding="application/x-tex">q = r_f</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>期货期权（Black 模型）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo stretchy="false" form="prefix">[</mo><msub><mi>F</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>K</mi><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">c = e^{-rT}[F_0N(d_1) - KN(d_2)]</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>认股权证</td>
+<td>价值 = <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mi>N</mi><mrow><mi>N</mi><mo>+</mo><mi>M</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{N}{N + M}</annotation></semantics></math> × 对应看涨期权的价值</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 是风险中性世界里看涨期权被行权的概率；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math> 是看涨期权的 Delta。</li>
+<li>隐含波动率：使模型价格等于市场价格的波动率，需迭代求解。</li>
+</ul>
+<h2 id="vrm-16-期权的希腊字母">VRM 16　期权的希腊字母</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>希腊字母</th>
+<th>含义</th>
+<th>看涨多头</th>
+<th>看跌多头</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Delta</td>
+<td>期权价格对标的价格的敏感度</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math>，0 到 1</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N(d_1) - 1</annotation></semantics></math>，−1 到 0</td>
+</tr>
+<tr>
+<td>Gamma</td>
+<td>Delta 对标的价格的敏感度</td>
+<td>正</td>
+<td>正</td>
+</tr>
+<tr>
+<td>Vega</td>
+<td>对波动率的敏感度</td>
+<td>正</td>
+<td>正</td>
+</tr>
+<tr>
+<td>Theta</td>
+<td>对时间流逝的敏感度</td>
+<td>通常为负</td>
+<td>通常为负</td>
+</tr>
+<tr>
+<td>Rho</td>
+<td>对利率的敏感度</td>
+<td>正</td>
+<td>负</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>空头的各希腊字母符号与多头相反。</li>
+<li>平值期权的 Gamma 和 Vega 最大；临近到期时平值期权的 Gamma 急剧上升。</li>
+<li>标的资产的 Delta 为 1，Gamma 和 Vega 为 0。</li>
+<li>Delta 中性：用标的资产调整。Gamma 或 Vega 中性：必须用期权，调整后再用标的资产恢复 Delta 中性。</li>
+<li>Delta 中性的组合：Theta 与 Gamma 符号相反，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>+</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mi mathvariant="normal">Γ</mi><mo>=</mo><mi>r</mi><mi mathvariant="normal">Π</mi></mrow><annotation encoding="application/x-tex">\Theta + \dfrac{1}{2}\sigma^2S^2\Gamma = r\Pi</annotation></semantics></math>。</li>
+</ul>
+
+</article>
+
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 3　常见单变量分布（Common Univariate Random Variables）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa03.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html" class="current" aria-current="page">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-3-常见单变量分布common-univariate-random-variables">QA 3　常见单变量分布（Common Univariate Random Variables）</h1>
+<p>建议用时：3.5 小时（读讲义 100 分钟，做题 110 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>离散分布：伯努利、二项、泊松。</li>
+<li>连续分布：均匀、正态、对数正态、卡方、t、F、指数、贝塔。</li>
+<li>每种分布的均值、方差、形状特征和典型用途。</li>
+<li>混合分布（mixture distribution）的特点。</li>
+</ol>
+<p>考试重点是二项和泊松的概率计算、正态分布标准化查表、对数正态的性质，以及卡方、t、F 三者的关系。这一章要记的东西最多，建议把下面的总表抄进公式表。</p>
+<h2 id="离散分布">离散分布</h2>
+<h3 id="1-伯努利分布bernoulli">1. 伯努利分布（Bernoulli）</h3>
+<p>只有两个结果：1（概率 p）和 0（概率 1−p）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>p</mi><mo>,</mo><mspace width="1.0em"></mspace><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E[X] = p,\quad \mathrm{Var}(X) = p(1-p)</annotation></semantics></math></p>
+<p>用途：单笔贷款是否违约。</p>
+<h3 id="2-二项分布binomial">2. 二项分布（Binomial）</h3>
+<p>n 次独立伯努利试验中成功的次数，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>∼</mo><mi>B</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>,</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">X \sim B(n, p)</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mi>k</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mi>n</mi><mi>k</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>p</mi><mi>k</mi></msup><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow></msup><mo>,</mo><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mi>n</mi><mi>k</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>n</mi><mi>!</mi></mrow><mrow><mi>k</mi><mi>!</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo stretchy="false" form="postfix">)</mo><mi>!</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(X = k) = \binom{n}{k} p^k (1-p)^{n-k},\quad \binom{n}{k} = \frac{n!}{k!\,(n-k)!}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>n</mi><mi>p</mi><mo>,</mo><mspace width="1.0em"></mspace><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>n</mi><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E[X] = np,\quad \mathrm{Var}(X) = np(1-p)</annotation></semantics></math></p>
+<ul>
+<li>n 较大时（一般要求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>p</mi><mo>≥</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">np \ge 10</annotation></semantics></math> 且 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo>≥</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">n(1-p) \ge 10</annotation></semantics></math>）可用正态分布近似。</li>
+<li>用途：n 笔独立贷款中违约的笔数；VaR 回测中的例外次数。</li>
+</ul>
+<h3 id="3-泊松分布poisson">3. 泊松分布（Poisson）</h3>
+<p>固定时间段内事件发生的次数，参数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 是平均发生次数。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mi>k</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><msup><mi>λ</mi><mi>k</mi></msup><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi></mrow></msup></mrow><mrow><mi>k</mi><mi>!</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(X = k) = \frac{\lambda^k e^{-\lambda}}{k!}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>λ</mi></mrow><annotation encoding="application/x-tex">E[X] = \mathrm{Var}(X) = \lambda</annotation></semantics></math></p>
+<ul>
+<li>均值等于方差是泊松分布的标志。</li>
+<li>独立泊松变量之和仍是泊松分布，参数相加。</li>
+<li>时间段变化时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 按比例缩放：每月平均 2 次，则每季度平均 6 次。</li>
+<li>用途：操作风险损失事件的次数。</li>
+</ul>
+<h2 id="连续分布">连续分布</h2>
+<h3 id="4-均匀分布uniform">4. 均匀分布（Uniform）</h3>
+<p>在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[a, b]</annotation></semantics></math> 上密度恒为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">1/(b-a)</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mfrac><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><mn>2</mn></mfrac><mo>,</mo><mspace width="1.0em"></mspace><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><mn>12</mn></mfrac></mrow><annotation encoding="application/x-tex">E[X] = \frac{a+b}{2},\quad \mathrm{Var}(X) = \frac{(b-a)^2}{12}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mn>1</mn></msub><mo>&lt;</mo><mi>X</mi><mo>&lt;</mo><msub><mi>x</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>−</mo><msub><mi>x</mi><mn>1</mn></msub></mrow><mrow><mi>b</mi><mo>−</mo><mi>a</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(x_1 &lt; X &lt; x_2) = \frac{x_2 - x_1}{b - a}</annotation></semantics></math></p>
+<p>用途：蒙特卡洛模拟中生成随机数的起点。</p>
+<h3 id="5-正态分布normal">5. 正态分布（Normal）</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>∼</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>μ</mi><mo>,</mo><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">X \sim N(\mu, \sigma^2)</annotation></semantics></math>，由均值和方差完全决定。偏度为 0，峰度为 3。</p>
+<p>标准化：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mfrac><mrow><mi>X</mi><mo>−</mo><mi>μ</mi></mrow><mi>σ</mi></mfrac><mo>∼</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Z = \frac{X - \mu}{\sigma} \sim N(0, 1)</annotation></semantics></math></p>
+<p>必须背熟的临界值：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>置信水平</th>
+<th>单尾</th>
+<th>双尾</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>90%</td>
+<td>1.28</td>
+<td>1.645</td>
+</tr>
+<tr>
+<td>95%</td>
+<td>1.645</td>
+<td>1.96</td>
+</tr>
+<tr>
+<td>99%</td>
+<td>2.326</td>
+<td>2.576</td>
+</tr>
+</tbody>
+</table></div>
+<p>经验法则：均值上下 1、2、3 个标准差内的概率约为 68%、95%、99.7%。</p>
+<p>独立（或联合正态）的正态变量的线性组合仍是正态分布。</p>
+<h3 id="6-对数正态分布lognormal">6. 对数正态分布（Lognormal）</h3>
+<p>如果 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>X</mi><mo>∼</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>μ</mi><mo>,</mo><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\ln X \sim N(\mu, \sigma^2)</annotation></semantics></math>，则 X 服从对数正态分布。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><msup><mi>e</mi><mrow><mi>μ</mi><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow></msup><mo>,</mo><mspace width="1.0em"></mspace><mtext mathvariant="normal">中位数</mtext><mo>=</mo><msup><mi>e</mi><mi>μ</mi></msup></mrow><annotation encoding="application/x-tex">E[X] = e^{\mu + \sigma^2/2},\quad \text{中位数} = e^{\mu}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>e</mi><msup><mi>σ</mi><mn>2</mn></msup></msup><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>e</mi><mrow><mn>2</mn><mi>μ</mi><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow></msup></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X) = \left(e^{\sigma^2} - 1\right) e^{2\mu + \sigma^2}</annotation></semantics></math></p>
+<ul>
+<li>取值恒为正，右偏。</li>
+<li>用途：资产价格建模（BSM 模型假设股价服从对数正态分布，对应连续复利收益率服从正态分布）。</li>
+<li>注意 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">\ln X</annotation></semantics></math> 的参数，不是 X 本身的均值和标准差。</li>
+</ul>
+<h3 id="7-卡方分布chi-squaredchi2">7. 卡方分布（Chi-squared，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>χ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\chi^2</annotation></semantics></math>）</h3>
+<p>k 个独立标准正态变量的平方和，自由度为 k。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>k</mi><mo>,</mo><mspace width="1.0em"></mspace><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">E[X] = k,\quad \mathrm{Var}(X) = 2k</annotation></semantics></math></p>
+<ul>
+<li>取值非负，右偏；自由度越大越接近正态。</li>
+<li>用途：方差的假设检验。</li>
+</ul>
+<h3 id="8-t-分布students-t">8. t 分布（Student's t）</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mi>Z</mi><msqrt><mrow><msubsup><mi>χ</mi><mi>k</mi><mn>2</mn></msubsup><mi>/</mi><mi>k</mi></mrow></msqrt></mfrac></mrow><annotation encoding="application/x-tex">t = \frac{Z}{\sqrt{\chi^2_k / k}}</annotation></semantics></math></p>
+<p>其中 Z 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>χ</mi><mi>k</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">\chi^2_k</annotation></semantics></math> 独立，自由度为 k。</p>
+<ul>
+<li>对称，均值为 0，尾部比正态厚。</li>
+<li>方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mi>k</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">= k/(k-2)</annotation></semantics></math>（要求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k &gt; 2</annotation></semantics></math>）；峰度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>3</mn><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mo>−</mo><mn>4</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">= 3(k-2)/(k-4)</annotation></semantics></math>（要求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">k &gt; 4</annotation></semantics></math>）。</li>
+<li>自由度越小尾部越厚；自由度趋于无穷时收敛到标准正态。</li>
+<li>用途：总体方差未知时对均值做检验；对厚尾收益率建模。</li>
+</ul>
+<h3 id="9-f-分布">9. F 分布</h3>
+<p>两个独立卡方变量各除以自由度后的比值：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><msubsup><mi>χ</mi><msub><mi>k</mi><mn>1</mn></msub><mn>2</mn></msubsup><mi>/</mi><msub><mi>k</mi><mn>1</mn></msub></mrow><mrow><msubsup><mi>χ</mi><msub><mi>k</mi><mn>2</mn></msub><mn>2</mn></msubsup><mi>/</mi><msub><mi>k</mi><mn>2</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">F = \frac{\chi^2_{k_1} / k_1}{\chi^2_{k_2} / k_2}</annotation></semantics></math></p>
+<ul>
+<li>取值非负，右偏，有分子、分母两个自由度。</li>
+<li>与 t 分布的关系：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>t</mi><mi>k</mi><mn>2</mn></msubsup><mo>∼</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>k</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">t_k^2 \sim F(1, k)</annotation></semantics></math>。</li>
+<li>用途：比较两个方差；回归中多个系数的联合检验。</li>
+</ul>
+<h3 id="10-指数分布exponential">10. 指数分布（Exponential）</h3>
+<p>描述相邻两次事件之间的等待时间，参数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 为平均等待时间（有的教材用速率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>1</mn><mi>/</mi><mi>β</mi></mrow><annotation encoding="application/x-tex">\lambda = 1/\beta</annotation></semantics></math>）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>x</mi><mi>/</mi><mi>β</mi></mrow></msup><mo>,</mo><mspace width="1.0em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>β</mi><mo>,</mo><mspace width="1.0em"></mspace><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>β</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F(x) = 1 - e^{-x/\beta},\quad E[X] = \beta,\quad \mathrm{Var}(X) = \beta^2</annotation></semantics></math></p>
+<ul>
+<li><strong>无记忆性（memoryless）</strong>：已经等了多久不影响接下来还要等多久。</li>
+<li>与泊松分布配对：事件次数服从泊松分布，则事件间隔服从指数分布。</li>
+<li>用途：违约时间建模。</li>
+</ul>
+<h3 id="11-贝塔分布beta">11. 贝塔分布（Beta）</h3>
+<p>取值在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0, 1]</annotation></semantics></math> 上，两个形状参数使它可以呈现各种形状。用途：回收率（recovery rate）建模。</p>
+<h3 id="12-混合分布mixture">12. 混合分布（Mixture）</h3>
+<p>以一定概率从几个不同的分布中抽样。例如 90% 的时间来自“平静期”正态分布，10% 来自“动荡期”正态分布。</p>
+<ul>
+<li>即使各成分都是正态分布，混合后也可以出现偏度和厚尾，甚至双峰。</li>
+<li>混合分布不同于随机变量的加权和：正态变量的加权和仍是正态，混合分布一般不是。</li>
+</ul>
+<h2 id="总表">总表</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>分布</th>
+<th>均值</th>
+<th>方差</th>
+<th>记忆点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>伯努利</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p(1-p)</annotation></semantics></math></td>
+<td>一次试验</td>
+</tr>
+<tr>
+<td>二项</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>p</mi></mrow><annotation encoding="application/x-tex">np</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">np(1-p)</annotation></semantics></math></td>
+<td>n 次独立试验的成功次数</td>
+</tr>
+<tr>
+<td>泊松</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></td>
+<td>均值等于方差</td>
+</tr>
+<tr>
+<td>均匀</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">(a+b)/2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">(b-a)^2/12</annotation></semantics></math></td>
+<td>密度为常数</td>
+</tr>
+<tr>
+<td>正态</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math></td>
+<td>偏度 0，峰度 3</td>
+</tr>
+<tr>
+<td>对数正态</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>μ</mi><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow></msup><annotation encoding="application/x-tex">e^{\mu+\sigma^2/2}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msup><mi>e</mi><msup><mi>σ</mi><mn>2</mn></msup></msup><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><msup><mi>e</mi><mrow><mn>2</mn><mi>μ</mi><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow></msup></mrow><annotation encoding="application/x-tex">(e^{\sigma^2}-1)e^{2\mu+\sigma^2}</annotation></semantics></math></td>
+<td>恒正，右偏</td>
+</tr>
+<tr>
+<td>卡方</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">2k</annotation></semantics></math></td>
+<td>标准正态的平方和</td>
+</tr>
+<tr>
+<td>t</td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">k/(k-2)</annotation></semantics></math></td>
+<td>对称，厚尾</td>
+</tr>
+<tr>
+<td>指数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>β</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\beta^2</annotation></semantics></math></td>
+<td>无记忆性</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-遇到问题时怎么选分布">1. 遇到问题时怎么选分布</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题的样子</th>
+<th>用什么分布</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一件事发生或不发生</td>
+<td>伯努利</td>
+</tr>
+<tr>
+<td>n 次独立尝试里成功几次</td>
+<td>二项</td>
+</tr>
+<tr>
+<td>一段时间内发生几次（次数没有上限，事件稀少）</td>
+<td>泊松</td>
+</tr>
+<tr>
+<td>两次事件之间隔多久</td>
+<td>指数</td>
+</tr>
+<tr>
+<td>很多小的独立因素叠加的结果，如收益率</td>
+<td>正态</td>
+</tr>
+<tr>
+<td>不能为负、由连乘得到的量，如资产价格</td>
+<td>对数正态</td>
+</tr>
+<tr>
+<td>取值在 0 和 1 之间的比例，如回收率</td>
+<td>贝塔</td>
+</tr>
+<tr>
+<td>检验均值（方差未知、小样本）</td>
+<td>t</td>
+</tr>
+<tr>
+<td>检验一个方差</td>
+<td>卡方</td>
+</tr>
+<tr>
+<td>比较两个方差、联合检验多个回归系数</td>
+<td>F</td>
+</tr>
+</tbody>
+</table></div>
+<p>前七行是给现实世界建模用的，后三行是做统计检验用的。考试中两类都会考，但考法不同：前者算概率，后者查临界值、判断用哪个分布。</p>
+<h3 id="2-二项分布是伯努利的累加">2. 二项分布是伯努利的累加</h3>
+<p>二项变量是 n 个独立伯努利变量之和，所以均值和方差就是伯努利的 n 倍：均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>p</mi></mrow><annotation encoding="application/x-tex">np</annotation></semantics></math>，方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">np(1-p)</annotation></semantics></math>。</p>
+<p>方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">np(1-p)</annotation></semantics></math> 在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">p = 0.5</annotation></semantics></math> 时最大，p 接近 0 或 1 时很小。直观上，结果越“没悬念”，波动越小。</p>
+<p>公式里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mi>n</mi><mi>k</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\binom{n}{k}</annotation></semantics></math> 是“n 次里选哪 k 次成功”的方式数。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>p</mi><mi>k</mi></msup><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow></msup></mrow><annotation encoding="application/x-tex">p^k(1-p)^{n-k}</annotation></semantics></math> 是其中任意一种具体方式发生的概率，两者相乘得到恰好 k 次成功的概率。</p>
+<h3 id="3-二项分布的两种近似">3. 二项分布的两种近似</h3>
+<p><strong>泊松近似</strong>：n 很大、p 很小时，二项分布近似于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mi>n</mi><mi>p</mi></mrow><annotation encoding="application/x-tex">\lambda = np</annotation></semantics></math> 的泊松分布。</p>
+<p>算例：1000 笔贷款，每笔违约概率 0.2%，求没有任何违约的概率。</p>
+<ul>
+<li>精确值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.998</mn><mn>1000</mn></msup><mo>=</mo><mn>13.51</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.998^{1000} = 13.51\%</annotation></semantics></math></li>
+<li>泊松近似：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>1000</mn><mo>×</mo><mn>0.002</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\lambda = 1000 \times 0.002 = 2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn></mrow></msup><mo>=</mo><mn>13.53</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{-2} = 13.53\%</annotation></semantics></math></li>
+</ul>
+<p>两者几乎一样，而泊松的计算简单得多。这也是操作风险里用泊松分布描述损失事件次数的原因：潜在的出错机会极多，每次出错的概率极小。</p>
+<p><strong>正态近似</strong>：n 较大且 p 不太极端时，二项分布近似于均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>p</mi></mrow><annotation encoding="application/x-tex">np</annotation></semantics></math>、方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">np(1-p)</annotation></semantics></math> 的正态分布。</p>
+<p>算例：100 笔贷款，每笔违约概率 20%，求违约 28 笔及以上的概率。</p>
+<ul>
+<li>均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">= 20</annotation></semantics></math>，标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msqrt><mrow><mn>100</mn><mo>×</mo><mn>0.2</mn><mo>×</mo><mn>0.8</mn></mrow></msqrt><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">= \sqrt{100 \times 0.2 \times 0.8} = 4</annotation></semantics></math></li>
+<li>离散变量用连续分布近似时，把“28 笔及以上”改成“27.5 以上”（连续性修正）</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>27.5</mn><mo>−</mo><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>4</mn><mo>=</mo><mn>1.875</mn></mrow><annotation encoding="application/x-tex">z = (27.5 - 20)/4 = 1.875</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mn>1.875</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3.04</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(Z &gt; 1.875) = 3.04\%</annotation></semantics></math></li>
+</ul>
+<h3 id="4-正态分布的两种算法正查和反查">4. 正态分布的两种算法：正查和反查</h3>
+<p><strong>正查</strong>（已知取值求概率）：先标准化 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>σ</mi></mrow><annotation encoding="application/x-tex">z = (x - \mu)/\sigma</annotation></semantics></math>，再查表。本章例 2 就是这种。</p>
+<p><strong>反查</strong>（已知概率求取值）：先由概率找到 z，再还原 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>μ</mi><mo>+</mo><mi>z</mi><mi>σ</mi></mrow><annotation encoding="application/x-tex">x = \mu + z\sigma</annotation></semantics></math>。</p>
+<p>算例：组合年收益率服从正态分布，均值 8%，标准差 20%。收益率的 5% 分位数是多少？</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>8</mn><mi>%</mi><mo>−</mo><mn>1.645</mn><mo>×</mo><mn>20</mn><mi>%</mi><mo>=</mo><mi>−</mi><mn>24.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">x = 8\% - 1.645 \times 20\% = -24.9\%</annotation></semantics></math></p>
+<p>含义：有 5% 的可能，年收益率低于 −24.9%；或者说有 95% 的把握，亏损不超过 24.9%。这就是正态假设下 95% VaR 的算法，后面会反复使用。</p>
+<h3 id="5-为什么价格用对数正态收益率用正态">5. 为什么价格用对数正态、收益率用正态</h3>
+<p>多期的对数收益率可以直接相加（QA 12 会讲）。很多个独立的小收益相加，根据中心极限定理近似服从正态分布。期末价格是期初价格乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mtext mathvariant="normal">对数收益率</mtext></msup><annotation encoding="application/x-tex">e^{\text{对数收益率}}</annotation></semantics></math>，正态变量取指数后就是对数正态分布。</p>
+<p>这个设定有两个好处：价格永远为正；价格的涨跌按比例而不是按绝对金额。</p>
+<p>算例：股票现价 100，一年的对数收益率服从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>,</mo><mspace width="0.222em"></mspace><msup><mn>0.2</mn><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(0.05,\ 0.2^2)</annotation></semantics></math>。</p>
+<ul>
+<li>一年后价格的中位数：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mspace width="0.167em"></mspace><msup><mi>e</mi><mn>0.05</mn></msup><mo>=</mo><mn>105.13</mn></mrow><annotation encoding="application/x-tex">100\,e^{0.05} = 105.13</annotation></semantics></math></li>
+<li>一年后价格的均值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mn>0.05</mn><mo>+</mo><mn>0.02</mn></mrow></msup><mo>=</mo><mn>107.25</mn></mrow><annotation encoding="application/x-tex">100\,e^{0.05 + 0.02} = 107.25</annotation></semantics></math></li>
+<li>一年后价格低于 90 的概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.9</mn><mo>−</mo><mn>0.05</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.2</mn><mo>=</mo><mi>−</mi><mn>0.777</mn></mrow><annotation encoding="application/x-tex">z = (\ln 0.9 - 0.05)/0.2 = -0.777</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&lt;</mo><mi>−</mi><mn>0.777</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>21.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(Z &lt; -0.777) = 21.9\%</annotation></semantics></math></li>
+</ul>
+<p>均值高于中位数，是因为对数正态分布右偏：价格最多跌到 0，上涨却没有上限，少数大涨的情形把均值拉高了。算概率时要回到对数的世界里，用正态分布来算。</p>
+<h3 id="6-卡方tf-的家谱">6. 卡方、t、F 的家谱</h3>
+<p>这三个分布都是由标准正态变量构造出来的：</p>
+<ol type="1">
+<li>一个标准正态变量的平方，是自由度为 1 的卡方分布。</li>
+<li>k 个独立标准正态变量的平方和，是自由度为 k 的卡方分布。样本方差里有“离差的平方和”，所以方差的检验用卡方。</li>
+<li>标准正态变量除以“卡方变量除以自由度后的平方根”，是 t 分布。检验均值时，分子是标准化的样本均值（正态），分母里的标准差是估计出来的（与卡方有关），所以用 t。</li>
+<li>两个卡方变量各除以自由度后相除，是 F 分布。比较两个方差，或者比较两个模型的残差平方和，都是这种“平方和之比”。</li>
+</ol>
+<p>自由度（degrees of freedom）可以理解为“能自由变动的独立信息的个数”。用 n 个数据估计方差时，先用掉 1 个自由度估计均值，剩下 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - 1</annotation></semantics></math> 个。</p>
+<p>t 分布厚尾的原因：分母里的标准差是估计值，本身有误差，偶尔估得偏小，就会让比值变得很大。样本越小，这种情况越常见，尾部越厚。</p>
+<h3 id="7-泊松和指数是同一件事的两面">7. 泊松和指数是同一件事的两面</h3>
+<p>如果事件的发生次数服从泊松分布（每月平均 2 次），那么相邻两次事件之间的间隔就服从指数分布（平均 0.5 个月）。验证一下“一个月内没有事件发生”的概率：</p>
+<ul>
+<li>用泊松：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn></mrow></msup><mo>=</mo><mn>13.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(X = 0) = e^{-2} = 13.5\%</annotation></semantics></math></li>
+<li>用指数：间隔超过 1 个月的概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>0.5</mn></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn></mrow></msup><mo>=</mo><mn>13.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= e^{-1/0.5} = e^{-2} = 13.5\%</annotation></semantics></math></li>
+</ul>
+<p>两种算法结果相同。</p>
+<p>无记忆性的含义：一家公司已经存续了 5 年没违约，它在未来一年内违约的概率，和一家新公司未来一年内违约的概率相同。这是指数分布的简化假设，现实中并不完全成立，但它使违约时间的模型变得容易处理。</p>
+<h3 id="8-正态假设的局限">8. 正态假设的局限</h3>
+<p>正态分布用起来方便：两个参数就完全确定，线性组合仍是正态。但金融收益率的尾部比正态分布厚得多。在正态分布下，单日跌幅超过 4 个标准差的情况大约 125 年才出现一次，而现实市场中每隔几年就会出现。</p>
+<p>应对的办法有三类，都在本章出现过：改用 t 分布这类厚尾分布；用混合分布，让一小部分时间来自高波动状态；或者不假设分布，直接用历史数据（QA 13 的自助法）。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　二项分布</strong></p>
+<p>10 笔独立贷款，每笔违约概率 10%。恰好 2 笔违约的概率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mn>10</mn><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>×</mo><msup><mn>0.1</mn><mn>2</mn></msup><mo>×</mo><msup><mn>0.9</mn><mn>8</mn></msup><mo>=</mo><mn>45</mn><mo>×</mo><mn>0.01</mn><mo>×</mo><mn>0.4305</mn><mo>=</mo><mn>19.37</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(X=2) = \binom{10}{2} \times 0.1^2 \times 0.9^8 = 45 \times 0.01 \times 0.4305 = 19.37\%</annotation></semantics></math></p>
+<p>违约笔数的均值为 1，方差为 0.9。</p>
+<p><strong>例 2　正态分布标准化</strong></p>
+<p>某组合年收益率服从正态分布，均值 8%，标准差 20%。亏损超过 10% 的概率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo>&lt;</mo><mi>−</mi><mn>10</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo>&lt;</mo><mfrac><mrow><mi>−</mi><mn>10</mn><mo>−</mo><mn>8</mn></mrow><mn>20</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&lt;</mo><mi>−</mi><mn>0.9</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>18.41</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(R &lt; -10\%) = P\!\left(Z &lt; \frac{-10 - 8}{20}\right) = P(Z &lt; -0.9) = 18.41\%</annotation></semantics></math></p>
+<p><strong>例 3　指数分布</strong></p>
+<p>某公司的平均违约时间为 5 年。一年内违约的概率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>≤</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>5</mn></mrow></msup><mo>=</mo><mn>18.13</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(T \le 1) = 1 - e^{-1/5} = 18.13\%</annotation></semantics></math></p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>对数正态分布的均值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>μ</mi><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow></msup><annotation encoding="application/x-tex">e^{\mu + \sigma^2/2}</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mi>μ</mi></msup><annotation encoding="application/x-tex">e^{\mu}</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mi>μ</mi></msup><annotation encoding="application/x-tex">e^{\mu}</annotation></semantics></math> 是中位数。</li>
+<li>泊松分布换时间段时，先把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 按比例缩放再代公式。</li>
+<li>指数分布的参数要看清是平均时间 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 还是速率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>1</mn><mi>/</mi><mi>β</mi></mrow><annotation encoding="application/x-tex">\lambda = 1/\beta</annotation></semantics></math>。</li>
+<li>t 分布比正态分布尾部厚，同一置信水平下 t 的临界值更大。</li>
+<li>单尾 95% 用 1.645，双尾 95% 用 1.96，不要用混。</li>
+<li>二项分布要求各次试验独立且成功概率相同；贷款违约相关时不能直接用。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某银行操作风险事件每月平均发生 2 次，服从泊松分布。一个月内恰好发生 3 次的概率最接近：</p>
+<ul>
+<li>A. 9.0%</li>
+<li>B. 13.5%</li>
+<li>C. 18.0%</li>
+<li>D. 27.1%</li>
+</ul>
+<p><strong>2.</strong> 资产日收益率服从正态分布，均值 0，标准差 1.5%。单尾 99% 置信水平下的最大日损失最接近：</p>
+<ul>
+<li>A. 2.47%</li>
+<li>B. 2.94%</li>
+<li>C. 3.49%</li>
+<li>D. 3.86%</li>
+</ul>
+<p><strong>3.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>X</mi><mo>∼</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>,</mo><msup><mn>0.2</mn><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\ln X \sim N(0.05, 0.2^2)</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 的均值最接近：</p>
+<ul>
+<li>A. 1.051</li>
+<li>B. 1.073</li>
+<li>C. 1.094</li>
+<li>D. 1.221</li>
+</ul>
+<p><strong>4.</strong> 关于 t 分布，以下哪项<strong>不正确</strong>？</p>
+<ul>
+<li>A. 关于 0 对称</li>
+<li>B. 自由度越大，尾部越厚</li>
+<li>C. 自由度趋于无穷时收敛到标准正态分布</li>
+<li>D. 自由度为 10 的 t 变量的平方服从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>10</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F(1, 10)</annotation></semantics></math> 分布</li>
+</ul>
+<p><strong>5.</strong> 一个 20 笔贷款的组合，每笔违约概率 5%，违约相互独立。没有任何贷款违约的概率和违约笔数的标准差分别最接近：</p>
+<ul>
+<li>A. 35.8%，0.95</li>
+<li>B. 35.8%，0.97</li>
+<li>C. 37.7%，0.95</li>
+<li>D. 37.7%，0.97</li>
+</ul>
+<p><strong>6.</strong> 关于混合分布，以下哪项正确？</p>
+<ul>
+<li>A. 两个正态分布的混合一定是正态分布</li>
+<li>B. 混合分布可以用来刻画收益率的偏度和厚尾</li>
+<li>C. 混合分布等同于两个正态变量的加权和</li>
+<li>D. 混合分布的峰度一定等于 3</li>
+</ul>
+<p><strong>7.</strong> 资产年收益率服从正态分布，均值 10%，标准差 15%。年收益率低于 −5% 的概率最接近：</p>
+<ul>
+<li>A. 2.28%</li>
+<li>B. 5.00%</li>
+<li>C. 15.87%</li>
+<li>D. 84.13%</li>
+</ul>
+<p><strong>8.</strong> 组合年收益率服从正态分布，均值 6%，标准差 12%。收益率的 5% 分位数最接近：</p>
+<ul>
+<li>A. −13.7%</li>
+<li>B. −17.5%</li>
+<li>C. −21.9%</li>
+<li>D. −6.0%</li>
+</ul>
+<p><strong>9.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 服从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>10</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0, 10]</annotation></semantics></math> 上的均匀分布。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>&lt;</mo><mi>X</mi><mo>&lt;</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(2 &lt; X &lt; 5)</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 的方差分别是：</p>
+<ul>
+<li>A. 0.3，8.33</li>
+<li>B. 0.3，2.89</li>
+<li>C. 0.5，8.33</li>
+<li>D. 0.3，5.00</li>
+</ul>
+<p><strong>10.</strong> 某公司的违约时间服从指数分布，平均违约时间为 4 年。该公司两年内不违约的概率最接近：</p>
+<ul>
+<li>A. 39.3%</li>
+<li>B. 50.0%</li>
+<li>C. 60.7%</li>
+<li>D. 77.9%</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mn>2</mn><mn>3</mn></msup><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn></mrow></msup><mi>/</mi><mn>3</mn><mi>!</mi><mo>=</mo><mn>8</mn><mo>×</mo><mn>0.1353</mn><mi>/</mi><mn>6</mn><mo>=</mo><mn>18.04</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(X=3) = 2^3 e^{-2} / 3! = 8 \times 0.1353 / 6 = 18.04\%</annotation></semantics></math>。</p>
+<p><strong>2. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.326</mn><mo>×</mo><mn>1.5</mn><mi>%</mi><mo>=</mo><mn>3.49</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2.326 \times 1.5\% = 3.49\%</annotation></semantics></math>。D 用了双尾的 2.576。</p>
+<p><strong>3. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><msup><mi>e</mi><mrow><mn>0.05</mn><mo>+</mo><mn>0.04</mn><mi>/</mi><mn>2</mn></mrow></msup><mo>=</mo><msup><mi>e</mi><mn>0.07</mn></msup><mo>=</mo><mn>1.0725</mn></mrow><annotation encoding="application/x-tex">E[X] = e^{0.05 + 0.04/2} = e^{0.07} = 1.0725</annotation></semantics></math>。A 是中位数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mn>0.05</mn></msup><annotation encoding="application/x-tex">e^{0.05}</annotation></semantics></math>。</p>
+<p><strong>4. B。</strong> 自由度越小尾部越厚。</p>
+<p><strong>5. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.95</mn><mn>20</mn></msup><mo>=</mo><mn>35.85</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.95^{20} = 35.85\%</annotation></semantics></math>；方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>20</mn><mo>×</mo><mn>0.05</mn><mo>×</mo><mn>0.95</mn><mo>=</mo><mn>0.95</mn></mrow><annotation encoding="application/x-tex">= 20 \times 0.05 \times 0.95 = 0.95</annotation></semantics></math>，标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.975</mn></mrow><annotation encoding="application/x-tex">= 0.975</annotation></semantics></math>。A 的 0.95 是方差。</p>
+<p><strong>6. B。</strong> 混合分布可以产生偏度、厚尾甚至双峰，一般不是正态分布，也不同于加权和。</p>
+<p><strong>7. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>5</mn><mo>−</mo><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>15</mn><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">z = (-5 - 10)/15 = -1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&lt;</mo><mi>−</mi><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>15.87</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(Z &lt; -1) = 15.87\%</annotation></semantics></math>。</p>
+<p><strong>8. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>%</mi><mo>−</mo><mn>1.645</mn><mo>×</mo><mn>12</mn><mi>%</mi><mo>=</mo><mi>−</mi><mn>13.7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6\% - 1.645 \times 12\% = -13.7\%</annotation></semantics></math>。B 用了 1.96，C 用了 2.326。</p>
+<p><strong>9. A。</strong> 概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>10</mn><mo>=</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">= (5 - 2)/10 = 0.3</annotation></semantics></math>；方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msup><mn>10</mn><mn>2</mn></msup><mi>/</mi><mn>12</mn><mo>=</mo><mn>8.33</mn></mrow><annotation encoding="application/x-tex">= 10^2/12 = 8.33</annotation></semantics></math>。B 的 2.89 是标准差。</p>
+<p><strong>10. C。</strong> 不违约的概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>/</mi><mn>4</mn></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.5</mn></mrow></msup><mo>=</mo><mn>60.7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= e^{-2/4} = e^{-0.5} = 60.7\%</annotation></semantics></math>。A 是两年内违约的概率。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa02.html">上一章：QA 2　随机变量</a><a class="next" href="qa04.html">下一章：QA 4　多元随机变量</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

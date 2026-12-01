@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 13　非平行期限结构变动的建模与套期保值（Modeling Non-Parallel Term Structure Shifts and Hedging）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm13.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html" class="current" aria-current="page">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-13-非平行期限结构变动的建模与套期保值modeling-non-parallel-term-structure-shifts-and-hedging">VRM 13　非平行期限结构变动的建模与套期保值（Modeling Non-Parallel Term Structure Shifts and Hedging）</h1>
+<p>建议用时：3 小时（读讲义 100 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>单因子方法（DV01、久期）在曲线非平行变动时的局限。</li>
+<li>主成分分析（principal components analysis，PCA）的作用，三个主要因子（水平、斜率、曲率）的含义。</li>
+<li>关键利率移动（key rate shift）的假设和形状。</li>
+<li>关键利率 01（key rate 01，KR01）和关键利率久期（key rate duration）的定义、计算和解读。</li>
+<li>根据关键利率敞口计算各套保工具的头寸。</li>
+<li>局部 01（partial 01）和远期分段 01（forward-bucket 01，也译作局部远期 01）的含义，与关键利率 01 的异同。</li>
+<li>用关键利率敞口或主成分因子敞口估计组合的波动率。</li>
+</ol>
+<p>考试重点是关键利率移动的形状、KR01 与关键利率久期的换算、按 KR01 逐个期限求套保面值，以及组合波动率公式。本章的 01 类指标都以“利率上升 1 个基点、价值下降的金额”为正。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-单因子方法的局限">1. 单因子方法的局限</h3>
+<p>DV01 和久期假设所有期限的利率由一个因子驱动，通常是平行移动（VRM 12）。现实中：</p>
+<ul>
+<li>不同期限的利率变动幅度不同，短端通常比长端波动大。</li>
+<li>不同期限的利率并非完全相关，曲线会变陡、变平、变弯。</li>
+</ul>
+<p>于是按 DV01 配平的组合，只对平行移动免疫。用 2 年期债券对冲 30 年期债券，曲线变陡或变平时仍会有大的盈亏。解决办法是用<strong>多个因子</strong>描述曲线的变动，对每个因子分别度量敞口、分别对冲。</p>
+<h3 id="2-主成分分析">2. 主成分分析</h3>
+<p>主成分分析是一种统计方法：从各期限利率每日变动的历史数据出发，找出若干个互不相关的“因子”，按解释力从大到小排列，每个因子是各期限利率的一种联动方式。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>因子</th>
+<th>名称</th>
+<th>各期限利率的联动方式</th>
+<th>重要性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一主成分</td>
+<td>水平（level）</td>
+<td>所有期限同方向变动，幅度相近但不完全相等</td>
+<td>解释利率变动的绝大部分</td>
+</tr>
+<tr>
+<td>第二主成分</td>
+<td>斜率（slope）</td>
+<td>短端和长端反方向变动，曲线变陡或变平</td>
+<td>次之</td>
+</tr>
+<tr>
+<td>第三主成分</td>
+<td>曲率（curvature）</td>
+<td>两端同方向、中段反方向，曲线变弯</td>
+<td>最小</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>各因子之间<strong>不相关</strong>，这是由方法本身保证的。</li>
+<li>前三个因子合计能解释利率变动的绝大部分（通常在 95% 以上），所以用三个因子就够了，不必对每个期限各设一个因子。</li>
+<li>每个因子的描述包含两部分：因子载荷（factor loading），即因子变动 1 个单位时各期限利率各变多少个基点；因子得分（factor score）的标准差，即这个因子每天波动多大。</li>
+</ul>
+<h3 id="3-关键利率移动">3. 关键利率移动</h3>
+<p>关键利率方法不靠统计，而是人为选定几个期限的利率作为<strong>关键利率</strong>（key rate），常见的选择是 2 年、5 年、10 年、30 年的平价利率。假设：</p>
+<ol type="1">
+<li>整条曲线的任何变动，都可以由这几个关键利率的变动合成。</li>
+<li>某个关键利率变动 1 个基点时，它对周围期限的影响<strong>线性递减</strong>，到相邻的关键利率处减为零。</li>
+<li>第一个关键利率对更短的期限、最后一个关键利率对更长的期限，影响保持 1 个基点不变。</li>
+<li>一个关键利率变动时，其他关键利率不动。</li>
+</ol>
+<p>以 2 年、5 年、10 年、30 年为关键利率，各关键利率单独上升 1 个基点时，各期限利率的变动（基点）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期限</th>
+<th>2 年关键利率</th>
+<th>5 年关键利率</th>
+<th>10 年关键利率</th>
+<th>30 年关键利率</th>
+<th>合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 年</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2 年</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>3.5 年</td>
+<td>0.5</td>
+<td>0.5</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>5 年</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>7 年</td>
+<td>0</td>
+<td>0.6</td>
+<td>0.4</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>10 年</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>20 年</td>
+<td>0</td>
+<td>0</td>
+<td>0.5</td>
+<td>0.5</td>
+<td>1</td>
+</tr>
+<tr>
+<td>30 年</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p>每一行的合计都是 1：<strong>所有关键利率同时上升 1 个基点，等于整条曲线平行上升 1 个基点</strong>。</p>
+<h3 id="4-关键利率-01-和关键利率久期">4. 关键利率 01 和关键利率久期</h3>
+<p><strong>关键利率 01</strong>：某个关键利率按上述形状上升 1 个基点时，证券价值下降的金额。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mi>R</mi><msub><mn>01</mn><mi>k</mi></msub><mo>=</mo><mi>−</mi><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>P</mi></mrow><mrow><mn>10</mn><mo>,</mo><mn>000</mn><mo>×</mo><mi mathvariant="normal">Δ</mi><msub><mi>y</mi><mi>k</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">KR01_k = -\frac{\Delta P}{10{,}000 \times \Delta y_k}</annotation></semantics></math></p>
+<p><strong>关键利率久期</strong>：同样的移动下，价值下降的百分比（以利率变动 1 个单位计）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>k</mi></msub><mo>=</mo><mi>−</mi><mfrac><mn>1</mn><mi>P</mi></mfrac><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>P</mi></mrow><mrow><mi mathvariant="normal">Δ</mi><msub><mi>y</mi><mi>k</mi></msub></mrow></mfrac><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mi>K</mi><mi>R</mi><msub><mn>01</mn><mi>k</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>D</mi><mi>k</mi></msub><mo>×</mo><mi>P</mi></mrow><mrow><mn>10</mn><mo>,</mo><mn>000</mn></mrow></mfrac></mrow><annotation encoding="application/x-tex">D_k = -\frac{1}{P}\frac{\Delta P}{\Delta y_k} \qquad\qquad KR01_k = \frac{D_k \times P}{10{,}000}</annotation></semantics></math></p>
+<p>两条性质：</p>
+<ul>
+<li>各关键利率 01 之和近似等于平行移动下的 DV01，各关键利率久期之和近似等于有效久期。关键利率方法是把一个总的敞口拆到几个期限上。</li>
+<li>组合的 KR01 等于各头寸 KR01 之和，可以按期限逐个相加。</li>
+</ul>
+<h3 id="5-用关键利率敞口套保">5. 用关键利率敞口套保</h3>
+<ol type="1">
+<li>算出被套保组合对每个关键利率的 KR01。</li>
+<li>选与关键利率数量相同的套保工具，算出每个工具对每个关键利率的 KR01。</li>
+<li>对每个关键利率列一个方程：各套保工具的 KR01 之和与组合的 KR01 相抵。</li>
+<li>解方程组得到各工具的面值。</li>
+</ol>
+<p>如果套保工具正好是关键期限的平价债券，每个工具只对自己期限的关键利率有敞口，方程组可以逐个单独求解：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>k</mi></msub><mo>=</mo><mfrac><mrow><mrow><mtext mathvariant="normal">组合的 </mtext><mspace width="0.333em"></mspace></mrow><mi>K</mi><mi>R</mi><msub><mn>01</mn><mi>k</mi></msub></mrow><mrow><mrow><mtext mathvariant="normal">工具每 100 面值的 </mtext><mspace width="0.333em"></mspace></mrow><mi>K</mi><mi>R</mi><msub><mn>01</mn><mi>k</mi></msub></mrow></mfrac><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">F_k = \frac{\text{组合的 } KR01_k}{\text{工具每 100 面值的 } KR01_k} \times 100</annotation></semantics></math></p>
+<h3 id="6-局部-01-和远期分段-01">6. 局部 01 和远期分段 01</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>变动的对象</th>
+<th>敞口的个数</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>关键利率 01</td>
+<td>少数几个关键期限的平价利率，影响线性递减到相邻关键利率</td>
+<td>少（如 4 个）</td>
+<td>直观，套保工具是流动性好的基准债券</td>
+</tr>
+<tr>
+<td>局部 01</td>
+<td>构造曲线时用到的每一个市场工具（如各期限的互换）的利率，每次变动一个、重新拟合曲线</td>
+<td>多（与拟合曲线的工具一样多）</td>
+<td>直接告诉交易员每个期限的互换要做多少，适合互换组合</td>
+</tr>
+<tr>
+<td>远期分段 01</td>
+<td>把期限轴切成若干段，某一段内的所有远期利率同时变动 1 个基点</td>
+<td>自定（如 5 段）</td>
+<td>直接度量对曲线各段的敞口，便于看清组合怕哪一段利率变动</td>
+</tr>
+</tbody>
+</table></div>
+<p>三者的思路相同：每次只动曲线的一部分，看价值变多少。全部分段的远期分段 01 之和，等于所有远期利率平行上升 1 个基点时的价值变动。</p>
+<h3 id="7-组合波动率">7. 组合波动率</h3>
+<p>设组合对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 个关键利率的敞口为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mi>R</mi><msub><mn>01</mn><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">KR01_i</annotation></semantics></math>（金额），各关键利率每日变动的标准差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\sigma_i</annotation></semantics></math>（基点），相关系数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ρ</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><annotation encoding="application/x-tex">\rho_{ij}</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>p</mi></msub><mo>=</mo><msqrt><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>ρ</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>j</mi></msub><mspace width="0.167em"></mspace><mi>K</mi><mi>R</mi><msub><mn>01</mn><mi>i</mi></msub><mspace width="0.167em"></mspace><mi>K</mi><mi>R</mi><msub><mn>01</mn><mi>j</mi></msub></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sigma_p = \sqrt{\sum_{i=1}^{n}\sum_{j=1}^{n} \rho_{ij}\,\sigma_i\,\sigma_j\,KR01_i\,KR01_j}</annotation></semantics></math></p>
+<p>用主成分时，设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mi>i</mi></msub><annotation encoding="application/x-tex">f_i</annotation></semantics></math> 为第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 个因子变动 1 个单位对组合价值的影响，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\sigma_i</annotation></semantics></math> 为该因子得分的标准差。因子之间不相关，交叉项消失：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>p</mi></msub><mo>=</mo><msqrt><mrow><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><msubsup><mi>f</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mn>2</mn><mn>2</mn></msubsup><msubsup><mi>f</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mn>3</mn><mn>2</mn></msubsup><msubsup><mi>f</mi><mn>3</mn><mn>2</mn></msubsup></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sigma_p = \sqrt{\sigma_1^2 f_1^2 + \sigma_2^2 f_2^2 + \sigma_3^2 f_3^2}</annotation></semantics></math></p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-单因子套保是怎样失败的">1. 单因子套保是怎样失败的</h3>
+<p>某交易员持有面值 1 亿美元的 30 年期平价国债，每 100 面值的 DV01 为 0.1737。他用 2 年期平价国债对冲，每 100 面值的 DV01 为 0.0190。按 VRM 12 的方法：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>100</mn><mo>×</mo><mfrac><mn>0.1737</mn><mn>0.0190</mn></mfrac><mo>=</mo><mn>914.2</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">百万美元</mtext></mrow><annotation encoding="application/x-tex">F = 100 \times \frac{0.1737}{0.0190} = 914.2\ \text{百万美元}</annotation></semantics></math></p>
+<p>卖空面值 9.142 亿美元的 2 年期国债，两边的 DV01 都是 173,700 美元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情景</th>
+<th>30 年期多头</th>
+<th>2 年期空头</th>
+<th>合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>两个利率都上升 10 个基点</td>
+<td>−1,737,000</td>
+<td>+1,737,000</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2 年期下降 20 个基点，30 年期下降 2 个基点</td>
+<td>+347,400</td>
+<td>−3,474,000</td>
+<td>−3,126,600</td>
+</tr>
+</tbody>
+</table></div>
+<p>第二种情景下曲线变陡，“对冲好”的组合亏了 300 多万美元。</p>
+<p>这种情景并不罕见。2001 年美联储连续降息，联邦基金目标利率从 6.5% 降到 1.75%，2 年期国债收益率全年下降了大约 2 个百分点，30 年期国债收益率年末与年初相差无几。短端由货币政策主导，长端更多反映长期的增长和通胀预期，两者不会亦步亦趋。</p>
+<p>DV01 相等只说明组合对“所有利率一起动”没有敞口。VRM 12 里杠铃组合在曲线变陡时亏损，是同一个问题。要管理这类风险，必须知道敞口分布在曲线的哪些位置。</p>
+<h3 id="2-主成分分析三个因子从哪里来怎么用">2. 主成分分析：三个因子从哪里来、怎么用</h3>
+<p><strong>做法</strong>。取若干个期限（比如 1 年到 30 年）的利率，收集多年的每日变动数据，计算它们的协方差矩阵。主成分分析把这个矩阵分解成一组互不相关的因子：第一个因子是能解释最多波动的那种联动方式，第二个因子在与第一个不相关的前提下解释剩余波动中最多的部分，依此类推。因子的个数与期限的个数相同，但排在后面的因子解释力很小。</p>
+<p><strong>结果长什么样</strong>。下表是一组示意性的数字（不是某个市场的实际估计），表示每个因子变动 1 个标准差时，各期限利率变动多少个基点：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期限</th>
+<th>水平因子</th>
+<th>斜率因子</th>
+<th>曲率因子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 年</td>
+<td>+5.5</td>
+<td>−2.5</td>
+<td>+0.8</td>
+</tr>
+<tr>
+<td>5 年</td>
+<td>+6.5</td>
+<td>−0.5</td>
+<td>−0.6</td>
+</tr>
+<tr>
+<td>10 年</td>
+<td>+6.0</td>
+<td>+0.8</td>
+<td>−0.4</td>
+</tr>
+<tr>
+<td>30 年</td>
+<td>+5.0</td>
+<td>+2.0</td>
+<td>+0.9</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>水平因子：四个期限同方向，幅度相近。它接近平行移动，但不是严格平行，中间期限动得略多。这解释了为什么 DV01 套保在多数日子里效果不错。</li>
+<li>斜率因子：短端向下、长端向上，曲线变陡（因子取负值时变平）。</li>
+<li>曲率因子：两端向上、中段向下。</li>
+<li>数值的大小反映重要性：水平因子一个标准差是 5～6 个基点，曲率因子不到 1 个基点。</li>
+</ul>
+<p><strong>用它算敞口</strong>。某组合对 2 年、5 年、10 年、30 年利率的 01 敞口分别为 1,000、2,500、4,000、1,500 美元。水平因子上升 1 个标准差时，组合价值的变动为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>5.5</mn><mo>+</mo><mn>2</mn><mo>,</mo><mn>500</mn><mo>×</mo><mn>6.5</mn><mo>+</mo><mn>4</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>6.0</mn><mo>+</mo><mn>1</mn><mo>,</mo><mn>500</mn><mo>×</mo><mn>5.0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>53</mn><mo>,</mo><mn>250</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">美元</mtext></mrow><annotation encoding="application/x-tex">-(1{,}000 \times 5.5 + 2{,}500 \times 6.5 + 4{,}000 \times 6.0 + 1{,}500 \times 5.0) = -53{,}250\ \text{美元}</annotation></semantics></math></p>
+<p>同样算出斜率因子为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mo>,</mo><mn>450</mn></mrow><annotation encoding="application/x-tex">-2{,}450</annotation></semantics></math> 美元，曲率因子为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>950</mn></mrow><annotation encoding="application/x-tex">+950</annotation></semantics></math> 美元。因子互不相关，组合价值的日标准差为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>53</mn><mo>,</mo><msup><mn>250</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>,</mo><msup><mn>450</mn><mn>2</mn></msup><mo>+</mo><msup><mn>950</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>53</mn><mo>,</mo><mn>315</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">美元</mtext></mrow><annotation encoding="application/x-tex">\sqrt{53{,}250^2 + 2{,}450^2 + 950^2} = 53{,}315\ \text{美元}</annotation></semantics></math></p>
+<p>这个组合的风险几乎全部来自水平因子。如果是一个 DV01 配平的陡峭化交易，水平因子的敞口接近零，风险就主要来自斜率因子。</p>
+<p><strong>用它套保</strong>。有三个因子就需要三种套保工具，使组合对三个因子的敞口都为零。主成分方法的长处是因子个数少、有统计依据、因子不相关使风险计算简单；短处是因子来自历史数据，市场结构变了因子就会变，而且“因子”不像“10 年期利率”那样可以直接交易。</p>
+<h3 id="3-关键利率移动为什么设计成这个形状">3. 关键利率移动为什么设计成这个形状</h3>
+<p>关键利率方法要回答的是：“如果 10 年期利率动了，而 5 年期和 30 年期没动，7 年期和 20 年期应该动多少？”最简单的回答是线性插值：离 10 年越近，受影响越大。</p>
+<p>以 5 年关键利率上升 1 个基点为例：</p>
+<ul>
+<li>5 年期：上升 1 个基点。</li>
+<li>2 年期到 5 年期之间：从 0 线性升到 1。3.5 年期在正中间，上升 0.5 个基点。</li>
+<li>5 年期到 10 年期之间：从 1 线性降到 0。7 年期上升 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><mn>7</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">(10 - 7)/(10 - 5) = 0.6</annotation></semantics></math> 个基点。</li>
+<li>2 年期以内、10 年期以外：不动。</li>
+</ul>
+<p>每个关键利率的移动是一个“三角形”，相邻的三角形首尾相接，加起来处处等于 1。第一个和最后一个关键利率的移动在外侧是平的，否则曲线两端没人管。</p>
+<p>这样设计的结果是：任何一种“关键期限上给定变动、其间线性过渡”的曲线变动，都可以写成几个关键利率移动的组合；平行移动是其中的特例。</p>
+<p>关键利率的个数和位置是使用者自己选的。个数越多，对曲线形状的刻画越细，但要管理的敞口和要交易的工具也越多。选 2 年、5 年、10 年、30 年，是因为这些期限的国债和互换交易最活跃，便于对冲。</p>
+<h3 id="4-kr01-的算例和解读">4. KR01 的算例和解读</h3>
+<p>假设平价利率曲线是水平的 4%（每半年复利），关键利率为 2 年、5 年、10 年、30 年。把每个关键利率依次上调 1 个基点，重新剥离折现因子并定价，得到下面的结果（每 100 面值）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>证券</th>
+<th>价格</th>
+<th>2 年 KR01</th>
+<th>5 年 KR01</th>
+<th>10 年 KR01</th>
+<th>30 年 KR01</th>
+<th>合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 年期平价债券</td>
+<td>100.00</td>
+<td>0.0190</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.0190</td>
+</tr>
+<tr>
+<td>5 年期平价债券</td>
+<td>100.00</td>
+<td>0</td>
+<td>0.0449</td>
+<td>0</td>
+<td>0</td>
+<td>0.0449</td>
+</tr>
+<tr>
+<td>7 年期平价债券</td>
+<td>100.00</td>
+<td>0</td>
+<td>0.0363</td>
+<td>0.0242</td>
+<td>0</td>
+<td>0.0605</td>
+</tr>
+<tr>
+<td>10 年期平价债券</td>
+<td>100.00</td>
+<td>0</td>
+<td>0</td>
+<td>0.0817</td>
+<td>0</td>
+<td>0.0817</td>
+</tr>
+<tr>
+<td>30 年期平价债券</td>
+<td>100.00</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0.1737</td>
+<td>0.1737</td>
+</tr>
+<tr>
+<td>20 年期、票息率 6% 的债券</td>
+<td>127.36</td>
+<td>0.0006</td>
+<td>0.0023</td>
+<td>0.0839</td>
+<td>0.0740</td>
+<td>0.1607</td>
+</tr>
+<tr>
+<td>30 年期零息债券</td>
+<td>30.48</td>
+<td>−0.0008</td>
+<td>−0.0030</td>
+<td>−0.0319</td>
+<td>0.1253</td>
+<td>0.0896</td>
+</tr>
+</tbody>
+</table></div>
+<p>这张表有几处值得细看。</p>
+<p><strong>关键期限的平价债券只对自己的关键利率有敞口</strong>。关键利率是平价利率。5 年关键利率不变，意味着 5 年期平价债券的收益率不变，价格也就不变，不管 2 年或 10 年的关键利率怎么动。所以这些债券是天然的套保工具。</p>
+<p><strong>7 年期平价债券的敞口分在两边</strong>。5 年关键利率上升 1 个基点时，7 年期平价利率上升 0.6 个基点；10 年关键利率上升时，上升 0.4 个基点。7 年期债券的 DV01 是 0.0605，按 6:4 拆开正好是 0.0363 和 0.0242。</p>
+<p><strong>30 年期零息债券在较短的关键利率上敞口为负</strong>。这是最容易出错的地方。10 年期平价利率上升、30 年期平价利率不变时，30 年期平价债券的价格必须保持在 100。这只债券的前期票息因为中短期利率上升而贬值，要让总价不变，最后那笔 30 年的现金流就必须<strong>升值</strong>，即 30 年期折现因子上升。30 年期零息债券只有这一笔现金流，所以价格上涨，KR01 为负。</p>
+<p><strong>合计等于 DV01</strong>。零息债券四个 KR01 之和为 0.0896，与平价曲线平行上升 1 个基点时的价格变动一致。</p>
+<p><strong>换算成关键利率久期</strong>。30 年期零息债券：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>关键利率</th>
+<th>KR01</th>
+<th>关键利率久期 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mi>K</mi><mi>R</mi><mn>01</mn><mo>×</mo><mn>10</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>30.48</mn></mrow><annotation encoding="application/x-tex">= KR01 \times 10{,}000/30.48</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 年</td>
+<td>−0.0008</td>
+<td>−0.26</td>
+</tr>
+<tr>
+<td>5 年</td>
+<td>−0.0030</td>
+<td>−0.98</td>
+</tr>
+<tr>
+<td>10 年</td>
+<td>−0.0319</td>
+<td>−10.47</td>
+</tr>
+<tr>
+<td>30 年</td>
+<td>0.1253</td>
+<td>41.11</td>
+</tr>
+<tr>
+<td>合计</td>
+<td>0.0896</td>
+<td>29.40</td>
+</tr>
+</tbody>
+</table></div>
+<p>合计约等于它的修正久期 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mi>/</mi><mn>1.02</mn><mo>=</mo><mn>29.41</mn></mrow><annotation encoding="application/x-tex">30/1.02 = 29.41</annotation></semantics></math>。总久期 29 的背后，是 30 年点上 +41 和 10 年点上 −10 的组合，只看总数完全看不出来。</p>
+<h3 id="5-关键利率套保的完整算例">5. 关键利率套保的完整算例</h3>
+<p>某养老金持有面值 1 亿美元的 30 年期零息债券，想用四只关键期限的平价债券对冲。</p>
+<p><strong>第一步，组合的 KR01</strong>（美元）。每 100 面值的 KR01 乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>100</mn></mrow><annotation encoding="application/x-tex">100{,}000{,}000/100</annotation></semantics></math>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>关键利率</th>
+<th>2 年</th>
+<th>5 年</th>
+<th>10 年</th>
+<th>30 年</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>组合的 KR01</td>
+<td>−800</td>
+<td>−3,000</td>
+<td>−31,900</td>
+<td>+125,300</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>第二步，逐个期限求套保面值</strong>。每只平价债券只影响自己的关键利率。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>套保工具</th>
+<th>每 100 面值的 KR01</th>
+<th>计算</th>
+<th>交易</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30 年期平价债券</td>
+<td>0.1737</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>125</mn><mo>,</mo><mn>300</mn><mi>/</mi><mn>0.1737</mn><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">125{,}300/0.1737 \times 100</annotation></semantics></math></td>
+<td>卖空面值 7,214 万美元</td>
+</tr>
+<tr>
+<td>10 年期平价债券</td>
+<td>0.0817</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>31</mn><mo>,</mo><mn>900</mn><mi>/</mi><mn>0.0817</mn><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">31{,}900/0.0817 \times 100</annotation></semantics></math></td>
+<td>买入面值 3,905 万美元</td>
+</tr>
+<tr>
+<td>5 年期平价债券</td>
+<td>0.0449</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>0.0449</mn><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">3{,}000/0.0449 \times 100</annotation></semantics></math></td>
+<td>买入面值 668 万美元</td>
+</tr>
+<tr>
+<td>2 年期平价债券</td>
+<td>0.0190</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>800</mn><mi>/</mi><mn>0.0190</mn><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">800/0.0190 \times 100</annotation></semantics></math></td>
+<td>买入面值 421 万美元</td>
+</tr>
+</tbody>
+</table></div>
+<p>组合在 30 年点上是正敞口，用空头对冲；在其余三个点上是负敞口，用多头对冲。</p>
+<p><strong>与单因子套保比较</strong>。只按 DV01 对冲的话，组合的 DV01 为 89,600 美元，卖空 30 年期平价债券的面值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>89</mn><mo>,</mo><mn>600</mn><mi>/</mi><mn>0.1737</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>5</mn><mo>,</mo><mn>158</mn></mrow><annotation encoding="application/x-tex">89{,}600/0.1737 \times 100 = 5{,}158</annotation></semantics></math> 万美元。这样做在平行移动下没有问题，但留下了 30 年点上 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>125</mn><mo>,</mo><mn>300</mn><mo>−</mo><mn>89</mn><mo>,</mo><mn>600</mn><mo>=</mo><mn>35</mn><mo>,</mo><mn>700</mn></mrow><annotation encoding="application/x-tex">125{,}300 - 89{,}600 = 35{,}700</annotation></semantics></math> 美元的正敞口和 10 年点上 31,900 美元的负敞口：10 年期利率下降而 30 年期利率上升时，两头都亏。</p>
+<p><strong>这种套保的局限</strong>：</p>
+<ul>
+<li>它只对“关键利率移动”这种形状的曲线变动免疫。如果 7 年期利率的实际变动不是 5 年和 10 年的线性插值，仍有残余风险。</li>
+<li>与 DV01 套保一样，只对小幅变动有效，敞口会随利率和时间变化，需要定期重新计算。</li>
+<li>工具越多，交易成本越高。</li>
+</ul>
+<h3 id="6-局部-01-和远期分段-01-的算例">6. 局部 01 和远期分段 01 的算例</h3>
+<p><strong>局部 01</strong>。做互换业务的交易台，每天用一组市场报价（货币市场利率、各期限的互换利率）拟合出一条曲线，再用这条曲线给所有头寸估值。局部 01 的算法是：把其中一个报价上调 1 个基点，其他报价不动，重新拟合曲线，重新估值，记下价值的变动。有多少个拟合用的报价，就有多少个局部 01。它与关键利率 01 的差别主要在于“关键利率”换成了拟合曲线用的全部工具，而且每个工具只影响它自己附近的曲线，不再假设线性递减到很远的地方。它的好处是结果可以直接读成“每个期限的互换各要做多少来对冲”。</p>
+<p><strong>远期分段 01</strong>。把期限分成几段，例如 0～2 年、2～5 年、5～10 年、10～15 年、15～30 年。把某一段内所有的远期利率上调 1 个基点，其他段不动，重新定价。</p>
+<p>用一个小例子说明算法。2 年期、票息率 4% 的债券，四段半年期远期利率为 2.0%、2.8%、3.6%、4.0%（每半年复利），价格为 101.768（VRM 11 用过这条曲线）。分成 0～1 年和 1～2 年两段。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情形</th>
+<th>四段远期利率</th>
+<th>价格</th>
+<th>价格下降</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原始</td>
+<td>2.00%、2.80%、3.60%、4.00%</td>
+<td>101.7678</td>
+<td>—</td>
+</tr>
+<tr>
+<td>0～1 年段上升 1 个基点</td>
+<td>2.01%、2.81%、3.60%、4.00%</td>
+<td>101.7578</td>
+<td>0.0100</td>
+</tr>
+<tr>
+<td>1～2 年段上升 1 个基点</td>
+<td>2.00%、2.80%、3.61%、4.01%</td>
+<td>101.7583</td>
+<td>0.0095</td>
+</tr>
+<tr>
+<td>全部上升 1 个基点</td>
+<td>2.01%、2.81%、3.61%、4.01%</td>
+<td>101.7483</td>
+<td>0.0195</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>0～1 年段的远期分段 01 为 0.0100，1～2 年段为 0.0095，合计 0.0195，等于全部远期利率上升 1 个基点时的价格变动。</li>
+<li>0～1 年段的远期利率参与了全部四笔现金流的折现，所以敞口略大；1～2 年段的远期利率只影响后两笔现金流。</li>
+<li>一只 1 年期零息债券对 1～2 年段的敞口为零，因为它的现金流不经过那一段的远期利率。</li>
+</ul>
+<p>远期分段 01 的直观之处在于：现金流只对“从今天到它的支付日之间”的各段远期利率敏感。一份 5 年后起息、为期 5 年的远期互换，敞口集中在 5～10 年段，在 0～5 年段的净敞口很小。这种头寸用远期分段 01 一眼就能看清。</p>
+<h3 id="7-组合波动率的算例">7. 组合波动率的算例</h3>
+<p><strong>两个关键利率</strong>。某组合的 5 年 KR01 为 +3,000 美元，10 年 KR01 为 −2,000 美元（一个变陡交易）。5 年期利率每日变动的标准差为 6 个基点，10 年期为 5 个基点，相关系数 0.85。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>p</mi><mn>2</mn></msubsup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>6</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>5</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.85</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sigma_p^2 = (3{,}000 \times 6)^2 + (-2{,}000 \times 5)^2 + 2 \times 0.85 \times (3{,}000 \times 6) \times (-2{,}000 \times 5)</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>324</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>100</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>306</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>118</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">= 324{,}000{,}000 + 100{,}000{,}000 - 306{,}000{,}000 = 118{,}000{,}000</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>p</mi></msub><mo>=</mo><mn>10</mn><mo>,</mo><mn>863</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">美元</mtext></mrow><annotation encoding="application/x-tex">\sigma_p = 10{,}863\ \text{美元}</annotation></semantics></math></p>
+<p>对照：相关系数为 1 时是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>18</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>10</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>8</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">18{,}000 - 10{,}000 = 8{,}000</annotation></semantics></math> 美元，相关系数为 0 时是 20,591 美元。一多一空的组合，两个利率越相关，风险越小。单因子方法相当于默认相关系数为 1 且波动相同，会低估这个组合的风险。</p>
+<p><strong>三个关键利率</strong>。组合的 2 年、5 年、10 年 KR01 为 1,000、2,500、4,000 美元（全是多头）；日波动为 6、7、6.5 个基点；相关系数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mrow><mn>2</mn><mo>,</mo><mn>5</mn></mrow></msub><mo>=</mo><mn>0.90</mn></mrow><annotation encoding="application/x-tex">\rho_{2,5} = 0.90</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mrow><mn>2</mn><mo>,</mo><mn>10</mn></mrow></msub><mo>=</mo><mn>0.80</mn></mrow><annotation encoding="application/x-tex">\rho_{2,10} = 0.80</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mrow><mn>5</mn><mo>,</mo><mn>10</mn></mrow></msub><mo>=</mo><mn>0.95</mn></mrow><annotation encoding="application/x-tex">\rho_{5,10} = 0.95</annotation></semantics></math>。先算每个期限的“敞口 × 波动”：6,000、17,500、26,000。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>p</mi><mn>2</mn></msubsup><mo>=</mo><mn>6</mn><mo>,</mo><msup><mn>000</mn><mn>2</mn></msup><mo>+</mo><mn>17</mn><mo>,</mo><msup><mn>500</mn><mn>2</mn></msup><mo>+</mo><mn>26</mn><mo>,</mo><msup><mn>000</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.90</mn><mo>×</mo><mn>6</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>17</mn><mo>,</mo><mn>500</mn><mo>+</mo><mn>0.80</mn><mo>×</mo><mn>6</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>26</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>0.95</mn><mo>×</mo><mn>17</mn><mo>,</mo><mn>500</mn><mo>×</mo><mn>26</mn><mo>,</mo><mn>000</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sigma_p^2 = 6{,}000^2 + 17{,}500^2 + 26{,}000^2 + 2 \times (0.90 \times 6{,}000 \times 17{,}500 + 0.80 \times 6{,}000 \times 26{,}000 + 0.95 \times 17{,}500 \times 26{,}000)</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>p</mi></msub><mo>=</mo><mn>48</mn><mo>,</mo><mn>180</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">美元</mtext></mrow><annotation encoding="application/x-tex">\sigma_p = 48{,}180\ \text{美元}</annotation></semantics></math></p>
+<p>完全相关时是三项直接相加 49,500 美元。全是多头的组合，相关性越高风险越大，方向与上一个例子相反。</p>
+<p><strong>主成分</strong>。某组合对三个因子的敞口（因子变动 1 个单位时的价值变动）为 5,000、−1,200、400 美元，因子得分的日标准差为 8、3、1。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>p</mi></msub><mo>=</mo><msqrt><mrow><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>8</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>200</mn><mo>×</mo><mn>3</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>400</mn><mo>×</mo><mn>1</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>1</mn><mo>,</mo><mn>600</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>12</mn><mo>,</mo><mn>960</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>160</mn><mo>,</mo><mn>000</mn></mrow></msqrt><mo>=</mo><mn>40</mn><mo>,</mo><mn>164</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">美元</mtext></mrow><annotation encoding="application/x-tex">\sigma_p = \sqrt{(5{,}000 \times 8)^2 + (1{,}200 \times 3)^2 + (400 \times 1)^2} = \sqrt{1{,}600{,}000{,}000 + 12{,}960{,}000 + 160{,}000} = 40{,}164\ \text{美元}</annotation></semantics></math></p>
+<p>因子不相关，所以没有交叉项，敞口的正负号也不影响结果。</p>
+<p>有了日标准差，再乘以分位数就得到在险价值。例如正态假设下 95% 的单日在险价值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.645</mn><mo>×</mo><mn>40</mn><mo>,</mo><mn>164</mn><mo>=</mo><mn>66</mn><mo>,</mo><mn>070</mn></mrow><annotation encoding="application/x-tex">1.645 \times 40{,}164 = 66{,}070</annotation></semantics></math> 美元。</p>
+<h3 id="8-几种方法的比较">8. 几种方法的比较</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>DV01、久期</th>
+<th>主成分</th>
+<th>关键利率 01</th>
+<th>局部 01、远期分段 01</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>因子个数</td>
+<td>1</td>
+<td>通常 3</td>
+<td>通常 3～4</td>
+<td>较多</td>
+</tr>
+<tr>
+<td>因子的来源</td>
+<td>假设平行移动</td>
+<td>历史数据的统计分解</td>
+<td>人为选定的期限</td>
+<td>拟合曲线的工具或人为分段</td>
+</tr>
+<tr>
+<td>因子是否相关</td>
+<td>—</td>
+<td>不相关</td>
+<td>相关</td>
+<td>相关</td>
+</tr>
+<tr>
+<td>优点</td>
+<td>简单</td>
+<td>因子少、有实证依据、风险加总简单</td>
+<td>直观、套保工具现成</td>
+<td>敞口刻画最细</td>
+</tr>
+<tr>
+<td>缺点</td>
+<td>忽略曲线形状变化</td>
+<td>依赖历史、因子不能直接交易</td>
+<td>关键利率的选择和插值形状是主观的</td>
+<td>敞口多、管理复杂</td>
+</tr>
+</tbody>
+</table></div>
+<p>实务中常常并用：风险报告按期限分段列出敞口，限额既设在总 DV01 上，也设在各期限段上；在险价值的计算用主成分或直接用各期限利率的协方差矩阵。</p>
+<h3 id="9-与其他章节的联系">9. 与其他章节的联系</h3>
+<ul>
+<li><strong>VRM 12</strong>：本章是 DV01 的多因子推广，各 KR01 之和回到 DV01。</li>
+<li><strong>VRM 10</strong>：变陡和变平交易的风险，用斜率因子或相邻两个 KR01 来度量。</li>
+<li><strong>在险价值（VRM 1、VRM 2）</strong>：组合波动率公式就是“敞口向量 × 协方差矩阵 × 敞口向量”的展开，与股票组合的方差公式结构相同。</li>
+<li><strong>数量分析</strong>：主成分分析的基础是协方差矩阵，因子不相关对应矩阵的对角化；相关系数对组合方差的影响与两资产组合方差公式一致。</li>
+<li><strong>金融市场与产品第 19 章</strong>：基于久期的期货套保假设平行移动，那里已经指出这是主要的局限。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　关键利率久期与 KR01 的换算</strong></p>
+<p>某债券每 100 面值的价格为 92.00。5 年关键利率上升 1 个基点时，价格下降 0.0180。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>5</mn></msub><mo>=</mo><mfrac><mrow><mn>0.0180</mn><mo>×</mo><mn>10</mn><mo>,</mo><mn>000</mn></mrow><mn>92.00</mn></mfrac><mo>=</mo><mn>1.96</mn></mrow><annotation encoding="application/x-tex">D_{5} = \frac{0.0180 \times 10{,}000}{92.00} = 1.96</annotation></semantics></math></p>
+<p>如果该债券的四个关键利率久期分别为 0.10、1.96、4.50、0.94，则有效久期约为 7.50，DV01 约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7.50</mn><mo>×</mo><mn>92.00</mn><mi>/</mi><mn>10</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>0.0690</mn></mrow><annotation encoding="application/x-tex">7.50 \times 92.00/10{,}000 = 0.0690</annotation></semantics></math>。</p>
+<p><strong>例 2　用两种工具对冲两个关键利率的敞口</strong></p>
+<p>某负债组合的 5 年 KR01 为 27,130 美元，10 年 KR01 为 12,100 美元。可用的工具：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>5 年 KR01（每 100 面值）</th>
+<th>10 年 KR01（每 100 面值）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5 年期平价债券</td>
+<td>0.0449</td>
+<td>0</td>
+</tr>
+<tr>
+<td>7 年期平价债券</td>
+<td>0.0363</td>
+<td>0.0242</td>
+</tr>
+</tbody>
+</table></div>
+<p>设买入的面值分别为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mn>5</mn></msub><annotation encoding="application/x-tex">F_5</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mn>7</mn></msub><annotation encoding="application/x-tex">F_7</annotation></semantics></math>，使资产的 KR01 与负债相等：</p>
+<ul>
+<li>10 年：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>7</mn></msub><mo>×</mo><mn>0.0242</mn><mi>/</mi><mn>100</mn><mo>=</mo><mn>12</mn><mo>,</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">F_7 \times 0.0242/100 = 12{,}100</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>7</mn></msub><mo>=</mo><mn>50</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">F_7 = 50{,}000{,}000</annotation></semantics></math></li>
+<li>5 年：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>5</mn></msub><mo>×</mo><mn>0.0449</mn><mi>/</mi><mn>100</mn><mo>+</mo><mn>50</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.0363</mn><mi>/</mi><mn>100</mn><mo>=</mo><mn>27</mn><mo>,</mo><mn>130</mn></mrow><annotation encoding="application/x-tex">F_5 \times 0.0449/100 + 50{,}000{,}000 \times 0.0363/100 = 27{,}130</annotation></semantics></math>，即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>5</mn></msub><mo>×</mo><mn>0.0449</mn><mi>/</mi><mn>100</mn><mo>=</mo><mn>27</mn><mo>,</mo><mn>130</mn><mo>−</mo><mn>18</mn><mo>,</mo><mn>150</mn><mo>=</mo><mn>8</mn><mo>,</mo><mn>980</mn></mrow><annotation encoding="application/x-tex">F_5 \times 0.0449/100 = 27{,}130 - 18{,}150 = 8{,}980</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>5</mn></msub><mo>=</mo><mn>20</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">F_5 = 20{,}000{,}000</annotation></semantics></math></li>
+</ul>
+<p>买入面值 5,000 万美元的 7 年期债券和 2,000 万美元的 5 年期债券。先解只有一种工具有敞口的那个期限（10 年），再回头解另一个。</p>
+<p><strong>例 3　用远期分段 01 估计盈亏</strong></p>
+<p>某头寸的远期分段 01（每 100 面值）为：0～2 年段 0.019，2～5 年段 0.021，其余为零。0～2 年段的远期利率上升 3 个基点，2～5 年段下降 2 个基点。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>P</mi><mo>≈</mo><mi>−</mi><mn>0.019</mn><mo>×</mo><mn>3</mn><mo>+</mo><mn>0.021</mn><mo>×</mo><mn>2</mn><mo>=</mo><mi>−</mi><mn>0.057</mn><mo>+</mo><mn>0.042</mn><mo>=</mo><mi>−</mi><mn>0.015</mn></mrow><annotation encoding="application/x-tex">\Delta P \approx -0.019 \times 3 + 0.021 \times 2 = -0.057 + 0.042 = -0.015</annotation></semantics></math></p>
+<p>每 100 面值亏损约 0.015。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>关键利率移动在相邻关键利率之间<strong>线性</strong>递减到零；第一个关键利率以内、最后一个关键利率以外是平的。</li>
+<li>所有关键利率同时变动 1 个基点才等于平行移动，所以 KR01 之和约等于 DV01，而不是每个 KR01 都等于 DV01。</li>
+<li>关键期限的平价债券只对自己的关键利率有敞口；零息债券在较短的关键利率上敞口为<strong>负</strong>。</li>
+<li>关键利率久期乘以价格再除以 10,000 才是 KR01，不要漏掉价格。</li>
+<li>主成分的三个因子互不相关，组合波动率公式没有交叉项；关键利率之间是相关的，必须带上相关系数。</li>
+<li>多空相抵的组合，相关系数越高波动越小；同向的组合相反。</li>
+<li>水平因子不是严格的平行移动，只是各期限同方向变动。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 对国债利率的历史变动做主成分分析，解释力最大的第一个主成分通常对应：</p>
+<ul>
+<li>A. 各期限利率同方向变动的水平因子</li>
+<li>B. 短端和长端反方向变动的斜率因子</li>
+<li>C. 中段相对两端变动的曲率因子</li>
+<li>D. 只有短期利率变动的货币政策因子</li>
+</ul>
+<p><strong>2.</strong> 关键利率设为 2 年、5 年、10 年、30 年。5 年关键利率上升 1 个基点、其他关键利率不变时，7 年期利率的变动为：</p>
+<ul>
+<li>A. 0.4 个基点</li>
+<li>B. 0.5 个基点</li>
+<li>C. 0.6 个基点</li>
+<li>D. 1.0 个基点</li>
+</ul>
+<p><strong>3.</strong> 某债券每 100 面值的价格为 92.00，10 年关键利率上升 1 个基点时价格下降 0.0184。该债券的 10 年关键利率久期最接近：</p>
+<ul>
+<li>A. 0.2</li>
+<li>B. 2.0</li>
+<li>C. 5.0</li>
+<li>D. 20.0</li>
+</ul>
+<p><strong>4.</strong> 某债券对 2 年、5 年、10 年、30 年关键利率的 KR01（每 100 面值）分别为 0.0012、0.0105、0.0380、0.0420。平价利率曲线平行上升 1 个基点时，每 100 面值的价格下降最接近：</p>
+<ul>
+<li>A. 0.0229</li>
+<li>B. 0.0420</li>
+<li>C. 0.0800</li>
+<li>D. 0.0917</li>
+</ul>
+<p><strong>5.</strong> 某组合的 10 年 KR01 为 +16,360 美元，其他关键利率的 KR01 为零。10 年期平价国债每 100 面值的 10 年 KR01 为 0.0818，对其他关键利率没有敞口。要对冲该组合，应该：</p>
+<ul>
+<li>A. 卖空面值 2,000 万美元的 10 年期国债</li>
+<li>B. 买入面值 2,000 万美元的 10 年期国债</li>
+<li>C. 卖空面值 200 万美元的 10 年期国债</li>
+<li>D. 卖空面值 1,636 万美元的 10 年期国债</li>
+</ul>
+<p><strong>6.</strong> 某组合的 2 年 KR01 为 2,000 美元，10 年 KR01 为 3,000 美元。2 年期和 10 年期利率每日变动的标准差分别为 5 个基点和 4 个基点，相关系数为 0.8。组合价值的日标准差最接近：</p>
+<ul>
+<li>A. 15,620 美元</li>
+<li>B. 19,600 美元</li>
+<li>C. 20,881 美元</li>
+<li>D. 22,000 美元</li>
+</ul>
+<p><strong>7.</strong> 某组合对水平、斜率、曲率三个主成分的敞口（因子变动 1 个单位时的价值变动）分别为 4,000、1,500、500 美元，三个因子得分的日标准差分别为 7、2、1。组合价值的日标准差最接近：</p>
+<ul>
+<li>A. 28,000 美元</li>
+<li>B. 28,165 美元</li>
+<li>C. 29,580 美元</li>
+<li>D. 31,500 美元</li>
+</ul>
+<p><strong>8.</strong> 平价利率曲线向上倾斜或水平时，关于 30 年期零息债券的关键利率敞口（关键利率为 2 年、5 年、10 年、30 年的平价利率），以下哪项正确？</p>
+<ul>
+<li>A. 四个 KR01 都为正且相等</li>
+<li>B. 只有 30 年 KR01 不为零</li>
+<li>C. 四个 KR01 都为正，30 年的最大</li>
+<li>D. 30 年 KR01 为正，较短期限的 KR01 为负</li>
+</ul>
+<p><strong>9.</strong> 关于局部 01 和远期分段 01，以下哪项正确？</p>
+<ul>
+<li>A. 局部 01 是把整条曲线平行移动 1 个基点得到的</li>
+<li>B. 局部 01 每次变动拟合曲线所用的一个工具的利率；远期分段 01 每次变动某一期限段内的全部远期利率</li>
+<li>C. 远期分段 01 每次只变动一个即期利率</li>
+<li>D. 两者都要求各因子互不相关</li>
+</ul>
+<p><strong>10.</strong> 某头寸的远期分段 01（每 100 面值）为：0～2 年段 0.019，2～5 年段 0.021，其余为零。0～2 年段的远期利率下降 3 个基点，2～5 年段上升 2 个基点。每 100 面值的价值变动最接近：</p>
+<ul>
+<li>A. −0.099</li>
+<li>B. −0.015</li>
+<li>C. +0.015</li>
+<li>D. +0.099</li>
+</ul>
+<p><strong>11.</strong> 某交易员持有 30 年期国债多头，并卖空 DV01 相等的 2 年期国债。以下哪种情景下组合的亏损最大？</p>
+<ul>
+<li>A. 所有期限的利率上升 20 个基点</li>
+<li>B. 所有期限的利率下降 20 个基点</li>
+<li>C. 2 年期利率上升 20 个基点，30 年期利率不变</li>
+<li>D. 2 年期利率下降 20 个基点，30 年期利率上升 20 个基点</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. A。</strong> 第一主成分是水平因子，各期限同方向变动，解释利率变动的绝大部分；其次是斜率，再次是曲率。D 不是主成分分析的标准结果。</p>
+<p><strong>2. C。</strong> 5 年关键利率的影响在 5 年到 10 年之间线性降到零，7 年期为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><mn>7</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">(10 - 7)/(10 - 5) = 0.6</annotation></semantics></math> 个基点。A 是 10 年关键利率变动时 7 年期的变动；D 忽略了线性递减。</p>
+<p><strong>3. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0184</mn><mo>×</mo><mn>10</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>92.00</mn><mo>=</mo><mn>2.0</mn></mrow><annotation encoding="application/x-tex">0.0184 \times 10{,}000/92.00 = 2.0</annotation></semantics></math>。A、D 是小数点错位；注意要除以价格 92，不是除以 100。</p>
+<p><strong>4. D。</strong> 平行移动等于所有关键利率同时移动，价格变动约为各 KR01 之和：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0012</mn><mo>+</mo><mn>0.0105</mn><mo>+</mo><mn>0.0380</mn><mo>+</mo><mn>0.0420</mn><mo>=</mo><mn>0.0917</mn></mrow><annotation encoding="application/x-tex">0.0012 + 0.0105 + 0.0380 + 0.0420 = 0.0917</annotation></semantics></math>。A 取了平均值；B 只取了最大的一项。</p>
+<p><strong>5. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mo>,</mo><mn>360</mn><mi>/</mi><mn>0.0818</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>20</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">16{,}360/0.0818 \times 100 = 20{,}000{,}000</annotation></semantics></math> 美元。组合的敞口为正（利率上升时亏损），要用空头对冲。B 方向反了；D 把 KR01 的金额直接当成了面值。</p>
+<p><strong>6. C。</strong> “敞口 × 波动”分别为 10,000 和 12,000。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>p</mi></msub><mo>=</mo><msqrt><mrow><mn>10</mn><mo>,</mo><msup><mn>000</mn><mn>2</mn></msup><mo>+</mo><mn>12</mn><mo>,</mo><msup><mn>000</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.8</mn><mo>×</mo><mn>10</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>12</mn><mo>,</mo><mn>000</mn></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>436</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow></msqrt><mo>=</mo><mn>20</mn><mo>,</mo><mn>881</mn></mrow><annotation encoding="application/x-tex">\sigma_p = \sqrt{10{,}000^2 + 12{,}000^2 + 2 \times 0.8 \times 10{,}000 \times 12{,}000} = \sqrt{436{,}000{,}000} = 20{,}881</annotation></semantics></math> 美元。A 漏了相关项（相当于相关系数为 0）；D 是直接相加（相当于相关系数为 1）。</p>
+<p><strong>7. B。</strong> 因子不相关：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>7</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>500</mn><mo>×</mo><mn>2</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>500</mn><mo>×</mo><mn>1</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>793</mn><mo>,</mo><mn>250</mn><mo>,</mo><mn>000</mn></mrow></msqrt><mo>=</mo><mn>28</mn><mo>,</mo><mn>165</mn></mrow><annotation encoding="application/x-tex">\sqrt{(4{,}000 \times 7)^2 + (1{,}500 \times 2)^2 + (500 \times 1)^2} = \sqrt{793{,}250{,}000} = 28{,}165</annotation></semantics></math> 美元。D 是三项直接相加，把不相关的因子当成了完全相关；A 只算了水平因子。</p>
+<p><strong>8. D。</strong> 较短的平价利率上升而 30 年期平价利率不变时，30 年期平价债券价格不变，它前期票息贬值，最后一笔现金流必须升值，所以 30 年期零息债券价格上涨，KR01 为负。B 是 30 年期<strong>平价债券</strong>的情况。</p>
+<p><strong>9. B。</strong> 局部 01 针对拟合曲线的每个工具，远期分段 01 针对每个期限段的远期利率。A 描述的是 DV01；D 错，互不相关是主成分的性质。</p>
+<p><strong>10. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>P</mi><mo>≈</mo><mi>+</mi><mn>0.019</mn><mo>×</mo><mn>3</mn><mo>−</mo><mn>0.021</mn><mo>×</mo><mn>2</mn><mo>=</mo><mi>+</mi><mn>0.015</mn></mrow><annotation encoding="application/x-tex">\Delta P \approx +0.019 \times 3 - 0.021 \times 2 = +0.015</annotation></semantics></math>。利率下降的那一段带来盈利，上升的那一段带来亏损。D 把两段都当成了下降；B 把方向弄反了。</p>
+<p><strong>11. D。</strong> 平行移动时（A、B）两边的 DV01 相抵，盈亏约为零。D 中 2 年期利率下降使空头亏损，30 年期利率上升使多头亏损，两头都亏。C 中 2 年期利率上升，空头盈利。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm12.html">上一章：VRM 12　久期凸性与DV01的应用</a><a class="next" href="vrm14.html">下一章：VRM 14　二叉树</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 13　模拟与自助法（Simulation and Bootstrapping）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa13.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html" class="current" aria-current="page">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-13-模拟与自助法simulation-and-bootstrapping">QA 13　模拟与自助法（Simulation and Bootstrapping）</h1>
+<p>建议用时：2.5 小时（读讲义 85 分钟，做题 65 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>蒙特卡洛模拟（Monte Carlo simulation）的步骤和精度。</li>
+<li>两种方差缩减技术：对偶变量法和控制变量法。</li>
+<li>自助法（bootstrapping）的做法，独立同分布自助法和循环块自助法的区别。</li>
+<li>蒙特卡洛模拟与自助法的比较，以及各自的局限。</li>
+<li>伪随机数和种子的作用。</li>
+</ol>
+<p>考试重点是模拟的标准误与模拟次数的关系、两种方差缩减技术的原理，以及蒙特卡洛模拟和自助法的区别。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-蒙特卡洛模拟">1. 蒙特卡洛模拟</h3>
+<p>用途：问题没有解析解时，用大量随机抽样来近似期望值。典型应用是给复杂衍生品定价、计算组合的 VaR。</p>
+<p><strong>步骤</strong></p>
+<ol type="1">
+<li>设定数据生成过程（模型和分布），例如假设股价服从几何布朗运动。</li>
+<li>生成随机数，算出一条路径上的结果（如期权的到期收益）。</li>
+<li>重复 N 次。</li>
+<li>对 N 个结果取平均，作为期望值的估计。</li>
+</ol>
+<p><strong>精度</strong></p>
+<p>模拟结果是样本均值，它的标准误为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mfrac><mi>σ</mi><msqrt><mi>N</mi></msqrt></mfrac></mrow><annotation encoding="application/x-tex">SE = \frac{\sigma}{\sqrt{N}}</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 是单次模拟结果的标准差，N 是模拟次数。</li>
+<li>精度按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>N</mi></msqrt><annotation encoding="application/x-tex">\sqrt{N}</annotation></semantics></math> 提高：标准误要减半，模拟次数要变成 4 倍；要降到十分之一，次数要变成 100 倍。</li>
+<li>95% 置信区间：估计值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>1.96</mn><mo>×</mo><mi>S</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">\pm 1.96 \times SE</annotation></semantics></math>。</li>
+</ul>
+<p><strong>模拟股价</strong>（几何布朗运动）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mrow><mi mathvariant="normal">exp</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>μ</mi><mo>−</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi><mo>+</mo><mi>σ</mi><msqrt><mi>T</mi></msqrt><mspace width="0.167em"></mspace><mi>Z</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mspace width="1.0em"></mspace><mi>Z</mi><mo>∼</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_T = S_0 \exp\!\left[\left(\mu - \frac{\sigma^2}{2}\right)T + \sigma\sqrt{T}\,Z\right],\quad Z \sim N(0, 1)</annotation></semantics></math></p>
+<p>给期权定价时把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 换成无风险利率，再把平均收益按无风险利率折现。</p>
+<h3 id="2-方差缩减技术">2. 方差缩减技术</h3>
+<p>目的：不增加模拟次数，降低估计的标准误。</p>
+<p><strong>对偶变量法</strong>（antithetic variates）</p>
+<ul>
+<li>每抽一个随机数 Z，同时使用它的相反数 −Z，得到一对结果，取平均。</li>
+<li>原理：成对的两个结果负相关，平均后的方差小于两个独立结果平均的方差。</li>
+<li>设成对结果的相关系数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>，标准误变为原来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mn>1</mn><mo>+</mo><mi>ρ</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{1 + \rho}</annotation></semantics></math> 倍；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 越接近 −1 效果越好。</li>
+<li>结果对随机数是单调函数时效果好。</li>
+</ul>
+<p><strong>控制变量法</strong>（control variates）</p>
+<ul>
+<li>找一个与待求问题高度相关、且有已知解析解的问题作为控制变量。</li>
+<li>用同一组随机数同时模拟两个问题，用控制变量的模拟误差来修正待求问题的估计：</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mtext mathvariant="normal">修正</mtext></msub><mo>=</mo><msub><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mtext mathvariant="normal">模拟</mtext></msub><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtext mathvariant="normal">控制变量的真实值</mtext><mo>−</mo><mtext mathvariant="normal">控制变量的模拟值</mtext><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\hat{\theta}_{\text{修正}} = \hat{\theta}_{\text{模拟}} + \left(\text{控制变量的真实值} - \text{控制变量的模拟值}\right)</annotation></semantics></math></p>
+<ul>
+<li>两个问题的相关性越高，方差缩减效果越好；相关性低时可能适得其反。</li>
+<li>例子：给亚式期权定价时，用有解析解的欧式期权作控制变量。</li>
+</ul>
+<h3 id="3-伪随机数">3. 伪随机数</h3>
+<ul>
+<li>计算机生成的是伪随机数（pseudo-random numbers）：由确定性算法产生，看起来随机。</li>
+<li>种子（seed）决定了整个序列。固定种子可以让结果重现，也便于比较不同模型。</li>
+<li>一般先生成均匀分布的随机数，再变换成所需的分布。</li>
+</ul>
+<h3 id="4-自助法">4. 自助法</h3>
+<p>思路：不假设分布，直接从<strong>历史数据</strong>中有放回地重复抽样，生成模拟样本。</p>
+<p><strong>独立同分布自助法</strong>（i.i.d. bootstrap）</p>
+<ul>
+<li>每次从 T 个历史观测值中有放回地随机抽一个，抽够所需数量。</li>
+<li>要求数据独立同分布；它会打乱时间顺序，破坏数据中的自相关和波动率聚集。</li>
+</ul>
+<p><strong>循环块自助法</strong>（circular block bootstrap，CBB）</p>
+<ul>
+<li>每次抽取连续的一段（块），块内保持原有的时间顺序；抽到样本末尾时绕回开头。</li>
+<li>保留了块内的时间依赖结构，适合有自相关或波动率聚集的数据。</li>
+<li>块长度的经验取值约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>T</mi></msqrt><annotation encoding="application/x-tex">\sqrt{T}</annotation></semantics></math>。</li>
+</ul>
+<h3 id="5-蒙特卡洛模拟与自助法的比较">5. 蒙特卡洛模拟与自助法的比较</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>蒙特卡洛模拟</th>
+<th>自助法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据来源</td>
+<td>从假设的分布中生成</td>
+<td>从历史数据中重复抽样</td>
+</tr>
+<tr>
+<td>是否需要分布假设</td>
+<td>需要</td>
+<td>不需要</td>
+</tr>
+<tr>
+<td>主要风险</td>
+<td>模型设定错误</td>
+<td>历史不能代表未来</td>
+</tr>
+<tr>
+<td>厚尾和偏度</td>
+<td>取决于所假设的分布</td>
+<td>自动保留历史数据中的特征</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="6-局限">6. 局限</h3>
+<p><strong>自助法</strong></p>
+<ul>
+<li>生成不了历史上没出现过的情形。如果样本期内没有危机，模拟结果里也不会有。</li>
+<li>市场结构发生变化后，历史数据不再有代表性。</li>
+</ul>
+<p><strong>蒙特卡洛模拟</strong></p>
+<ul>
+<li>结果依赖于模型和分布的假设，假设错了结果就错。</li>
+<li>计算量大。</li>
+<li>结果只对所设定的那个过程成立，换一个设定要重新模拟。</li>
+</ul>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-什么时候需要模拟">1. 什么时候需要模拟</h3>
+<p>很多问题可以写成“某个随机结果的期望值”，但算不出公式：</p>
+<ul>
+<li>期权的收益取决于整条价格路径，而不只是期末价格（如按平均价格结算的亚式期权）。</li>
+<li>组合里有上百种资产，其中有期权这类非线性产品，组合损失的分布没有解析式。</li>
+<li>想知道某个统计量（如样本峰度）在小样本下的分布。</li>
+</ul>
+<p>模拟的思路很朴素：既然算不出来，就让计算机把这件随机的事“做”很多遍，然后数结果。大数定律保证平均值收敛到真实的期望，中心极限定理告诉我们收敛的误差有多大。</p>
+<h3 id="2-完整算例用四条路径给期权定价">2. 完整算例：用四条路径给期权定价</h3>
+<p>给一年期欧式看涨期权定价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">S_0 = 100</annotation></semantics></math>，行权价 105，无风险利率 5%，波动率 20%。期末股价的模拟公式是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>=</mo><mn>100</mn><mrow><mi mathvariant="normal">exp</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>0.03</mn><mo>+</mo><mn>0.2</mn><mi>Z</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_T = 100\exp(0.03 + 0.2Z)</annotation></semantics></math>，其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.03</mn><mo>=</mo><mn>0.05</mn><mo>−</mo><msup><mn>0.2</mn><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">0.03 = 0.05 - 0.2^2/2</annotation></semantics></math>。</p>
+<p>抽两个标准正态随机数 0.5 和 1.2，各自配上相反数，共四条路径：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Z</th>
+<th>指数</th>
+<th>期末股价</th>
+<th>期权收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5</td>
+<td>0.13</td>
+<td>113.88</td>
+<td>8.88</td>
+</tr>
+<tr>
+<td>−0.5</td>
+<td>−0.07</td>
+<td>93.24</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1.2</td>
+<td>0.27</td>
+<td>131.00</td>
+<td>26.00</td>
+</tr>
+<tr>
+<td>−1.2</td>
+<td>−0.21</td>
+<td>81.06</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>平均收益：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>8.88</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>26.00</mn><mo>+</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>4</mn><mo>=</mo><mn>8.72</mn></mrow><annotation encoding="application/x-tex">(8.88 + 0 + 26.00 + 0)/4 = 8.72</annotation></semantics></math></li>
+<li>折现：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8.72</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn></mrow></msup><mo>=</mo><mn>8.29</mn></mrow><annotation encoding="application/x-tex">8.72 \times e^{-0.05} = 8.29</annotation></semantics></math></li>
+</ul>
+<p>用 BSM 公式算出的精确价格是 8.02。四条路径的结果已经在附近，但误差不小；实际会模拟几万到几百万条。</p>
+<p>这个例子里有几点值得注意：</p>
+<ul>
+<li>定价时股价的漂移率用无风险利率，不用股票的预期收益率。这叫风险中性定价，后面的课会解释原因。</li>
+<li>每条路径只需要一个随机数，是因为欧式期权只看期末价格。路径依赖的期权要把期限切成很多小段，每段抽一个随机数。</li>
+</ul>
+<h3 id="3-随机数是怎么来的">3. 随机数是怎么来的</h3>
+<p>计算机先生成 0 到 1 之间均匀分布的伪随机数 U，再转换成需要的分布。最通用的办法是逆变换法：把 U 当作累积概率，代入目标分布 CDF 的反函数。</p>
+<ul>
+<li>要标准正态随机数：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">U = 0.9</annotation></semantics></math> 对应 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>1.28</mn></mrow><annotation encoding="application/x-tex">z = 1.28</annotation></semantics></math>（标准正态分布的 90% 分位数）。</li>
+<li>要平均值为 5 的指数分布随机数：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mi>−</mi><mn>5</mn><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>U</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">x = -5\ln(1 - U)</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">U = 0.9</annotation></semantics></math> 时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>11.5</mn></mrow><annotation encoding="application/x-tex">x = 11.5</annotation></semantics></math>。</li>
+</ul>
+<p><strong>生成相关的随机数</strong>：模拟多个资产时，它们的收益率是相关的。先生成两个独立的标准正态随机数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mn>1</mn></msub><annotation encoding="application/x-tex">z_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mn>2</mn></msub><annotation encoding="application/x-tex">z_2</annotation></semantics></math>，再组合：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mn>1</mn></msub><mo>=</mo><msub><mi>z</mi><mn>1</mn></msub><mo>,</mo><mspace width="1.0em"></mspace><msub><mi>ε</mi><mn>2</mn></msub><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>z</mi><mn>1</mn></msub><mo>+</mo><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow></msqrt><mspace width="0.167em"></mspace><msub><mi>z</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\varepsilon_1 = z_1,\quad \varepsilon_2 = \rho\,z_1 + \sqrt{1 - \rho^2}\,z_2</annotation></semantics></math></p>
+<p>这样 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\varepsilon_1</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\varepsilon_2</annotation></semantics></math> 都是标准正态，相关系数正好是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>。算例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">\rho = 0.6</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">z_1 = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mn>2</mn></msub><mo>=</mo><mi>−</mi><mn>0.5</mn></mrow><annotation encoding="application/x-tex">z_2 = -0.5</annotation></semantics></math>，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mn>2</mn></msub><mo>=</mo><mn>0.6</mn><mo>+</mo><mn>0.8</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">\varepsilon_2 = 0.6 + 0.8 \times (-0.5) = 0.2</annotation></semantics></math>。多个资产时用同样的思路，方法叫 Cholesky 分解。</p>
+<h3 id="4-需要模拟多少次">4. 需要模拟多少次</h3>
+<p>由 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mi>σ</mi><mi>/</mi><msqrt><mi>N</mi></msqrt></mrow><annotation encoding="application/x-tex">SE = \sigma/\sqrt{N}</annotation></semantics></math> 反解：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mi>σ</mi><mrow><mi>S</mi><mi>E</mi></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">N = \left(\frac{\sigma}{SE}\right)^2</annotation></semantics></math></p>
+<p>算例：单次结果的标准差是 30，希望 95% 置信区间的半宽不超过 0.6。</p>
+<ul>
+<li>需要的标准误：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.6</mn><mi>/</mi><mn>1.96</mn><mo>=</mo><mn>0.306</mn></mrow><annotation encoding="application/x-tex">0.6/1.96 = 0.306</annotation></semantics></math></li>
+<li>需要的次数：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>30</mn><mi>/</mi><mn>0.306</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mn>9604</mn></mrow><annotation encoding="application/x-tex">(30/0.306)^2 = 9604</annotation></semantics></math></li>
+</ul>
+<p>精度要求提高 10 倍，次数要增加 100 倍。这就是方差缩减技术有价值的原因：把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 减半，相当于把模拟次数增加到 4 倍。</p>
+<h3 id="5-两种方差缩减技术为什么有效">5. 两种方差缩减技术为什么有效</h3>
+<p><strong>对偶变量法</strong>：一对结果 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 的平均值，方差是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><msub><mi>X</mi><mn>2</mn></msub></mrow><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>ρ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}\!\left(\frac{X_1 + X_2}{2}\right) = \frac{\sigma^2}{2}(1 + \rho)</annotation></semantics></math></p>
+<p>独立时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho = 0</annotation></semantics></math>，方差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma^2/2</annotation></semantics></math>。用 Z 和 −Z 生成的两个结果是负相关的（一个股价高，另一个就低），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho &lt; 0</annotation></semantics></math>，方差更小。这就是 QA 4 的组合方差公式：把负相关的东西平均起来，波动相互抵消。</p>
+<p>上面四条路径的例子里，每一对的两个收益是 (8.88, 0) 和 (26.00, 0)，一高一低，正是这个效果。</p>
+<p><strong>控制变量法</strong>：模拟有误差，但这个误差在相似的问题上是相似的。如果用同一组随机数模拟一个已知答案的问题，就能看出这组随机数“偏了多少”，再把这个偏差从待求问题的结果中扣掉。</p>
+<p>算例：要给一个亚式期权定价，没有解析解。用同一组随机数同时模拟亚式期权和对应的欧式期权：</p>
+<ul>
+<li>亚式期权的模拟值：6.20</li>
+<li>欧式期权的模拟值：8.30</li>
+<li>欧式期权的解析值：8.02</li>
+</ul>
+<p>欧式期权被高估了 0.28，说明这组随机数整体偏高。修正后的亚式期权价格：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.20</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>8.02</mn><mo>−</mo><mn>8.30</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5.92</mn></mrow><annotation encoding="application/x-tex">6.20 + (8.02 - 8.30) = 5.92</annotation></semantics></math></p>
+<h3 id="6-用模拟算-var">6. 用模拟算 VaR</h3>
+<ol type="1">
+<li>模拟很多次（比如 1000 次）未来一天的市场变动。</li>
+<li>每次都算出组合的损益。</li>
+<li>把 1000 个损失从大到小排序。</li>
+<li>95% VaR 是第 50 大的损失（最差的 5%），99% VaR 是第 10 大的损失（最差的 1%）。</li>
+</ol>
+<p>这其实就是在模拟出的损失分布上找分位数。蒙特卡洛模拟和自助法都可以这样用：前者的市场变动来自假设的分布，后者（在风险管理中称为历史模拟法）来自历史上实际发生过的变动。</p>
+<p>99% VaR 只由最差的 10 个结果决定，所以尾部分位数的模拟误差比均值的模拟误差大得多，算 VaR 需要更多的模拟次数。</p>
+<h3 id="7-自助法的具体做法">7. 自助法的具体做法</h3>
+<p>假设有 5 个历史日收益率：−2%、−1%、0%、1%、3%，要模拟未来 3 天的累计收益。</p>
+<ol type="1">
+<li>从 1 到 5 中有放回地随机抽 3 个编号，比如 5、2、5。</li>
+<li>取出对应的收益率：3%、−1%、3%，累计 5%。</li>
+<li>重复很多次，得到 3 天累计收益的分布。</li>
+</ol>
+<p>第 5 个观测值被抽中了两次，这是有放回抽样的正常现象。</p>
+<p><strong>块自助法</strong>：如果收益率有波动率聚集，上面的做法会把“连续几天大波动”的格局打散。块自助法每次抽连续的一段，比如块长度为 2，抽到起点 4 就取第 4、5 两天；抽到起点 5 就取第 5 天和第 1 天（循环）。</p>
+<h3 id="8-模拟的结果怎么报告">8. 模拟的结果怎么报告</h3>
+<p>模拟出来的是估计值，不是精确值，报告时应同时给出标准误或置信区间。几个影响结果可信度的因素，按重要性排序：</p>
+<ol type="1">
+<li><strong>模型和分布的设定</strong>。假设错了，模拟一亿次也是错的。这是模型风险，增加模拟次数解决不了。</li>
+<li><strong>参数</strong>。波动率、相关系数用的是什么时期的数据。</li>
+<li><strong>模拟次数</strong>。这是三者中最容易解决的。</li>
+</ol>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　标准误</strong></p>
+<p>模拟 10000 次，单次结果的标准差为 20。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mfrac><mn>20</mn><msqrt><mn>10000</mn></msqrt></mfrac><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">SE = \frac{20}{\sqrt{10000}} = 0.2</annotation></semantics></math></p>
+<p>95% 置信区间为估计值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>0.392</mn></mrow><annotation encoding="application/x-tex">\pm 0.392</annotation></semantics></math>。</p>
+<p><strong>例 2　对偶变量法给看涨期权定价</strong></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">S_0 = 100</annotation></semantics></math>，无风险利率 5%，波动率 20%，期限 1 年，行权价 105。抽到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">Z = 0.5</annotation></semantics></math>：</p>
+<ul>
+<li>用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">Z = 0.5</annotation></semantics></math>：指数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>−</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>0.2</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>0.13</mn></mrow><annotation encoding="application/x-tex">(0.05 - 0.02) + 0.2 \times 0.5 = 0.13</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>=</mo><mn>100</mn><msup><mi>e</mi><mn>0.13</mn></msup><mo>=</mo><mn>113.88</mn></mrow><annotation encoding="application/x-tex">S_T = 100 e^{0.13} = 113.88</annotation></semantics></math>，收益 8.88</li>
+<li>用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mi>−</mi><mn>0.5</mn></mrow><annotation encoding="application/x-tex">Z = -0.5</annotation></semantics></math>：指数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.03</mn><mo>−</mo><mn>0.1</mn><mo>=</mo><mi>−</mi><mn>0.07</mn></mrow><annotation encoding="application/x-tex">0.03 - 0.1 = -0.07</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>=</mo><mn>100</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.07</mn></mrow></msup><mo>=</mo><mn>93.24</mn></mrow><annotation encoding="application/x-tex">S_T = 100 e^{-0.07} = 93.24</annotation></semantics></math>，收益 0</li>
+<li>这一对的平均收益为 4.44，折现后为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.44</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn></mrow></msup><mo>=</mo><mn>4.22</mn></mrow><annotation encoding="application/x-tex">4.44 \times e^{-0.05} = 4.22</annotation></semantics></math></li>
+</ul>
+<p>实际定价要重复很多对后取平均。</p>
+<p><strong>例 3　对偶变量法的效果</strong></p>
+<p>如果成对结果的相关系数为 −0.6，标准误变为原来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>1</mn><mo>−</mo><mn>0.6</mn></mrow></msqrt><mo>=</mo><mn>63.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sqrt{1 - 0.6} = 63.2\%</annotation></semantics></math>。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>标准误与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>N</mi></msqrt><annotation encoding="application/x-tex">\sqrt{N}</annotation></semantics></math> 成反比，不是与 N 成反比。标准误减半要 4 倍的模拟次数。</li>
+<li>对偶变量法靠的是<strong>负</strong>相关；控制变量法靠的是<strong>高度正</strong>相关。</li>
+<li>自助法是<strong>有放回</strong>抽样，同一个历史观测值可以被抽中多次。</li>
+<li>独立同分布自助法会破坏时间依赖，数据有自相关时要用块自助法。</li>
+<li>自助法不需要分布假设，但不等于没有假设：它假设历史能代表未来。</li>
+<li>几何布朗运动的漂移项里要减去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma^2 / 2</annotation></semantics></math>。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 蒙特卡洛模拟做了 2500 次，单次结果的标准差为 50。估计值的标准误是：</p>
+<ul>
+<li>A. 0.02</li>
+<li>B. 1.0</li>
+<li>C. 7.07</li>
+<li>D. 50</li>
+</ul>
+<p><strong>2.</strong> 接上题，要把标准误降到 0.25，需要的模拟次数是：</p>
+<ul>
+<li>A. 5000</li>
+<li>B. 10000</li>
+<li>C. 40000</li>
+<li>D. 160000</li>
+</ul>
+<p><strong>3.</strong> 关于对偶变量法，以下哪项正确？</p>
+<ul>
+<li>A. 它使用一个有解析解的相关问题来修正模拟结果</li>
+<li>B. 它通过成对使用随机数及其相反数，使成对结果负相关</li>
+<li>C. 它通过增加模拟次数来降低标准误</li>
+<li>D. 它从历史数据中有放回地抽样</li>
+</ul>
+<p><strong>4.</strong> 与蒙特卡洛模拟相比，自助法的主要优点是：</p>
+<ul>
+<li>A. 可以生成历史上没有出现过的极端情形</li>
+<li>B. 不需要对数据的分布做假设</li>
+<li>C. 计算结果没有抽样误差</li>
+<li>D. 不依赖历史数据</li>
+</ul>
+<p><strong>5.</strong> 日收益率数据存在明显的波动率聚集。用自助法模拟时，最合适的做法是：</p>
+<ul>
+<li>A. 使用独立同分布自助法，因为它实现最简单</li>
+<li>B. 使用循环块自助法，以保留数据的时间依赖结构</li>
+<li>C. 先把数据按大小排序再抽样</li>
+<li>D. 无放回地抽样</li>
+</ul>
+<p><strong>6.</strong> 股价服从几何布朗运动，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">S_0 = 100</annotation></semantics></math>，漂移率 5%，波动率 20%，期限 1 年。抽到的标准正态随机数为 −0.5，模拟的期末股价最接近：</p>
+<ul>
+<li>A. 90.5</li>
+<li>B. 93.2</li>
+<li>C. 95.1</li>
+<li>D. 113.9</li>
+</ul>
+<p><strong>7.</strong> 用同一组随机数模拟，得到亚式期权的价格为 6.20，欧式期权的价格为 8.30。欧式期权的解析价格为 8.02。用控制变量法修正后，亚式期权的价格是：</p>
+<ul>
+<li>A. 5.92</li>
+<li>B. 6.20</li>
+<li>C. 6.48</li>
+<li>D. 8.02</li>
+</ul>
+<p><strong>8.</strong> 要生成相关系数为 0.8 的两个标准正态随机数。已抽到两个独立的标准正态随机数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mn>1</mn></msub><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">z_1 = 0.5</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mn>2</mn></msub><mo>=</mo><mn>1.0</mn></mrow><annotation encoding="application/x-tex">z_2 = 1.0</annotation></semantics></math>，令 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mn>1</mn></msub><mo>=</mo><msub><mi>z</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">\varepsilon_1 = z_1</annotation></semantics></math>，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\varepsilon_2</annotation></semantics></math> 等于：</p>
+<ul>
+<li>A. 0.4</li>
+<li>B. 0.9</li>
+<li>C. 1.0</li>
+<li>D. 1.3</li>
+</ul>
+<p><strong>9.</strong> 模拟得到 1000 个组合损失，从大到小排序。99% VaR 最接近：</p>
+<ul>
+<li>A. 第 1 大的损失</li>
+<li>B. 第 10 大的损失</li>
+<li>C. 第 50 大的损失</li>
+<li>D. 第 990 大的损失</li>
+</ul>
+<p><strong>10.</strong> 蒙特卡洛模拟单次结果的标准差为 30。要使估计值的 95% 置信区间半宽不超过 0.6，至少需要模拟的次数最接近：</p>
+<ul>
+<li>A. 2500</li>
+<li>B. 5000</li>
+<li>C. 9604</li>
+<li>D. 96040</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mi>/</mi><msqrt><mn>2500</mn></msqrt><mo>=</mo><mn>1.0</mn></mrow><annotation encoding="application/x-tex">50 / \sqrt{2500} = 1.0</annotation></semantics></math>。</p>
+<p><strong>2. C。</strong> 标准误降到四分之一，次数要变成 16 倍：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2500</mn><mo>×</mo><mn>16</mn><mo>=</mo><mn>40000</mn></mrow><annotation encoding="application/x-tex">2500 \times 16 = 40000</annotation></semantics></math>。验算：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mi>/</mi><msqrt><mn>40000</mn></msqrt><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">50 / \sqrt{40000} = 0.25</annotation></semantics></math>。</p>
+<p><strong>3. B。</strong> A 是控制变量法，D 是自助法。</p>
+<p><strong>4. B。</strong> 自助法直接用历史数据，不需要分布假设。A 恰好是它的局限。</p>
+<p><strong>5. B。</strong> 块自助法保留块内的时间顺序。</p>
+<p><strong>6. B。</strong> 指数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>−</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>0.2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>0.07</mn></mrow><annotation encoding="application/x-tex">(0.05 - 0.02) + 0.2 \times (-0.5) = -0.07</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.07</mn></mrow></msup><mo>=</mo><mn>93.24</mn></mrow><annotation encoding="application/x-tex">100 e^{-0.07} = 93.24</annotation></semantics></math>。C 是漂移项忘了减 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma^2/2</annotation></semantics></math> 的结果。</p>
+<p><strong>7. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.20</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>8.02</mn><mo>−</mo><mn>8.30</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5.92</mn></mrow><annotation encoding="application/x-tex">6.20 + (8.02 - 8.30) = 5.92</annotation></semantics></math>。欧式期权被高估了 0.28，亚式期权也相应下调。C 把修正的方向弄反了。</p>
+<p><strong>8. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mn>2</mn></msub><mo>=</mo><mn>0.8</mn><mo>×</mo><mn>0.5</mn><mo>+</mo><msqrt><mrow><mn>1</mn><mo>−</mo><mn>0.64</mn></mrow></msqrt><mo>×</mo><mn>1.0</mn><mo>=</mo><mn>0.4</mn><mo>+</mo><mn>0.6</mn><mo>=</mo><mn>1.0</mn></mrow><annotation encoding="application/x-tex">\varepsilon_2 = 0.8 \times 0.5 + \sqrt{1 - 0.64} \times 1.0 = 0.4 + 0.6 = 1.0</annotation></semantics></math>。</p>
+<p><strong>9. B。</strong> 最差的 1% 是 10 个结果，99% VaR 约为第 10 大的损失。C 对应 95% VaR。</p>
+<p><strong>10. C。</strong> 需要 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>≤</mo><mn>0.6</mn><mi>/</mi><mn>1.96</mn></mrow><annotation encoding="application/x-tex">SE \le 0.6/1.96</annotation></semantics></math>，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1.96</mn><mo>×</mo><mn>30</mn><mi>/</mi><mn>0.6</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><msup><mn>98</mn><mn>2</mn></msup><mo>=</mo><mn>9604</mn></mrow><annotation encoding="application/x-tex">N = (1.96 \times 30/0.6)^2 = 98^2 = 9604</annotation></semantics></math>。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa12.html">上一章：QA 12　收益率波动率与相关性</a><a class="next" href="qa14.html">下一章：QA 14　机器学习方法</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

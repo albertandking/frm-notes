@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 11　非平稳时间序列（Non-Stationary Time Series）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa11.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html" class="current" aria-current="page">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-11-非平稳时间序列non-stationary-time-series">QA 11　非平稳时间序列（Non-Stationary Time Series）</h1>
+<p>建议用时：3 小时（读讲义 90 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>三种非平稳的来源：时间趋势、季节性、单位根。</li>
+<li>线性趋势和对数线性趋势模型。</li>
+<li>用虚拟变量刻画季节性。</li>
+<li>随机游走和单位根的性质，以及它们带来的问题。</li>
+<li>用 ADF 检验判断是否存在单位根。</li>
+<li>用差分把序列变平稳，对非平稳序列做预测。</li>
+</ol>
+<p>考试重点是单位根的后果（伪回归）、ADF 检验的原假设、季节性虚拟变量的个数，以及趋势模型的预测计算。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-时间趋势time-trend">1. 时间趋势（time trend）</h3>
+<p><strong>线性趋势</strong>：每期增加固定的数量。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>δ</mi><mn>1</mn></msub><mi>t</mi><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta_0 + \delta_1 t + \varepsilon_t</annotation></semantics></math></p>
+<p><strong>对数线性趋势</strong>：每期增长固定的比例。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>δ</mi><mn>1</mn></msub><mi>t</mi><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">\ln Y_t = \delta_0 + \delta_1 t + \varepsilon_t</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>δ</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\delta_1</annotation></semantics></math> 是连续复利增长率，每期的增长率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><msub><mi>δ</mi><mn>1</mn></msub></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">e^{\delta_1} - 1</annotation></semantics></math>。</li>
+<li>价格、GDP 等呈指数增长的序列适合用对数线性模型。</li>
+<li>从对数预测值还原成水平值时，如果误差项服从正态分布，要加上方差修正：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msub><mi>Y</mi><mrow><mi>T</mi><mo>+</mo><mi>h</mi></mrow></msub><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mrow><mi mathvariant="normal">exp</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>δ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>δ</mi><mn>1</mn></msub><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>+</mo><mi>h</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">E[Y_{T+h}] = \exp\!\left(\delta_0 + \delta_1 (T+h) + \sigma^2/2\right)</annotation></semantics></math>。</li>
+</ul>
+<p><strong>多项式趋势</strong>（polynomial trend）：在线性趋势上加入 t 的高次项，如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>δ</mi><mn>1</mn></msub><mi>t</mi><mo>+</mo><msub><mi>δ</mi><mn>2</mn></msub><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta_0 + \delta_1 t + \delta_2 t^2 + \varepsilon_t</annotation></semantics></math>，用来刻画增速本身在变化的序列。线性趋势是它的一阶特例。</p>
+<p>这类序列称为趋势平稳（trend stationary）：去掉确定性趋势后是平稳的，冲击的影响是暂时的。</p>
+<h3 id="2-季节性seasonality">2. 季节性（seasonality）</h3>
+<p>用虚拟变量刻画。以季度数据为例：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>γ</mi><mn>1</mn></msub><msub><mi>D</mi><mrow><mn>1</mn><mi>t</mi></mrow></msub><mo>+</mo><msub><mi>γ</mi><mn>2</mn></msub><msub><mi>D</mi><mrow><mn>2</mn><mi>t</mi></mrow></msub><mo>+</mo><msub><mi>γ</mi><mn>3</mn></msub><msub><mi>D</mi><mrow><mn>3</mn><mi>t</mi></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta_0 + \gamma_1 D_{1t} + \gamma_2 D_{2t} + \gamma_3 D_{3t} + \varepsilon_t</annotation></semantics></math></p>
+<ul>
+<li>有截距时，s 个季节只能放 <strong>s−1</strong> 个虚拟变量：季度数据 3 个，月度数据 11 个。</li>
+<li>放满 s 个会和截距构成完全共线性，这就是虚拟变量陷阱（dummy variable trap）。</li>
+<li>截距是被省略的那个季节的均值，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>γ</mi><mi>j</mi></msub><annotation encoding="application/x-tex">\gamma_j</annotation></semantics></math> 是第 j 个季节与基准季节的差。</li>
+<li>趋势和季节性可以同时放进一个模型。</li>
+</ul>
+<h3 id="3-随机游走与单位根unit-root">3. 随机游走与单位根（unit root）</h3>
+<p><strong>随机游走</strong>（random walk）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = Y_{t-1} + \varepsilon_t</annotation></semantics></math></p>
+<p>相当于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\phi = 1</annotation></semantics></math> 的 AR(1)，所以称为有单位根。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>性质</th>
+<th>平稳的 AR(1)</th>
+<th>随机游走</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>冲击的影响</td>
+<td>逐渐消失</td>
+<td>永久保留</td>
+</tr>
+<tr>
+<td>方差</td>
+<td>常数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">t\sigma^2</annotation></semantics></math>，随时间增长</td>
+</tr>
+<tr>
+<td>均值回复</td>
+<td>有</td>
+<td>没有</td>
+</tr>
+<tr>
+<td>最优预测</td>
+<td>向长期均值靠拢</td>
+<td>当前值</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>带漂移的随机游走</strong>（random walk with drift）：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>δ</mi><mo>+</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta + Y_{t-1} + \varepsilon_t</annotation></semantics></math>，每期平均变动 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>。</p>
+<p>资产价格（的对数）通常被看作带漂移的随机游走，所以价格本身不平稳，收益率才平稳。</p>
+<h3 id="4-单位根带来的问题">4. 单位根带来的问题</h3>
+<ol type="1">
+<li><strong>伪回归</strong>（spurious regression）：两个互不相关的单位根序列做回归，常常得到很高的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 和显著的 t 统计量，但这种关系是假的。</li>
+<li>系数估计量不再服从常规的 t 分布，要用 Dickey-Fuller 分布的临界值。</li>
+<li>序列没有均值回复，长期预测的不确定性不断增大。</li>
+<li>ACF 衰减极慢，样本自相关系数接近 1。</li>
+</ol>
+<h3 id="5-adf-检验augmented-dickey-fuller-test">5. ADF 检验（augmented Dickey-Fuller test）</h3>
+<p>把模型写成差分形式：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>γ</mi><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>δ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>δ</mi><mn>1</mn></msub><mi>t</mi><mo>+</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>p</mi></munderover><msub><mi>λ</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>i</mi></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">\Delta Y_t = \gamma\,Y_{t-1} + \delta_0 + \delta_1 t + \sum_{i=1}^{p} \lambda_i\,\Delta Y_{t-i} + \varepsilon_t</annotation></semantics></math></p>
+<ul>
+<li><strong>原假设</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><mi>γ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_0: \gamma = 0</annotation></semantics></math>，序列<strong>有</strong>单位根。</li>
+<li><strong>备择假设</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>1</mn></msub><mo>:</mo><mi>γ</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_1: \gamma &lt; 0</annotation></semantics></math>，序列平稳。</li>
+<li>单尾检验，只看左尾；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>γ</mi><annotation encoding="application/x-tex">\gamma</annotation></semantics></math> 的 t 统计量比临界值更负才拒绝。</li>
+<li>临界值比正态分布的更负：5% 水平下，含截距时约为 −2.86，含截距和趋势时约为 −3.41，而正态分布单尾 5% 是 −1.645。</li>
+<li>滞后差分项用来吸收残差中的自相关，这就是“增广”的含义。</li>
+<li>是否加入截距和趋势项取决于数据特征，加入后临界值更负。</li>
+</ul>
+<h3 id="6-差分">6. 差分</h3>
+<p>对有单位根的序列做一阶差分 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>Y</mi><mi>t</mi></msub><mo>−</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">\Delta Y_t = Y_t - Y_{t-1}</annotation></semantics></math> 就变平稳，这样的序列称为一阶单整，记作 I(1)。</p>
+<ul>
+<li>检验流程：先对原序列做 ADF 检验；不能拒绝单位根，就做差分后再检验；差分后拒绝单位根，说明是 I(1)，用差分后的序列建模。</li>
+<li>不要过度差分：对本来平稳的序列做差分，会引入不必要的 MA 结构。</li>
+<li>季节性差分 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>−</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>s</mi></mrow></msub></mrow><annotation encoding="application/x-tex">Y_t - Y_{t-s}</annotation></semantics></math> 可以去掉季节性单位根。</li>
+</ul>
+<h3 id="7-预测">7. 预测</h3>
+<p><strong>趋势模型</strong>：把未来的 t 代入。预测的 95% 置信区间为预测值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>1.96</mn><mi>σ</mi></mrow><annotation encoding="application/x-tex">\pm 1.96\sigma</annotation></semantics></math>（假设误差项是高斯白噪声，并忽略参数估计误差）。</p>
+<p><strong>随机游走</strong>：</p>
+<ul>
+<li>h 步预测值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msub><mi>Y</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">= Y_T</annotation></semantics></math>；带漂移时为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>T</mi></msub><mo>+</mo><mi>h</mi><mi>δ</mi></mrow><annotation encoding="application/x-tex">Y_T + h\delta</annotation></semantics></math>。</li>
+<li>h 步预测误差的方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mi>h</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">= h\sigma^2</annotation></semantics></math>，标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msqrt><mi>h</mi></msqrt><mspace width="0.167em"></mspace><mi>σ</mi></mrow><annotation encoding="application/x-tex">= \sqrt{h}\,\sigma</annotation></semantics></math>，预测区间随预测期变宽。</li>
+</ul>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-金融数据大多不平稳">1. 金融数据大多不平稳</h3>
+<p>股价、指数、汇率、GDP、货币供应量，这些序列的水平值几乎都不平稳：没有固定的均值，方差随时间变大。上一章的 ARMA 模型不能直接用在它们身上。这一章要解决的是：怎么判断序列为什么不平稳，以及怎么把它变平稳。</p>
+<p>判断“为什么”很重要，因为两种主要的非平稳要用不同的办法处理，用错了会出问题。</p>
+<h3 id="2-两类非平稳的对比">2. 两类非平稳的对比</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>趋势平稳</th>
+<th>单位根（差分平稳）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>模型</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>δ</mi><mn>1</mn></msub><mi>t</mi><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta_0 + \delta_1 t + \varepsilon_t</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>δ</mi><mo>+</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta + Y_{t-1} + \varepsilon_t</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>趋势的性质</td>
+<td>确定性的：一条固定的直线</td>
+<td>随机的：每个冲击都永久改变路径</td>
+</tr>
+<tr>
+<td>冲击的影响</td>
+<td>暂时的，之后回到趋势线</td>
+<td>永久的，不会回去</td>
+</tr>
+<tr>
+<td>长期预测的不确定性</td>
+<td>有上限</td>
+<td>随 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>h</mi></msqrt><annotation encoding="application/x-tex">\sqrt{h}</annotation></semantics></math> 不断增大</td>
+</tr>
+<tr>
+<td>正确的处理</td>
+<td>去趋势（对时间回归后取残差）</td>
+<td>差分</td>
+</tr>
+</tbody>
+</table></div>
+<p>两种序列画出来可能很像，都是带波动的上升曲线。区别在于受到冲击之后：趋势平稳的序列像被橡皮筋拴在趋势线上，会被拉回去；有单位根的序列没有橡皮筋，到了新位置就从新位置继续走。</p>
+<p>对风险管理的含义：如果资产价格有单位根，那么持有期越长，可能的价格范围越宽，风险越大，没有“长期持有风险会消失”这回事。</p>
+<h3 id="3-为什么价格不平稳而收益率平稳">3. 为什么价格不平稳而收益率平稳</h3>
+<p>把对数价格写成带漂移的随机游走：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>P</mi><mi>t</mi></msub><mo>=</mo><mi>δ</mi><mo>+</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">\ln P_t = \delta + \ln P_{t-1} + \varepsilon_t</annotation></semantics></math></p>
+<p>移项：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>P</mi><mi>t</mi></msub><mo>−</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>δ</mi><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">\ln P_t - \ln P_{t-1} = \delta + \varepsilon_t</annotation></semantics></math></p>
+<p>左边正是对数收益率，右边是常数加白噪声，是平稳的。所以“对价格做差分”和“计算收益率”是一回事。这也是金融分析几乎总是用收益率而不是价格的统计原因。</p>
+<p>随机游走的方差随时间线性增长：从今天起 t 期之后，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo>=</mo><mi>t</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\mathrm{Var} = t\sigma^2</annotation></semantics></math>。日收益率标准差 1% 时，100 个交易日之后对数价格的标准差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>%</mi><mo>×</mo><msqrt><mn>100</mn></msqrt><mo>=</mo><mn>10</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1\% \times \sqrt{100} = 10\%</annotation></semantics></math>。这就是 QA 4 里平方根法则的来源。</p>
+<h3 id="4-伪回归为什么单位根必须认真对待">4. 伪回归：为什么单位根必须认真对待</h3>
+<p>拿两个毫无关系、各自独立生成的随机游走做回归，大多数时候会得到“显著”的斜率和不低的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>。原因是两个序列各自都会长时间朝一个方向漂移，在有限的样本里，两段漂移很容易看起来“同步”或“反向”，OLS 把这种巧合当成了关系。</p>
+<p>现实中的例子：两个都随时间增长的经济变量（比如某国的 GDP 和另一国的人口）回归起来往往高度“相关”，但没有任何因果联系。</p>
+<p>识别和防范：</p>
+<ul>
+<li>回归前先对每个变量做单位根检验。</li>
+<li>有单位根就用差分后的数据（收益率、增长率）做回归。</li>
+<li>伪回归的残差本身也有单位根，残差的自相关极强，这是一个警告信号。</li>
+</ul>
+<h3 id="5-adf-检验的思路">5. ADF 检验的思路</h3>
+<p>从 AR(1) 出发：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \phi\,Y_{t-1} + \varepsilon_t</annotation></semantics></math>。有单位根就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\phi = 1</annotation></semantics></math>。</p>
+<p>两边同时减去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>ϕ</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub><mo>=</mo><mi>γ</mi><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">\Delta Y_t = (\phi - 1)\,Y_{t-1} + \varepsilon_t = \gamma\,Y_{t-1} + \varepsilon_t</annotation></semantics></math></p>
+<p>检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\phi = 1</annotation></semantics></math> 变成了检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\gamma = 0</annotation></semantics></math>，可以直接看回归输出里 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math> 系数的 t 统计量。</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\gamma &lt; 0</annotation></semantics></math> 的含义：序列水平高的时候，下一期的变动倾向于为负，把序列往回拉。这正是均值回复。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\gamma = 0</annotation></semantics></math> 时没有这种拉力。</p>
+<p>为什么不能用普通的 t 临界值：在原假设（有单位根）下，回归的解释变量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math> 本身不平稳，t 统计量不再服从 t 分布，而是服从一种偏向负值的特殊分布，所以临界值比 −1.645 负得多。</p>
+<p>为什么是单尾检验：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\gamma &gt; 0</annotation></semantics></math> 对应 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\phi &gt; 1</annotation></semantics></math>，是爆炸性的序列，通常不予考虑。备择假设只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\gamma &lt; 0</annotation></semantics></math> 一个方向。</p>
+<p>注意检验的功效：当 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 很接近 1（比如 0.98）时，ADF 检验很难把它和单位根区分开，经常“不能拒绝”。不能拒绝不等于证明了有单位根。</p>
+<h3 id="6-季节性虚拟变量的算例">6. 季节性虚拟变量的算例</h3>
+<p>用季度销售额估计得到（以第四季度为基准）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>t</mi></msub><mo>=</mo><mn>100</mn><mo>−</mo><mn>10</mn><mspace width="0.167em"></mspace><msub><mi>D</mi><mrow><mn>1</mn><mi>t</mi></mrow></msub><mo>+</mo><mn>5</mn><mspace width="0.167em"></mspace><msub><mi>D</mi><mrow><mn>2</mn><mi>t</mi></mrow></msub><mo>+</mo><mn>20</mn><mspace width="0.167em"></mspace><msub><mi>D</mi><mrow><mn>3</mn><mi>t</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\hat{Y}_t = 100 - 10\,D_{1t} + 5\,D_{2t} + 20\,D_{3t}</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>季度</th>
+<th>期望值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一季度</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>10</mn><mo>=</mo><mn>90</mn></mrow><annotation encoding="application/x-tex">100 - 10 = 90</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>第二季度</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>105</mn></mrow><annotation encoding="application/x-tex">100 + 5 = 105</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>第三季度</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">100 + 20 = 120</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>第四季度</td>
+<td>100</td>
+</tr>
+</tbody>
+</table></div>
+<p>截距 100 是基准季度的均值，每个虚拟变量的系数是该季度与基准季度的差。</p>
+<p>如果模型里还有时间趋势 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">0.5t</annotation></semantics></math>，预测第 22 期：22 除以 4 余 2，是第二季度。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mn>22</mn></msub><mo>=</mo><mn>100</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>0.5</mn><mo>×</mo><mn>22</mn><mo>=</mo><mn>116</mn></mrow><annotation encoding="application/x-tex">\hat{Y}_{22} = 100 + 5 + 0.5 \times 22 = 116</annotation></semantics></math></p>
+<p>为什么不能放 4 个虚拟变量：4 个虚拟变量加起来恒等于 1，和截距项完全重合，软件无法区分它们，这是完全共线性。要么去掉一个虚拟变量，要么去掉截距。</p>
+<h3 id="7-对数线性趋势的解读">7. 对数线性趋势的解读</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>δ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>δ</mi><mn>1</mn></msub><mi>t</mi></mrow><annotation encoding="application/x-tex">\ln Y_t = \delta_0 + \delta_1 t</annotation></semantics></math> 意味着 Y 每期按固定比例增长。</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><mn>1</mn></msub><mo>=</mo><mn>0.02</mn></mrow><annotation encoding="application/x-tex">\delta_1 = 0.02</annotation></semantics></math>：连续复利增长率 2%，每期实际增长 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>0.02</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>2.02</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{0.02} - 1 = 2.02\%</annotation></semantics></math>。</li>
+<li>翻一番所需时间：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>2</mn><mi>/</mi><msub><mi>δ</mi><mn>1</mn></msub><mo>=</mo><mn>0.693</mn><mi>/</mi><mn>0.02</mn><mo>=</mo><mn>34.7</mn></mrow><annotation encoding="application/x-tex">\ln 2/\delta_1 = 0.693/0.02 = 34.7</annotation></semantics></math> 期。</li>
+</ul>
+<p>怎么选线性还是对数线性：看序列每期增加的是差不多的<strong>数量</strong>还是差不多的<strong>比例</strong>。画图时，水平值呈直线用线性趋势，呈向上弯的曲线而取对数后呈直线，用对数线性趋势。</p>
+<h3 id="8-带漂移的随机游走和线性趋势的区别">8. 带漂移的随机游走和线性趋势的区别</h3>
+<p>两者的预测值都沿直线上升：线性趋势是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>δ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>δ</mi><mn>1</mn></msub><mi>t</mi></mrow><annotation encoding="application/x-tex">\delta_0 + \delta_1 t</annotation></semantics></math>，带漂移的随机游走是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>T</mi></msub><mo>+</mo><mi>h</mi><mi>δ</mi></mrow><annotation encoding="application/x-tex">Y_T + h\delta</annotation></semantics></math>。区别在预测区间：</p>
+<ul>
+<li>线性趋势：区间宽度固定，为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>1.96</mn><mi>σ</mi></mrow><annotation encoding="application/x-tex">\pm 1.96\sigma</annotation></semantics></math>。</li>
+<li>带漂移的随机游走：区间宽度为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>1.96</mn><mi>σ</mi><msqrt><mi>h</mi></msqrt></mrow><annotation encoding="application/x-tex">\pm 1.96\sigma\sqrt{h}</annotation></semantics></math>，预测越远越宽。</li>
+</ul>
+<p>把有单位根的序列误当成趋势平稳，会严重低估长期预测的不确定性。</p>
+<h3 id="9-处理非平稳序列的流程">9. 处理非平稳序列的流程</h3>
+<ol type="1">
+<li>画图，观察有没有趋势和季节性。</li>
+<li>做 ADF 检验（根据图形决定是否包含截距和趋势项）。</li>
+<li>不能拒绝单位根：做差分，再检验一次，确认差分后平稳。</li>
+<li>拒绝单位根但有确定性趋势：对时间做回归去趋势。</li>
+<li>有季节性：加入季节性虚拟变量，或做季节性差分。</li>
+<li>对处理后的平稳序列，按上一章的方法建立 ARMA 模型。</li>
+<li>预测时把差分或对数还原回去。</li>
+</ol>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　线性趋势预测</strong></p>
+<p>估计结果为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>t</mi></msub><mo>=</mo><mn>100</mn><mo>+</mo><mn>2.5</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">\hat{Y}_t = 100 + 2.5t</annotation></semantics></math>，残差标准差为 4。第 42 期的预测值：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>+</mo><mn>2.5</mn><mo>×</mo><mn>42</mn><mo>=</mo><mn>205</mn></mrow><annotation encoding="application/x-tex">100 + 2.5 \times 42 = 205</annotation></semantics></math></p>
+<p>95% 置信区间：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>205</mn><mo>±</mo><mn>1.96</mn><mo>×</mo><mn>4</mn><mo>=</mo><mo stretchy="false" form="prefix">[</mo><mn>197.16</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>212.84</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">205 \pm 1.96 \times 4 = [197.16,\ 212.84]</annotation></semantics></math>。</p>
+<p><strong>例 2　对数线性趋势</strong></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>t</mi></msub><mo>=</mo><mn>4</mn><mo>+</mo><mn>0.02</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">\ln \hat{Y}_t = 4 + 0.02t</annotation></semantics></math>。</p>
+<ul>
+<li>每期增长率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>0.02</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>2.02</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{0.02} - 1 = 2.02\%</annotation></semantics></math></li>
+<li>第 50 期的预测值（不做方差修正）：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mn>4</mn><mo>+</mo><mn>1</mn></mrow></msup><mo>=</mo><msup><mi>e</mi><mn>5</mn></msup><mo>=</mo><mn>148.4</mn></mrow><annotation encoding="application/x-tex">e^{4 + 1} = e^5 = 148.4</annotation></semantics></math></li>
+<li>如果残差方差为 0.01，修正后为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>5.005</mn></msup><mo>=</mo><mn>149.2</mn></mrow><annotation encoding="application/x-tex">e^{5.005} = 149.2</annotation></semantics></math></li>
+</ul>
+<p><strong>例 3　随机游走的预测</strong></p>
+<p>带漂移的随机游走，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\delta = 0.5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\sigma = 5</annotation></semantics></math>，当前值为 20。4 步之后：</p>
+<ul>
+<li>预测值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mo>+</mo><mn>4</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">20 + 4 \times 0.5 = 22</annotation></semantics></math></li>
+<li>预测标准差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>4</mn></msqrt><mo>×</mo><mn>5</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\sqrt{4} \times 5 = 10</annotation></semantics></math></li>
+<li>95% 置信区间：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>22</mn><mo>±</mo><mn>19.6</mn></mrow><annotation encoding="application/x-tex">22 \pm 19.6</annotation></semantics></math></li>
+</ul>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>ADF 检验的原假设是<strong>有单位根</strong>（非平稳），拒绝才说明平稳。方向和一般的直觉相反。</li>
+<li>ADF 的临界值比正态分布的更负，t 统计量为 −2.0 时不能拒绝单位根。</li>
+<li>有截距时季节性虚拟变量是 s−1 个，不是 s 个。</li>
+<li>随机游走的预测值是当前值，不是历史均值。</li>
+<li>随机游走预测的标准差随 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>h</mi></msqrt><annotation encoding="application/x-tex">\sqrt{h}</annotation></semantics></math> 增长，方差随 h 增长。</li>
+<li>趋势平稳的序列应当去趋势，有单位根的序列应当差分，两种处理不要混用。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 估计的趋势模型为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>t</mi></msub><mo>=</mo><mn>100</mn><mo>+</mo><mn>2.5</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">\hat{Y}_t = 100 + 2.5t</annotation></semantics></math>。第 42 期的预测值是：</p>
+<ul>
+<li>A. 102.5</li>
+<li>B. 105</li>
+<li>C. 205</li>
+<li>D. 4305</li>
+</ul>
+<p><strong>2.</strong> 对数线性趋势模型的估计结果为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>t</mi></msub><mo>=</mo><mn>4</mn><mo>+</mo><mn>0.02</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">\ln \hat{Y}_t = 4 + 0.02t</annotation></semantics></math>。不做方差修正，第 50 期的预测值最接近：</p>
+<ul>
+<li>A. 5.0</li>
+<li>B. 54.6</li>
+<li>C. 148.4</li>
+<li>D. 200.0</li>
+</ul>
+<p><strong>3.</strong> 对某利率序列做含截距的 ADF 检验，统计量为 −2.10，5% 水平的临界值为 −2.86。正确的结论是：</p>
+<ul>
+<li>A. 拒绝单位根，序列平稳，直接用水平值建模</li>
+<li>B. 不能拒绝单位根，应当对序列做差分后再检验</li>
+<li>C. 拒绝单位根，因为 −2.10 小于 −1.645</li>
+<li>D. 序列存在季节性</li>
+</ul>
+<p><strong>4.</strong> 用含截距的回归刻画月度数据的季节性，应当加入多少个虚拟变量？</p>
+<ul>
+<li>A. 4</li>
+<li>B. 11</li>
+<li>C. 12</li>
+<li>D. 13</li>
+</ul>
+<p><strong>5.</strong> 某序列是不带漂移的随机游走，冲击的标准差为 5，当前值为 50。4 步之后预测值的 95% 置信区间最接近：</p>
+<ul>
+<li>A. 50 ± 9.8</li>
+<li>B. 50 ± 19.6</li>
+<li>C. 50 ± 39.2</li>
+<li>D. 无法确定，因为预测值未知</li>
+</ul>
+<p><strong>6.</strong> 把两个相互独立的随机游走序列做回归，最可能出现的情况是：</p>
+<ul>
+<li>A. 斜率的 t 统计量接近 0，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 接近 0</li>
+<li>B. 斜率的 t 统计量显著，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 较高，但这种关系是虚假的</li>
+<li>C. 回归无法估计，因为存在完全共线性</li>
+<li>D. 残差是白噪声</li>
+</ul>
+<p><strong>7.</strong> 季度数据的季节性模型以第四季度为基准，估计结果为截距 100，三个虚拟变量的系数分别为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>1</mn></msub><mo>=</mo><mi>−</mi><mn>10</mn></mrow><annotation encoding="application/x-tex">\gamma_1 = -10</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>2</mn></msub><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\gamma_2 = 5</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>3</mn></msub><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">\gamma_3 = 20</annotation></semantics></math>。第三季度的期望值是：</p>
+<ul>
+<li>A. 100</li>
+<li>B. 105</li>
+<li>C. 120</li>
+<li>D. 125</li>
+</ul>
+<p><strong>8.</strong> 用季度数据估计对数线性趋势模型，时间项的系数为 0.03。序列每季度的增长率最接近：</p>
+<ul>
+<li>A. 3.00%</li>
+<li>B. 3.05%</li>
+<li>C. 12.00%</li>
+<li>D. 12.55%</li>
+</ul>
+<p><strong>9.</strong> 关于趋势平稳序列和有单位根的序列，以下哪项正确？</p>
+<ul>
+<li>A. 两者受到冲击后都会回到原来的路径</li>
+<li>B. 趋势平稳序列的冲击影响是暂时的，单位根序列的冲击影响是永久的</li>
+<li>C. 两者都应通过差分来处理</li>
+<li>D. 单位根序列长期预测的不确定性有上限</li>
+</ul>
+<p><strong>10.</strong> 某序列是带漂移的随机游走，漂移项为 0.2，冲击的标准差为 2，当前值为 50。9 步之后的预测值和预测标准差分别是：</p>
+<ul>
+<li>A. 51.8，6</li>
+<li>B. 51.8，18</li>
+<li>C. 50.0，6</li>
+<li>D. 50.2，2</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>+</mo><mn>2.5</mn><mo>×</mo><mn>42</mn><mo>=</mo><mn>205</mn></mrow><annotation encoding="application/x-tex">100 + 2.5 \times 42 = 205</annotation></semantics></math>。</p>
+<p><strong>2. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mn>4</mn><mo>+</mo><mn>0.02</mn><mo>×</mo><mn>50</mn></mrow></msup><mo>=</mo><msup><mi>e</mi><mn>5</mn></msup><mo>=</mo><mn>148.4</mn></mrow><annotation encoding="application/x-tex">e^{4 + 0.02 \times 50} = e^5 = 148.4</annotation></semantics></math>。A 是对数值，没有还原。</p>
+<p><strong>3. B。</strong> −2.10 没有比 −2.86 更负，不能拒绝单位根。C 误用了正态分布的临界值。</p>
+<p><strong>4. B。</strong> 12 个月减 1。放 12 个会掉进虚拟变量陷阱。</p>
+<p><strong>5. B。</strong> 预测值为当前值 50；预测标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msqrt><mn>4</mn></msqrt><mo>×</mo><mn>5</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">= \sqrt{4} \times 5 = 10</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.96</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>19.6</mn></mrow><annotation encoding="application/x-tex">1.96 \times 10 = 19.6</annotation></semantics></math>。</p>
+<p><strong>6. B。</strong> 这是伪回归。残差本身也有单位根，不是白噪声。</p>
+<p><strong>7. C。</strong> 截距是基准季度的均值，第三季度为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">100 + 20 = 120</annotation></semantics></math>。</p>
+<p><strong>8. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>0.03</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>3.05</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{0.03} - 1 = 3.05\%</annotation></semantics></math>。0.03 是连续复利增长率。</p>
+<p><strong>9. B。</strong> 趋势平稳序列应去趋势，单位根序列应差分；单位根序列的预测不确定性随预测期不断增大。</p>
+<p><strong>10. A。</strong> 预测值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>50</mn><mo>+</mo><mn>9</mn><mo>×</mo><mn>0.2</mn><mo>=</mo><mn>51.8</mn></mrow><annotation encoding="application/x-tex">= 50 + 9 \times 0.2 = 51.8</annotation></semantics></math>；预测标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msqrt><mn>9</mn></msqrt><mo>×</mo><mn>2</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">= \sqrt{9} \times 2 = 6</annotation></semantics></math>。B 把标准差直接乘以了 9。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa10.html">上一章：QA 10　平稳时间序列</a><a class="next" href="qa12.html">下一章：QA 12　收益率波动率与相关性</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

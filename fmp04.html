@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 4　衍生品导论（Introduction to Derivatives）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp04.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html" class="current" aria-current="page">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-4-衍生品导论introduction-to-derivatives">FMP 4　衍生品导论（Introduction to Derivatives）</h1>
+<p>建议用时：3 小时（读讲义 100 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>说出什么是衍生品（derivative），它有哪些特点和用途。</li>
+<li>比较交易所市场和场外市场（over-the-counter，OTC）的优缺点。</li>
+<li>区分远期（forward）、期货（futures）和期权（option）。</li>
+<li>计算远期和期权在到期时的收益（payoff）和利润（profit）。</li>
+<li>区分三类交易者：对冲者（hedger）、投机者（speculator）、套利者（arbitrageur）。</li>
+<li>计算并比较用远期和用期权对冲的结果。</li>
+<li>计算并比较用期货和用期权投机的结果，理解杠杆的作用。</li>
+<li>计算套利利润，说明套利机会为什么是暂时的。</li>
+<li>说明使用衍生品带来的风险。</li>
+</ol>
+<p>考试重点是四种期权头寸和远期多空头寸的收益计算、用远期对冲与用期权对冲的区别（锁定价格与只防不利方向）、三类交易者的辨析。本章是后面所有衍生品章节的基础。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-什么是衍生品">1. 什么是衍生品</h3>
+<p>衍生品是一种价值取决于其他变量的金融合约。这个“其他变量”叫标的（underlying），可以是股票、债券、汇率、利率、商品价格、股票指数，甚至是天气或某家公司是否违约。</p>
+<p>特点：</p>
+<ul>
+<li>价值从标的派生而来，自身没有独立的价值来源。</li>
+<li>合约约定的是将来的交易或将来的现金流。</li>
+<li>多数衍生品建仓时只需要很少的资金（保证金或期权费），自带杠杆。</li>
+<li>除去交易成本，衍生品是零和博弈：一方赚的就是另一方亏的。</li>
+</ul>
+<p>按收益与标的的关系分两类：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>收益与标的价格的关系</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>线性衍生品</td>
+<td>成正比，图像是直线</td>
+<td>远期、期货、互换</td>
+</tr>
+<tr>
+<td>非线性衍生品</td>
+<td>不成正比，图像有拐点</td>
+<td>期权</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-交易所市场和场外市场">2. 交易所市场和场外市场</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>交易所市场</th>
+<th>场外市场</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>合约</td>
+<td>标准化：规模、到期日、交割方式由交易所规定</td>
+<td>可以按双方需要定制</td>
+</tr>
+<tr>
+<td>交易方式</td>
+<td>在交易所集中撮合，如今基本是电子交易</td>
+<td>交易双方直接商定，或通过交易商、经纪人</td>
+</tr>
+<tr>
+<td>对手方风险</td>
+<td>很小：清算所充当所有交易的对手方，并收取保证金</td>
+<td>传统上由双方各自承担；危机后标准化合约须经中央对手方清算</td>
+</tr>
+<tr>
+<td>透明度</td>
+<td>高，价格公开</td>
+<td>低</td>
+</tr>
+<tr>
+<td>流动性</td>
+<td>标准化合约流动性好，容易平仓</td>
+<td>定制合约难以转让或提前终止</td>
+</tr>
+<tr>
+<td>参与者</td>
+<td>机构和个人</td>
+<td>主要是银行、基金、大企业</td>
+</tr>
+<tr>
+<td>规模</td>
+<td>较小</td>
+<td>按名义本金计远大于交易所市场</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>衡量场外市场规模常用名义本金（notional principal），但它大大高估了实际风险。更有意义的是合约的市场价值总额（gross market value），通常只有名义本金的百分之几。</li>
+<li>2007～2009 年危机后，各国要求标准化的场外衍生品通过中央对手方（central counterparty，CCP）清算、在电子平台上交易，并向交易数据库报告。场外市场正变得越来越像交易所市场。</li>
+</ul>
+<h3 id="3-远期合约">3. 远期合约</h3>
+<p>远期合约是双方约定在将来某一确定时间、按确定价格买卖某项资产的协议，在场外市场交易。</p>
+<ul>
+<li>多头（long position）：同意将来买入的一方。</li>
+<li>空头（short position）：同意将来卖出的一方。</li>
+<li>约定的价格叫交割价格（delivery price），记作 K。签约时双方都不付钱，合约的初始价值为零。</li>
+<li>与之相对的是即期合约（spot contract）：现在（或一两天内）就交割。</li>
+</ul>
+<p>设到期时标的的即期价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>T</mi></msub><annotation encoding="application/x-tex">S_T</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">远期多头的收益</mtext><mo>=</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">\text{远期多头的收益} = S_T - K</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">远期空头的收益</mtext><mo>=</mo><mi>K</mi><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\text{远期空头的收益} = K - S_T</annotation></semantics></math></p>
+<p>多头在价格上涨时获利，空头在价格下跌时获利，两者之和为零。收益可正可负，没有上下限的保护。</p>
+<h3 id="4-期货合约">4. 期货合约</h3>
+<p>期货合约与远期的经济实质相同，也是约定将来以确定价格买卖，区别在于交易安排：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>远期</th>
+<th>期货</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交易场所</td>
+<td>场外</td>
+<td>交易所</td>
+</tr>
+<tr>
+<td>合约条款</td>
+<td>定制</td>
+<td>标准化</td>
+</tr>
+<tr>
+<td>对手方</td>
+<td>交易的另一方</td>
+<td>清算所</td>
+</tr>
+<tr>
+<td>结算</td>
+<td>到期时一次结算</td>
+<td>每日盯市，每天结算盈亏</td>
+</tr>
+<tr>
+<td>保证金</td>
+<td>视双方约定</td>
+<td>必须缴纳</td>
+</tr>
+<tr>
+<td>了结方式</td>
+<td>多数持有到期并交割或现金结算</td>
+<td>多数在到期前反向平仓</td>
+</tr>
+<tr>
+<td>交割日</td>
+<td>通常是一个确定的日期</td>
+<td>通常是一段时间</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="5-期权">5. 期权</h3>
+<p>期权给予持有人在将来按约定价格买入或卖出标的的<strong>权利</strong>，而不是义务。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>术语</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>看涨期权（call option）</td>
+<td>买入标的的权利</td>
+</tr>
+<tr>
+<td>看跌期权（put option）</td>
+<td>卖出标的的权利</td>
+</tr>
+<tr>
+<td>行权价（strike price / exercise price）</td>
+<td>合约约定的买卖价格，记作 K</td>
+</tr>
+<tr>
+<td>到期日（expiration date）</td>
+<td>权利失效的日期</td>
+</tr>
+<tr>
+<td>期权费（premium）</td>
+<td>买方为获得权利付给卖方的价格</td>
+</tr>
+<tr>
+<td>欧式期权（European option）</td>
+<td>只能在到期日行权</td>
+</tr>
+<tr>
+<td>美式期权（American option）</td>
+<td>到期日之前任何时候都能行权</td>
+</tr>
+</tbody>
+</table></div>
+<p>“欧式”“美式”与地理位置无关。交易所里的股票期权多为美式，一份合约通常对应 100 股。</p>
+<p>每份期权有买方和卖方（writer），加上看涨和看跌，共四种头寸。设期权费为 c（看涨）或 p（看跌）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>头寸</th>
+<th>到期收益</th>
+<th>到期利润</th>
+<th>最大盈利</th>
+<th>最大亏损</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>买入看涨</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(S_T - K, 0)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">\max(S_T - K, 0) - c</annotation></semantics></math></td>
+<td>无限</td>
+<td>c</td>
+</tr>
+<tr>
+<td>卖出看涨</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">-\max(S_T - K, 0)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>−</mo><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">c - \max(S_T - K, 0)</annotation></semantics></math></td>
+<td>c</td>
+<td>无限</td>
+</tr>
+<tr>
+<td>买入看跌</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(K - S_T, 0)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">\max(K - S_T, 0) - p</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">K - p</annotation></semantics></math></td>
+<td>p</td>
+</tr>
+<tr>
+<td>卖出看跌</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">-\max(K - S_T, 0)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>−</mo><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p - \max(K - S_T, 0)</annotation></semantics></math></td>
+<td>p</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">K - p</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>盈亏平衡点：看涨期权为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">K + c</annotation></semantics></math>，看跌期权为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">K - p</annotation></semantics></math>，买卖双方相同。</p>
+<p>远期（期货）与期权的根本区别：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>远期、期货</th>
+<th>期权</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>性质</td>
+<td>双方都有义务</td>
+<td>买方有权利，卖方有义务</td>
+</tr>
+<tr>
+<td>建仓成本</td>
+<td>没有（期货需保证金）</td>
+<td>买方支付期权费</td>
+</tr>
+<tr>
+<td>收益形状</td>
+<td>对称：涨跌都全额承担</td>
+<td>不对称：买方亏损有限</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="6-三类交易者">6. 三类交易者</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>目的</th>
+<th>做法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对冲者</td>
+<td>减少已有的风险</td>
+<td>建立与现有敞口方向相反的衍生品头寸</td>
+</tr>
+<tr>
+<td>投机者</td>
+<td>对价格走势下注，主动承担风险</td>
+<td>没有现货敞口，直接买卖衍生品</td>
+</tr>
+<tr>
+<td>套利者</td>
+<td>赚取无风险利润</td>
+<td>同时在两个或多个市场做方向相反的交易，锁定价差</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>对冲者和投机者是互补的：对冲者想转出风险，投机者愿意接手，并为市场提供流动性。</li>
+<li>套利者使同一资产在不同市场的价格保持一致，使衍生品价格与现货价格保持合理的关系。</li>
+</ul>
+<h3 id="7-用衍生品对冲">7. 用衍生品对冲</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>用远期（期货）对冲</th>
+<th>用期权对冲</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>效果</td>
+<td>锁定将来的价格，消除不确定性</td>
+<td>像买保险：防住不利方向，保留有利方向</td>
+</tr>
+<tr>
+<td>成本</td>
+<td>没有前期成本</td>
+<td>要付期权费</td>
+</tr>
+<tr>
+<td>结果一定比不对冲好吗</td>
+<td>不一定。价格向有利方向变动时，对冲后反而不如不对冲</td>
+<td>不一定。期权未被行权时，白付期权费</td>
+</tr>
+</tbody>
+</table></div>
+<p>对冲的目的是降低结果的不确定性，而不是提高预期利润。</p>
+<h3 id="8-用衍生品投机">8. 用衍生品投机</h3>
+<ul>
+<li>用期货投机：只需缴纳合约价值百分之几的保证金，价格每变动一点，盈亏按合约全额计算。盈利和亏损都被放大，亏损可以超过投入的保证金。</li>
+<li>用期权投机：买方的最大亏损是期权费；同样的资金买期权，能控制的标的数量远多于直接买现货，盈亏比例也被放大。</li>
+</ul>
+<h3 id="9-套利">9. 套利</h3>
+<p>套利（arbitrage）是同时进入两个或多个市场的交易，锁定一笔没有风险的利润，且不需要自己投入资金。</p>
+<p>套利机会是暂时的：套利者买入便宜的一边会把它的价格抬高，卖出贵的一边会把它的价格压低，价差很快消失。所以衍生品定价普遍采用“无套利”假设：市场价格应当使套利机会不存在。</p>
+<h3 id="10-衍生品带来的风险">10. 衍生品带来的风险</h3>
+<ul>
+<li>市场风险：杠杆放大了价格变动的影响。</li>
+<li>对手方信用风险：场外合约的对手可能违约。</li>
+<li>操作风险：本应做对冲或套利的交易员偷偷转为投机，损失被隐瞒，直到无法收拾。</li>
+<li>流动性风险：定制的场外合约难以平仓；亏损时被追加保证金。</li>
+<li>模型风险：复杂衍生品要靠模型估值，模型可能出错。</li>
+</ul>
+<p>应对的基本要求：设定清晰的风险限额，每天独立监控头寸是否越限，前台（交易）与后台（清算、核对）分离，对超出限额的行为即使赚钱也要处罚。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么要有衍生品">1. 为什么要有衍生品</h3>
+<p>衍生品的核心功能是转移风险。农民担心秋天粮价下跌，面粉厂担心粮价上涨，两者签一份远期合约，双方的风险同时消除。航空公司担心油价，出口企业担心汇率，借了浮动利率贷款的公司担心利率上升，银行担心借款人违约，这些风险都可以通过衍生品转给愿意承担的人。</p>
+<p>第二个功能是价格发现：期货价格反映了市场对未来的集体判断。</p>
+<p>第三个功能是降低交易成本。想获得标普 500 指数的敞口，买一份指数期货比买齐 500 只股票快得多、便宜得多。</p>
+<p>对风险管理者来说，衍生品既是工具也是风险来源。银行交易账户里的大部分头寸是衍生品，后面要学的 VaR、希腊字母、对手方信用风险，都是围绕衍生品展开的。这一章先把最基本的东西弄清楚：每种合约到期时到底收付多少钱。</p>
+<h3 id="2-远期合约的算例外汇远期">2. 远期合约的算例：外汇远期</h3>
+<p>银行给出的英镑兑美元报价（1 英镑合多少美元）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>买入价</th>
+<th>卖出价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>即期</td>
+<td>1.2480</td>
+<td>1.2484</td>
+</tr>
+<tr>
+<td>3 个月远期</td>
+<td>1.2496</td>
+<td>1.2501</td>
+</tr>
+</tbody>
+</table></div>
+<p>买入价（bid）是银行愿意买入英镑的价格，卖出价（ask / offer）是银行愿意卖出英镑的价格，客户买英镑要用卖出价。</p>
+<p>一家美国公司 3 个月后要支付 100 万英镑。它与银行签订远期合约，约定 3 个月后以 1.2501 买入 100 万英镑，成为远期多头。到期时：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期即期汇率</th>
+<th>远期多头的收益</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.3000</td>
+<td>(1.3000 − 1.2501) × 100 万 = +49900 美元</td>
+<td>可以用 1.2501 买到市价 1.3000 的英镑</td>
+</tr>
+<tr>
+<td>1.2501</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr>
+<td>1.2000</td>
+<td>(1.2000 − 1.2501) × 100 万 = −50100 美元</td>
+<td>必须用 1.2501 买市价只有 1.2000 的英镑</td>
+</tr>
+</tbody>
+</table></div>
+<p>注意第三种情形：公司的远期合约“亏”了 5 万多美元，但这不说明对冲错了。公司的目的是确定成本，无论汇率怎么走，它买英镑的成本都是 125.01 万美元。</p>
+<p>远期价格和交割价格的区别：签约时，交割价格等于当时的远期价格，合约价值为零。之后交割价格固定不变，而市场上的远期价格随时在变，合约的价值也就不再是零。远期价格由即期价格和利率决定，这是后面章节的内容。</p>
+<h3 id="3-期权的算例四种头寸">3. 期权的算例：四种头寸</h3>
+<p><strong>看涨期权</strong>　行权价 50 元，期权费 3 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>是否行权</th>
+<th>买方收益</th>
+<th>买方利润</th>
+<th>卖方利润</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>40</td>
+<td>否</td>
+<td>0</td>
+<td>−3</td>
+<td>+3</td>
+</tr>
+<tr>
+<td>50</td>
+<td>否</td>
+<td>0</td>
+<td>−3</td>
+<td>+3</td>
+</tr>
+<tr>
+<td>52</td>
+<td>是</td>
+<td>2</td>
+<td>−1</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>53</td>
+<td>是</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>60</td>
+<td>是</td>
+<td>10</td>
+<td>+7</td>
+<td>−7</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>股价 52 元时，买方行权仍然亏 1 元，但不行权要亏 3 元，所以只要 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &gt; K</annotation></semantics></math> 就应该行权。是否行权只看收益，不看已经付出的期权费。</li>
+<li>盈亏平衡点是 53 元（行权价加期权费）。</li>
+</ul>
+<p><strong>看跌期权</strong>　行权价 50 元，期权费 2 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>是否行权</th>
+<th>买方收益</th>
+<th>买方利润</th>
+<th>卖方利润</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>40</td>
+<td>是</td>
+<td>10</td>
+<td>+8</td>
+<td>−8</td>
+</tr>
+<tr>
+<td>48</td>
+<td>是</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>50</td>
+<td>否</td>
+<td>0</td>
+<td>−2</td>
+<td>+2</td>
+</tr>
+<tr>
+<td>60</td>
+<td>否</td>
+<td>0</td>
+<td>−2</td>
+<td>+2</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>盈亏平衡点是 48 元（行权价减期权费）。</li>
+<li>看跌期权买方的最大利润出现在股价跌到 0 时：50 − 2 = 48 元。</li>
+</ul>
+<p><strong>收益和利润的区别</strong>：收益（payoff）是到期时的现金流，不考虑期权费；利润（profit）要减去（买方）或加上（卖方）期权费。题目问哪一个要看清楚。严格地说期权费是期初付的，与到期收益不在同一时点，本章按惯例忽略这段时间的利息。</p>
+<p><strong>为什么有人愿意卖期权</strong>：卖方收到期权费，大多数时候期权到期作废，卖方稳稳赚到这笔钱。代价是偶尔出现大额亏损。卖出看涨期权的亏损没有上限，这是四种头寸里风险最大的一种。</p>
+<h3 id="4-完整算例用远期对冲和用期权对冲">4. 完整算例：用远期对冲和用期权对冲</h3>
+<p>一家美国进口商 3 个月后要支付 1000 万英镑。有三种选择：</p>
+<ol type="1">
+<li>不对冲，到时按市价买英镑。</li>
+<li>买入远期，汇率锁定在 1.2500。</li>
+<li>买入英镑的看涨期权，行权价 1.2500，期权费每英镑 0.02 美元，共 20 万美元。</li>
+</ol>
+<p>三种到期汇率下，购买 1000 万英镑的总成本（万美元）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期汇率</th>
+<th>不对冲</th>
+<th>远期对冲</th>
+<th>期权对冲</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1500</td>
+<td>1150</td>
+<td>1250</td>
+<td>1150 + 20 = 1170</td>
+</tr>
+<tr>
+<td>1.2500</td>
+<td>1250</td>
+<td>1250</td>
+<td>1250 + 20 = 1270</td>
+</tr>
+<tr>
+<td>1.3500</td>
+<td>1350</td>
+<td>1250</td>
+<td>1250 + 20 = 1270</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>远期把成本固定在 1250 万美元。英镑贬值时，进口商享受不到便宜的汇率。</li>
+<li>期权给成本设了一个上限 1270 万美元：英镑升值时行权，按 1.25 买入；英镑贬值时放弃期权，按市价买入，仍能享受便宜的汇率，只是多花了 20 万美元的期权费。</li>
+<li>没有哪一种在所有情形下都最好。远期没有前期成本但放弃了有利的可能；期权保留了有利的可能但要付费。</li>
+</ul>
+<p>出口商的情形对称：将来要收到外币，担心外币贬值，应当卖出远期，或者买入外币的看跌期权来锁定最低的兑换价格。</p>
+<p>判断对冲方向的方法：先问“价格往哪个方向走我会受损”，然后选一个在那个方向上赚钱的衍生品头寸。怕涨的做多远期或买看涨期权，怕跌的做空远期或买看跌期权。</p>
+<h3 id="5-完整算例投机与杠杆">5. 完整算例：投机与杠杆</h3>
+<p><strong>用期权投机</strong>　某投机者有 5000 元，认为一只现价 50 元的股票会上涨。行权价 55 元的看涨期权价格为 2.5 元。</p>
+<ul>
+<li>方案一：买入 100 股股票。</li>
+<li>方案二：买入 2000 份看涨期权（20 张合约）。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>股票的利润</th>
+<th>股票的收益率</th>
+<th>期权的利润</th>
+<th>期权的收益率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>45</td>
+<td>−500</td>
+<td>−10%</td>
+<td>−5000</td>
+<td>−100%</td>
+</tr>
+<tr>
+<td>56</td>
+<td>+600</td>
+<td>+12%</td>
+<td>2000 × 1 − 5000 = −3000</td>
+<td>−60%</td>
+</tr>
+<tr>
+<td>65</td>
+<td>+1500</td>
+<td>+30%</td>
+<td>2000 × 10 − 5000 = +15000</td>
+<td>+300%</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>股价涨到 65 元时，期权的利润是股票的 10 倍。</li>
+<li>股价跌到 45 元时，期权血本无归，股票只亏 10%。</li>
+<li>股价涨到 56 元时，方向看对了，买期权的人仍然亏钱，因为没涨过盈亏平衡点 57.5 元。</li>
+</ul>
+<p><strong>用期货投机</strong>　黄金期货价格为每盎司 1800 美元，一份合约 100 盎司，保证金每份 6000 美元。投机者看涨。</p>
+<ul>
+<li>买现货：买 100 盎司要 18 万美元。</li>
+<li>买期货：做多 1 份合约只需 6000 美元保证金。</li>
+</ul>
+<p>金价涨到 1850 美元时，两种方式都赚 50 × 100 = 5000 美元，但相对于投入的资金，现货是 2.8%，期货是 83%。金价跌到 1750 美元时，期货亏掉保证金的 83%；跌到 1740 美元以下，亏损就超过了全部保证金。</p>
+<p>期货和期权都提供杠杆，区别是：期货的亏损没有底，期权买方的亏损以期权费为限。</p>
+<h3 id="6-完整算例套利">6. 完整算例：套利</h3>
+<p><strong>同一资产，两个市场</strong>　某股票同时在纽约和伦敦上市，纽约的价格是 120 美元，伦敦的价格是 100 英镑，汇率为 1 英镑 = 1.2300 美元。</p>
+<ul>
+<li>伦敦的价格折合 123 美元，高于纽约。</li>
+<li>在纽约买入 100 股，支付 12000 美元；同时在伦敦卖出 100 股，收到 10000 英镑，兑换为 12300 美元。</li>
+<li>无风险利润 = 300 美元（未计交易成本）。</li>
+</ul>
+<p>套利者这样做会推高纽约的价格、压低伦敦的价格，直到两边折算后相等。交易成本很低的大型机构最先动手，等普通投资者看到时，机会已经消失。</p>
+<p><strong>现货与远期之间</strong>　黄金现货每盎司 1800 美元，一年期利率 5%（按年复利），一年期远期价格为 1950 美元，不考虑储存成本。</p>
+<ol type="1">
+<li>现在：借入 1800 美元，买入 1 盎司黄金，同时卖出一年期远期。净现金流为零。</li>
+<li>一年后：按远期合约交出黄金，收到 1950 美元；归还借款本息 1800 × 1.05 = 1890 美元。</li>
+<li>无风险利润 = 1950 − 1890 = 60 美元。</li>
+</ol>
+<p>只要远期价格高于 1890 美元，这个套利就成立，套利者卖出远期的压力会把价格压回 1890 美元。这就是远期定价的基本逻辑：远期价格 = 即期价格按无风险利率增长后的值。细节留到远期和期货定价的那一章。</p>
+<h3 id="7-名义本金为什么高估了风险">7. 名义本金为什么高估了风险</h3>
+<p>一笔名义本金 1 亿美元的利率互换，双方并不交换这 1 亿美元，只交换按它计算的利息差额。如果固定利率和浮动利率相差 0.5 个百分点，一年的净支付只有 50 万美元。合约的市场价值是未来这些净支付的现值，通常只有名义本金的百分之几。</p>
+<p>所以看到“全球场外衍生品名义本金高达数百万亿美元”时，要知道真正处于风险中的金额要小得多。考虑到交易双方之间的净额结算和抵押品之后，实际的信用敞口还要再小一些。</p>
+<h3 id="8-历史案例对冲者和套利者是怎么变成投机者的">8. 历史案例：对冲者和套利者是怎么变成投机者的</h3>
+<p><strong>巴林银行（1995 年）</strong>　驻新加坡的交易员尼克·里森（Nick Leeson）的职责是在新加坡和大阪两个交易所之间做日经指数期货的套利，这是低风险的业务。他实际上在单向赌日经指数上涨，并把亏损藏在一个编号为 88888 的错误账户里。他同时负责交易和后台结算，没人核对他的头寸。1995 年 1 月阪神大地震后日经指数大跌，亏损扩大到约 8.3 亿英镑（约 13 亿美元），这家有两百多年历史的银行倒闭。</p>
+<p><strong>法国兴业银行（2008 年）</strong>　交易员热罗姆·科维尔（Jérôme Kerviel）同样本应做低风险的套利，却建立了巨额的单向股指期货头寸，并用虚构的对冲交易掩盖。银行发现后平仓，损失约 49 亿欧元。</p>
+<p>两个案例的共同点：</p>
+<ul>
+<li>衍生品的杠杆让一个人可以建立远超其权限的头寸。</li>
+<li>交易员曾经做过后台，或者同时控制前台和后台，知道怎么绕过控制。</li>
+<li>早期的异常利润没有引起怀疑。低风险的套利业务赚了大钱，本身就是警报。</li>
+</ul>
+<p>这些都属于操作风险。教训是：风险限额要明确，执行要独立，职责要分离。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　远期合约的收益</strong></p>
+<p>某投资者做空一份远期合约，约定 6 个月后以每桶 80 美元卖出 1000 桶原油。到期时油价为 74 美元。</p>
+<ul>
+<li>空头收益 = (80 − 74) × 1000 = 6000 美元</li>
+<li>对应的多头亏损 6000 美元。</li>
+</ul>
+<p><strong>例 2　看涨期权的收益和利润</strong></p>
+<p>买入一份看涨期权合约（100 股），行权价 60 元，期权费每股 4 元。到期股价 67 元。</p>
+<ul>
+<li>收益 = (67 − 60) × 100 = 700 元</li>
+<li>利润 = 700 − 400 = 300 元</li>
+<li>盈亏平衡股价 = 64 元</li>
+</ul>
+<p>如果到期股价是 58 元，期权作废，亏损 400 元。</p>
+<p><strong>例 3　卖出看跌期权</strong></p>
+<p>卖出一份看跌期权合约（100 股），行权价 40 元，期权费每股 3 元。</p>
+<ul>
+<li>到期股价 45 元：期权作废，利润 = 300 元。</li>
+<li>到期股价 34 元：买方行权，卖方必须以 40 元买入市价 34 元的股票，利润 = (3 − 6) × 100 = −300 元。</li>
+<li>最大亏损出现在股价为 0 时：(3 − 40) × 100 = −3700 元。</li>
+</ul>
+<p><strong>例 4　出口商用看跌期权对冲</strong></p>
+<p>一家美国出口商 6 个月后将收到 500 万欧元。它买入欧元的看跌期权，行权价 1.10 美元，期权费每欧元 0.015 美元。</p>
+<ul>
+<li>到期汇率 1.04：行权，按 1.10 卖出欧元，净收入 = 500 万 × (1.10 − 0.015) = 542.5 万美元。</li>
+<li>到期汇率 1.16：放弃期权，按市价卖出，净收入 = 500 万 × (1.16 − 0.015) = 572.5 万美元。</li>
+<li>无论汇率如何，净收入不低于 542.5 万美元。</li>
+</ul>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>收益（payoff）不扣期权费，利润（profit）要扣。看清题目问的是哪一个。</li>
+<li>期权买方是否行权只看 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>T</mi></msub><annotation encoding="application/x-tex">S_T</annotation></semantics></math> 与 K 的关系，与期权费无关。期权费是沉没成本，行权后利润仍为负也应该行权。</li>
+<li>期权买方只有权利，卖方只有义务。卖出看涨期权的亏损没有上限；卖出看跌期权的最大亏损是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">K - p</annotation></semantics></math>。</li>
+<li>远期合约的多头在价格下跌时亏损，没有“不行权”的选择。远期签约时不付钱，初始价值为零。</li>
+<li>对冲不保证结果更好，只保证结果更确定。远期对冲在价格有利变动时会不如不对冲。</li>
+<li>套利是无风险、不占用自有资金的；带有价格判断的交易是投机，哪怕它被叫作“套利策略”。</li>
+<li>名义本金不是风险敞口，场外衍生品的实际市场价值远小于名义本金。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某公司是一份英镑远期合约的多头，约定以 1 英镑 = 1.2800 美元买入 100 万英镑。到期时即期汇率为 1.2450。该公司在远期合约上的收益是：</p>
+<ul>
+<li>A. −35000 美元</li>
+<li>B. +35000 美元</li>
+<li>C. −28000 美元</li>
+<li>D. 0</li>
+</ul>
+<p><strong>2.</strong> 投资者买入一份看涨期权合约（100 股），行权价 60 元，期权费每股 4 元。到期股价为 67 元。投资者的利润是：</p>
+<ul>
+<li>A. −400 元</li>
+<li>B. 300 元</li>
+<li>C. 700 元</li>
+<li>D. 1100 元</li>
+</ul>
+<p><strong>3.</strong> 投资者卖出一份看跌期权（对应 1 股），行权价 40 元，期权费 3 元。到期股价为 34 元。投资者的利润是：</p>
+<ul>
+<li>A. −9 元</li>
+<li>B. −6 元</li>
+<li>C. −3 元</li>
+<li>D. +3 元</li>
+</ul>
+<p><strong>4.</strong> 买入一份行权价 45 元、期权费 2.5 元的看跌期权。到期时的盈亏平衡股价和买方的最大利润分别是：</p>
+<ul>
+<li>A. 47.5 元，无限</li>
+<li>B. 42.5 元，42.5 元</li>
+<li>C. 42.5 元，45 元</li>
+<li>D. 47.5 元，42.5 元</li>
+</ul>
+<p><strong>5.</strong> 一家航空公司担心未来半年航空燃油涨价，买入了原油期货。一家基金没有任何原油现货头寸，认为油价会跌而卖出了原油期货。一家交易商发现同一原油合约在两个交易所的价格不同，在低价处买入、同时在高价处卖出。三者依次是：</p>
+<ul>
+<li>A. 投机者、对冲者、套利者</li>
+<li>B. 对冲者、套利者、投机者</li>
+<li>C. 对冲者、投机者、套利者</li>
+<li>D. 套利者、投机者、对冲者</li>
+</ul>
+<p><strong>6.</strong> 一家美国公司 3 个月后要支付 200 万欧元。关于用远期和用期权对冲，以下哪项正确？</p>
+<ul>
+<li>A. 买入欧元远期可以锁定成本；如果到期时欧元贬值，公司的成本会高于不对冲的情形</li>
+<li>B. 买入欧元远期后，如果欧元贬值，公司可以放弃合约、按市价买入</li>
+<li>C. 买入欧元看跌期权可以给成本设定上限</li>
+<li>D. 买入欧元看涨期权没有前期成本</li>
+</ul>
+<p><strong>7.</strong> 接上题，公司买入了行权价 1.10 美元的欧元看涨期权，期权费每欧元 0.02 美元。如果到期汇率为 1.18，公司购买 200 万欧元的总成本（含期权费）是：</p>
+<ul>
+<li>A. 216 万美元</li>
+<li>B. 220 万美元</li>
+<li>C. 224 万美元</li>
+<li>D. 240 万美元</li>
+</ul>
+<p><strong>8.</strong> 某投机者有 9000 元，看好一只现价 30 元的股票。行权价 32 元的看涨期权价格为每份 1.5 元。他把全部资金买入看涨期权。到期股价为 36 元时，他的利润是：</p>
+<ul>
+<li>A. 1800 元</li>
+<li>B. 15000 元</li>
+<li>C. 24000 元</li>
+<li>D. 33000 元</li>
+</ul>
+<p><strong>9.</strong> 黄金现货价格为每盎司 2000 美元，一年期利率为 4%（按年复利），一年期黄金远期价格为 2100 美元，不考虑储存成本。套利者的做法和每盎司的利润是：</p>
+<ul>
+<li>A. 借钱买入现货并卖出远期，利润 20 美元</li>
+<li>B. 卖空现货并买入远期，利润 20 美元</li>
+<li>C. 借钱买入现货并卖出远期，利润 100 美元</li>
+<li>D. 不存在套利机会</li>
+</ul>
+<p><strong>10.</strong> 关于交易所市场和场外市场，以下哪项正确？</p>
+<ul>
+<li>A. 场外市场的合约是标准化的，交易所市场的合约可以定制</li>
+<li>B. 按名义本金计，交易所市场的规模远大于场外市场</li>
+<li>C. 场外市场的名义本金大大高估了合约的实际市场价值</li>
+<li>D. 交易所交易的合约，对手方信用风险通常高于场外合约</li>
+</ul>
+<p><strong>11.</strong> 某银行的一名交易员职责是做股指期货的跨市场套利，却长期持有巨额的单向头寸并隐瞒亏损。这主要反映了哪类风险，最直接的防范措施是什么？</p>
+<ul>
+<li>A. 市场风险；提高资本充足率</li>
+<li>B. 信用风险；要求对手方提供抵押品</li>
+<li>C. 操作风险；设定风险限额并由独立于交易的部门每日监控</li>
+<li>D. 流动性风险；增加现金储备</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. A。</strong> 多头收益 = (1.2450 − 1.2800) × 100 万 = −35000 美元。远期多头没有不履约的选择，所以 D 错；B 是空头的收益。</p>
+<p><strong>2. B。</strong> 收益 = (67 − 60) × 100 = 700 元，减去期权费 400 元，利润 300 元。C 是收益，没有扣期权费；D 把期权费加上了。</p>
+<p><strong>3. C。</strong> 买方行权，卖方每股亏 40 − 34 = 6 元，加上收到的期权费 3 元，利润 −3 元。B 忘了期权费；A 把期权费的方向弄反了；D 是期权未被行权时的利润。</p>
+<p><strong>4. B。</strong> 盈亏平衡点 = 45 − 2.5 = 42.5 元。股价跌到 0 时利润最大：45 − 2.5 = 42.5 元。A、D 的盈亏平衡点是看涨期权的算法；C 的最大利润没有扣期权费。</p>
+<p><strong>5. C。</strong> 航空公司有现货敞口（要买燃油），做多期货是对冲；基金没有敞口，纯粹下注，是投机；同时低买高卖锁定价差是套利。</p>
+<p><strong>6. A。</strong> 远期锁定汇率，欧元贬值时不能享受更便宜的市价。B 错在远期是义务，不能放弃。C 错在要付欧元的公司应买看涨期权，看跌期权是给将来收欧元的人用的。D 错在买期权要付期权费。</p>
+<p><strong>7. C。</strong> 汇率 1.18 高于行权价，行权：200 万 × 1.10 = 220 万美元，加期权费 200 万 × 0.02 = 4 万美元，共 224 万美元。B 忘了期权费；D 是不对冲并按 1.18 买入再加期权费。</p>
+<p><strong>8. B。</strong> 可买 9000 / 1.5 = 6000 份。到期每份收益 36 − 32 = 4 元，利润 = 6000 × 4 − 9000 = 15000 元。C 没有扣期权费；A 是买 300 股股票的利润。</p>
+<p><strong>9. A。</strong> 无套利的远期价格为 2000 × 1.04 = 2080 美元，市场上的 2100 美元偏高，应卖出远期、买入现货。到期收 2100、还 2080，利润 20 美元。C 忘了借款利息；B 把方向做反了。</p>
+<p><strong>10. C。</strong> 名义本金只是计算现金流的基数。A 说反了；B 说反了，场外市场的名义本金远大于交易所市场；D 错，交易所有清算所和保证金制度。</p>
+<p><strong>11. C。</strong> 越权交易和隐瞒亏损是内部流程和人员的问题，属于操作风险。防范靠限额、独立监控和前后台分离。损失虽然由市场变动造成，根源却是控制失效。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp03.html">上一章：FMP 3　基金管理</a><a class="next" href="fmp05.html">下一章：FMP 5　交易所与场外市场</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

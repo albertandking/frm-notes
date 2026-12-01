@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 20　互换（Swaps）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp20.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html" class="current" aria-current="page">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-20-互换swaps">FMP 20　互换（Swaps）</h1>
+<p>建议用时：3 小时（读讲义 100 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>说明普通利率互换（plain vanilla interest rate swap）的机制，计算每期交换的净现金流。</li>
+<li>解释如何用利率互换把浮动利率负债（或资产）变成固定利率负债（或资产），以及反向的转换。</li>
+<li>说明金融中介（做市商）在互换市场中的作用，理解互换利率（swap rate）的含义。</li>
+<li>掌握比较优势理论对互换的解释，计算双方通过互换各自节省的成本，并知道对这一理论的批评。</li>
+<li>用两种方法给利率互换估值：看成两只债券之差，或看成一系列远期利率协议（FRA）的组合。</li>
+<li>说明货币互换（currency swap）的机制，并用债券法和远期法给它估值。</li>
+<li>理解互换中的信用风险，认识其他类型的互换。</li>
+</ol>
+<p>考试重点是净现金流的计算、比较优势下的收益分配、利率互换和货币互换的估值。估值题计算量大，但步骤固定。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-利率互换的机制">1. 利率互换的机制</h3>
+<p><strong>互换</strong>：双方约定在未来一系列日期交换现金流的场外合约。</p>
+<p><strong>普通利率互换</strong>：一方按固定利率付息，另一方按浮动利率付息，利息都按同一笔<strong>名义本金</strong>（notional principal）计算。本金本身不交换。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>要素</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固定利率支付方（fixed-rate payer）</td>
+<td>付固定、收浮动；利率上升时获利</td>
+</tr>
+<tr>
+<td>浮动利率支付方（floating-rate payer）</td>
+<td>付浮动、收固定；利率下降时获利</td>
+</tr>
+<tr>
+<td>名义本金</td>
+<td>只用来计算利息，不交换</td>
+</tr>
+<tr>
+<td>净额结算</td>
+<td>每个付息日只支付两笔利息的差额</td>
+</tr>
+</tbody>
+</table></div>
+<p>每个付息日，固定利率支付方收到的净额：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">名义本金</mtext><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">浮动利率</mtext><mo>−</mo><mtext mathvariant="normal">固定利率</mtext><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mtext mathvariant="normal">计息期（年）</mtext></mrow><annotation encoding="application/x-tex">\text{名义本金} \times (\text{浮动利率} - \text{固定利率}) \times \text{计息期（年）}</annotation></semantics></math></p>
+<p><strong>浮动利率何时确定</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>参考利率</th>
+<th>确定方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LIBOR（传统设定，考题中仍可能出现）</td>
+<td>在每个计息期<strong>期初</strong>确定，期末支付。所以第一笔浮动利息在签约时就已知</td>
+</tr>
+<tr>
+<td>SOFR 等隔夜利率</td>
+<td>由计息期内每日隔夜利率复利得到，<strong>期末</strong>才知道，随后支付。这类互换就是隔夜指数互换（overnight index swap，OIS）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>计息日惯例</strong>：美元互换中，浮动端一般按实际天数/360，固定端按实际天数/365 或 30/360。题目没有特别说明时，按“年利率 × 期限（年）”简化计算。</p>
+<p><strong>确认书</strong>（confirmation）：记录互换条款的法律文件，一般以国际互换与衍生工具协会（ISDA）的主协议（Master Agreement）为基础。</p>
+<h3 id="2-用互换转换负债和资产">2. 用互换转换负债和资产</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>目的</th>
+<th>原有头寸</th>
+<th>互换头寸</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>浮动利率负债 → 固定利率负债</td>
+<td>按“浮动 + 0.8%”借款</td>
+<td>付固定 3.0%，收浮动</td>
+<td>净付固定 3.8%</td>
+</tr>
+<tr>
+<td>固定利率负债 → 浮动利率负债</td>
+<td>按固定 4.5% 借款</td>
+<td>收固定 3.0%，付浮动</td>
+<td>净付“浮动 + 1.5%”</td>
+</tr>
+<tr>
+<td>固定利率资产 → 浮动利率资产</td>
+<td>持有票息 2.7% 的债券</td>
+<td>付固定 3.0%，收浮动</td>
+<td>净收“浮动 − 0.3%”</td>
+</tr>
+<tr>
+<td>浮动利率资产 → 固定利率资产</td>
+<td>持有“浮动 − 0.2%”的资产</td>
+<td>收固定 3.0%，付浮动</td>
+<td>净收固定 2.8%</td>
+</tr>
+</tbody>
+</table></div>
+<p>做法是把三笔现金流（原头寸、互换的收、互换的付）逐项相加。</p>
+<h3 id="3-金融中介和互换利率">3. 金融中介和互换利率</h3>
+<p>两家非金融公司很少直接签互换，一般各自与一家金融机构（做市商）交易。</p>
+<ul>
+<li>做市商对固定利率报出买价（bid，它愿意<strong>付</strong>的固定利率）和卖价（offer，它要<strong>收</strong>的固定利率），差额是它的利润，通常只有几个基点。</li>
+<li><strong>互换利率</strong>：买价和卖价的平均。</li>
+<li>如果两个对手方的互换正好相互抵消，做市商赚取价差，但承担双方的信用风险：一方违约，它对另一方的合约仍须履行。</li>
+<li>做市商不必等到找到方向相反的客户才成交，可以先接下头寸再对冲（warehousing）。</li>
+</ul>
+<h3 id="4-比较优势">4. 比较优势</h3>
+<p>两家公司在固定利率和浮动利率市场上的借款成本不同。即使一家公司在两个市场上都有绝对优势，只要两个市场上的<strong>利差之差</strong>不为零，双方各自在有比较优势的市场借款、再通过互换交换，就都能降低成本。</p>
+<p>设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> 为两家公司固定利率之差，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> 为浮动利率之差：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">互换的总收益</mtext><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo stretchy="false" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">\text{互换的总收益} = \lvert a - b \rvert</annotation></semantics></math></p>
+<p>总收益在两家公司和金融中介之间分配。</p>
+<p><strong>对比较优势理论的批评</strong>：固定利率和浮动利率的利差不同并不是真正的套利机会。浮动利率贷款中，贷款人可以定期重新审查借款人并调整利差；固定利率贷款的利差则锁定了整个期限，信用较差的公司长期违约概率上升更快，所以它在固定利率市场上的利差更大。信用较差的公司通过“借浮动 + 互换”得到的“固定”成本，其实并不固定：将来它的信用恶化时，浮动借款的利差会被调高。</p>
+<h3 id="5-利率互换的估值">5. 利率互换的估值</h3>
+<p>签约时互换的价值为 0（固定利率定在使两端现值相等的水平）。之后利率变动，价值偏离 0。</p>
+<p><strong>方法一：看成两只债券</strong></p>
+<p>付浮动、收固定的一方，相当于持有一只固定利率债券、同时发行一只浮动利率债券：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mtext mathvariant="normal">收固定</mtext></msub><mo>=</mo><msub><mi>B</mi><mtext mathvariant="normal">fix</mtext></msub><mo>−</mo><msub><mi>B</mi><mtext mathvariant="normal">fl</mtext></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>V</mi><mtext mathvariant="normal">付固定</mtext></msub><mo>=</mo><msub><mi>B</mi><mtext mathvariant="normal">fl</mtext></msub><mo>−</mo><msub><mi>B</mi><mtext mathvariant="normal">fix</mtext></msub></mrow><annotation encoding="application/x-tex">V_{\text{收固定}} = B_{\text{fix}} - B_{\text{fl}},\qquad V_{\text{付固定}} = B_{\text{fl}} - B_{\text{fix}}</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>B</mi><mtext mathvariant="normal">fix</mtext></msub><annotation encoding="application/x-tex">B_{\text{fix}}</annotation></semantics></math>：把剩余的固定利息和期末的名义本金按各期零息利率折现。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>B</mi><mtext mathvariant="normal">fl</mtext></msub><annotation encoding="application/x-tex">B_{\text{fl}}</annotation></semantics></math>：浮动利率债券在付息日刚付完息时的价值等于面值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>。所以在两个付息日之间，它等于<strong>下一个付息日</strong>的“面值 + 已确定的那笔浮动利息 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>k</mi><mo>*</mo></msup><annotation encoding="application/x-tex">k^*</annotation></semantics></math>”折现到今天：</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mtext mathvariant="normal">fl</mtext></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>L</mi><mo>+</mo><msup><mi>k</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><msup><mi>r</mi><mo>*</mo></msup><msup><mi>t</mi><mo>*</mo></msup></mrow></msup></mrow><annotation encoding="application/x-tex">B_{\text{fl}} = (L + k^*)\,e^{-r^* t^*}</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>t</mi><mo>*</mo></msup><annotation encoding="application/x-tex">t^*</annotation></semantics></math> 是到下一个付息日的时间，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>r</mi><mo>*</mo></msup><annotation encoding="application/x-tex">r^*</annotation></semantics></math> 是对应的零息利率。</p>
+<p><strong>方法二：看成一组 FRA</strong></p>
+<p>每一次交换都是一份 FRA。步骤：</p>
+<ol type="1">
+<li>用零息利率曲线算出每个计息期的远期利率。</li>
+<li>假设未来的浮动利率等于远期利率，算出每期的净现金流。</li>
+<li>把各期净现金流折现后相加。</li>
+</ol>
+<p>两种方法结果相同。</p>
+<p><strong>互换利率的确定</strong>：新签的互换价值为 0，意味着固定端的债券按面值交易，所以互换利率就是与付息频率相同的<strong>平价收益率</strong>。设每年付息 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 次，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mi>i</mi></msub><annotation encoding="application/x-tex">d_i</annotation></semantics></math> 为各付息日的折现因子：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><mi>m</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>d</mi><mi>n</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>d</mi><mi>i</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">s = \frac{m\,(1 - d_n)}{\sum_{i=1}^{n} d_i}</annotation></semantics></math></p>
+<h3 id="6-货币互换">6. 货币互换</h3>
+<p><strong>固定对固定货币互换</strong>（fixed-for-fixed currency swap）：双方交换两种货币的本金和固定利息。</p>
+<p>与利率互换的区别：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>利率互换</th>
+<th>货币互换</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>币种</td>
+<td>一种</td>
+<td>两种</td>
+</tr>
+<tr>
+<td>本金</td>
+<td>不交换</td>
+<td><strong>期初和期末都交换</strong>，按期初的即期汇率确定两种货币的本金金额</td>
+</tr>
+<tr>
+<td>利息</td>
+<td>净额结算</td>
+<td>两种货币分别支付</td>
+</tr>
+<tr>
+<td>风险</td>
+<td>利率风险</td>
+<td>利率风险加汇率风险</td>
+</tr>
+</tbody>
+</table></div>
+<p>期初交换本金的方向与之后付息的方向相反：期初收到美元本金的一方，之后支付美元利息，期末归还美元本金。</p>
+<p><strong>估值</strong>（以本币计，收外币、付本币的一方；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 是即期汇率，即 1 单位外币的本币价格）：</p>
+<p>债券法：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><msub><mi>B</mi><mi>F</mi></msub><mo>−</mo><msub><mi>B</mi><mi>D</mi></msub></mrow><annotation encoding="application/x-tex">V = S_0 B_F - B_D</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>B</mi><mi>F</mi></msub><annotation encoding="application/x-tex">B_F</annotation></semantics></math> 是外币端现金流按外币利率折现的现值（外币计），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>B</mi><mi>D</mi></msub><annotation encoding="application/x-tex">B_D</annotation></semantics></math> 是本币端现金流按本币利率折现的现值。收本币、付外币的一方取相反数。</p>
+<p>远期法：每一次交换都是一份外汇远期。用利率平价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>t</mi></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>r</mi><mi>D</mi></msub><mo>−</mo><msub><mi>r</mi><mi>F</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">F_t = S_0\,e^{(r_D - r_F)t}</annotation></semantics></math> 算出各期的远期汇率，把外币现金流换算成本币，与本币现金流相减，再按本币利率折现。</p>
+<p>其他形式：固定对浮动货币互换（一种货币付固定、另一种付浮动）、浮动对浮动货币互换。</p>
+<h3 id="7-信用风险">7. 信用风险</h3>
+<ul>
+<li>互换的信用风险敞口只在合约对自己<strong>价值为正</strong>时存在：对手方违约时，损失的是这个正的价值。价值为负时，对手方违约并不会让自己得利（通常合约会被转让或了结）。</li>
+<li>利率互换不交换本金，敞口远小于名义本金。</li>
+<li>货币互换期末要交换本金，敞口通常大于同样名义本金的利率互换。</li>
+<li>2008 年金融危机后，标准化的互换要通过中央对手方（CCP）清算；未清算的互换要交保证金。</li>
+<li>信用风险和市场风险要分开：与方向相反的两个对手方做相互抵消的互换，市场风险对冲掉了，信用风险仍在。</li>
+</ul>
+<h3 id="8-其他类型的互换">8. 其他类型的互换</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>本金摊还互换（amortizing swap）</td>
+<td>名义本金按预定计划递减</td>
+</tr>
+<tr>
+<td>本金递增互换（step-up swap）</td>
+<td>名义本金按预定计划递增</td>
+</tr>
+<tr>
+<td>基差互换（basis swap）</td>
+<td>浮动对浮动，两端参考不同的浮动利率</td>
+</tr>
+<tr>
+<td>远期互换（forward swap，deferred swap）</td>
+<td>现在签约，未来某日才开始计息</td>
+</tr>
+<tr>
+<td>复利互换（compounding swap）</td>
+<td>利息不逐期支付，滚存复利到期末一次支付</td>
+</tr>
+<tr>
+<td>固定期限互换（constant maturity swap，CMS）</td>
+<td>浮动端参考某一固定期限的互换利率</td>
+</tr>
+<tr>
+<td>权益互换（equity swap）</td>
+<td>一端支付股票指数的总收益，另一端支付固定或浮动利率</td>
+</tr>
+<tr>
+<td>商品互换（commodity swap）</td>
+<td>固定价格对商品的浮动市场价格，相当于一系列商品远期</td>
+</tr>
+<tr>
+<td>波动率互换（volatility swap）</td>
+<td>交换已实现波动率与约定的波动率</td>
+</tr>
+<tr>
+<td>互换期权（swaption）</td>
+<td>在未来以约定的固定利率进入一份互换的权利</td>
+</tr>
+<tr>
+<td>可展期互换、可回售互换</td>
+<td>一方有权延长或提前终止互换</td>
+</tr>
+<tr>
+<td>双币种互换（quanto，diff swap）</td>
+<td>按一种货币的利率计息，却以另一种货币的本金和币种支付</td>
+</tr>
+<tr>
+<td>信用违约互换（credit default swap，CDS）</td>
+<td>买方定期付费，参考实体违约时卖方赔付</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么互换是最重要的场外衍生品">1. 为什么互换是最重要的场外衍生品</h3>
+<p>利率互换是全球规模最大的衍生品，名义本金以数百万亿美元计。原因在于它解决的是一个极其普遍的问题：<strong>想要的利率形式和拿到的利率形式不一致</strong>。</p>
+<ul>
+<li>银行吸收的存款利率随市场浮动，发放的却有很多固定利率贷款。利率上升，利差被压缩。银行可以做付固定、收浮动的互换，把固定利率资产变成浮动利率资产。</li>
+<li>企业只借得到浮动利率的银行贷款，却希望财务成本确定。做付固定的互换即可。</li>
+<li>基金经理想缩短组合久期，又不想卖债券。做付固定的互换，效果相当于卖出一只固定利率债券、买入一只浮动利率债券。</li>
+</ul>
+<p>和上一章的利率期货相比，互换可以定制金额、期限和日期，一份合约就覆盖多年的每个付息期，不需要不断展期。</p>
+<h3 id="2-现金流的完整算例">2. 现金流的完整算例</h3>
+<p>某公司签订 3 年期利率互换，名义本金 1 亿美元，每半年交换一次。公司支付固定利率 3.0%，收取 6 个月期浮动利率。为简化，每期按 0.5 年计。</p>
+<p>先按传统的“期初确定、期末支付”的设定。假设各重设日观察到的 6 个月利率依次为 2.2%、2.6%、2.8%、3.1%、3.4%、3.6%。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>付息时点（年）</th>
+<th>适用的浮动利率（期初确定）</th>
+<th>收到的浮动利息（百万美元）</th>
+<th>支付的固定利息</th>
+<th>净现金流</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5</td>
+<td>2.2%</td>
+<td>1.10</td>
+<td>1.50</td>
+<td>−0.40</td>
+</tr>
+<tr>
+<td>1.0</td>
+<td>2.6%</td>
+<td>1.30</td>
+<td>1.50</td>
+<td>−0.20</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>2.8%</td>
+<td>1.40</td>
+<td>1.50</td>
+<td>−0.10</td>
+</tr>
+<tr>
+<td>2.0</td>
+<td>3.1%</td>
+<td>1.55</td>
+<td>1.50</td>
+<td>+0.05</td>
+</tr>
+<tr>
+<td>2.5</td>
+<td>3.4%</td>
+<td>1.70</td>
+<td>1.50</td>
+<td>+0.20</td>
+</tr>
+<tr>
+<td>3.0</td>
+<td>3.6%</td>
+<td>1.80</td>
+<td>1.50</td>
+<td>+0.30</td>
+</tr>
+</tbody>
+</table></div>
+<p>读表要点：</p>
+<ul>
+<li>0.5 年时支付的浮动利息用的是 <strong>0 时点</strong>的利率 2.2%，不是 0.5 年时的利率。</li>
+<li>每期只支付净额。0.5 年时公司付出 40 万美元。</li>
+<li>名义本金 1 亿美元始终没有换手。如果在期末给双方各加一笔 1 亿美元的本金，两笔相互抵消，现金流不变，但互换就可以看成“固定利率债券换浮动利率债券”，这是估值方法一的出发点。</li>
+</ul>
+<p><strong>换成 SOFR</strong>：浮动利息用每个半年内每日 SOFR 复利后的结果，期末才能算出。表的结构不变，只是“适用的浮动利率”这一列从“期初已知”变成“期末才知”。例如一份 3 个月期的 OIS，名义本金 1 亿美元，固定利率 4.60%，这 3 个月每日 SOFR 复利后年化为 4.75%，则固定利率支付方在期末收到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 亿</mtext></mrow><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>4.75</mn><mi>%</mi><mo>−</mo><mn>4.60</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.25</mn><mo>=</mo><mn>37</mn><mspace width="0.167em"></mspace><mn>500</mn></mrow><annotation encoding="application/x-tex">1 \text{ 亿} \times (4.75\% - 4.60\%) \times 0.25 = 37\,500</annotation></semantics></math> 美元。</p>
+<h3 id="3-比较优势的完整算例">3. 比较优势的完整算例</h3>
+<p>两家公司都想借 5 年期的 1 000 万美元，面对的利率如下：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>固定利率</th>
+<th>浮动利率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AAA 公司</td>
+<td>4.0%</td>
+<td>参考利率 − 0.1%</td>
+</tr>
+<tr>
+<td>BBB 公司</td>
+<td>5.2%</td>
+<td>参考利率 + 0.6%</td>
+</tr>
+<tr>
+<td>差额</td>
+<td>1.2%</td>
+<td>0.7%</td>
+</tr>
+</tbody>
+</table></div>
+<p>AAA 公司在两个市场都更便宜（绝对优势），但它在固定利率市场上的优势更大（1.2% 对 0.7%），所以它在固定利率市场有比较优势；BBB 公司在浮动利率市场“劣势较小”，有比较优势。</p>
+<p>假设 AAA 公司想要浮动利率，BBB 公司想要固定利率，正好与各自的比较优势相反。</p>
+<p><strong>总收益</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2</mn><mi>%</mi><mo>−</mo><mn>0.7</mn><mi>%</mi><mo>=</mo><mn>0.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.2\% - 0.7\% = 0.5\%</annotation></semantics></math>。</p>
+<p><strong>直接互换，收益平分（各 0.25%）</strong></p>
+<ul>
+<li>AAA 公司按 4.0% 借固定；BBB 公司按“参考利率 + 0.6%”借浮动。</li>
+<li>互换：BBB 公司向 AAA 公司付固定 4.35%，AAA 公司向 BBB 公司付参考利率。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>AAA 公司</th>
+<th>BBB 公司</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对外借款</td>
+<td>付 4.0%</td>
+<td>付参考利率 + 0.6%</td>
+</tr>
+<tr>
+<td>互换收入</td>
+<td>收 4.35%</td>
+<td>收参考利率</td>
+</tr>
+<tr>
+<td>互换支出</td>
+<td>付参考利率</td>
+<td>付 4.35%</td>
+</tr>
+<tr>
+<td>净成本</td>
+<td>参考利率 − 0.35%</td>
+<td>4.95%</td>
+</tr>
+<tr>
+<td>直接借款的成本</td>
+<td>参考利率 − 0.1%</td>
+<td>5.2%</td>
+</tr>
+<tr>
+<td>节省</td>
+<td>0.25%</td>
+<td>0.25%</td>
+</tr>
+</tbody>
+</table></div>
+<p>互换的固定利率 4.35% 是这样定出来的：AAA 公司的目标成本是“参考利率 − 0.35%”，即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.0</mn><mi>%</mi><mo>−</mo><mi>x</mi><mo>+</mo><mtext mathvariant="normal">参考利率</mtext><mo>=</mo><mtext mathvariant="normal">参考利率</mtext><mo>−</mo><mn>0.35</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">4.0\% - x + \text{参考利率} = \text{参考利率} - 0.35\%</annotation></semantics></math>，解得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>4.35</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">x = 4.35\%</annotation></semantics></math>。</p>
+<p><strong>通过金融中介，中介赚 0.04%</strong>：剩下 0.46% 平分，每家节省 0.23%。</p>
+<ul>
+<li>AAA 公司：从中介收固定 4.33%，付参考利率。净成本为“参考利率 − 0.33%”。</li>
+<li>BBB 公司：向中介付固定 4.37%，收参考利率。净成本 4.97%。</li>
+<li>中介：收 4.37%、付 4.33%，赚 0.04%。</li>
+</ul>
+<p>检验：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.23</mn><mi>%</mi><mo>+</mo><mn>0.23</mn><mi>%</mi><mo>+</mo><mn>0.04</mn><mi>%</mi><mo>=</mo><mn>0.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.23\% + 0.23\% + 0.04\% = 0.5\%</annotation></semantics></math>。</p>
+<p><strong>这份“免费午餐”哪里来的</strong>：按前面的批评，1.2% 和 0.7% 的差别反映的是两类贷款的性质不同。BBB 公司的 4.97% 只有在它的浮动利率贷款利差一直保持 0.6% 时才成立。如果它的信用恶化，银行在贷款展期时把利差提高到 1.6%，它的成本就升到 5.97%。而直接借固定利率 5.2% 则锁定了 5 年的信用利差。AAA 公司也不是白赚：它多承担了中介的对手方信用风险。</p>
+<h3 id="4-估值的完整算例两种方法">4. 估值的完整算例：两种方法</h3>
+<p>某金融机构持有一份利率互换：名义本金 1 亿美元，每半年付固定利率 3.0%（半年复利）、收 6 个月期浮动利率。互换还剩 1.25 年，付息时点为 0.25 年、0.75 年、1.25 年。当前 0.25 年、0.75 年、1.25 年的零息利率分别为 2.8%、3.2%、3.4%（连续复利）。上一个重设日确定的浮动利率为 2.9%（半年复利）。</p>
+<p>折现因子：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.028</mn><mo>×</mo><mn>0.25</mn></mrow></msup><mo>=</mo><mn>0.993024</mn></mrow><annotation encoding="application/x-tex">e^{-0.028 \times 0.25} = 0.993024</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.032</mn><mo>×</mo><mn>0.75</mn></mrow></msup><mo>=</mo><mn>0.976286</mn></mrow><annotation encoding="application/x-tex">e^{-0.032 \times 0.75} = 0.976286</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.034</mn><mo>×</mo><mn>1.25</mn></mrow></msup><mo>=</mo><mn>0.958390</mn></mrow><annotation encoding="application/x-tex">e^{-0.034 \times 1.25} = 0.958390</annotation></semantics></math>。</p>
+<p><strong>方法一：债券法</strong>（单位：百万美元）</p>
+<p>固定利率债券：每期利息 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>3.0</mn><mi>%</mi><mi>/</mi><mn>2</mn><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">100 \times 3.0\%/2 = 1.5</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mtext mathvariant="normal">fix</mtext></msub><mo>=</mo><mn>1.5</mn><mo>×</mo><mn>0.993024</mn><mo>+</mo><mn>1.5</mn><mo>×</mo><mn>0.976286</mn><mo>+</mo><mn>101.5</mn><mo>×</mo><mn>0.958390</mn><mo>=</mo><mn>1.4895</mn><mo>+</mo><mn>1.4644</mn><mo>+</mo><mn>97.2766</mn><mo>=</mo><mn>100.2306</mn></mrow><annotation encoding="application/x-tex">B_{\text{fix}} = 1.5 \times 0.993024 + 1.5 \times 0.976286 + 101.5 \times 0.958390 = 1.4895 + 1.4644 + 97.2766 = 100.2306</annotation></semantics></math></p>
+<p>浮动利率债券：下一期（0.25 年）的浮动利息已确定为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>2.9</mn><mi>%</mi><mi>/</mi><mn>2</mn><mo>=</mo><mn>1.45</mn></mrow><annotation encoding="application/x-tex">100 \times 2.9\%/2 = 1.45</annotation></semantics></math>，付完后债券价值回到 100。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mtext mathvariant="normal">fl</mtext></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mo>+</mo><mn>1.45</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.993024</mn><mo>=</mo><mn>100.7423</mn></mrow><annotation encoding="application/x-tex">B_{\text{fl}} = (100 + 1.45) \times 0.993024 = 100.7423</annotation></semantics></math></p>
+<p>该机构付固定、收浮动：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><msub><mi>B</mi><mtext mathvariant="normal">fl</mtext></msub><mo>−</mo><msub><mi>B</mi><mtext mathvariant="normal">fix</mtext></msub><mo>=</mo><mn>100.7423</mn><mo>−</mo><mn>100.2306</mn><mo>=</mo><mn>0.5117</mn></mrow><annotation encoding="application/x-tex">V = B_{\text{fl}} - B_{\text{fix}} = 100.7423 - 100.2306 = 0.5117</annotation></semantics></math></p>
+<p>互换对该机构的价值约为 +51.2 万美元。</p>
+<p><strong>方法二：FRA 法</strong></p>
+<p>第一步，求远期利率（连续复利），再换算成半年复利：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>计息期</th>
+<th>远期利率（连续复利）</th>
+<th>换算成半年复利</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0～0.25（已确定）</td>
+<td>—</td>
+<td>2.900%</td>
+</tr>
+<tr>
+<td>0.25～0.75</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>3.2</mn><mi>%</mi><mo>×</mo><mn>0.75</mn><mo>−</mo><mn>2.8</mn><mi>%</mi><mo>×</mo><mn>0.25</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>3.4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(3.2\% \times 0.75 - 2.8\% \times 0.25)/0.5 = 3.4\%</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><msup><mi>e</mi><mrow><mn>0.034</mn><mi>/</mi><mn>2</mn></mrow></msup><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3.4291</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2(e^{0.034/2} - 1) = 3.4291\%</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>0.75～1.25</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>3.4</mn><mi>%</mi><mo>×</mo><mn>1.25</mn><mo>−</mo><mn>3.2</mn><mi>%</mi><mo>×</mo><mn>0.75</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>3.7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(3.4\% \times 1.25 - 3.2\% \times 0.75)/0.5 = 3.7\%</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><msup><mi>e</mi><mrow><mn>0.037</mn><mi>/</mi><mn>2</mn></mrow></msup><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3.7344</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2(e^{0.037/2} - 1) = 3.7344\%</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>第二步，算净现金流并折现：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>付息时点</th>
+<th>浮动利率</th>
+<th>净现金流 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">浮动</mtext><mo>−</mo><mn>3.0</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">100 \times (\text{浮动} - 3.0\%)/2</annotation></semantics></math></th>
+<th>折现因子</th>
+<th>现值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.25</td>
+<td>2.900%</td>
+<td>−0.0500</td>
+<td>0.993024</td>
+<td>−0.0497</td>
+</tr>
+<tr>
+<td>0.75</td>
+<td>3.4291%</td>
+<td>+0.2145</td>
+<td>0.976286</td>
+<td>+0.2094</td>
+</tr>
+<tr>
+<td>1.25</td>
+<td>3.7344%</td>
+<td>+0.3672</td>
+<td>0.958390</td>
+<td>+0.3519</td>
+</tr>
+<tr>
+<td>合计</td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.5117</td>
+</tr>
+</tbody>
+</table></div>
+<p>与债券法的结果完全一致。</p>
+<p><strong>两种方法的比较</strong>：债券法计算量小；FRA 法能看出每一期对价值的贡献。本例中利率曲线向上倾斜，付固定的一方近期净流出、远期净流入。新签的互换价值为 0，但各期 FRA 的价值并不各自为 0：曲线向上倾斜时，付固定方前几期的 FRA 为负值、后几期为正值，这对信用风险敞口随时间的变化有影响。</p>
+<p><strong>LIBOR 退出之后</strong>：对以 SOFR 等隔夜利率为浮动端的互换，折现率和浮动利率来自同一条曲线，上述两种方法照常适用，其中 FRA 法（假设远期利率会实现，再折现）是通用的做法。区别只在于当前计息期：隔夜利率互换的当期浮动利息由“已公布的每日利率”和“剩余天数的远期利率”共同决定，而不是期初一次定死。考试计算题一般仍给出“上次重设的浮动利率”这样的条件。</p>
+<h3 id="5-互换利率就是平价收益率">5. 互换利率就是平价收益率</h3>
+<p>设零息利率（连续复利）为 0.5 年 2.0%、1 年 2.4%、1.5 年 2.7%、2 年 3.0%，求每半年付息一次的 2 年期互换利率。</p>
+<p>折现因子：0.990050、0.976286、0.960309、0.941765，合计 3.868409。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.941765</mn><mo stretchy="false" form="postfix">)</mo></mrow><mn>3.868409</mn></mfrac><mo>=</mo><mn>3.011</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">s = \frac{2 \times (1 - 0.941765)}{3.868409} = 3.011\%</annotation></semantics></math></p>
+<p>验证：票息率 3.011%、半年付息的 2 年期债券，价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5054</mn><mo>×</mo><mn>3.868409</mn><mo>+</mo><mn>100</mn><mo>×</mo><mn>0.941765</mn><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">1.5054 \times 3.868409 + 100 \times 0.941765 = 100</annotation></semantics></math>。固定端按面值交易，浮动端在重设日也按面值交易，互换价值为 0。</p>
+<p>反过来，市场上各期限的互换利率是直接报价的，用上一章的票息剥离法可以从互换利率中剥出零息利率曲线。实务中的折现曲线正是这样用隔夜指数互换的报价构造出来的。</p>
+<h3 id="6-货币互换的现金流和估值算例">6. 货币互换的现金流和估值算例</h3>
+<p><strong>现金流</strong>：一家美国公司与银行签订 3 年期货币互换。期初汇率为 1 欧元 = 1.50 美元。公司每年收取欧元利率 3%（本金 1 000 万欧元），支付美元利率 5%（本金 1 500 万美元）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时点</th>
+<th>美元现金流（百万）</th>
+<th>欧元现金流（百万）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>期初</td>
+<td>+15.00</td>
+<td>−10.00</td>
+</tr>
+<tr>
+<td>第 1 年</td>
+<td>−0.75</td>
+<td>+0.30</td>
+</tr>
+<tr>
+<td>第 2 年</td>
+<td>−0.75</td>
+<td>+0.30</td>
+</tr>
+<tr>
+<td>第 3 年</td>
+<td>−15.75</td>
+<td>+10.30</td>
+</tr>
+</tbody>
+</table></div>
+<p>期初公司收到 1 500 万美元、付出 1 000 万欧元；之后每年付美元利息 75 万、收欧元利息 30 万；期末归还美元本金、收回欧元本金。效果是：公司把一笔欧元资金换成了美元负债，或者说把欧元资产的收益变成了美元。</p>
+<p><strong>估值</strong>：假设刚签约后市场变化，现在还剩 3 年（三次交换），即期汇率为 1 欧元 = 1.55 美元，美元利率 4%、欧元利率 2%（连续复利，期限结构水平）。</p>
+<p>债券法（公司收欧元、付美元）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mi>D</mi></msub><mo>=</mo><mn>0.75</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn></mrow></msup><mo>+</mo><mn>0.75</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.08</mn></mrow></msup><mo>+</mo><mn>15.75</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.12</mn></mrow></msup><mo>=</mo><mn>0.7206</mn><mo>+</mo><mn>0.6923</mn><mo>+</mo><mn>13.9690</mn><mo>=</mo><mn>15.3819</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万美元</mtext></mrow></mrow><annotation encoding="application/x-tex">B_D = 0.75e^{-0.04} + 0.75e^{-0.08} + 15.75e^{-0.12} = 0.7206 + 0.6923 + 13.9690 = 15.3819 \text{ 百万美元}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mi>F</mi></msub><mo>=</mo><mn>0.30</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn></mrow></msup><mo>+</mo><mn>0.30</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn></mrow></msup><mo>+</mo><mn>10.30</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.06</mn></mrow></msup><mo>=</mo><mn>0.2941</mn><mo>+</mo><mn>0.2882</mn><mo>+</mo><mn>9.7002</mn><mo>=</mo><mn>10.2825</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万欧元</mtext></mrow></mrow><annotation encoding="application/x-tex">B_F = 0.30e^{-0.02} + 0.30e^{-0.04} + 10.30e^{-0.06} = 0.2941 + 0.2882 + 9.7002 = 10.2825 \text{ 百万欧元}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mn>1.55</mn><mo>×</mo><mn>10.2825</mn><mo>−</mo><mn>15.3819</mn><mo>=</mo><mn>15.9378</mn><mo>−</mo><mn>15.3819</mn><mo>=</mo><mn>0.5559</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万美元</mtext></mrow></mrow><annotation encoding="application/x-tex">V = 1.55 \times 10.2825 - 15.3819 = 15.9378 - 15.3819 = 0.5559 \text{ 百万美元}</annotation></semantics></math></p>
+<p>远期法：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时点</th>
+<th>远期汇率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.55</mn><msup><mi>e</mi><mrow><mn>0.02</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">1.55e^{0.02t}</annotation></semantics></math></th>
+<th>欧元现金流折成美元</th>
+<th>美元现金流</th>
+<th>净额</th>
+<th>现值（按 4% 折现）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1.5813</td>
+<td>0.4744</td>
+<td>−0.75</td>
+<td>−0.2756</td>
+<td>−0.2648</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1.6133</td>
+<td>0.4840</td>
+<td>−0.75</td>
+<td>−0.2660</td>
+<td>−0.2456</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1.6458</td>
+<td>16.9522</td>
+<td>−15.75</td>
+<td>+1.2022</td>
+<td>+1.0663</td>
+</tr>
+<tr>
+<td>合计</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.5559</td>
+</tr>
+</tbody>
+</table></div>
+<p>两种方法都得到 +55.6 万美元。欧元升值（从 1.50 到 1.55）对收欧元的一方有利；同时两种货币的利率都低于各自的票息率，两只债券都升值，综合起来价值为正。</p>
+<p>从远期法的表里还能看到一个规律：公司收的是低利率货币（欧元），付的是高利率货币（美元）。利息交换时公司每期净流出，要靠期末的本金交换赚回来。所以对“收低利率货币”的一方，互换的价值在存续期内倾向于为正，敞口集中在期末；对手方违约的损失也主要在后期。</p>
+<h3 id="7-货币互换中的比较优势">7. 货币互换中的比较优势</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>美元借款利率</th>
+<th>欧元借款利率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>甲公司</td>
+<td>4.0%</td>
+<td>3.0%</td>
+</tr>
+<tr>
+<td>乙公司</td>
+<td>5.6%</td>
+<td>3.6%</td>
+</tr>
+<tr>
+<td>差额</td>
+<td>1.6%</td>
+<td>0.6%</td>
+</tr>
+</tbody>
+</table></div>
+<p>甲公司在美元市场有比较优势，乙公司在欧元市场有比较优势。甲想借欧元，乙想借美元。总收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.6</mn><mi>%</mi><mo>−</mo><mn>0.6</mn><mi>%</mi><mo>=</mo><mn>1.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.6\% - 0.6\% = 1.0\%</annotation></semantics></math>。设中介赚 0.2%，两家公司各得 0.4%。</p>
+<ul>
+<li>甲按 4.0% 借美元；与中介互换：收美元 4.0%，付欧元 2.6%。净成本：欧元 2.6%（比直接借便宜 0.4%）。</li>
+<li>乙按 3.6% 借欧元；与中介互换：付美元 5.2%，收欧元 3.6%。净成本：美元 5.2%（便宜 0.4%）。</li>
+<li>中介：美元上收 5.2%、付 4.0%，赚 1.2%；欧元上收 2.6%、付 3.6%，亏 1.0%。净赚约 0.2%，但两头币种不同，中介承担汇率风险，可以用外汇远期锁定。</li>
+</ul>
+<p>也可以设计成让某一家公司承担汇率风险，但通常由中介承担，因为它最有能力对冲。</p>
+<h3 id="8-信用风险和历史教训">8. 信用风险和历史教训</h3>
+<p><strong>敞口有多大</strong>：一份名义本金 1 亿美元的利率互换，价值通常只有名义本金的百分之几。前面算例中，1 亿美元名义本金的互换价值是 51 万美元，这才是对手方违约时可能损失的量级。所以拿名义本金衡量互换市场的风险会严重夸大。</p>
+<p><strong>敞口的时间形状</strong>：利率互换的潜在敞口先升后降（时间越长利率偏离越多，但剩余的付息次数越来越少，到期时归零）。货币互换因为有期末的本金交换，敞口随时间一路上升。</p>
+<p><strong>历史案例</strong></p>
+<ul>
+<li>20 世纪 80 年代末，英国哈默史密斯和富勒姆区（Hammersmith and Fulham）地方政府做了大量利率互换，利率上升后出现巨额亏损。法院最后判定该地方政府无权签订这些合约，合约无效，与它交易的银行承担了损失。这是法律风险的经典案例：对手方有没有权限签约，和它有没有钱一样重要。</li>
+<li>1994 年，宝洁公司（Procter &amp; Gamble）与信孚银行（Bankers Trust）做了带有高杠杆公式的复杂互换，利率上升后亏损约 1.6 亿美元。教训是：企业要明白自己买的是什么，不要为了降低一点融资成本而卖出自己不理解的期权。</li>
+<li>2008 年雷曼兄弟破产时，它是约 100 万笔场外衍生品交易的对手方，了结这些合约耗时多年。此后监管要求标准化互换进入中央清算，并对未清算的交易收取保证金。</li>
+</ul>
+<h3 id="9-几种非标准互换的直观理解">9. 几种非标准互换的直观理解</h3>
+<ul>
+<li><strong>本金摊还互换</strong>：公司的贷款是分期还本的，贷款余额逐年下降，对冲用的互换名义本金也要跟着降。</li>
+<li><strong>基差互换</strong>：银行的资产按一种浮动利率定价，负债按另一种，两者的差会波动，用基差互换对冲。LIBOR 向 SOFR 过渡期间，这类互换交易很活跃。</li>
+<li><strong>权益互换</strong>：基金经理想在不卖股票的情况下暂时降低股票敞口，可以付出指数总收益、收取浮动利率。反过来，想获得指数敞口又不想买入成分股的投资者做相反的方向。</li>
+<li><strong>互换期权</strong>：公司 6 个月后要发债，担心利率上升，但又想保留利率下降的好处。买入一份“6 个月后可按 3.5% 付固定”的互换期权：利率升到 3.5% 以上就行权，否则放弃。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　净现金流</strong></p>
+<p>某公司是利率互换的固定利率支付方，名义本金 5 000 万美元，固定利率 4.0%，每半年交换一次。上一重设日确定的 6 个月浮动利率为 3.4%。本次付息日：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>3.4</mn><mi>%</mi><mo>−</mo><mn>4.0</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.5</mn><mo>=</mo><mi>−</mi><mn>150</mn><mspace width="0.167em"></mspace><mn>000</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 美元</mtext></mrow></mrow><annotation encoding="application/x-tex">50\,000\,000 \times (3.4\% - 4.0\%) \times 0.5 = -150\,000 \text{ 美元}</annotation></semantics></math></p>
+<p>公司净<strong>支付</strong> 15 万美元。</p>
+<p><strong>例 2　转换负债</strong></p>
+<p>某公司发行了票息 5.2% 的固定利率债券，随后签订互换：收固定 4.6%，付浮动利率。</p>
+<p>净成本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>5.2</mn><mi>%</mi><mo>−</mo><mn>4.6</mn><mi>%</mi><mo>+</mo><mtext mathvariant="normal">浮动利率</mtext><mo>=</mo><mtext mathvariant="normal">浮动利率</mtext><mo>+</mo><mn>0.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 5.2\% - 4.6\% + \text{浮动利率} = \text{浮动利率} + 0.6\%</annotation></semantics></math>。公司把固定利率负债变成了浮动利率负债，它预期利率下降时会这样做。</p>
+<p><strong>例 3　重设日的互换估值</strong></p>
+<p>某互换的名义本金为 1 亿美元，刚刚完成一次交换。剩余两次交换分别在 1 年后和 2 年后，每年交换一次。某银行收固定 5%、付浮动。1 年期和 2 年期零息利率为 4% 和 4.5%（连续复利）。</p>
+<p>刚重设时浮动利率债券的价值等于面值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mtext mathvariant="normal">fl</mtext></msub><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">B_{\text{fl}} = 100</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mtext mathvariant="normal">fix</mtext></msub><mo>=</mo><mn>5</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn></mrow></msup><mo>+</mo><mn>105</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.045</mn><mo>×</mo><mn>2</mn></mrow></msup><mo>=</mo><mn>4.8039</mn><mo>+</mo><mn>95.9628</mn><mo>=</mo><mn>100.7667</mn></mrow><annotation encoding="application/x-tex">B_{\text{fix}} = 5e^{-0.04} + 105e^{-0.045 \times 2} = 4.8039 + 95.9628 = 100.7667</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mn>100.7667</mn><mo>−</mo><mn>100</mn><mo>=</mo><mn>0.7667</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万美元</mtext></mrow></mrow><annotation encoding="application/x-tex">V = 100.7667 - 100 = 0.7667 \text{ 百万美元}</annotation></semantics></math></p>
+<p>对银行的价值约为 +76.7 万美元。它收取的 5% 高于当前市场上的互换利率，所以价值为正。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>利率互换<strong>不交换本金</strong>，货币互换<strong>期初期末都交换本金</strong>。</li>
+<li>传统设定下浮动利息用的是计息期<strong>期初</strong>确定的利率；题目给出“上次重设日的利率”就是为了算下一笔浮动利息。</li>
+<li>比较优势的总收益是两个市场利差的<strong>差</strong>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>−</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a - b</annotation></semantics></math> 的绝对值），不是其中某一个利差。有中介时要先扣除中介的收益再分配。</li>
+<li>估值时分清自己是哪一方：收固定方是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mtext mathvariant="normal">fix</mtext></msub><mo>−</mo><msub><mi>B</mi><mtext mathvariant="normal">fl</mtext></msub></mrow><annotation encoding="application/x-tex">B_{\text{fix}} - B_{\text{fl}}</annotation></semantics></math>，付固定方相反。利率上升对付固定方有利。</li>
+<li>浮动利率债券的价值不是简单的面值：在两个付息日之间等于“面值 + 下一笔已知利息”折现；只有在刚重设时才等于面值。</li>
+<li>FRA 法中，用连续复利零息利率算出的远期利率也是连续复利，要先换算成与付息频率一致的复利方式，再计算现金流。</li>
+<li>货币互换估值时，外币债券的现值要用<strong>即期汇率</strong>换算成本币；远期法中每笔现金流用各自期限的<strong>远期汇率</strong>换算。两者不要混用。</li>
+<li>互换的信用敞口是它的正的市场价值，不是名义本金。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某公司是利率互换的固定利率支付方，名义本金 2 000 万美元，固定利率 3.5%，每半年交换一次（按 0.5 年计）。上一重设日确定的浮动利率为 4.3%。本次付息日该公司：</p>
+<ul>
+<li>A. 净收到 80 000 美元</li>
+<li>B. 净支付 80 000 美元</li>
+<li>C. 净收到 160 000 美元</li>
+<li>D. 净收到 430 000 美元</li>
+</ul>
+<p><strong>2.</strong> 某公司按“浮动利率 + 1.2%”借入了一笔贷款，随后签订利率互换：支付固定 3.8%，收取浮动利率。公司的净借款成本是：</p>
+<ul>
+<li>A. 固定 2.6%</li>
+<li>B. 固定 3.8%</li>
+<li>C. 固定 5.0%</li>
+<li>D. 浮动利率 + 5.0%</li>
+</ul>
+<p><strong>3.</strong> X 公司可按固定 5.0% 或“浮动利率 + 0.2%”借款；Y 公司可按固定 6.5% 或“浮动利率 + 1.0%”借款。X 想要浮动利率，Y 想要固定利率。两家通过一家金融中介做互换，中介赚取 0.1%，其余收益由两家公司平分。每家公司节省的成本是：</p>
+<ul>
+<li>A. 0.30%</li>
+<li>B. 0.35%</li>
+<li>C. 0.70%</li>
+<li>D. 0.80%</li>
+</ul>
+<p><strong>4.</strong> 关于比较优势理论对利率互换的解释，以下哪项批评是恰当的？</p>
+<ul>
+<li>A. 固定利率和浮动利率市场的利差不同，说明其中一个市场定价错误，套利者会迅速消除这种差异</li>
+<li>B. 浮动利率贷款的利差可以定期调整，而固定利率贷款的利差锁定了整个期限，所以两个市场的利差本来就不应相同</li>
+<li>C. 信用好的公司在两个市场上都没有优势</li>
+<li>D. 互换没有信用风险，所以比较优势的收益是无风险的</li>
+</ul>
+<p><strong>5.</strong> 一份利率互换刚刚完成一次交换并重设了浮动利率。名义本金为 1 亿美元。此时浮动端（看成浮动利率债券）的价值是：</p>
+<ul>
+<li>A. 0</li>
+<li>B. 1 亿美元</li>
+<li>C. 1 亿美元加上下一期的浮动利息</li>
+<li>D. 无法确定，取决于固定利率</li>
+</ul>
+<p><strong>6.</strong> 某银行在一份互换中每年收固定 5%、付浮动，名义本金 1 亿美元，刚完成一次交换，剩余两次交换在 1 年后和 2 年后。1 年期和 2 年期零息利率分别为 4% 和 4.5%（连续复利）。互换对银行的价值最接近：</p>
+<ul>
+<li>A. −77 万美元</li>
+<li>B. 0</li>
+<li>C. +77 万美元</li>
+<li>D. +500 万美元</li>
+</ul>
+<p><strong>7.</strong> 一份货币互换还剩 1 年，只剩最后一次交换。某公司将收到英镑：本金 1 000 万英镑和利息 4%；将支付美元：本金 1 300 万美元和利息 3%（均为每年付息一次）。当前汇率为 1 英镑 = 1.25 美元，英镑和美元的 1 年期利率分别为 5% 和 3%（连续复利）。互换对该公司的价值最接近：</p>
+<ul>
+<li>A. −63 万美元</li>
+<li>B. −39 万美元</li>
+<li>C. +38 万美元</li>
+<li>D. +63 万美元</li>
+</ul>
+<p><strong>8.</strong> 年付息一次的 3 年期互换，1 年、2 年、3 年的折现因子分别为 0.980、0.955、0.925。互换利率最接近：</p>
+<ul>
+<li>A. 2.50%</li>
+<li>B. 2.62%</li>
+<li>C. 2.70%</li>
+<li>D. 7.50%</li>
+</ul>
+<p><strong>9.</strong> 关于利率互换与货币互换的区别，以下哪项正确？</p>
+<ul>
+<li>A. 两者都在期初和期末交换本金</li>
+<li>B. 利率互换交换本金，货币互换不交换本金</li>
+<li>C. 货币互换通常在期初和期末交换本金，利率互换不交换本金</li>
+<li>D. 货币互换只有汇率风险，没有利率风险</li>
+</ul>
+<p><strong>10.</strong> 关于互换的信用风险，以下哪项正确？</p>
+<ul>
+<li>A. 互换的信用风险敞口等于名义本金</li>
+<li>B. 只有当互换对自己的价值为正时，对手方违约才会造成损失</li>
+<li>C. 做市商与两个方向相反的对手方签订相互抵消的互换后，不再承担任何信用风险</li>
+<li>D. 相同名义本金下，利率互换的信用敞口通常大于货币互换</li>
+</ul>
+<p><strong>11.</strong> 某基金经理希望在不卖出股票的情况下，暂时把股票指数的敞口换成浮动利率收益。最合适的工具是：</p>
+<ul>
+<li>A. 基差互换：支付一种浮动利率，收取另一种浮动利率</li>
+<li>B. 权益互换：支付股票指数的总收益，收取浮动利率</li>
+<li>C. 本金摊还互换：名义本金逐期递减</li>
+<li>D. 互换期权：买入未来进入利率互换的权利</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. A。</strong> 固定利率支付方收浮动 4.3%、付固定 3.5%：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>4.3</mn><mi>%</mi><mo>−</mo><mn>3.5</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>80</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">20\,000\,000 \times (4.3\% - 3.5\%) \times 0.5 = 80\,000</annotation></semantics></math> 美元，净收到。B 方向错；C 忘了乘 0.5；D 只算了浮动利息，没有轧差。</p>
+<p><strong>2. C。</strong> 贷款付“浮动 + 1.2%”，互换收浮动、付 3.8%：浮动相互抵消，净成本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1.2</mn><mi>%</mi><mo>+</mo><mn>3.8</mn><mi>%</mi><mo>=</mo><mn>5.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 1.2\% + 3.8\% = 5.0\%</annotation></semantics></math>，固定。A 把利差减掉了；B 忘了贷款的利差。</p>
+<p><strong>3. A。</strong> 固定利率差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.5</mn><mi>%</mi><mo>−</mo><mn>5.0</mn><mi>%</mi><mo>=</mo><mn>1.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6.5\% - 5.0\% = 1.5\%</annotation></semantics></math>，浮动利率差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.0</mn><mi>%</mi><mo>−</mo><mn>0.2</mn><mi>%</mi><mo>=</mo><mn>0.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.0\% - 0.2\% = 0.8\%</annotation></semantics></math>，总收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.7\%</annotation></semantics></math>。扣除中介的 0.1% 后剩 0.6%，每家 0.30%。B 没扣中介的收益；C 是总收益；D 是浮动利率的利差。</p>
+<p><strong>4. B。</strong> 浮动利率贷款的贷款人可以定期重新定价，固定利率贷款的利差要覆盖整个期限的信用恶化风险，所以信用较差的公司在固定利率市场的利差更大，这不是套利机会。A 与事实不符：这种利差差异长期存在。D 错：互换有对手方信用风险。</p>
+<p><strong>5. B。</strong> 浮动利率债券在重设日的价值等于面值，因为它之后的票息恰好按市场利率给付。C 描述的是下一付息日（付息前）的价值，要折现后才是两个付息日之间的价值。</p>
+<p><strong>6. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mtext mathvariant="normal">fl</mtext></msub><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">B_{\text{fl}} = 100</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mtext mathvariant="normal">fix</mtext></msub><mo>=</mo><mn>5</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn></mrow></msup><mo>+</mo><mn>105</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.09</mn></mrow></msup><mo>=</mo><mn>4.804</mn><mo>+</mo><mn>95.963</mn><mo>=</mo><mn>100.767</mn></mrow><annotation encoding="application/x-tex">B_{\text{fix}} = 5e^{-0.04} + 105e^{-0.09} = 4.804 + 95.963 = 100.767</annotation></semantics></math>。银行收固定，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mn>100.767</mn><mo>−</mo><mn>100</mn><mo>=</mo><mn>0.767</mn></mrow><annotation encoding="application/x-tex">V = 100.767 - 100 = 0.767</annotation></semantics></math> 百万美元。A 把方向弄反了。</p>
+<p><strong>7. A。</strong> 英镑端现值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mspace width="0.167em"></mspace><mn>040</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn></mrow></msup><mo>=</mo><mn>989.28</mn></mrow><annotation encoding="application/x-tex">1\,040 \text{ 万} \times e^{-0.05} = 989.28</annotation></semantics></math> 万英镑，折合 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>989.28</mn><mo>×</mo><mn>1.25</mn><mo>=</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>236.60</mn></mrow><annotation encoding="application/x-tex">989.28 \times 1.25 = 1\,236.60</annotation></semantics></math> 万美元。美元端现值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mspace width="0.167em"></mspace><mn>339</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.03</mn></mrow></msup><mo>=</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>299.43</mn></mrow><annotation encoding="application/x-tex">1\,339 \text{ 万} \times e^{-0.03} = 1\,299.43</annotation></semantics></math> 万美元。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>236.60</mn><mo>−</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>299.43</mn><mo>=</mo><mi>−</mi><mn>62.8</mn></mrow><annotation encoding="application/x-tex">V = 1\,236.60 - 1\,299.43 = -62.8</annotation></semantics></math> 万美元。D 方向错；B 是两端都没有折现的结果（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mspace width="0.167em"></mspace><mn>040</mn><mo>×</mo><mn>1.25</mn><mo>−</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>339</mn><mo>=</mo><mi>−</mi><mn>39</mn></mrow><annotation encoding="application/x-tex">1\,040 \times 1.25 - 1\,339 = -39</annotation></semantics></math>）；C 是两端都用美元利率折现、并且把方向弄反的结果（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>39</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.03</mn></mrow></msup><mo>=</mo><mi>−</mi><mn>37.8</mn></mrow><annotation encoding="application/x-tex">-39 \times e^{-0.03} = -37.8</annotation></semantics></math>，再取反）。</p>
+<p><strong>8. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.925</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>0.980</mn><mo>+</mo><mn>0.955</mn><mo>+</mo><mn>0.925</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.075</mn><mi>/</mi><mn>2.86</mn><mo>=</mo><mn>2.62</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">s = (1 - 0.925)/(0.980 + 0.955 + 0.925) = 0.075/2.86 = 2.62\%</annotation></semantics></math>。A 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.075</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">0.075/3</annotation></semantics></math>；D 只算了分子。</p>
+<p><strong>9. C。</strong> 货币互换交换两种货币的本金，利率互换的名义本金只用于计算利息。D 错：货币互换同时有利率风险和汇率风险。</p>
+<p><strong>10. B。</strong> 互换价值为负时，对手方违约不会给自己带来损失。A 错：敞口是正的市场价值，远小于名义本金。C 错：市场风险对冲掉了，但两个对手方的信用风险都还在。D 错：货币互换期末交换本金，敞口通常更大。</p>
+<p><strong>11. B。</strong> 支付指数总收益、收取浮动利率，相当于在互换期间把股票敞口换成了货币市场收益，不需要卖出股票。其余三项都不改变股票敞口。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp19.html">上一章：FMP 19　利率期货</a><a class="next" href="vrm01.html">下一章：VRM 1　金融风险的度量</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

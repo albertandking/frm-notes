@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 9　外汇市场（Foreign Exchange Markets）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp09.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html" class="current" aria-current="page">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-9-外汇市场foreign-exchange-markets">FMP 9　外汇市场（Foreign Exchange Markets）</h1>
+<p>建议用时：3 小时（读讲义 100 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>读懂外汇报价：基础货币与报价货币、买入价与卖出价、买卖价差。</li>
+<li>即期、远期、期货的报价方式，远期点数的用法，直接远期交易与外汇掉期交易的区别。</li>
+<li>计算一种货币相对另一种货币的升值或贬值幅度。</li>
+<li>三种外汇风险：交易风险、折算风险、经济风险，以及各自的对冲办法。</li>
+<li>用期权做多币种对冲的道理。</li>
+<li>决定汇率的因素：贸易收支、通货膨胀（购买力平价）、货币政策。</li>
+<li>名义利率与实际利率的关系。</li>
+<li>抛补利率平价（covered interest rate parity）的推导、计算和套利；它与无抛补利率平价（uncovered interest rate parity）的区别。</li>
+</ol>
+<p>考试重点是用抛补利率平价计算远期汇率（要分清哪国利率在分子上）、识别套利方向、区分抛补与无抛补利率平价，以及三种外汇风险的辨析。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-汇率报价">1. 汇率报价</h3>
+<p>货币对写成 XXXYYY 的形式，表示 <strong>1 单位 XXX 值多少 YYY</strong>。XXX 叫基础货币（base currency），YYY 叫报价货币（quote currency）。</p>
+<ul>
+<li>EURUSD = 1.1000：1 欧元值 1.1000 美元。</li>
+<li>USDJPY = 150.00：1 美元值 150.00 日元。</li>
+</ul>
+<p>报价上升表示基础货币升值、报价货币贬值。</p>
+<p>市场惯例：多数货币以美元为基础货币报价（如 USDJPY、USDCAD、USDCHF），欧元、英镑、澳元、新西兰元则以自己为基础货币（EURUSD、GBPUSD、AUDUSD、NZDUSD）。</p>
+<p><strong>买入价与卖出价</strong></p>
+<p>做市商同时报出两个价格，都是针对基础货币而言：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>含义</th>
+<th>客户的角度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>买入价（bid）</td>
+<td>做市商买入基础货币的价格</td>
+<td>客户卖出基础货币得到的价格</td>
+</tr>
+<tr>
+<td>卖出价（ask，也叫 offer）</td>
+<td>做市商卖出基础货币的价格</td>
+<td>客户买入基础货币付出的价格</td>
+</tr>
+</tbody>
+</table></div>
+<p>卖出价高于买入价，差额是买卖价差（bid-ask spread），是做市商的收入、客户的交易成本。客户总是在对自己不利的那个价格上成交。</p>
+<p>价差的大小取决于流动性：主要货币对价差窄，冷门货币对价差宽；交易金额很小或很大、市场波动剧烈时价差也会变宽。</p>
+<h3 id="2-即期远期与期货">2. 即期、远期与期货</h3>
+<p><strong>即期交易</strong>（spot）：按当前汇率成交，通常在两个营业日后交割。</p>
+<p><strong>远期交易</strong>（forward）：现在约定汇率，在将来某一天交割，在场外市场交易。远期汇率通常用<strong>远期点数</strong>（forward points）报价，即远期汇率与即期汇率之差。对多数货币对，1 点是 0.0001；日元货币对的 1 点是 0.01。</p>
+<ul>
+<li>买入价的点数小于卖出价的点数时（如 25/28），把点数<strong>加</strong>到即期汇率上，基础货币远期升水。</li>
+<li>买入价的点数大于卖出价的点数时（如 28/25），从即期汇率中<strong>减</strong>去点数，基础货币远期贴水。</li>
+</ul>
+<p>两种情况下，远期的买卖价差都比即期宽，而且期限越长越宽，因为远期市场的流动性比即期差，期限越长越差。</p>
+<p><strong>直接远期与外汇掉期</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>直接远期（outright forward）</th>
+<th>外汇掉期（FX swap）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>内容</td>
+<td>一笔将来交割的买卖</td>
+<td>两笔方向相反的买卖：一笔即期（或近端），一笔远期（远端）</td>
+</tr>
+<tr>
+<td>用途</td>
+<td>对冲将来的外币收付</td>
+<td>临时借入一种货币、借出另一种货币；调整已有远期的交割日</td>
+</tr>
+<tr>
+<td>汇率风险</td>
+<td>持有汇率敞口</td>
+<td>两笔交易方向相反，基本不承担汇率风险</td>
+</tr>
+</tbody>
+</table></div>
+<p>外汇掉期是外汇市场上成交量最大的品种。不要把它和货币互换（currency swap）混淆：货币互换的期限更长，期间还要交换利息。</p>
+<p><strong>外汇期货</strong>：在交易所交易，合约标准化。在美国交易的外汇期货一律报成“1 单位外币值多少美元”。因此对 USDJPY、USDCAD 这类以美元为基础货币的货币对，期货报价是即期和远期报价的倒数。</p>
+<h3 id="3-升值与贬值的计算">3. 升值与贬值的计算</h3>
+<p>设 XXXYYY 的报价从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 变为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>1</mn></msub><annotation encoding="application/x-tex">S_1</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">XXX 相对 YYY 的变动</mtext><mo>=</mo><mfrac><msub><mi>S</mi><mn>1</mn></msub><msub><mi>S</mi><mn>0</mn></msub></mfrac><mo>−</mo><mn>1</mn><mo>,</mo><mspace width="2.0em"></mspace><mtext mathvariant="normal">YYY 相对 XXX 的变动</mtext><mo>=</mo><mfrac><msub><mi>S</mi><mn>0</mn></msub><msub><mi>S</mi><mn>1</mn></msub></mfrac><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\text{XXX 相对 YYY 的变动} = \frac{S_1}{S_0} - 1,\qquad \text{YYY 相对 XXX 的变动} = \frac{S_0}{S_1} - 1</annotation></semantics></math></p>
+<p>两个百分比不互为相反数。</p>
+<h3 id="4-三种外汇风险">4. 三种外汇风险</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>交易风险（transaction risk）</th>
+<th>折算风险（translation risk）</th>
+<th>经济风险（economic risk）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源</td>
+<td>已确定的外币应收、应付款项</td>
+<td>把外币资产、负债和境外子公司的报表折算成本币</td>
+<td>汇率变动影响公司未来的现金流和竞争地位</td>
+</tr>
+<tr>
+<td>影响</td>
+<td>现金流</td>
+<td>报表上的资产、负债和权益，不直接影响现金流</td>
+<td>长期的现金流和公司价值</td>
+</tr>
+<tr>
+<td>例子</td>
+<td>美国出口商 3 个月后收 100 万欧元</td>
+<td>美国公司合并欧洲子公司的报表</td>
+<td>只在国内经营的厂商，因外币贬值而面对更便宜的进口竞争品</td>
+</tr>
+<tr>
+<td>对冲</td>
+<td>远期、期货、期权</td>
+<td>用外币借款为外币资产融资；远期</td>
+<td>难以用衍生品对冲，靠调整生产地、采购来源和定价货币</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="5-多币种对冲">5. 多币种对冲</h3>
+<p>一家公司同时有多种货币的敞口时，可以：</p>
+<ul>
+<li>对每种货币分别买入期权；</li>
+<li>买入一个以这些货币的组合为标的的<strong>篮子期权</strong>（basket option）。</li>
+</ul>
+<p>篮子期权更便宜。原因是各货币的汇率不完全正相关，组合的波动率低于各货币波动率的加权和，而期权的价格随波动率上升。分别对冲等于为“所有货币同时朝不利方向变动”之外的许多情形也付了保费。公司通常在集团层面先把各币种的敞口轧差，再对净敞口对冲。</p>
+<h3 id="6-决定汇率的因素">6. 决定汇率的因素</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>因素</th>
+<th>作用方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>贸易收支与贸易流量（balance of payments and trade flows）</td>
+<td>一国出口多于进口，外国买家需要买入该国货币来付款，该国货币升值；贸易逆差国的货币趋于贬值</td>
+</tr>
+<tr>
+<td>通货膨胀</td>
+<td>通胀率较高的国家，货币的购买力下降得更快，货币趋于贬值</td>
+</tr>
+<tr>
+<td>货币政策</td>
+<td>一国增加货币供给，其他条件不变时，该国货币贬值，幅度大致等于货币供给增加的幅度</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>购买力平价</strong>（purchasing power parity，PPP）：汇率的变动应当抵消两国通货膨胀率的差异。对 XXXYYY 报价：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msub><mi>S</mi><mn>1</mn></msub><msub><mi>S</mi><mn>0</mn></msub></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><msub><mi>π</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub></mrow><mrow><mn>1</mn><mo>+</mo><msub><mi>π</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mtext mathvariant="normal">近似：XXX 的升值幅度</mtext><mo>≈</mo><msub><mi>π</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub><mo>−</mo><msub><mi>π</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\frac{S_1}{S_0} = \frac{1 + \pi_{YYY}}{1 + \pi_{XXX}},\qquad \text{近似：XXX 的升值幅度} \approx \pi_{YYY} - \pi_{XXX}</annotation></semantics></math></p>
+<p>PPP 在长期大致成立，短期偏离可以很大。</p>
+<h3 id="7-名义利率与实际利率">7. 名义利率与实际利率</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><msub><mi>R</mi><mtext mathvariant="normal">名义</mtext></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mtext mathvariant="normal">实际</mtext></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>π</mi><mo stretchy="false" form="postfix">)</mo><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><msub><mi>R</mi><mtext mathvariant="normal">实际</mtext></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><msub><mi>R</mi><mtext mathvariant="normal">名义</mtext></msub></mrow><mrow><mn>1</mn><mo>+</mo><mi>π</mi></mrow></mfrac><mo>−</mo><mn>1</mn><mo>≈</mo><msub><mi>R</mi><mtext mathvariant="normal">名义</mtext></msub><mo>−</mo><mi>π</mi></mrow><annotation encoding="application/x-tex">1 + R_{\text{名义}} = (1 + R_{\text{实际}})(1 + \pi) \quad\Longrightarrow\quad R_{\text{实际}} = \frac{1 + R_{\text{名义}}}{1 + \pi} - 1 \approx R_{\text{名义}} - \pi</annotation></semantics></math></p>
+<p>名义利率（nominal interest rate）是货币的收益率，实际利率（real interest rate）是购买力的收益率。</p>
+<h3 id="8-抛补利率平价">8. 抛补利率平价</h3>
+<p>记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> 为 XXXYYY 的即期汇率和期限为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 年的远期汇率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub><annotation encoding="application/x-tex">R_{XXX}</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub><annotation encoding="application/x-tex">R_{YYY}</annotation></semantics></math> 为两种货币的无风险利率。</p>
+<p>按年复利：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>S</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mn>1</mn><mo>+</mo><msub><mi>R</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub></mrow><mrow><mn>1</mn><mo>+</mo><msub><mi>R</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">F = S\left(\frac{1 + R_{YYY}}{1 + R_{XXX}}\right)^T</annotation></semantics></math></p>
+<p>连续复利：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>S</mi><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>r</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub><mo>−</mo><msub><mi>r</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">F = S\,e^{(r_{YYY} - r_{XXX})T}</annotation></semantics></math></p>
+<p>记忆方法：报价的单位是“YYY 每 XXX”，YYY 在上，所以 YYY 的利率在分子上。</p>
+<ul>
+<li>利率较高的货币远期<strong>贴水</strong>（远期汇率低于即期），利率较低的货币远期<strong>升水</strong>。</li>
+<li>这是无套利条件：不成立时可以无风险套利。</li>
+</ul>
+<h3 id="9-无抛补利率平价">9. 无抛补利率平价</h3>
+<p>把抛补利率平价里的远期汇率换成<strong>预期的未来即期汇率</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>S</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mn>1</mn><mo>+</mo><msub><mi>R</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub></mrow><mrow><mn>1</mn><mo>+</mo><msub><mi>R</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi></msup><mo>,</mo><mspace width="2.0em"></mspace><mtext mathvariant="normal">近似：</mtext><mfrac><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>S</mi></mrow><mi>S</mi></mfrac><mo>≈</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub><mo>−</mo><msub><mi>R</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>T</mi></mrow><annotation encoding="application/x-tex">E(S_T) = S\left(\frac{1 + R_{YYY}}{1 + R_{XXX}}\right)^T,\qquad \text{近似：}\frac{E(S_T) - S}{S} \approx (R_{YYY} - R_{XXX})\,T</annotation></semantics></math></p>
+<p>含义：高利率货币预期贬值，贬值幅度正好抵消利差，投资于两种货币的预期收益相同。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>抛补利率平价</th>
+<th>无抛补利率平价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>涉及的汇率</td>
+<td>即期汇率和远期汇率</td>
+<td>即期汇率和预期的未来即期汇率</td>
+</tr>
+<tr>
+<td>是否用远期锁定</td>
+<td>是（“抛补”）</td>
+<td>否，承担汇率风险</td>
+</tr>
+<tr>
+<td>性质</td>
+<td>无套利条件</td>
+<td>关于预期的假说</td>
+</tr>
+<tr>
+<td>实际是否成立</td>
+<td>基本成立</td>
+<td>短期内经常不成立</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-怎样读一个双向报价">1. 怎样读一个双向报价</h3>
+<p>做市商报 EURUSD 1.0998/1.1002。</p>
+<ul>
+<li>客户要<strong>卖出</strong> 100 万欧元：按买入价 1.0998 成交，得到 1,099,800 美元。</li>
+<li>客户要<strong>买入</strong> 100 万欧元：按卖出价 1.1002 成交，付出 1,100,200 美元。</li>
+<li>如果客户买入后立即卖出，损失 400 美元。按中间价 1.1000 计算，价差占 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0004</mn><mi>/</mi><mn>1.1000</mn><mo>=</mo><mn>0.036</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.0004/1.1000 = 0.036\%</annotation></semantics></math>。</li>
+</ul>
+<p>判断用哪个价格有一个不会错的办法：客户永远吃亏。买基础货币用高的价格，卖基础货币用低的价格。</p>
+<p>如果问题是“客户要买入美元”，而报价是 EURUSD，那就是客户要卖出欧元，用买入价 1.0998。</p>
+<h3 id="2-远期点数的算例">2. 远期点数的算例</h3>
+<p>即期 EURUSD 1.1000/1.1004，3 个月远期点数 25/28。</p>
+<p>点数前小后大，加上去：</p>
+<ul>
+<li>远期买入价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.1000</mn><mo>+</mo><mn>0.0025</mn><mo>=</mo><mn>1.1025</mn></mrow><annotation encoding="application/x-tex">1.1000 + 0.0025 = 1.1025</annotation></semantics></math></li>
+<li>远期卖出价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.1004</mn><mo>+</mo><mn>0.0028</mn><mo>=</mo><mn>1.1032</mn></mrow><annotation encoding="application/x-tex">1.1004 + 0.0028 = 1.1032</annotation></semantics></math></li>
+</ul>
+<p>即期价差是 4 点，远期价差是 7 点。价差变宽了 3 点，正好是两个点数之差。</p>
+<p>如果点数报成 28/25（前大后小），要减：</p>
+<ul>
+<li>远期买入价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.1000</mn><mo>−</mo><mn>0.0028</mn><mo>=</mo><mn>1.0972</mn></mrow><annotation encoding="application/x-tex">1.1000 - 0.0028 = 1.0972</annotation></semantics></math></li>
+<li>远期卖出价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.1004</mn><mo>−</mo><mn>0.0025</mn><mo>=</mo><mn>1.0979</mn></mrow><annotation encoding="application/x-tex">1.1004 - 0.0025 = 1.0979</annotation></semantics></math></li>
+</ul>
+<p>远期价差同样是 7 点。“前小后大用加、前大后小用减”这条规则，保证了远期价差总是比即期宽。</p>
+<p>远期点数本身由两种货币的利差决定（见第 6 节），不反映做市商对汇率走势的判断。</p>
+<h3 id="3-直接远期和外汇掉期各自用在哪里">3. 直接远期和外汇掉期各自用在哪里</h3>
+<p><strong>直接远期</strong>：美国出口商 3 个月后收到 100 万欧元，担心欧元贬值，现在按 1.1025 卖出 3 个月远期欧元。3 个月后无论即期汇率是多少，都得到 1,102,500 美元。</p>
+<p><strong>外汇掉期</strong>：一家美国基金手里有美元，需要欧元用 3 个月，之后还要换回美元。它可以做一笔外汇掉期：即期买入欧元、同时约定 3 个月后卖出欧元。两笔交易的汇率现在都已确定，基金在这 3 个月里拿到了欧元，却不承担欧元汇率变动的风险。它付出的成本（或得到的收益）是即期汇率与远期汇率之差，本质上是两种货币的利差。</p>
+<p>所以外汇掉期在经济上是一笔有抵押的借贷：借入一种货币，同时以另一种货币作抵押。</p>
+<h3 id="4-升值和贬值为什么不对称">4. 升值和贬值为什么不对称</h3>
+<p>USDJPY 从 150 变为 135。</p>
+<ul>
+<li>美元：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>135</mn><mi>/</mi><mn>150</mn><mo>−</mo><mn>1</mn><mo>=</mo><mi>−</mi><mn>10</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">135/150 - 1 = -10\%</annotation></semantics></math>，美元对日元贬值 10%。</li>
+<li>日元：1 日元原来值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>150</mn></mrow><annotation encoding="application/x-tex">1/150</annotation></semantics></math> 美元，现在值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>135</mn></mrow><annotation encoding="application/x-tex">1/135</annotation></semantics></math> 美元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mn>1</mn><mi>/</mi><mn>135</mn></mrow><mrow><mn>1</mn><mi>/</mi><mn>150</mn></mrow></mfrac></mstyle><mo>−</mo><mn>1</mn><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>150</mn><mn>135</mn></mfrac></mstyle><mo>−</mo><mn>1</mn><mo>=</mo><mi>+</mi><mn>11.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\dfrac{1/135}{1/150} - 1 = \dfrac{150}{135} - 1 = +11.1\%</annotation></semantics></math>，日元对美元升值 11.1%。</li>
+</ul>
+<p>两个数不一样，因为基数不同。这与“股价跌 50% 之后要涨 100% 才能回本”是同一个道理。</p>
+<h3 id="5-购买力平价的直观含义">5. 购买力平价的直观含义</h3>
+<p>同一篮子商品，在两国用同一种货币计价应该一样贵，否则有人会从便宜的地方买、到贵的地方卖。如果 A 国物价每年涨 6%，B 国每年涨 2%，要维持两国商品的相对价格不变，A 国货币每年要对 B 国货币贬值约 4%。</p>
+<p><strong>算例</strong>。XXXYYY 即期汇率为 50，YYY 国的通胀率为 6%，XXX 国的通胀率为 2%。一年后按购买力平价的汇率是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>1</mn></msub><mo>=</mo><mn>50</mn><mo>×</mo><mfrac><mn>1.06</mn><mn>1.02</mn></mfrac><mo>=</mo><mn>51.96</mn></mrow><annotation encoding="application/x-tex">S_1 = 50 \times \frac{1.06}{1.02} = 51.96</annotation></semantics></math></p>
+<p>XXX 升值 3.92%（近似值 4%），高通胀的 YYY 贬值。</p>
+<p>现实中 PPP 短期内偏离很大：许多商品和服务不可贸易（理发、房租），运输成本和关税阻碍套利，资本流动对汇率的短期影响远大于贸易。它是判断汇率长期方向的参照，不是短期预测工具。</p>
+<h3 id="6-抛补利率平价的推导">6. 抛补利率平价的推导</h3>
+<p>手里有 1 单位 XXX，想在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 年后得到尽可能多的 YYY。有两条路：</p>
+<p><strong>路线一</strong>：把 XXX 按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub><annotation encoding="application/x-tex">R_{XXX}</annotation></semantics></math> 存 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 年，同时现在签远期合约，约定到期时按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> 把本息换成 YYY。到期得到：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup><mo>×</mo><mi>F</mi></mrow><annotation encoding="application/x-tex">(1 + R_{XXX})^T \times F</annotation></semantics></math></p>
+<p><strong>路线二</strong>：现在按即期汇率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> 换成 YYY，把 YYY 按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub><annotation encoding="application/x-tex">R_{YYY}</annotation></semantics></math> 存 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 年。到期得到：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">S \times (1 + R_{YYY})^T</annotation></semantics></math></p>
+<p>两条路都没有风险（汇率和利率在今天都已锁定），初始投入相同，结果必须相同：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup><mi>F</mi><mo>=</mo><mi>S</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>F</mi><mo>=</mo><mi>S</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mn>1</mn><mo>+</mo><msub><mi>R</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub></mrow><mrow><mn>1</mn><mo>+</mo><msub><mi>R</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">(1 + R_{XXX})^T F = S\,(1 + R_{YYY})^T \quad\Longrightarrow\quad F = S\left(\frac{1 + R_{YYY}}{1 + R_{XXX}}\right)^T</annotation></semantics></math></p>
+<p><strong>为什么高利率货币远期贴水</strong>。如果高利率货币在远期不打折，所有人都会借低利率货币、换成高利率货币存起来、再用远期锁定换回的汇率，稳赚利差。远期贴水正好把利差抹平。</p>
+<h3 id="7-完整算例远期汇率与套利">7. 完整算例：远期汇率与套利</h3>
+<p>EURUSD 即期汇率 1.1000，美元 1 年期利率 5%，欧元 1 年期利率 3%，均为按年复利。</p>
+<p><strong>1 年期远期汇率</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>1.1000</mn><mo>×</mo><mfrac><mn>1.05</mn><mn>1.03</mn></mfrac><mo>=</mo><mn>1.1214</mn></mrow><annotation encoding="application/x-tex">F = 1.1000 \times \frac{1.05}{1.03} = 1.1214</annotation></semantics></math></p>
+<p>美元利率高，美元远期贴水，也就是欧元远期升水（1.1214 &gt; 1.1000）。</p>
+<p><strong>6 个月远期汇率</strong>（按年复利，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">T = 0.5</annotation></semantics></math>）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>1.1000</mn><mo>×</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>1.05</mn><mn>1.03</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>0.5</mn></msup><mo>=</mo><mn>1.1106</mn></mrow><annotation encoding="application/x-tex">F = 1.1000 \times \left(\frac{1.05}{1.03}\right)^{0.5} = 1.1106</annotation></semantics></math></p>
+<p><strong>如果给的是连续复利利率</strong>（5% 和 3%，1 年期）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>1.1000</mn><mo>×</mo><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>−</mo><mn>0.03</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>1</mn></mrow></msup><mo>=</mo><mn>1.1222</mn></mrow><annotation encoding="application/x-tex">F = 1.1000 \times e^{(0.05 - 0.03) \times 1} = 1.1222</annotation></semantics></math></p>
+<p>三个结果不同，所以读题时一定要看清复利方式和期限。</p>
+<p><strong>套利</strong>。假设市场上 1 年期远期汇率是 1.1300，高于理论值 1.1214。欧元在远期市场上太贵，应该在远期卖出欧元、在即期买入欧元：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>现在</th>
+<th>1 年后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>借入 1,100,000 美元，利率 5%</td>
+<td>+1,100,000 美元</td>
+<td>偿还 1,155,000 美元</td>
+</tr>
+<tr>
+<td>即期按 1.1000 买入 1,000,000 欧元</td>
+<td>−1,100,000 美元，+1,000,000 欧元</td>
+<td></td>
+</tr>
+<tr>
+<td>把欧元按 3% 存 1 年</td>
+<td>−1,000,000 欧元</td>
+<td>收回 1,030,000 欧元</td>
+</tr>
+<tr>
+<td>按 1.1300 远期卖出 1,030,000 欧元</td>
+<td></td>
+<td>交出 1,030,000 欧元，得到 1,163,900 美元</td>
+</tr>
+<tr>
+<td>净现金流</td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>163</mn><mo>,</mo><mn>900</mn><mo>−</mo><mn>1</mn><mo>,</mo><mn>155</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>8</mn><mo>,</mo><mn>900</mn></mrow><annotation encoding="application/x-tex">1{,}163{,}900 - 1{,}155{,}000 = 8{,}900</annotation></semantics></math> 美元</td>
+</tr>
+</tbody>
+</table></div>
+<p>期初没有投入，期末无风险地得到 8,900 美元。</p>
+<p>判断方向的办法：远期报价高于理论值，说明基础货币在远期被高估，所以<strong>远期卖出基础货币</strong>；为了到期有基础货币可交割，现在要即期买入并存起来；买入的钱靠借入报价货币。反过来，远期报价低于理论值时，全部操作反向。</p>
+<h3 id="8-无抛补利率平价与套息交易">8. 无抛补利率平价与套息交易</h3>
+<p>把上面的路线一去掉远期合约：存 XXX，到期后按届时的即期汇率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>T</mi></msub><annotation encoding="application/x-tex">S_T</annotation></semantics></math> 换成 YYY。这条路有汇率风险。无抛补利率平价说的是，两条路的<strong>预期</strong>结果相同，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E(S_T)</annotation></semantics></math> 满足与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> 同样的公式。</p>
+<p>如果抛补和无抛补利率平价同时成立，远期汇率就等于预期的未来即期汇率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F = E(S_T)</annotation></semantics></math>。</p>
+<p>用上例的数字：美元利率比欧元高 2%，无抛补利率平价预言美元对欧元一年贬值约 2%，EURUSD 预期升到 1.1214 左右。</p>
+<p><strong>实际情况</strong>。大量实证研究发现，短期内高利率货币往往没有按利差贬值，有时反而升值。这催生了<strong>套息交易</strong>（carry trade）：借入低利率货币（典型的是日元、瑞士法郎），投资于高利率货币，不做对冲，赚取利差。只要汇率变动不超过利差，就能盈利。</p>
+<p>套息交易的风险是高利率货币突然大幅贬值。它的收益分布是典型的“平时小赚、偶尔大亏”：2008 年金融危机期间，投资者集中平仓，日元在几个月内对澳元等高利率货币大幅升值，多年积累的利差收益被一次抹掉。</p>
+<p>抛补利率平价靠套利维持，无抛补利率平价没有套利机制保证，这是两者最根本的区别。</p>
+<h3 id="9-把几个平价关系串起来">9. 把几个平价关系串起来</h3>
+<p>三个关系可以连成一条逻辑链（都以 XXXYYY 报价、近似形式表示）：</p>
+<ol type="1">
+<li><strong>费雪关系</strong>：名义利率 ≈ 实际利率 + 预期通胀率。如果资本自由流动使各国的实际利率趋同，那么两国名义利率之差 ≈ 两国预期通胀率之差。</li>
+<li><strong>购买力平价</strong>：XXX 的预期升值幅度 ≈ <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>π</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub><mo>−</mo><msub><mi>π</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\pi_{YYY} - \pi_{XXX}</annotation></semantics></math>。</li>
+<li><strong>无抛补利率平价</strong>：XXX 的预期升值幅度 ≈ <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mrow><mi>Y</mi><mi>Y</mi><mi>Y</mi></mrow></msub><mo>−</mo><msub><mi>R</mi><mrow><mi>X</mi><mi>X</mi><mi>X</mi></mrow></msub></mrow><annotation encoding="application/x-tex">R_{YYY} - R_{XXX}</annotation></semantics></math>。</li>
+</ol>
+<p>三者一致：高通胀国家的名义利率高，货币预期贬值，贬值幅度既等于通胀差，也等于利差。</p>
+<p><strong>实际利率的算例</strong>。名义利率 5%，通胀率 2%：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mtext mathvariant="normal">实际</mtext></msub><mo>=</mo><mfrac><mn>1.05</mn><mn>1.02</mn></mfrac><mo>−</mo><mn>1</mn><mo>=</mo><mn>2.94</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R_{\text{实际}} = \frac{1.05}{1.02} - 1 = 2.94\%</annotation></semantics></math></p>
+<p>近似值是 3%。利率和通胀率都不高时两者接近；高通胀时差别明显（名义利率 50%、通胀率 40% 时，精确值是 7.1%，近似值是 10%）。</p>
+<p>这也解释了为什么不能只看名义利率来判断一种货币有没有吸引力：名义利率 15% 而通胀率 14% 的货币，实际回报并不比名义利率 3%、通胀率 2% 的货币高。</p>
+<h3 id="10-三种风险的例子">10. 三种风险的例子</h3>
+<p><strong>交易风险</strong>。一家美国公司向德国客户出口设备，3 个月后收款 100 万欧元。签约时 EURUSD 为 1.10，收款时跌到 1.00，少收 10 万美元。对冲：卖出 3 个月远期欧元。如果公司同时有欧元应付款，可以先轧差，只对冲净额。</p>
+<p>用远期对冲锁定了汇率，也放弃了欧元升值的好处。买入欧元看跌期权可以保留好处，但要付期权费。</p>
+<p><strong>折算风险</strong>。美国母公司在欧洲的子公司净资产为 1 亿欧元。EURUSD 从 1.10 跌到 1.00，合并报表上这笔净资产从 1.10 亿美元变为 1.00 亿美元，账面减少 1,000 万美元。子公司的经营和欧元现金流没有任何变化，损失只体现在报表上。</p>
+<p>对冲：让子公司的资产用欧元借款来融资。欧元贬值时，欧元资产折成的美元减少，欧元负债折成的美元也减少，两者相抵。</p>
+<p><strong>经济风险</strong>。一家只在美国生产和销售的家具厂，没有任何外币收付款。但如果亚洲货币对美元大幅贬值，进口家具的美元价格下降，这家工厂会失去市场份额。它有外汇风险，却没有可以对冲的具体款项。应对办法是经营性的：到货币贬值的地区采购或设厂，使成本与竞争对手的成本以同样的货币计价。</p>
+<p>三者的时间跨度依次变长：交易风险对应已经确定的款项，折算风险对应资产负债表上的存量，经济风险对应未来所有的现金流。</p>
+<h3 id="11-历史案例瑞士法郎脱钩">11. 历史案例：瑞士法郎脱钩</h3>
+<p>2011 年起，瑞士央行为阻止瑞士法郎过度升值，承诺把欧元对瑞士法郎的汇率维持在 1.20 以上。市场把这当成可靠的下限，许多投资者和外汇经纪商的客户用很高的杠杆持有相关头寸。</p>
+<p>2015 年 1 月 15 日，瑞士央行突然宣布取消这个下限。瑞士法郎对欧元在几分钟内大幅升值，盘中最大升幅超过 20%。流动性瞬间消失，止损指令无法在设定的价位成交，一些外汇经纪商因客户穿仓而破产。</p>
+<p>这个案例说明：货币政策是汇率的决定因素之一，政策的突然转向可以造成远超历史波动率的跳跃；以“汇率不会动”为前提的杠杆头寸，在盯住汇率制度被放弃时损失最重；止损指令只保证触发，不保证成交价格（见 FMP 7）。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　用抛补利率平价计算远期汇率</strong></p>
+<p>USDCAD 即期汇率为 1.3500。美元 1 年期利率为 4%，加元 1 年期利率为 2.5%，按年复利。求 2 年期远期汇率。</p>
+<p>报价是“加元每美元”，加元利率在分子上：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>1.3500</mn><mo>×</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>1.025</mn><mn>1.04</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>1.3113</mn></mrow><annotation encoding="application/x-tex">F = 1.3500 \times \left(\frac{1.025}{1.04}\right)^2 = 1.3113</annotation></semantics></math></p>
+<p>美元利率较高，美元远期贴水，远期汇率低于即期汇率。</p>
+<p><strong>例 2　买卖价差与远期点数</strong></p>
+<p>做市商报 GBPUSD 即期 1.2640/1.2644，6 个月远期点数 30/26。某公司要在 6 个月后<strong>卖出</strong>英镑，适用的远期汇率是多少？</p>
+<p>点数前大后小，要减。远期买入价为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2640</mn><mo>−</mo><mn>0.0030</mn><mo>=</mo><mn>1.2610</mn></mrow><annotation encoding="application/x-tex">1.2640 - 0.0030 = 1.2610</annotation></semantics></math>，远期卖出价为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2644</mn><mo>−</mo><mn>0.0026</mn><mo>=</mo><mn>1.2618</mn></mrow><annotation encoding="application/x-tex">1.2644 - 0.0026 = 1.2618</annotation></semantics></math>。公司卖出英镑，用做市商的买入价 1.2610。</p>
+<p><strong>例 3　购买力平价</strong></p>
+<p>EURUSD 即期汇率为 1.1000。预计未来一年美国通胀率为 4%，欧元区通胀率为 2%。按购买力平价，一年后的汇率为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.1000</mn><mo>×</mo><mfrac><mn>1.04</mn><mn>1.02</mn></mfrac><mo>=</mo><mn>1.1216</mn></mrow><annotation encoding="application/x-tex">1.1000 \times \frac{1.04}{1.02} = 1.1216</annotation></semantics></math></p>
+<p>美国通胀率较高，美元贬值，欧元升值约 2%。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>XXXYYY 是“1 单位 XXX 值多少 YYY”。利率平价公式里，<strong>YYY（报价货币）的利率在分子上</strong>。</li>
+<li>客户买入基础货币用卖出价（高的那个），卖出基础货币用买入价（低的那个）。</li>
+<li>一种货币贬值 10%，另一种货币的升值幅度不是 10%，而是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>0.9</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>11.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1/0.9 - 1 = 11.1\%</annotation></semantics></math>。</li>
+<li>高利率货币在<strong>远期</strong>是贴水的（抛补利率平价）；无抛补利率平价预言它将来会贬值，但实际上短期内经常不贬值。</li>
+<li>抛补利率平价是无套利条件，无抛补利率平价不是。只有前者被违反时才有无风险套利机会。</li>
+<li>折算风险影响的是报表，不直接影响现金流；经济风险即使没有任何外币收付款也可能存在。</li>
+<li>远期点数“前小后大用加、前大后小用减”；远期的买卖价差比即期宽。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> GBPUSD 即期汇率为 1.2500。美元 1 年期利率为 4%，英镑 1 年期利率为 6%，均为按年复利。按抛补利率平价，1 年期远期汇率最接近：</p>
+<ul>
+<li>A. 1.2250</li>
+<li>B. 1.2264</li>
+<li>C. 1.2500</li>
+<li>D. 1.2740</li>
+</ul>
+<p><strong>2.</strong> USDJPY 从 140 上升到 154。日元相对美元：</p>
+<ul>
+<li>A. 升值 10.0%</li>
+<li>B. 升值 9.1%</li>
+<li>C. 贬值 9.1%</li>
+<li>D. 贬值 10.0%</li>
+</ul>
+<p><strong>3.</strong> 做市商报 EURUSD 1.0850/1.0854。某公司要买入 200 万欧元，需要支付：</p>
+<ul>
+<li>A. 2,170,000 美元</li>
+<li>B. 2,170,400 美元</li>
+<li>C. 2,170,800 美元</li>
+<li>D. 1,842,639 美元</li>
+</ul>
+<p><strong>4.</strong> 沿用上题的即期报价 1.0850/1.0854。6 个月远期点数为 40/45。某公司要在 6 个月后买入欧元，适用的远期汇率是：</p>
+<ul>
+<li>A. 1.0809</li>
+<li>B. 1.0890</li>
+<li>C. 1.0894</li>
+<li>D. 1.0899</li>
+</ul>
+<p><strong>5.</strong> 一家美国公司在德国有一家全资子公司。欧元对美元贬值后，母公司合并报表中子公司净资产的美元金额减少，但子公司的欧元现金流没有变化。这属于：</p>
+<ul>
+<li>A. 交易风险</li>
+<li>B. 折算风险</li>
+<li>C. 经济风险</li>
+<li>D. 信用风险</li>
+</ul>
+<p><strong>6.</strong> XXXYYY 即期汇率为 80。预计未来一年 YYY 国的通胀率为 8%，XXX 国的通胀率为 3%。按购买力平价，一年后的汇率最接近：</p>
+<ul>
+<li>A. 76.30</li>
+<li>B. 80.00</li>
+<li>C. 83.88</li>
+<li>D. 84.00</li>
+</ul>
+<p><strong>7.</strong> 某国的名义利率为 7%，通货膨胀率为 4%。实际利率的精确值最接近：</p>
+<ul>
+<li>A. 2.80%</li>
+<li>B. 2.88%</li>
+<li>C. 3.00%</li>
+<li>D. 11.28%</li>
+</ul>
+<p><strong>8.</strong> 关于抛补利率平价和无抛补利率平价，以下哪项正确？</p>
+<ul>
+<li>A. 两者都是无套利条件，被违反时都可以无风险套利</li>
+<li>B. 抛补利率平价涉及预期的未来即期汇率，无抛补利率平价涉及远期汇率</li>
+<li>C. 抛补利率平价是无套利条件；无抛补利率平价是关于预期汇率的假说，短期内经常不成立</li>
+<li>D. 无抛补利率平价意味着高利率货币预期升值</li>
+</ul>
+<p><strong>9.</strong> AUDUSD 即期汇率为 0.6600。美元的连续复利利率为 5%，澳元的连续复利利率为 3%。9 个月远期汇率最接近：</p>
+<ul>
+<li>A. 0.6502</li>
+<li>B. 0.6600</li>
+<li>C. 0.6700</li>
+<li>D. 0.6733</li>
+</ul>
+<p><strong>10.</strong> EURUSD 即期汇率为 1.2000，美元 1 年期利率为 3%，欧元 1 年期利率为 5%，按年复利。市场上 1 年期远期汇率报 1.2000。忽略交易成本，套利者应该：</p>
+<ul>
+<li>A. 借入美元，即期买入欧元并存入，同时远期卖出欧元</li>
+<li>B. 借入欧元，即期卖出欧元换成美元并存入，同时远期买入欧元</li>
+<li>C. 借入美元，即期买入欧元并存入，不做远期</li>
+<li>D. 不存在套利机会，因为远期汇率等于即期汇率</li>
+</ul>
+<p><strong>11.</strong> 一家跨国公司有欧元、日元、英镑三种货币的应收款，想用期权对冲。与分别买入三种货币的看跌期权相比，买入一个以三种货币组合为标的的篮子期权：</p>
+<ul>
+<li>A. 更贵，因为篮子期权覆盖的货币更多</li>
+<li>B. 更便宜，因为三种货币的汇率不完全正相关，组合的波动率较低</li>
+<li>C. 价格相同，因为对冲的敞口相同</li>
+<li>D. 更便宜，因为篮子期权不需要支付期权费</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> 报价是“美元每英镑”，美元利率在分子上：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2500</mn><mo>×</mo><mn>1.04</mn><mi>/</mi><mn>1.06</mn><mo>=</mo><mn>1.2264</mn></mrow><annotation encoding="application/x-tex">1.2500 \times 1.04/1.06 = 1.2264</annotation></semantics></math>。D 把两个利率放反了（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.25</mn><mo>×</mo><mn>1.06</mn><mi>/</mi><mn>1.04</mn><mo>=</mo><mn>1.2740</mn></mrow><annotation encoding="application/x-tex">1.25 \times 1.06/1.04 = 1.2740</annotation></semantics></math>）；A 用了近似式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.25</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1.2250</mn></mrow><annotation encoding="application/x-tex">1.25 \times (1 - 0.02) = 1.2250</annotation></semantics></math>，题目问“最接近”，精确值是 1.2264。英镑利率高，英镑远期贴水，结果应低于即期汇率，可以用来检查方向。</p>
+<p><strong>2. C。</strong> USDJPY 上升表示美元升值、日元贬值。日元的变动为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>140</mn><mi>/</mi><mn>154</mn><mo>−</mo><mn>1</mn><mo>=</mo><mi>−</mi><mn>9.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">140/154 - 1 = -9.1\%</annotation></semantics></math>。D 是美元的升值幅度（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>154</mn><mi>/</mi><mn>140</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>10</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">154/140 - 1 = 10\%</annotation></semantics></math>），两者不对称。</p>
+<p><strong>3. C。</strong> 公司买入基础货币欧元，用做市商的卖出价 1.0854：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>1.0854</mn><mo>=</mo><mn>2</mn><mo>,</mo><mn>170</mn><mo>,</mo><mn>800</mn></mrow><annotation encoding="application/x-tex">2{,}000{,}000 \times 1.0854 = 2{,}170{,}800</annotation></semantics></math> 美元。A 用了买入价；B 用了中间价。</p>
+<p><strong>4. D。</strong> 点数前小后大，要加。远期卖出价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1.0854</mn><mo>+</mo><mn>0.0045</mn><mo>=</mo><mn>1.0899</mn></mrow><annotation encoding="application/x-tex">= 1.0854 + 0.0045 = 1.0899</annotation></semantics></math>。公司买入欧元，用卖出价。B 是远期买入价（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.0850</mn><mo>+</mo><mn>0.0040</mn></mrow><annotation encoding="application/x-tex">1.0850 + 0.0040</annotation></semantics></math>）；C 把买入价的点数加到了卖出价上；A 是减去点数的结果。</p>
+<p><strong>5. B。</strong> 把境外子公司的报表折算成本币时产生的是折算风险，只影响报表，不直接影响现金流。交易风险对应的是已确定的外币收付款。</p>
+<p><strong>6. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80</mn><mo>×</mo><mn>1.08</mn><mi>/</mi><mn>1.03</mn><mo>=</mo><mn>83.88</mn></mrow><annotation encoding="application/x-tex">80 \times 1.08/1.03 = 83.88</annotation></semantics></math>。YYY 通胀率高，YYY 贬值，1 单位 XXX 能换到更多 YYY，汇率上升。D 是近似式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80</mn><mo>×</mo><mn>1.05</mn></mrow><annotation encoding="application/x-tex">80 \times 1.05</annotation></semantics></math> 的结果；A 把两个通胀率放反了。</p>
+<p><strong>7. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.07</mn><mi>/</mi><mn>1.04</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2.88</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.07/1.04 - 1 = 2.88\%</annotation></semantics></math>。C 是近似式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mi>%</mi><mo>−</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">7\% - 4\%</annotation></semantics></math> 的结果，题目问的是精确值；D 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.07</mn><mo>×</mo><mn>1.04</mn><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1.07 \times 1.04 - 1</annotation></semantics></math>，把除法做成了乘法。</p>
+<p><strong>8. C。</strong> 抛补利率平价用远期锁定汇率，靠套利维持；无抛补利率平价不锁定汇率，是关于预期的假说。B 把两者说反了。D 错：无抛补利率平价意味着高利率货币预期<strong>贬值</strong>。</p>
+<p><strong>9. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.6600</mn><mo>×</mo><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>−</mo><mn>0.03</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.75</mn></mrow></msup><mo>=</mo><mn>0.6600</mn><mo>×</mo><msup><mi>e</mi><mn>0.015</mn></msup><mo>=</mo><mn>0.6700</mn></mrow><annotation encoding="application/x-tex">0.6600 \times e^{(0.05 - 0.03) \times 0.75} = 0.6600 \times e^{0.015} = 0.6700</annotation></semantics></math>。A 把利差的符号弄反了；D 把期限当成了 1 年。</p>
+<p><strong>10. A。</strong> 理论远期汇率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2000</mn><mo>×</mo><mn>1.03</mn><mi>/</mi><mn>1.05</mn><mo>=</mo><mn>1.1771</mn></mrow><annotation encoding="application/x-tex">1.2000 \times 1.03/1.05 = 1.1771</annotation></semantics></math>。市场报价 1.2000 高于理论值，欧元在远期被高估，应远期卖出欧元，同时借美元、即期买入欧元并存入。每借 1.2000 美元买入 1 欧元：到期欠 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2000</mn><mo>×</mo><mn>1.03</mn><mo>=</mo><mn>1.2360</mn></mrow><annotation encoding="application/x-tex">1.2000 \times 1.03 = 1.2360</annotation></semantics></math> 美元；欧元本息 1.05 欧元，按 1.2000 远期卖出得 1.2600 美元；无风险盈利 0.0240 美元。B 的方向相反，会锁定亏损。C 没有用远期锁定汇率，承担汇率风险，是套息交易而不是套利。D 错：两国利率不同时，远期汇率不应等于即期汇率。</p>
+<p><strong>11. B。</strong> 各货币汇率不完全正相关，组合的波动率低于各货币波动率的加权和，期权价格随波动率下降而下降，所以篮子期权比分别买入三个期权便宜。篮子期权仍然要付期权费。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp08.html">上一章：FMP 8　期货套期保值</a><a class="next" href="fmp10.html">下一章：FMP 10　金融远期与期货定价</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 1　概率基础（Fundamentals of Probability）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa01.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html" class="current" aria-current="page">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-1-概率基础fundamentals-of-probability">QA 1　概率基础（Fundamentals of Probability）</h1>
+<p>建议用时：2.5 小时（读讲义 80 分钟，做题 70 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>描述事件和样本空间，区分互斥事件和独立事件。</li>
+<li>计算条件概率，区分条件概率和无条件概率。</li>
+<li>用全概率公式和贝叶斯公式（Bayes' rule）更新概率。</li>
+<li>理解条件独立。</li>
+</ol>
+<p>考试重点是贝叶斯公式的计算题，以及“互斥”和“独立”的概念辨析。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-样本空间与事件">1. 样本空间与事件</h3>
+<ul>
+<li><strong>样本空间（sample space）</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Ω</mi><annotation encoding="application/x-tex">\Omega</annotation></semantics></math>：所有可能结果的集合。</li>
+<li><strong>事件（event）</strong>：样本空间的一个子集。</li>
+<li><strong>并集</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A \cup B</annotation></semantics></math>：A 或 B 至少一个发生。<strong>交集</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A \cap B</annotation></semantics></math>：A 和 B 同时发生。<strong>补集</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>A</mi><mi>c</mi></msup><annotation encoding="application/x-tex">A^c</annotation></semantics></math>：A 不发生。</li>
+</ul>
+<p>概率的三条公理：任何事件的概率不小于 0；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">P(\Omega)=1</annotation></semantics></math>；互斥事件的并集概率等于各自概率之和。</p>
+<h3 id="2-基本运算">2. 基本运算</h3>
+<p>加法公式：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∪</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \cup B) = P(A) + P(B) - P(A \cap B)</annotation></semantics></math></p>
+<p>补集：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>A</mi><mi>c</mi></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A^c) = 1 - P(A)</annotation></semantics></math></p>
+<h3 id="3-互斥与独立">3. 互斥与独立</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>互斥（mutually exclusive）</th>
+<th>独立（independent）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>含义</td>
+<td>不能同时发生</td>
+<td>一个发生与否不影响另一个的概率</td>
+</tr>
+<tr>
+<td>数学表达</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(A \cap B) = 0</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \cap B) = P(A)P(B)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>加法公式</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∪</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \cup B) = P(A) + P(B)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∪</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \cup B) = P(A) + P(B) - P(A)P(B)</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>两个概率都大于 0 的互斥事件<strong>一定不独立</strong>：知道 A 发生了，B 就一定没发生，信息量很大。</p>
+<p><strong>完备事件组</strong>（exhaustive events）：一组事件合起来覆盖了所有可能的结果。全概率公式要求的就是一组既互斥又完备的事件。</p>
+<h3 id="4-条件概率">4. 条件概率</h3>
+<p>在 B 已发生的条件下 A 发生的概率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(A \mid B) = \frac{P(A \cap B)}{P(B)}</annotation></semantics></math></p>
+<p>变形得到乘法公式：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \cap B) = P(A \mid B)\,P(B)</annotation></semantics></math>。</p>
+<p>如果 A、B 独立，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \mid B) = P(A)</annotation></semantics></math>。</p>
+<h3 id="5-全概率公式">5. 全概率公式</h3>
+<p>如果 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mn>1</mn></msub><mo>,</mo><msub><mi>B</mi><mn>2</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>B</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">B_1, B_2, \dots, B_n</annotation></semantics></math> 互斥且合起来覆盖整个样本空间，则：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><msub><mi>B</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>B</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A) = \sum_{i=1}^{n} P(A \mid B_i)\,P(B_i)</annotation></semantics></math></p>
+<h3 id="6-贝叶斯公式">6. 贝叶斯公式</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(B \mid A) = \frac{P(A \mid B)\,P(B)}{P(A)}</annotation></semantics></math></p>
+<p>其中分母通常用全概率公式算。各部分的名称：</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(B)</annotation></semantics></math>：先验概率（prior）</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \mid B)</annotation></semantics></math>：似然（likelihood）</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(B \mid A)</annotation></semantics></math>：后验概率（posterior）</li>
+</ul>
+<h3 id="7-条件独立">7. 条件独立</h3>
+<p>给定 C 时 A 与 B 条件独立：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo>∣</mo><mi>C</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>C</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>C</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \cap B \mid C) = P(A \mid C)\,P(B \mid C)</annotation></semantics></math></p>
+<p>条件独立不能推出无条件独立，反过来也不行。例如两只债券的违约在给定经济状态下独立，但不给定经济状态时，它们因为共同受经济影响而相关。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么风险管理从概率开始">1. 为什么风险管理从概率开始</h3>
+<p>风险管理处理的是“还没发生、可能发生”的损失：贷款会不会违约，组合明天会不会亏掉 5%，交易系统会不会出故障。回答这些问题只能用概率的语言。后面要学的 VaR（在险价值）是损失分布上的一个概率点，信用风险的预期损失是违约概率乘以损失金额，期权定价用的是风险中性概率。这一章的四个工具（加法、乘法、全概率、贝叶斯）会贯穿四门课。</p>
+<h3 id="2-条件概率的直观含义缩小范围">2. 条件概率的直观含义：缩小范围</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \mid B)</annotation></semantics></math> 的意思是：已经知道 B 发生了，把目光只放在 B 发生的那部分世界里，再看其中 A 占多大比例。分母从“全部可能”缩小成了“B 发生的可能”，这就是公式里除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(B)</annotation></semantics></math> 的原因。</p>
+<p>举例：100 家公司里有 20 家高杠杆，其中 8 家违约；80 家低杠杆，其中 4 家违约。</p>
+<ul>
+<li>无条件违约概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mi>/</mi><mn>100</mn><mo>=</mo><mn>12</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">12/100 = 12\%</annotation></semantics></math></li>
+<li>已知是高杠杆公司，违约概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>/</mi><mn>20</mn><mo>=</mo><mn>40</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">8/20 = 40\%</annotation></semantics></math></li>
+<li>已知违约，是高杠杆公司的概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>/</mi><mn>12</mn><mo>=</mo><mn>66.7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">8/12 = 66.7\%</annotation></semantics></math></li>
+</ul>
+<p>后两个数的分子都是 8，分母不同，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">违约</mtext><mo>∣</mo><mtext mathvariant="normal">高杠杆</mtext><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(\text{违约} \mid \text{高杠杆})</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">高杠杆</mtext><mo>∣</mo><mtext mathvariant="normal">违约</mtext><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(\text{高杠杆} \mid \text{违约})</annotation></semantics></math> 完全是两回事。</p>
+<h3 id="3-互斥和独立为什么几乎相反">3. 互斥和独立为什么几乎相反</h3>
+<ul>
+<li>互斥描述的是“能不能同时发生”：两个事件在样本空间里没有重叠。</li>
+<li>独立描述的是“有没有信息量”：知道一个发生了，对判断另一个没有任何帮助。</li>
+</ul>
+<p>如果 A、B 互斥且都有可能发生，那么一旦知道 A 发生，就能断定 B 没发生，信息量大到了极点，所以它们一定不独立。记忆方法：互斥看交集是否为空，独立看交集的概率是否等于两个概率的乘积。</p>
+<h3 id="4-至少一个发生用补集算">4. “至少一个发生”用补集算</h3>
+<p>多个事件中“至少一个发生”的概率，直接算要考虑很多种组合，用补集一步就能算出：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">至少一个发生</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">一个都不发生</mtext><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(\text{至少一个发生}) = 1 - P(\text{一个都不发生})</annotation></semantics></math></p>
+<p>算例：10 笔相互独立的贷款，每笔违约概率 2%。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">至少一笔违约</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><msup><mn>0.98</mn><mn>10</mn></msup><mo>=</mo><mn>18.29</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(\text{至少一笔违约}) = 1 - 0.98^{10} = 18.29\%</annotation></semantics></math></p>
+<p>单笔只有 2%，十笔里至少出一笔的概率就接近两成。贷款数量越多，“组合里出现违约”就越接近必然，这也是为什么管理信用组合看的是违约的比例和损失金额，而不是会不会有违约。</p>
+<h3 id="5-贝叶斯公式的三步做法">5. 贝叶斯公式的三步做法</h3>
+<ol type="1">
+<li>写出先验概率：在看到新信息之前，各种情形各占多大比例。</li>
+<li>写出似然：在每种情形下，观察到这个新信息的概率。</li>
+<li>两者相乘得到联合概率，再除以所有情形的联合概率之和。</li>
+</ol>
+<p>算例（基础比率谬误）：1% 的交易是欺诈交易。监控模型对欺诈交易的报警概率是 95%，对正常交易的误报概率是 5%。一笔交易被报警，它是欺诈的概率是多少？</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>先验</th>
+<th>报警的似然</th>
+<th>联合概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>欺诈</td>
+<td>0.01</td>
+<td>0.95</td>
+<td>0.0095</td>
+</tr>
+<tr>
+<td>正常</td>
+<td>0.99</td>
+<td>0.05</td>
+<td>0.0495</td>
+</tr>
+<tr>
+<td>合计</td>
+<td></td>
+<td></td>
+<td>0.0590</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">欺诈</mtext><mo>∣</mo><mtext mathvariant="normal">报警</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>0.0095</mn><mn>0.0590</mn></mfrac><mo>=</mo><mn>16.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(\text{欺诈} \mid \text{报警}) = \frac{0.0095}{0.0590} = 16.1\%</annotation></semantics></math></p>
+<p>模型看起来很准（95%），但报警的交易里只有约六分之一是真欺诈。原因是欺诈本身太少（基础比率低），正常交易基数太大，哪怕误报率只有 5%，误报的数量也远多于真正抓到的。评价任何预警模型时都要先问基础比率是多少。</p>
+<h3 id="6-连续更新昨天的后验是今天的先验">6. 连续更新：昨天的后验是今天的先验</h3>
+<p>接本章例 1：经理第一年跑赢后，是优秀经理的概率从 30% 升到 42.86%。如果第二年又跑赢，把 42.86% 当作新的先验再算一次：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>W</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.7</mn><mo>×</mo><mn>0.4286</mn><mo>+</mo><mn>0.4</mn><mo>×</mo><mn>0.5714</mn><mo>=</mo><mn>0.5286</mn></mrow><annotation encoding="application/x-tex">P(W) = 0.7 \times 0.4286 + 0.4 \times 0.5714 = 0.5286</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mo>∣</mo><mtext mathvariant="normal">连续两年跑赢</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mn>0.7</mn><mo>×</mo><mn>0.4286</mn></mrow><mn>0.5286</mn></mfrac><mo>=</mo><mn>56.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(G \mid \text{连续两年跑赢}) = \frac{0.7 \times 0.4286}{0.5286} = 56.8\%</annotation></semantics></math></p>
+<p>证据是逐步积累的，每多一条一致的证据，概率就再往上调一点。</p>
+<h3 id="7-条件独立与违约相关性">7. 条件独立与违约相关性</h3>
+<p>两只债券的违约看起来是各自公司的事，但它们都受宏观经济影响。设经济好的概率是 80%，这时两只债券各有 2% 的违约概率；经济差的概率是 20%，这时各有 10% 的违约概率。给定经济状态后，两只债券的违约相互独立。</p>
+<ul>
+<li>单只债券的无条件违约概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mo>×</mo><mn>0.02</mn><mo>+</mo><mn>0.2</mn><mo>×</mo><mn>0.10</mn><mo>=</mo><mn>3.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.8 \times 0.02 + 0.2 \times 0.10 = 3.6\%</annotation></semantics></math></li>
+<li>同时违约的概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mo>×</mo><msup><mn>0.02</mn><mn>2</mn></msup><mo>+</mo><mn>0.2</mn><mo>×</mo><msup><mn>0.10</mn><mn>2</mn></msup><mo>=</mo><mn>0.232</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.8 \times 0.02^2 + 0.2 \times 0.10^2 = 0.232\%</annotation></semantics></math></li>
+<li>如果两者真的独立，同时违约的概率应为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.036</mn><mn>2</mn></msup><mo>=</mo><mn>0.130</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.036^2 = 0.130\%</annotation></semantics></math></li>
+</ul>
+<p>实际的联合违约概率是独立情形的约 1.8 倍。已知一只违约后，另一只的违约概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.232</mn><mi>%</mi><mi>/</mi><mn>3.6</mn><mi>%</mi><mo>=</mo><mn>6.44</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.232\% / 3.6\% = 6.44\%</annotation></semantics></math>，高于无条件的 3.6%：一只违约提示经济可能处于差的状态。</p>
+<p>这就是信用组合中违约相关性的来源：共同的风险因子使违约“扎堆”出现。假设违约相互独立会严重低估组合同时出现多笔违约的可能，2007～2009 年的金融危机中很多模型正是错在这里。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　贝叶斯公式</strong></p>
+<p>基金经理中 30% 是优秀经理。优秀经理一年跑赢市场的概率是 70%，普通经理是 40%。某经理今年跑赢了市场，他是优秀经理的概率是多少？</p>
+<p>解：设 G 为“优秀”，W 为“跑赢”。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>W</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.7</mn><mo>×</mo><mn>0.3</mn><mo>+</mo><mn>0.4</mn><mo>×</mo><mn>0.7</mn><mo>=</mo><mn>0.21</mn><mo>+</mo><mn>0.28</mn><mo>=</mo><mn>0.49</mn></mrow><annotation encoding="application/x-tex">P(W) = 0.7 \times 0.3 + 0.4 \times 0.7 = 0.21 + 0.28 = 0.49</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mo>∣</mo><mi>W</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>0.21</mn><mn>0.49</mn></mfrac><mo>=</mo><mn>42.86</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(G \mid W) = \frac{0.21}{0.49} = 42.86\%</annotation></semantics></math></p>
+<p>跑赢一年只把概率从 30% 提高到约 43%，一次好业绩的证据并没有想象中那么强。</p>
+<p><strong>例 2　表格法</strong></p>
+<p>贝叶斯题可以画一张联合概率表，比套公式更不容易错：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>跑赢</th>
+<th>没跑赢</th>
+<th>合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>优秀</td>
+<td>0.21</td>
+<td>0.09</td>
+<td>0.30</td>
+</tr>
+<tr>
+<td>普通</td>
+<td>0.28</td>
+<td>0.42</td>
+<td>0.70</td>
+</tr>
+<tr>
+<td>合计</td>
+<td>0.49</td>
+<td>0.51</td>
+<td>1.00</td>
+</tr>
+</tbody>
+</table></div>
+<p>后验概率就是“目标格子除以所在列的合计”。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>把互斥当成独立。互斥是“不能同时发生”，独立是“互不影响”，两者几乎相反。</li>
+<li>混淆 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \mid B)</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(B \mid A)</annotation></semantics></math>。题目问哪个，先写清楚条件是什么。</li>
+<li>贝叶斯公式的分母漏项，全概率公式要把所有情形加全。</li>
+<li>加法公式忘了减交集。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">P(A)=0.4</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">P(B)=0.5</annotation></semantics></math>，A 和 B 独立。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∪</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \cup B)</annotation></semantics></math> 等于多少？</p>
+<ul>
+<li>A. 0.20</li>
+<li>B. 0.70</li>
+<li>C. 0.90</li>
+<li>D. 0.45</li>
+</ul>
+<p><strong>2.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">P(A \mid B)=0.6</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">P(B)=0.5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">P(A)=0.4</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(B \mid A)</annotation></semantics></math> 等于多少？</p>
+<ul>
+<li>A. 0.30</li>
+<li>B. 0.48</li>
+<li>C. 0.75</li>
+<li>D. 0.80</li>
+</ul>
+<p><strong>3.</strong> 债券 A 一年内违约的概率是 5%，债券 B 是 4%，两者同时违约的概率是 1%。以下哪项正确？</p>
+<ul>
+<li>A. 两只债券的违约相互独立</li>
+<li>B. 至少一只违约的概率是 9%</li>
+<li>C. 已知 A 违约，B 违约的概率是 20%</li>
+<li>D. 两只债券的违约互斥</li>
+</ul>
+<p><strong>4.</strong> 一个信用模型把 10% 的借款人标记为“高风险”。高风险借款人的违约概率是 20%，其他借款人是 2%。一个借款人违约了，他此前被标记为高风险的概率最接近：</p>
+<ul>
+<li>A. 20%</li>
+<li>B. 38%</li>
+<li>C. 53%</li>
+<li>D. 90%</li>
+</ul>
+<p><strong>5.</strong> 事件 A 和 B 互斥，且 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">P(A)=0.3</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">P(B)=0.2</annotation></semantics></math>。以下哪项正确？</p>
+<ul>
+<li>A. A 和 B 独立</li>
+<li>B. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∪</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.44</mn></mrow><annotation encoding="application/x-tex">P(A \cup B)=0.44</annotation></semantics></math></li>
+<li>C. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">P(A \mid B)=0.3</annotation></semantics></math></li>
+<li>D. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(A \mid B)=0</annotation></semantics></math></li>
+</ul>
+<p><strong>6.</strong> 5 笔相互独立的贷款，每笔违约概率为 3%。至少有一笔违约的概率最接近：</p>
+<ul>
+<li>A. 3.0%</li>
+<li>B. 14.1%</li>
+<li>C. 15.0%</li>
+<li>D. 85.9%</li>
+</ul>
+<p><strong>7.</strong> 上市公司中有 5% 存在财务造假。某审计模型对造假公司的标记概率为 80%，对正常公司的标记概率为 10%。一家公司被模型标记，它确实造假的概率最接近：</p>
+<ul>
+<li>A. 5.0%</li>
+<li>B. 29.6%</li>
+<li>C. 80.0%</li>
+<li>D. 88.9%</li>
+</ul>
+<p><strong>8.</strong> 已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A \mid B) = P(A)</annotation></semantics></math>，且 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A)</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(B)</annotation></semantics></math> 都大于 0。以下哪项正确？</p>
+<ul>
+<li>A. A 和 B 互斥</li>
+<li>B. A 和 B 独立</li>
+<li>C. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(A \cap B) = 0</annotation></semantics></math></li>
+<li>D. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(B \mid A) = 0</annotation></semantics></math></li>
+</ul>
+<p><strong>9.</strong> 经济衰退的概率为 25%。衰退时某债券的违约概率为 12%，非衰退时为 2%。该债券的无条件违约概率，以及已知违约时经济处于衰退的概率，分别是：</p>
+<ul>
+<li>A. 4.5%，66.7%</li>
+<li>B. 4.5%，25.0%</li>
+<li>C. 7.0%，66.7%</li>
+<li>D. 14.0%，12.0%</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.4</mn><mo>+</mo><mn>0.5</mn><mo>−</mo><mn>0.4</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>0.70</mn></mrow><annotation encoding="application/x-tex">0.4 + 0.5 - 0.4 \times 0.5 = 0.70</annotation></semantics></math>。</p>
+<p><strong>2. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>0.30</mn></mrow><annotation encoding="application/x-tex">P(A \cap B) = 0.6 \times 0.5 = 0.30</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.30</mn><mi>/</mi><mn>0.4</mn><mo>=</mo><mn>0.75</mn></mrow><annotation encoding="application/x-tex">P(B \mid A) = 0.30 / 0.4 = 0.75</annotation></semantics></math>。</p>
+<p><strong>3. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.01</mn><mi>/</mi><mn>0.05</mn><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(B \mid A) = 0.01 / 0.05 = 20\%</annotation></semantics></math>。独立时联合概率应为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.05</mn><mo>×</mo><mn>0.04</mn><mo>=</mo><mn>0.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.05 \times 0.04 = 0.2\%</annotation></semantics></math>，实际是 1%，所以不独立；至少一只违约的概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>%</mi><mo>+</mo><mn>4</mn><mi>%</mi><mo>−</mo><mn>1</mn><mi>%</mi><mo>=</mo><mn>8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">5\% + 4\% - 1\% = 8\%</annotation></semantics></math>；联合概率不为 0，所以不互斥。</p>
+<p><strong>4. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">违约</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.2</mn><mo>×</mo><mn>0.1</mn><mo>+</mo><mn>0.02</mn><mo>×</mo><mn>0.9</mn><mo>=</mo><mn>0.02</mn><mo>+</mo><mn>0.018</mn><mo>=</mo><mn>0.038</mn></mrow><annotation encoding="application/x-tex">P(\text{违约}) = 0.2 \times 0.1 + 0.02 \times 0.9 = 0.02 + 0.018 = 0.038</annotation></semantics></math>，后验概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.02</mn><mi>/</mi><mn>0.038</mn><mo>=</mo><mn>52.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 0.02 / 0.038 = 52.6\%</annotation></semantics></math>。</p>
+<p><strong>5. D。</strong> 互斥则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(A \cap B) = 0</annotation></semantics></math>，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(A \mid B) = 0</annotation></semantics></math>。它不等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">P(A)=0.3</annotation></semantics></math>，因此不独立；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∪</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">P(A \cup B) = 0.5</annotation></semantics></math>。</p>
+<p><strong>6. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>0.97</mn><mn>5</mn></msup><mo>=</mo><mn>14.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - 0.97^5 = 14.1\%</annotation></semantics></math>。C 是把 5 个 3% 直接相加，忽略了多笔同时违约的重复计算。</p>
+<p><strong>7. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">标记</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.05</mn><mo>×</mo><mn>0.8</mn><mo>+</mo><mn>0.95</mn><mo>×</mo><mn>0.1</mn><mo>=</mo><mn>0.04</mn><mo>+</mo><mn>0.095</mn><mo>=</mo><mn>0.135</mn></mrow><annotation encoding="application/x-tex">P(\text{标记}) = 0.05 \times 0.8 + 0.95 \times 0.1 = 0.04 + 0.095 = 0.135</annotation></semantics></math>；后验概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.04</mn><mi>/</mi><mn>0.135</mn><mo>=</mo><mn>29.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 0.04 / 0.135 = 29.6\%</annotation></semantics></math>。造假公司占比低，所以被标记的公司里多数仍是正常公司。</p>
+<p><strong>8. B。</strong> 条件概率等于无条件概率正是独立的定义。独立时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(A \cap B) = P(A)P(B) &gt; 0</annotation></semantics></math>，所以不互斥。</p>
+<p><strong>9. A。</strong> 无条件违约概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.25</mn><mo>×</mo><mn>0.12</mn><mo>+</mo><mn>0.75</mn><mo>×</mo><mn>0.02</mn><mo>=</mo><mn>0.03</mn><mo>+</mo><mn>0.015</mn><mo>=</mo><mn>4.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 0.25 \times 0.12 + 0.75 \times 0.02 = 0.03 + 0.015 = 4.5\%</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">衰退</mtext><mo>∣</mo><mtext mathvariant="normal">违约</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.03</mn><mi>/</mi><mn>0.045</mn><mo>=</mo><mn>66.7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(\text{衰退} \mid \text{违约}) = 0.03 / 0.045 = 66.7\%</annotation></semantics></math>。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><span></span><a class="next" href="qa02.html">下一章：QA 2　随机变量</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

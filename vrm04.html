@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 4　外部与内部信用评级（External and Internal Credit Ratings）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm04.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html" class="current" aria-current="page">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-4-外部与内部信用评级external-and-internal-credit-ratings">VRM 4　外部与内部信用评级（External and Internal Credit Ratings）</h1>
+<p>建议用时：3 小时（读讲义 100 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>三大评级机构的评级符号，投资级（investment grade）与投机级（speculative grade）的分界，展望和观察名单的含义。</li>
+<li>外部评级的过程，评级与违约率之间的关系。</li>
+<li>累计违约概率、无条件（边际）违约概率、条件违约概率的定义和相互换算。</li>
+<li>用风险率（hazard rate，也叫违约强度）计算生存概率和违约概率。</li>
+<li>回收率（recovery rate）的定义，计算一笔贷款的预期损失。</li>
+<li>评级迁移矩阵（rating transition matrix）的读法、用途和多期计算。</li>
+<li>时点评级（point-in-time，PIT）与跨周期评级（through-the-cycle，TTC）的区别。</li>
+<li>内部评级与外部评级的比较。</li>
+<li>评级变动对债券价格、股票价格和信用违约互换（CDS）利差的影响。</li>
+<li>评级的局限和历史上的失败，以及评级的替代方法（包括市场隐含指标、另类数据和机器学习评分）。</li>
+</ol>
+<p>考试重点是三种违约概率的换算、风险率公式、迁移矩阵的多期计算，以及 PIT 与 TTC 的辨析。计算题先分清题目要的是哪一种违约概率：站在今天看的，还是以“活到那时”为条件的。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-评级机构与评级的含义">1. 评级机构与评级的含义</h3>
+<p>信用评级是评级机构对发行人或某只债券信用质量的意见。最大的三家是穆迪（Moody's）、标准普尔（S&amp;P）和惠誉（Fitch）。</p>
+<ul>
+<li>评级是<strong>序数</strong>的：它排出信用质量的高低顺序，本身不是一个违约概率。评级机构事后公布各评级的历史违约率，把评级与违约概率联系起来。</li>
+<li>评级依据定量分析（财务比率、现金流）和定性判断（行业地位、管理层、治理结构），由评级委员会决定。</li>
+<li>评级机构追求评级的稳定性，尽量避免评级在短期内反复升降。所以外部评级主要是跨周期的。</li>
+<li>主流的收费方式是发行人付费（issuer-pays）：被评级的发行人向评级机构付费。</li>
+</ul>
+<h3 id="2-评级符号">2. 评级符号</h3>
+<p>长期评级：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>穆迪</th>
+<th>标普、惠誉</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>投资级</td>
+<td>Aaa</td>
+<td>AAA</td>
+<td>信用质量最高</td>
+</tr>
+<tr>
+<td>投资级</td>
+<td>Aa</td>
+<td>AA</td>
+<td>很高</td>
+</tr>
+<tr>
+<td>投资级</td>
+<td>A</td>
+<td>A</td>
+<td>较高</td>
+</tr>
+<tr>
+<td>投资级</td>
+<td>Baa</td>
+<td>BBB</td>
+<td>中等，投资级的最低一档</td>
+</tr>
+<tr>
+<td>投机级</td>
+<td>Ba</td>
+<td>BB</td>
+<td>有投机成分</td>
+</tr>
+<tr>
+<td>投机级</td>
+<td>B</td>
+<td>B</td>
+<td>投机性强</td>
+</tr>
+<tr>
+<td>投机级</td>
+<td>Caa</td>
+<td>CCC</td>
+<td>信用状况差</td>
+</tr>
+<tr>
+<td>投机级</td>
+<td>Ca、C</td>
+<td>CC、C</td>
+<td>接近违约或已违约</td>
+</tr>
+<tr>
+<td>违约</td>
+<td>—</td>
+<td>D</td>
+<td>已违约</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>分界线</strong>：穆迪 Baa3、标普和惠誉 BBB− 及以上为投资级；穆迪 Ba1、标普和惠誉 BB+ 及以下为投机级，也叫高收益债或垃圾债。</li>
+<li><strong>细分</strong>：穆迪在 Aa 到 Caa 各档后加数字 1、2、3（1 最好），如 A1、A2、A3；标普和惠誉在 AA 到 CCC 各档后加 + 或 −，如 A+、A、A−。穆迪的 A1 对应标普的 A+。</li>
+<li><strong>短期评级</strong>用另一套符号：穆迪为 P-1、P-2、P-3；标普为 A-1+、A-1、A-2、A-3；惠誉为 F1+、F1、F2、F3。</li>
+<li><strong>展望</strong>（outlook）：对评级在中期（通常 6 个月到 2 年）可能的变动方向的看法，分正面、负面、稳定、待定。</li>
+<li><strong>观察名单</strong>（watchlist）：表示评级正在复核，短期内（通常 3 个月左右）可能调整，信号比展望更强。</li>
+</ul>
+<h3 id="3-三种违约概率">3. 三种违约概率</h3>
+<p>记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(t)</annotation></semantics></math> 为从今天起 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 年内违约的累计概率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S(t) = 1 - Q(t)</annotation></semantics></math> 为生存概率。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>含义</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>累计违约概率</td>
+<td>今天到第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 年末之间违约的概率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(t)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>无条件违约概率（也叫边际违约概率）</td>
+<td><strong>站在今天看</strong>，恰好在第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 年内违约的概率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(t) - Q(t-1)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>条件违约概率</td>
+<td><strong>已知</strong>前 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t - 1</annotation></semantics></math> 年没有违约，在第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 年内违约的概率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mn>1</mn><mo>−</mo><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{Q(t) - Q(t-1)}{1 - Q(t-1)}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>条件违约概率等于无条件违约概率除以期初的生存概率，所以它不小于无条件违约概率；第 1 年两者相同。</p>
+<p>反过来，如果各年的条件违约概率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>,</mo><msub><mi>p</mi><mn>2</mn></msub><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">p_1, p_2, \ldots</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>p</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>p</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mi>⋯</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>p</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S(t) = (1 - p_1)(1 - p_2)\cdots(1 - p_t), \qquad Q(t) = 1 - S(t)</annotation></semantics></math></p>
+<h3 id="4-风险率">4. 风险率</h3>
+<p>把条件违约概率的时间间隔缩到无穷小，得到风险率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>：已知到时刻 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 没有违约，在接下来很短的时间 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math> 内违约的概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\lambda\,\Delta t</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 为常数时（连续时间）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>量</th>
+<th>公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 的生存概率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S(t) = e^{-\lambda t}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 的累计违约概率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">Q(t) = 1 - e^{-\lambda t}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>1</mn></msub><annotation encoding="application/x-tex">t_1</annotation></semantics></math> 到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>2</mn></msub><annotation encoding="application/x-tex">t_2</annotation></semantics></math> 之间违约的无条件概率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi><msub><mi>t</mi><mn>1</mn></msub></mrow></msup><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi><msub><mi>t</mi><mn>2</mn></msub></mrow></msup></mrow><annotation encoding="application/x-tex">e^{-\lambda t_1} - e^{-\lambda t_2}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>已知活到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>1</mn></msub><annotation encoding="application/x-tex">t_1</annotation></semantics></math>，在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>1</mn></msub><annotation encoding="application/x-tex">t_1</annotation></semantics></math> 到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>2</mn></msub><annotation encoding="application/x-tex">t_2</annotation></semantics></math> 之间违约的条件概率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>t</mi><mn>2</mn></msub><mo>−</mo><msub><mi>t</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">1 - e^{-\lambda(t_2 - t_1)}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>风险率随时间变化时，把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 换成 0 到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 之间的平均风险率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>λ</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar{\lambda}</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mover><mi>λ</mi><mo accent="true">‾</mo></mover><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">Q(t) = 1 - e^{-\bar{\lambda} t}</annotation></semantics></math>。</p>
+<h3 id="5-回收率与预期损失">5. 回收率与预期损失</h3>
+<ul>
+<li><strong>回收率</strong>：违约后债权人收回的金额占债权金额的比例。对债券，通常用违约后不久的市场价格占面值的比例来衡量。</li>
+<li><strong>违约损失率</strong>（loss given default，LGD）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1</mn><mo>−</mo></mrow><annotation encoding="application/x-tex">= 1 -</annotation></semantics></math> 回收率。</li>
+<li><strong>违约敞口</strong>（exposure at default，EAD）：违约时的债权金额。</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">预期损失</mtext><mo>=</mo><mtext mathvariant="normal">PD</mtext><mo>×</mo><mtext mathvariant="normal">LGD</mtext><mo>×</mo><mtext mathvariant="normal">EAD</mtext></mrow><annotation encoding="application/x-tex">\text{预期损失} = \text{PD} \times \text{LGD} \times \text{EAD}</annotation></semantics></math></p>
+<p>回收率取决于债权的优先级和担保：有担保的高级债权回收率最高，次级债最低。回收率与违约率<strong>负相关</strong>：经济衰退时违约增多，同时抵押品和企业资产的价值下降，回收率降低。两者同时恶化，使衰退期的信用损失成倍放大。</p>
+<h3 id="6-评级迁移矩阵">6. 评级迁移矩阵</h3>
+<p>迁移矩阵给出在一段时间内（通常为 1 年）从每个评级变到其他各评级的概率。第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 行第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math> 列是“年初为评级 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>、年末为评级 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>”的概率。</p>
+<ul>
+<li>每一行的概率之和为 1。</li>
+<li>对角线上的数最大：一年内评级最可能不变。评级越低，留在原评级的概率越小。</li>
+<li>违约是吸收状态（absorbing state）：进入之后不再迁出，对应的行是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0, \ldots, 0, 1)</annotation></semantics></math>。</li>
+<li>如果假设各年的迁移相互独立且矩阵不变（马尔可夫假设），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 年的迁移矩阵等于 1 年矩阵的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 次方。</li>
+</ul>
+<h3 id="7-时点评级与跨周期评级">7. 时点评级与跨周期评级</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>时点评级（PIT）</th>
+<th>跨周期评级（TTC）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>反映什么</td>
+<td>当前经济环境下，未来较短时间（通常 1 年）内的违约可能性</td>
+<td>整个经济周期内的平均信用质量</td>
+</tr>
+<tr>
+<td>随经济周期的变化</td>
+<td>衰退时普遍下调，繁荣时普遍上调</td>
+<td>相对稳定</td>
+</tr>
+<tr>
+<td>评级迁移</td>
+<td>频繁</td>
+<td>较少</td>
+</tr>
+<tr>
+<td>同一评级的实际违约率</td>
+<td>各年比较稳定</td>
+<td>随周期波动：衰退时高，繁荣时低</td>
+</tr>
+<tr>
+<td>典型使用者</td>
+<td>银行的内部评级，用于定价、限额和预警</td>
+<td>外部评级机构</td>
+</tr>
+<tr>
+<td>顺周期性（procyclicality）</td>
+<td>强</td>
+<td>弱</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="8-内部评级与外部评级">8. 内部评级与外部评级</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>外部评级</th>
+<th>内部评级</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>由谁给出</td>
+<td>评级机构</td>
+<td>银行自己</td>
+</tr>
+<tr>
+<td>覆盖对象</td>
+<td>发行公开债券的大企业、主权、结构化产品</td>
+<td>银行的全部借款人，包括没有外部评级的中小企业和个人</td>
+</tr>
+<tr>
+<td>信息来源</td>
+<td>公开信息加上发行人提供的信息</td>
+<td>还包括银行掌握的账户往来、还款记录等内部信息</td>
+</tr>
+<tr>
+<td>倾向</td>
+<td>跨周期</td>
+<td>更接近时点</td>
+</tr>
+<tr>
+<td>是否公开</td>
+<td>公开</td>
+<td>不公开</td>
+</tr>
+<tr>
+<td>用途</td>
+<td>投资者决策、监管和合同中的门槛</td>
+<td>贷款审批、定价、限额、拨备、监管资本和经济资本的计算</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="9-评级变动对市场价格的影响">9. 评级变动对市场价格的影响</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>下调评级</th>
+<th>上调评级</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>债券价格</td>
+<td>明显下跌</td>
+<td>上涨，但幅度较小、证据较弱</td>
+</tr>
+<tr>
+<td>股票价格</td>
+<td>明显下跌</td>
+<td>影响不显著</td>
+</tr>
+<tr>
+<td>CDS 利差</td>
+<td>扩大；利差往往在评级下调之前已经扩大</td>
+<td>影响较小</td>
+</tr>
+</tbody>
+</table></div>
+<p>两个规律：反应不对称，坏消息的影响大于好消息；市场走在评级前面，评级变动公布时很大一部分信息已经反映在价格里。列入负面观察名单本身也带有信息，会引起价格反应。</p>
+<h3 id="10-评级的局限和替代方法">10. 评级的局限和替代方法</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>局限</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>利益冲突</td>
+<td>发行人付费，评级机构有动机给出发行人满意的评级；发行人可以在几家机构之间挑选（rating shopping）</td>
+</tr>
+<tr>
+<td>滞后</td>
+<td>追求稳定使评级调整慢于市场</td>
+</tr>
+<tr>
+<td>结构化产品评级失败</td>
+<td>模型依赖很短的历史数据，低估了违约相关性</td>
+</tr>
+<tr>
+<td>可比性</td>
+<td>同一符号在不同行业、地区、产品类型之间的历史违约率并不一致</td>
+</tr>
+<tr>
+<td>过度依赖</td>
+<td>监管规则和投资合同机械地引用评级，评级下调触发集中抛售</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>替代方法</th>
+<th>思路</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>市场隐含指标</td>
+<td>从债券利差、CDS 利差反推违约概率；用股价和负债水平计算违约距离（基于默顿模型的方法）</td>
+</tr>
+<tr>
+<td>统计评分模型</td>
+<td>用财务比率的线性组合打分，如奥特曼 Z 评分（Altman's Z-score）</td>
+</tr>
+<tr>
+<td>另类数据和机器学习评分</td>
+<td>用交易流水、支付记录等非传统数据，以及非线性的算法预测违约</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么需要信用评级">1. 为什么需要信用评级</h3>
+<p>借钱的人比出钱的人更了解自己的还款能力，这是信息不对称。一个想买公司债的投资者，没有能力逐一分析几千家发行人的财务状况。评级机构替所有投资者做这件事，把结论压缩成一个符号。</p>
+<p>VRM 1 说风险度量是把损失分布压缩成一个数；评级是对信用质量的同一种压缩，压缩得更狠，只剩下十几个档次。它的价值在于简单和可比，代价是丢掉了大量信息，而且使用者容易忘记它只是一个意见。</p>
+<p>评级之所以影响巨大，还因为它被写进了规则：很多机构投资者只能持有投资级债券；衍生品合同里常有“评级降到某一档以下须追加抵押品”的条款。于是评级从一种意见变成了触发器，一次下调可以引发被迫的抛售和流动性危机。</p>
+<h3 id="2-完整算例从累计违约率表推出三种违约概率">2. 完整算例：从累计违约率表推出三种违约概率</h3>
+<p>假设某评级的历史累计违约率如下（数字为示意）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>年末 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math></th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>累计违约概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(t)</annotation></semantics></math></td>
+<td>3.5%</td>
+<td>8.0%</td>
+<td>12.5%</td>
+<td>16.5%</td>
+<td>20.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>第 3 年的无条件违约概率</strong>：站在今天，问“这家公司恰好在第 3 年违约”的概率。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>12.5</mn><mi>%</mi><mo>−</mo><mn>8.0</mn><mi>%</mi><mo>=</mo><mn>4.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">Q(3) - Q(2) = 12.5\% - 8.0\% = 4.5\%</annotation></semantics></math></p>
+<p><strong>第 3 年的条件违约概率</strong>：已经过了两年，这家公司还没违约，问它在第 3 年违约的概率。前两年的生存概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>8.0</mn><mi>%</mi><mo>=</mo><mn>92.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - 8.0\% = 92.0\%</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>4.5</mn><mi>%</mi></mrow><mrow><mn>92.0</mn><mi>%</mi></mrow></mfrac><mo>=</mo><mn>4.89</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\frac{4.5\%}{92.0\%} = 4.89\%</annotation></semantics></math></p>
+<p>用 1,000 家公司来理解：两年后还剩 920 家没有违约，第 3 年里有 45 家违约。45 家占最初 1,000 家的 4.5%（无条件），占年初还活着的 920 家的 4.89%（条件）。</p>
+<p>各年的结果：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>年份 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math></th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年初生存概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S(t-1)</annotation></semantics></math></td>
+<td>100%</td>
+<td>96.5%</td>
+<td>92.0%</td>
+<td>87.5%</td>
+<td>83.5%</td>
+</tr>
+<tr>
+<td>无条件违约概率</td>
+<td>3.5%</td>
+<td>4.5%</td>
+<td>4.5%</td>
+<td>4.0%</td>
+<td>3.5%</td>
+</tr>
+<tr>
+<td>条件违约概率</td>
+<td>3.50%</td>
+<td>4.66%</td>
+<td>4.89%</td>
+<td>4.57%</td>
+<td>4.19%</td>
+</tr>
+</tbody>
+</table></div>
+<p>检验：无条件违约概率加总，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.5</mn><mo>+</mo><mn>4.5</mn><mo>+</mo><mn>4.5</mn><mo>+</mo><mn>4.0</mn><mo>+</mo><mn>3.5</mn><mo>=</mo><mn>20.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">3.5 + 4.5 + 4.5 + 4.0 + 3.5 = 20.0\%</annotation></semantics></math>，正好是 5 年的累计违约概率。无条件概率可以直接相加，条件概率不能。</p>
+<p><strong>反方向的计算</strong>。某公司每年的条件违约概率恒为 2%，求 5 年累计违约概率。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mn>0.98</mn><mn>5</mn></msup><mo>=</mo><mn>0.9039</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.9039</mn><mo>=</mo><mn>9.61</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">S(5) = 0.98^5 = 0.9039, \qquad Q(5) = 1 - 0.9039 = 9.61\%</annotation></semantics></math></p>
+<p>不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>=</mo><mn>10</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">5 \times 2\% = 10\%</annotation></semantics></math>。后几年的 2% 只作用在还没违约的那部分上。</p>
+<h3 id="3-不同评级的违约概率随时间怎样变化">3. 不同评级的违约概率随时间怎样变化</h3>
+<p>评级机构公布的历史数据显示出一个有规律的差别：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>发行人</th>
+<th>条件违约概率随时间的变化</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>投资级</td>
+<td>逐年<strong>上升</strong></td>
+<td>现在状况良好，短期内几乎不会违约；时间越长，财务状况恶化的可能性越大</td>
+</tr>
+<tr>
+<td>投机级（尤其是最低的几档）</td>
+<td>逐年<strong>下降</strong></td>
+<td>眼前就有生存危机，头一两年最危险；熬过去的公司往往已经渡过难关，状况好转</td>
+</tr>
+</tbody>
+</table></div>
+<p>第 2 节算例里的那张表，条件违约概率先升后降，介于两者之间。</p>
+<p>这个规律的另一种说法是：评级会向中间回归。高评级的公司没有多少上升空间，只可能变差；低评级的公司要么违约，要么改善。</p>
+<p>同一评级在不同年份的实际违约率差别很大：衰退年份投机级的年违约率可以超过 10%，景气年份只有 1%～2%。这正是外部评级“跨周期”的结果：评级不随周期调整，违约率就只能随周期波动。</p>
+<h3 id="4-风险率公式的由来和算例">4. 风险率：公式的由来和算例</h3>
+<p><strong>推导</strong>。设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S(t)</annotation></semantics></math> 为活到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 的概率。在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>+</mo><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">t + \Delta t</annotation></semantics></math> 之间，活着的那部分里有比例为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\lambda\,\Delta t</annotation></semantics></math> 的违约：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>+</mo><mi mathvariant="normal">Δ</mi><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mi>λ</mi><mspace width="0.167em"></mspace><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>t</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mfrac><mrow><mi>d</mi><mi>S</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mi>−</mi><mi>λ</mi><mspace width="0.167em"></mspace><mi>S</mi></mrow><annotation encoding="application/x-tex">S(t + \Delta t) - S(t) = -\lambda\,S(t)\,\Delta t \quad\Longrightarrow\quad \frac{dS}{dt} = -\lambda\,S</annotation></semantics></math></p>
+<p>这个方程的解是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S(t) = e^{-\lambda t}</annotation></semantics></math>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">S(0) = 1</annotation></semantics></math>）。它与连续复利折现的形式完全相同：风险率之于生存概率，就像利率之于折现因子。</p>
+<p><strong>算例</strong>。某公司的风险率恒为每年 3%。</p>
+<ul>
+<li>3 年的生存概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.03</mn><mo>×</mo><mn>3</mn></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.09</mn></mrow></msup><mo>=</mo><mn>0.9139</mn></mrow><annotation encoding="application/x-tex">e^{-0.03 \times 3} = e^{-0.09} = 0.9139</annotation></semantics></math></li>
+<li>3 年的累计违约概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>0.9139</mn><mo>=</mo><mn>8.61</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - 0.9139 = 8.61\%</annotation></semantics></math></li>
+<li>第 4 年内违约的无条件概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.09</mn></mrow></msup><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.12</mn></mrow></msup><mo>=</mo><mn>0.9139</mn><mo>−</mo><mn>0.8869</mn><mo>=</mo><mn>2.70</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{-0.09} - e^{-0.12} = 0.9139 - 0.8869 = 2.70\%</annotation></semantics></math></li>
+<li>已知活过 3 年，第 4 年内违约的条件概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.03</mn></mrow></msup><mo>=</mo><mn>2.96</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - e^{-0.03} = 2.96\%</annotation></semantics></math>，也等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.70</mn><mi>%</mi><mi>/</mi><mn>0.9139</mn></mrow><annotation encoding="application/x-tex">2.70\%/0.9139</annotation></semantics></math></li>
+</ul>
+<p>风险率 3% 与 1 年的条件违约概率 2.96% 很接近但不相等：风险率是瞬时的比率，一年内活着的公司数量在不断减少。风险率越小、时间越短，两者越接近。</p>
+<p><strong>从累计违约概率反推平均风险率</strong>。上一节的表里 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">Q(5) = 20\%</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>λ</mi><mo accent="true">‾</mo></mover><mo>=</mo><mi>−</mi><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.20</mn><mo stretchy="false" form="postfix">)</mo></mrow><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>0.2231</mn><mn>5</mn></mfrac><mo>=</mo><mn>4.46</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\bar{\lambda} = -\frac{\ln(1 - 0.20)}{5} = \frac{0.2231}{5} = 4.46\%</annotation></semantics></math></p>
+<h3 id="5-完整算例迁移矩阵的多期计算">5. 完整算例：迁移矩阵的多期计算</h3>
+<p>为了看清计算方法，用一个只有三个状态的简化矩阵（A、B 和违约 D；一年期）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>年初 \ 年末</th>
+<th>A</th>
+<th>B</th>
+<th>D</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>92%</td>
+<td>7%</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>B</td>
+<td>5%</td>
+<td>85%</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>D</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>问题</strong>：一家 A 级公司在两年内违约的概率是多少？</p>
+<p>两年内违约有三条路径，按第一年末所处的状态分类：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>第 1 年末</th>
+<th>第 2 年末</th>
+<th>概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>仍为 A</td>
+<td>违约</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.92</mn><mo>×</mo><mn>0.01</mn><mo>=</mo><mn>0.0092</mn></mrow><annotation encoding="application/x-tex">0.92 \times 0.01 = 0.0092</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>降为 B</td>
+<td>违约</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.07</mn><mo>×</mo><mn>0.10</mn><mo>=</mo><mn>0.0070</mn></mrow><annotation encoding="application/x-tex">0.07 \times 0.10 = 0.0070</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>已违约</td>
+<td>保持违约</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.01</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>0.0100</mn></mrow><annotation encoding="application/x-tex">0.01 \times 1 = 0.0100</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>合计</td>
+<td></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.0262</mn><annotation encoding="application/x-tex">0.0262</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>两年累计违约概率是 2.62%，高于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>1</mn><mi>%</mi><mo>=</mo><mn>2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2 \times 1\% = 2\%</annotation></semantics></math>。多出来的部分来自“先降级、再违约”这条路径：降到 B 之后，违约概率是原来的 10 倍。</p>
+<p>同样的办法可以算出 A 级公司两年后仍为 A 的概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.92</mn><mo>×</mo><mn>0.92</mn><mo>+</mo><mn>0.07</mn><mo>×</mo><mn>0.05</mn><mo>=</mo><mn>84.99</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.92 \times 0.92 + 0.07 \times 0.05 = 84.99\%</annotation></semantics></math>，变为 B 的概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.92</mn><mo>×</mo><mn>0.07</mn><mo>+</mo><mn>0.07</mn><mo>×</mo><mn>0.85</mn><mo>=</mo><mn>12.39</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.92 \times 0.07 + 0.07 \times 0.85 = 12.39\%</annotation></semantics></math>。三个数加起来是 100%。这就是矩阵乘法：两年矩阵的第一行，等于一年矩阵的第一行乘以一年矩阵。</p>
+<p>最容易犯的错误是漏掉第三条路径，只算出 1.62%。违约是吸收状态，第 1 年已经违约的，到第 2 年末当然仍算违约。</p>
+<p><strong>马尔可夫假设与现实的差距</strong>。上面的算法假设明年的迁移概率只取决于今年的评级，与怎么到达这个评级无关。实际数据不支持这一点：</p>
+<ul>
+<li><strong>评级动量</strong>（rating momentum）：刚被下调过的公司，接下来再被下调的概率高于同评级的其他公司。</li>
+<li>迁移概率随经济周期变化，衰退时下调和违约都更多。</li>
+<li>新获得评级的公司与长期处于该评级的公司，行为也不相同。</li>
+</ul>
+<p><strong>用途</strong>。迁移矩阵用于：估计多年期的违约概率；计算信用组合的在险价值（评级下调会使债券按更高的利差重新定价，即使不违约也有损失）；给评级触发条款定价；检验内部评级体系的稳定性。</p>
+<h3 id="6-时点评级与跨周期评级一个例子">6. 时点评级与跨周期评级：一个例子</h3>
+<p>某制造企业，在经济繁荣时未来一年的违约概率约为 1%，衰退时约为 4%，整个周期平均约为 2%。</p>
+<ul>
+<li><strong>PIT 的做法</strong>：繁荣时给它对应 1% 违约概率的评级，衰退来临时下调到对应 4% 的评级。评级随周期移动，每个评级档次对应的违约概率大体不变。</li>
+<li><strong>TTC 的做法</strong>：一直给它对应 2% 的评级。评级不动，但这个评级的实际违约率繁荣时低于 2%，衰退时高于 2%。</li>
+</ul>
+<p>两种做法各有用处，也各有代价：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>PIT</th>
+<th>TTC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>优点</td>
+<td>及时反映当前风险，适合定价和预警</td>
+<td>稳定，适合长期投资决策和长期限额</td>
+</tr>
+<tr>
+<td>代价</td>
+<td>顺周期：衰退时评级普遍下调，资本要求上升，银行收紧放贷，进一步加深衰退</td>
+<td>对风险的变化反应迟钝，危机初期明显滞后</td>
+</tr>
+</tbody>
+</table></div>
+<p>顺周期性是监管者关心的问题。如果银行的资本要求按 PIT 的违约概率计算，经济下行时资本要求恰好在银行最难筹集资本的时候上升。所以监管规则倾向于要求银行用较长时期的平均违约概率。</p>
+<p>实际中没有纯粹的 PIT 或 TTC。外部评级偏 TTC 但并非完全不随周期变动；银行内部评级偏 PIT，但程度各不相同。</p>
+<h3 id="7-内部评级是怎么做出来的">7. 内部评级是怎么做出来的</h3>
+<p>银行的大多数借款人没有外部评级，银行必须自己给它们打分。典型的做法是：</p>
+<ol type="1">
+<li><strong>选取输入变量</strong>。财务比率（杠杆、偿债覆盖倍数、盈利能力、流动性），加上行业、规模、管理层质量、账户行为等。</li>
+<li><strong>建立评分模型</strong>。用历史上违约和未违约的样本，估计一个把输入变量映射成分数的统计模型，如逻辑回归或判别分析。</li>
+<li><strong>把分数映射到评级档次</strong>，每个档次对应一个违约概率。</li>
+<li><strong>专家调整</strong>。信贷人员可以在规定的范围内根据模型没有反映的信息调整结果。</li>
+<li><strong>检验</strong>。把各档次的实际违约率与预测的违约概率比较，并检查模型区分好坏客户的能力。</li>
+</ol>
+<p><strong>奥特曼 Z 评分</strong>是统计评分模型的经典例子，用五个财务比率的线性组合预测上市制造业企业的破产：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mn>1.2</mn><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><mn>1.4</mn><msub><mi>X</mi><mn>2</mn></msub><mo>+</mo><mn>3.3</mn><msub><mi>X</mi><mn>3</mn></msub><mo>+</mo><mn>0.6</mn><msub><mi>X</mi><mn>4</mn></msub><mo>+</mo><mn>0.999</mn><msub><mi>X</mi><mn>5</mn></msub></mrow><annotation encoding="application/x-tex">Z = 1.2X_1 + 1.4X_2 + 3.3X_3 + 0.6X_4 + 0.999X_5</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>变量</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math></td>
+<td>营运资本 / 总资产</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math></td>
+<td>留存收益 / 总资产</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>3</mn></msub><annotation encoding="application/x-tex">X_3</annotation></semantics></math></td>
+<td>息税前利润 / 总资产</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>4</mn></msub><annotation encoding="application/x-tex">X_4</annotation></semantics></math></td>
+<td>股权市值 / 负债账面价值</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>5</mn></msub><annotation encoding="application/x-tex">X_5</annotation></semantics></math></td>
+<td>销售收入 / 总资产</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math> 高于 3 左右表示违约可能性小，低于 1.8 左右表示可能性大，中间是灰色地带。例如某公司 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">X_1 = 0.2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>2</mn></msub><mo>=</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">X_2 = 0.3</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>3</mn></msub><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">X_3 = 0.1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>4</mn></msub><mo>=</mo><mn>1.2</mn></mrow><annotation encoding="application/x-tex">X_4 = 1.2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>5</mn></msub><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">X_5 = 1.5</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>=</mo><mn>0.24</mn><mo>+</mo><mn>0.42</mn><mo>+</mo><mn>0.33</mn><mo>+</mo><mn>0.72</mn><mo>+</mo><mn>1.50</mn><mo>=</mo><mn>3.21</mn></mrow><annotation encoding="application/x-tex">Z = 0.24 + 0.42 + 0.33 + 0.72 + 1.50 = 3.21</annotation></semantics></math></p>
+<p>处在安全区。</p>
+<p>内部评级的难点在检验：优质客户的违约非常少，一个档次一年可能一笔违约都没有，很难用统计方法判断“预测的 0.1%”到底准不准。</p>
+<h3 id="8-评级的失败三个历史案例">8. 评级的失败：三个历史案例</h3>
+<p><strong>安然（2001 年）</strong>。安然在申请破产前几天，评级仍然是投资级。它的股价在此前一年里已经下跌了九成以上。评级机构事后解释说它们依赖公司提供的信息，而这些信息是虚假的。这个案例暴露的是滞后：市场价格早已发出信号，评级没有跟上。</p>
+<p><strong>结构化产品（2007～2008 年）</strong>。大量由次级住房抵押贷款打包而成的证券，高级档获得了 AAA 评级。房价下跌后，这些证券在很短的时间里被成批下调，许多直接降到投机级，一些最终损失了大部分本金。问题有三层：</p>
+<ul>
+<li>评级模型依赖房价上涨时期很短的历史数据，严重低估了不同地区的贷款同时违约的可能性（违约相关性）。</li>
+<li>发行人付费加上少数几家投资银行反复发行，利益冲突比企业债突出得多；发行人可以先询问各家机构的初步意见，再选给出最高评级的那家。</li>
+<li>同样是 AAA，结构化产品的风险特征与企业债完全不同：企业债的 AAA 很少一步降到垃圾级，结构化产品的 AAA 在基础资产恶化时会急剧恶化。投资者把两者当成了一回事。</li>
+</ul>
+<p><strong>雷曼兄弟（2008 年）</strong>。雷曼在破产时仍持有 A 级的评级。</p>
+<p>危机之后，各国的监管改革要求加强对评级机构的监管、披露评级方法和历史表现、管理利益冲突，并减少法规对外部评级的机械引用，要求投资者和银行自己做信用分析。</p>
+<h3 id="9-评级的替代方法市场指标另类数据与机器学习">9. 评级的替代方法：市场指标、另类数据与机器学习</h3>
+<p><strong>市场隐含指标</strong>。债券利差和 CDS 利差每天都在变，包含了市场对违约风险的实时看法；基于默顿模型的方法把股权看成对公司资产的看涨期权，用股价、股价波动率和负债算出“违约距离”。它们的优点是及时、前瞻；缺点是波动大，包含流动性和风险溢价等与违约无关的成分，而且只适用于有交易证券的公司。</p>
+<p><strong>另类数据与机器学习评分</strong>。传统评分依赖财务报表和征信记录，很多小企业和个人没有这些。另类数据包括银行账户流水、电商和支付平台的交易记录、水电费和话费的缴纳记录等。机器学习算法（如决策树的集成方法、神经网络）可以处理大量变量并捕捉变量之间非线性的关系。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>好处</th>
+<th>问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>预测能力可能高于传统的线性模型</td>
+<td>可解释性差，难以向客户和监管者说明拒贷的原因</td>
+</tr>
+<tr>
+<td>能覆盖没有信用记录的人群</td>
+<td>容易过度拟合：样本内表现很好，换一个经济环境就失效</td>
+</tr>
+<tr>
+<td>数据更新快，评分更接近时点</td>
+<td>训练数据里的偏见会被模型继承，可能造成歧视</td>
+</tr>
+<tr>
+<td>审批自动化，成本低</td>
+<td>涉及数据隐私；模型验证比传统模型更困难</td>
+</tr>
+</tbody>
+</table></div>
+<p>数量分析里讲过的偏差与方差的权衡、样本外检验，在这里同样适用：评分模型的好坏要看它在没见过的数据上的表现，尤其是经历过一次衰退之后的表现。</p>
+<h3 id="10-与其他章节的联系">10. 与其他章节的联系</h3>
+<ul>
+<li><strong>VRM 1</strong>：信用损失的分布高度偏斜，是 VaR 不满足次可加性的典型场合。</li>
+<li><strong>本科目后面的章节</strong>：预期损失和非预期损失、信用组合的损失分布、经济资本，都以本章的 PD、LGD、EAD 为输入；国家风险一章把评级用到主权上。</li>
+<li><strong>金融市场与产品</strong>：公司债的利差、CDS 的定价，与本章的违约概率和回收率直接对应。</li>
+<li><strong>数量分析</strong>：条件概率和贝叶斯公式（概率基础）、逻辑回归与机器学习方法，是内部评分模型的工具。</li>
+<li><strong>风险管理基础</strong>：2007～2008 年金融危机的案例里，评级机构的角色是主要线索之一。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　条件违约概率</strong></p>
+<p>某评级的 3 年累计违约概率为 6.0%，4 年累计违约概率为 9.0%。求第 4 年的无条件违约概率和条件违约概率。</p>
+<p>无条件违约概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9.0</mn><mi>%</mi><mo>−</mo><mn>6.0</mn><mi>%</mi><mo>=</mo><mn>3.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">9.0\% - 6.0\% = 3.0\%</annotation></semantics></math>。</p>
+<p>条件违约概率：前 3 年的生存概率为 94.0%，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>3.0</mn><mi>%</mi></mrow><mrow><mn>94.0</mn><mi>%</mi></mrow></mfrac><mo>=</mo><mn>3.19</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\frac{3.0\%}{94.0\%} = 3.19\%</annotation></semantics></math></p>
+<p><strong>例 2　风险率</strong></p>
+<p>某公司的风险率恒为每年 2%。求 5 年累计违约概率，以及第 3 年内（第 2 年末到第 3 年末）违约的无条件概率和条件概率。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn><mo>×</mo><mn>5</mn></mrow></msup><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.9048</mn><mo>=</mo><mn>9.52</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">Q(5) = 1 - e^{-0.02 \times 5} = 1 - 0.9048 = 9.52\%</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">无条件：</mtext><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn></mrow></msup><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.06</mn></mrow></msup><mo>=</mo><mn>0.9608</mn><mo>−</mo><mn>0.9418</mn><mo>=</mo><mn>1.90</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\text{无条件：}e^{-0.04} - e^{-0.06} = 0.9608 - 0.9418 = 1.90\%</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">条件：</mtext><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn></mrow></msup><mo>=</mo><mn>1.98</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\text{条件：}1 - e^{-0.02} = 1.98\%</annotation></semantics></math></p>
+<p><strong>例 3　预期损失</strong></p>
+<p>某银行向一家企业发放了 1,000 万元的贷款，一年期违约概率为 2%，预计回收率为 40%。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">预期损失</mtext><mo>=</mo><mn>2</mn><mi>%</mi><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>40</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>12</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{预期损失} = 2\% \times (1 - 40\%) \times 1{,}000 = 12 \text{ 万元}</annotation></semantics></math></p>
+<p>注意乘的是违约损失率 60%，不是回收率 40%。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>投资级的下限是 Baa3（穆迪）和 BBB−（标普、惠誉）。Ba1 和 BB+ 已经是投机级。穆迪的符号里是数字 1、2、3，1 最好。</li>
+<li>无条件违约概率是站在今天看的，等于两个累计概率之差；条件违约概率还要再除以期初的生存概率。除的是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">1 - Q(t-1)</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">1 - Q(t)</annotation></semantics></math>。</li>
+<li>多年的累计违约概率不能把各年的条件违约概率直接相加，要通过生存概率连乘。</li>
+<li>风险率公式是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">1 - e^{-\lambda t}</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\lambda t</annotation></semantics></math>。风险率是连续时间的条件违约速率，不等于一年的违约概率。</li>
+<li>用迁移矩阵算多年违约概率时，别漏掉“第 1 年已经违约”的路径。违约是吸收状态。</li>
+<li>PIT 评级随周期变动、各档违约率稳定；TTC 评级稳定、各档违约率随周期变动。两者的对应关系容易记反。</li>
+<li>预期损失用的是违约损失率（1 减回收率）。回收率与违约率负相关，不是相互独立。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 以下哪个评级属于投机级？</p>
+<ul>
+<li>A. 标普 BBB−</li>
+<li>B. 穆迪 Baa3</li>
+<li>C. 穆迪 Ba1</li>
+<li>D. 惠誉 A−</li>
+</ul>
+<p><strong>2.</strong> 某评级的 4 年累计违约概率为 4.1%，5 年累计违约概率为 6.8%。站在今天看，该评级的发行人恰好在第 5 年内违约的无条件概率最接近：</p>
+<ul>
+<li>A. 2.70%</li>
+<li>B. 2.82%</li>
+<li>C. 2.90%</li>
+<li>D. 6.80%</li>
+</ul>
+<p><strong>3.</strong> 某评级的 2 年累计违约概率为 10%，3 年累计违约概率为 16%。已知某发行人在前 2 年没有违约，它在第 3 年内违约的条件概率最接近：</p>
+<ul>
+<li>A. 5.33%</li>
+<li>B. 6.00%</li>
+<li>C. 6.67%</li>
+<li>D. 7.14%</li>
+</ul>
+<p><strong>4.</strong> 某公司每年的条件违约概率恒为 3%。它的 3 年累计违约概率最接近：</p>
+<ul>
+<li>A. 3.00%</li>
+<li>B. 8.73%</li>
+<li>C. 9.00%</li>
+<li>D. 91.27%</li>
+</ul>
+<p><strong>5.</strong> 某公司的风险率恒为每年 4%（连续时间）。站在今天看，该公司在第 3 年内（第 2 年末到第 3 年末）违约的无条件概率最接近：</p>
+<ul>
+<li>A. 3.62%</li>
+<li>B. 3.92%</li>
+<li>C. 4.00%</li>
+<li>D. 11.31%</li>
+</ul>
+<p><strong>6.</strong> 某一年期评级迁移矩阵只有 A、B 和违约三个状态，违约是吸收状态。A 级公司一年后仍为 A 的概率为 90%，降为 B 的概率为 8%，违约的概率为 2%；B 级公司一年后升为 A 的概率为 5%，仍为 B 的概率为 80%，违约的概率为 15%。假设各年的迁移相互独立且矩阵不变，一家 A 级公司在两年内违约的概率是：</p>
+<ul>
+<li>A. 2.0%</li>
+<li>B. 3.0%</li>
+<li>C. 4.0%</li>
+<li>D. 5.0%</li>
+</ul>
+<p><strong>7.</strong> 关于时点评级（PIT）与跨周期评级（TTC），以下哪项正确？</p>
+<ul>
+<li>A. TTC 评级在经济衰退时会被普遍下调</li>
+<li>B. PIT 评级比 TTC 评级更稳定，评级迁移更少</li>
+<li>C. 采用 TTC 评级时，同一评级档次的实际违约率在衰退期高于繁荣期</li>
+<li>D. 外部评级机构的评级主要是时点评级</li>
+</ul>
+<p><strong>8.</strong> 关于评级变动对市场价格的影响，实证研究的结论最接近以下哪项？</p>
+<ul>
+<li>A. 评级上调引起的股价上涨幅度，与评级下调引起的股价下跌幅度大致相同</li>
+<li>B. 评级下调公布之前，CDS 利差通常没有变化</li>
+<li>C. 评级变动对债券价格没有影响，因为评级只使用公开信息</li>
+<li>D. 评级下调伴随着债券和股票价格的明显下跌，而评级上调的影响要弱得多</li>
+</ul>
+<p><strong>9.</strong> 某银行有一笔 5,000 万元的贷款，一年期违约概率为 1.5%，预计回收率为 35%。该贷款一年的预期损失是：</p>
+<ul>
+<li>A. 26.25 万元</li>
+<li>B. 48.75 万元</li>
+<li>C. 75.00 万元</li>
+<li>D. 3,250 万元</li>
+</ul>
+<p><strong>10.</strong> 以下哪项最准确地描述了发行人付费模式带来的问题？</p>
+<ul>
+<li>A. 评级机构的收入来自被评级的发行人，存在给出偏高评级以争取业务的利益冲突</li>
+<li>B. 投资者需要付费才能看到评级，降低了评级的透明度</li>
+<li>C. 评级机构没有动力给小型发行人评级</li>
+<li>D. 评级调整过于频繁，加剧了市场波动</li>
+</ul>
+<p><strong>11.</strong> 关于条件违约概率随时间的变化，历史数据显示的规律是：</p>
+<ul>
+<li>A. 投资级和投机级发行人的条件违约概率都随时间上升</li>
+<li>B. 投资级发行人的条件违约概率通常随时间上升，评级最低的投机级发行人通常随时间下降</li>
+<li>C. 投资级发行人的条件违约概率通常随时间下降，投机级发行人通常随时间上升</li>
+<li>D. 各评级的条件违约概率都不随时间变化</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 投资级的下限是穆迪 Baa3、标普和惠誉 BBB−。Ba1 比 Baa3 低一档，已是投机级。A 和 B 正好是投资级的最低一档，是最常见的干扰项。</p>
+<p><strong>2. A。</strong> 无条件违约概率是两个累计概率之差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.8</mn><mi>%</mi><mo>−</mo><mn>4.1</mn><mi>%</mi><mo>=</mo><mn>2.70</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6.8\% - 4.1\% = 2.70\%</annotation></semantics></math>。B 是条件违约概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.7</mn><mi>%</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>4.1</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2.82</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2.7\%/(1 - 4.1\%) = 2.82\%</annotation></semantics></math>；C 错把分母取成了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>6.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - 6.8\%</annotation></semantics></math>；D 是 5 年累计违约概率。</p>
+<p><strong>3. C。</strong> 第 3 年的无条件违约概率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mi>%</mi><mo>−</mo><mn>10</mn><mi>%</mi><mo>=</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">16\% - 10\% = 6\%</annotation></semantics></math>，前 2 年的生存概率为 90%，条件概率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>%</mi><mi>/</mi><mn>90</mn><mi>%</mi><mo>=</mo><mn>6.67</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6\%/90\% = 6.67\%</annotation></semantics></math>。B 是无条件概率，没有除以生存概率；D 的分母错用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>16</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - 16\%</annotation></semantics></math>；A 是把 3 年累计概率平均到每年。</p>
+<p><strong>4. B。</strong> 3 年的生存概率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.97</mn><mn>3</mn></msup><mo>=</mo><mn>0.9127</mn></mrow><annotation encoding="application/x-tex">0.97^3 = 0.9127</annotation></semantics></math>，累计违约概率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>0.9127</mn><mo>=</mo><mn>8.73</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - 0.9127 = 8.73\%</annotation></semantics></math>。C 把条件概率直接相加；D 是生存概率；A 只是 1 年的违约概率。</p>
+<p><strong>5. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn><mo>×</mo><mn>2</mn></mrow></msup><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn><mo>×</mo><mn>3</mn></mrow></msup><mo>=</mo><mn>0.9231</mn><mo>−</mo><mn>0.8869</mn><mo>=</mo><mn>3.62</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{-0.04 \times 2} - e^{-0.04 \times 3} = 0.9231 - 0.8869 = 3.62\%</annotation></semantics></math>。B 是条件概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn></mrow></msup><mo>=</mo><mn>3.92</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - e^{-0.04} = 3.92\%</annotation></semantics></math>，它以活过前 2 年为条件；C 直接用了风险率；D 是 3 年累计违约概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.12</mn></mrow></msup></mrow><annotation encoding="application/x-tex">1 - e^{-0.12}</annotation></semantics></math>。</p>
+<p><strong>6. D。</strong> 三条路径：第 1 年仍为 A、第 2 年违约，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.90</mn><mo>×</mo><mn>0.02</mn><mo>=</mo><mn>0.018</mn></mrow><annotation encoding="application/x-tex">0.90 \times 0.02 = 0.018</annotation></semantics></math>；第 1 年降为 B、第 2 年违约，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.08</mn><mo>×</mo><mn>0.15</mn><mo>=</mo><mn>0.012</mn></mrow><annotation encoding="application/x-tex">0.08 \times 0.15 = 0.012</annotation></semantics></math>；第 1 年已违约，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.02</mn><annotation encoding="application/x-tex">0.02</annotation></semantics></math>。合计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.05</mn><annotation encoding="application/x-tex">0.05</annotation></semantics></math>。B 漏掉了第 1 年已违约的路径；C 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2 \times 2\%</annotation></semantics></math>，忽略了先降级再违约；A 只是 1 年的违约概率。</p>
+<p><strong>7. C。</strong> TTC 评级不随周期调整，所以同一档次里的公司在衰退期的实际违约率更高。A 和 B 把两者的特点说反了：衰退时普遍下调、迁移频繁的是 PIT。D 错：外部评级追求稳定，主要是跨周期的。</p>
+<p><strong>8. D。</strong> 市场对坏消息的反应明显强于好消息。A 错在“大致相同”。B 错：CDS 利差往往在评级下调之前已经扩大，市场领先于评级。C 错：下调评级对债券价格有显著的负面影响。</p>
+<p><strong>9. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mi>%</mi><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>35</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>5</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>48.75</mn></mrow><annotation encoding="application/x-tex">1.5\% \times (1 - 35\%) \times 5{,}000 = 48.75</annotation></semantics></math> 万元。A 用回收率代替了违约损失率；C 没有乘违约损失率；D 是违约时的损失金额，没有乘违约概率。</p>
+<p><strong>10. A。</strong> 付费方是被评级的一方，评级机构为了留住客户有放松标准的动机，发行人还可以在几家机构之间挑选最高的评级。B 描述的是投资者付费模式的特点。D 与事实相反：评级的问题是调整偏慢。</p>
+<p><strong>11. B。</strong> 投资级公司短期内很安全，风险随时间累积；评级最低的公司头几年最危险，存活下来的往往已经好转。C 把两者说反了。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm03.html">上一章：VRM 3　波动率的度量与监控</a><a class="next" href="vrm05.html">下一章：VRM 5　国家风险</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

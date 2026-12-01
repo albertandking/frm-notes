@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>估值与风险模型科目测验｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="test-vrm.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html" class="current" aria-current="page">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="估值与风险模型科目测验">估值与风险模型科目测验</h1>
+<p>学完估值与风险模型全部 16 章后做这套题，用来检验一轮学习的效果，并找出强化阶段要重点处理的章节。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>题量</td>
+<td>40 题，每章 2～3 题，按章节顺序排列</td>
+</tr>
+<tr>
+<td>时间</td>
+<td>限时 96 分钟（考试的节奏是平均每题 2.4 分钟）</td>
+</tr>
+<tr>
+<td>工具</td>
+<td>只用计算器和草稿纸，不查讲义和公式表</td>
+</tr>
+<tr>
+<td>目标</td>
+<td>一轮学习后正确率达到 60% 以上；强化阶段后达到 70% 以上</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>做题方法</strong></p>
+<ol type="1">
+<li>先在纸上把 40 题全部做完并写下答案，中途不要点选项，因为点击后会立即显示对错和解析。</li>
+<li>时间到了再回到页面逐题点选自己的答案，页面顶部会统计正确率。</li>
+<li>每道题的解析开头标了所属章节。把做错和蒙对的题对应的章节记下来，周复盘时告诉我。</li>
+</ol>
+<p>需要用到的临界值：标准正态分布单尾 95% 和 99% 的分位数分别为 1.645 和 2.326。除特别说明外，利率为连续复利。</p>
+<section class="quiz">
+
+<h2 id="试题">试题</h2>
+<p><strong>1.</strong> 某头寸一天的损失分布为：损失 0 的概率 95%，损失 10 万元的概率 3%，损失 50 万元的概率 2%。97% 置信水平下的 VaR 和预期亏损（ES）分别最接近：</p>
+<ul>
+<li>A. 10 万元，36.7 万元</li>
+<li>B. 10 万元，50.0 万元</li>
+<li>C. 50 万元，50.0 万元</li>
+<li>D. 0，10.0 万元</li>
+</ul>
+<p><strong>2.</strong> 一致性风险度量要满足四条公理。VaR 不是一致性风险度量，是因为它不一定满足：</p>
+<ul>
+<li>A. 单调性</li>
+<li>B. 平移不变性</li>
+<li>C. 正齐次性</li>
+<li>D. 次可加性</li>
+</ul>
+<p><strong>3.</strong> 某组合市值 1 亿元，日收益率服从均值为零的正态分布，日波动率为 1.2%。1 天 99% VaR 最接近：</p>
+<ul>
+<li>A. 279 万元</li>
+<li>B. 197 万元</li>
+<li>C. 120 万元</li>
+<li>D. 883 万元</li>
+</ul>
+<p><strong>4.</strong> 用 500 个历史情景计算 VaR。按历史模拟法，1 天 99% VaR 取损失从大到小排序后的：</p>
+<ul>
+<li>A. 第 1 个</li>
+<li>B. 第 5 个</li>
+<li>C. 第 25 个</li>
+<li>D. 第 50 个</li>
+</ul>
+<p><strong>5.</strong> 某交易员<strong>卖出</strong>了 5000 份看涨期权，每份对应 1 股。期权的 Delta 为 0.6，Gamma 为 0.04。标的股票每股的 1 天 99% VaR 为 3 元。用 delta-gamma 近似，该头寸的 1 天 99% VaR 是：</p>
+<ul>
+<li>A. 8100 元</li>
+<li>B. 9000 元</li>
+<li>C. 9900 元</li>
+<li>D. 10800 元</li>
+</ul>
+<p><strong>6.</strong> 某组合的 1 天 99% VaR 为 200 万元。假设日收益率独立同分布且均值为零，10 天 99% VaR 最接近：</p>
+<ul>
+<li>A. 283 万元</li>
+<li>B. 632 万元</li>
+<li>C. 895 万元</li>
+<li>D. 2000 万元</li>
+</ul>
+<p><strong>7.</strong> 用 EWMA 模型估计波动率，衰减因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.94</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.94</annotation></semantics></math>。昨天估计的日波动率为 1%，昨天的实际收益率为 2%。今天的日波动率估计值最接近：</p>
+<ul>
+<li>A. 1.09%</li>
+<li>B. 1.06%</li>
+<li>C. 1.00%</li>
+<li>D. 1.18%</li>
+</ul>
+<p><strong>8.</strong> GARCH(1,1) 模型为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.000002</mn><mo>+</mo><mn>0.08</mn><mspace width="0.167em"></mspace><msubsup><mi>u</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mn>0.90</mn><mspace width="0.167em"></mspace><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sigma_n^2 = 0.000002 + 0.08\,u_{n-1}^2 + 0.90\,\sigma_{n-1}^2</annotation></semantics></math>。长期平均的日波动率是：</p>
+<ul>
+<li>A. 0.14%</li>
+<li>B. 0.45%</li>
+<li>C. 1.41%</li>
+<li>D. 1.00%</li>
+</ul>
+<p><strong>9.</strong> 关于 EWMA 和 GARCH(1,1)，以下哪项正确？</p>
+<ul>
+<li>A. 两者都假设波动率会回复到长期均值</li>
+<li>B. EWMA 是 GARCH(1,1) 在长期方差权重为零时的特例，没有均值回复</li>
+<li>C. EWMA 给所有历史观测值相同的权重</li>
+<li>D. GARCH(1,1) 中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">\alpha + \beta</annotation></semantics></math> 越小，冲击的持续性越强</li>
+</ul>
+<p><strong>10.</strong> 某评级的 1 年累计违约概率为 2%，2 年累计违约概率为 5%。第 1 年没有违约的条件下，第 2 年违约的条件概率最接近：</p>
+<ul>
+<li>A. 3.06%</li>
+<li>B. 3.00%</li>
+<li>C. 2.50%</li>
+<li>D. 5.00%</li>
+</ul>
+<p><strong>11.</strong> 与时点评级（point-in-time）相比，跨周期评级（through-the-cycle）：</p>
+<ul>
+<li>A. 随经济周期波动更大，更能反映当前的违约概率</li>
+<li>B. 更稳定，但在经济下行时会低估当前的违约概率</li>
+<li>C. 只适用于主权评级</li>
+<li>D. 完全基于股价等市场数据</li>
+</ul>
+<p><strong>12.</strong> 关于主权违约，以下哪项正确？</p>
+<ul>
+<li>A. 一国不可能对本币债务违约，因为可以印钞</li>
+<li>B. 外币债务违约的后果比本币债务轻</li>
+<li>C. 各国对本币债务的违约在历史上也发生过，尽管可以印钞，因为通胀的代价可能更高</li>
+<li>D. 主权违约后债权人可以像对待企业一样对其破产清算</li>
+</ul>
+<p><strong>13.</strong> 某国 5 年期美元债相对美国国债的利差为 3%，假设违约时的回收率为 40%。市场隐含的年违约概率最接近：</p>
+<ul>
+<li>A. 1.2%</li>
+<li>B. 3.0%</li>
+<li>C. 7.5%</li>
+<li>D. 5.0%</li>
+</ul>
+<p><strong>14.</strong> 一笔贷款的违约敞口为 500 万元，违约概率为 2%，违约损失率为 60%（视为常数）。预期损失和损失的标准差分别是：</p>
+<ul>
+<li>A. 6 万元，6 万元</li>
+<li>B. 6 万元，42 万元</li>
+<li>C. 10 万元，42 万元</li>
+<li>D. 6 万元，70 万元</li>
+</ul>
+<p><strong>15.</strong> 某贷款组合的违约概率为 1%，资产相关系数为 0.2。已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.01</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>2.326</mn></mrow><annotation encoding="application/x-tex">N^{-1}(0.01) = -2.326</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.999</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3.090</mn></mrow><annotation encoding="application/x-tex">N^{-1}(0.999) = 3.090</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1.056</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.1455</mn></mrow><annotation encoding="application/x-tex">N(-1.056) = 0.1455</annotation></semantics></math>。按 Vasicek 模型，99.9% 置信水平下的最坏情形违约率（WCDR）最接近：</p>
+<ul>
+<li>A. 1.0%</li>
+<li>B. 3.1%</li>
+<li>C. 9.9%</li>
+<li>D. 14.6%</li>
+</ul>
+<p><strong>16.</strong> 组合由两笔贷款组成，每笔损失的标准差都是 100 万元，两者损失的相关系数为 0.25。组合损失的标准差最接近：</p>
+<ul>
+<li>A. 158 万元</li>
+<li>B. 141 万元</li>
+<li>C. 100 万元</li>
+<li>D. 200 万元</li>
+</ul>
+<p><strong>17.</strong> 某银行过去三年的总收入分别为 100、−20、80（亿元）。按基本指标法（系数 15%），操作风险资本是：</p>
+<ul>
+<li>A. 8.0 亿元</li>
+<li>B. 9.0 亿元</li>
+<li>C. 27.0 亿元</li>
+<li>D. 13.5 亿元</li>
+</ul>
+<p><strong>18.</strong> 巴塞尔委员会对操作风险的定义：</p>
+<ul>
+<li>A. 包括法律风险，不包括战略风险和声誉风险</li>
+<li>B. 包括战略风险和声誉风险，不包括法律风险</li>
+<li>C. 包括法律风险、战略风险和声誉风险</li>
+<li>D. 只包括内部欺诈和外部欺诈</li>
+</ul>
+<p><strong>19.</strong> 反向压力测试（reverse stress testing）是指：</p>
+<ul>
+<li>A. 把历史上的危机情景按相反的方向施加到组合上</li>
+<li>B. 用更高的置信水平重新计算 VaR</li>
+<li>C. 由监管机构指定情景，银行计算损失</li>
+<li>D. 从“机构无法存续”这类结果出发，倒推什么样的情景会导致这一结果</li>
+</ul>
+<p><strong>20.</strong> 与 VaR 相比，压力测试的特点是：</p>
+<ul>
+<li>A. 给出损失的概率</li>
+<li>B. 主要依赖近期的历史数据</li>
+<li>C. 关注少数极端但可能发生的情景，通常不给出发生的概率</li>
+<li>D. 只适用于市场风险</li>
+</ul>
+<p><strong>21.</strong> 6 个月期零息债券的价格为 98.50（面值 100）。一只 1 年期、票息率 5%、每半年付息的债券价格为 100.40。1 年期的折现因子最接近：</p>
+<ul>
+<li>A. 0.9500</li>
+<li>B. 0.9555</li>
+<li>C. 0.9795</li>
+<li>D. 0.9850</li>
+</ul>
+<p><strong>22.</strong> 某债券的市场价格低于用其他债券复制其现金流的组合的成本。套利者应该：</p>
+<ul>
+<li>A. 买入该债券，卖出复制组合</li>
+<li>B. 卖出该债券，买入复制组合</li>
+<li>C. 同时买入两者</li>
+<li>D. 无法套利，因为现金流相同</li>
+</ul>
+<p><strong>23.</strong> 1 年期和 1.5 年期的即期利率分别为 3.0% 和 3.4%（均为半年复利）。1 年后开始的 6 个月远期利率（半年复利，年化）最接近：</p>
+<ul>
+<li>A. 3.20%</li>
+<li>B. 3.40%</li>
+<li>C. 3.80%</li>
+<li>D. 4.20%</li>
+</ul>
+<p><strong>24.</strong> 6 个月和 1 年的折现因子分别为 0.990 和 0.975。每半年付息的 1 年期平价利率（par rate）最接近：</p>
+<ul>
+<li>A. 2.50%</li>
+<li>B. 2.54%</li>
+<li>C. 2.56%</li>
+<li>D. 5.09%</li>
+</ul>
+<p><strong>25.</strong> 一只债券的票息率高于到期收益率。该债券：</p>
+<ul>
+<li>A. 折价交易，随到期日临近价格上升</li>
+<li>B. 平价交易</li>
+<li>C. 溢价交易，其他条件不变时随到期日临近价格向面值回落</li>
+<li>D. 溢价交易，随到期日临近价格继续上升</li>
+</ul>
+<p><strong>26.</strong> 投资者以 98 元买入债券，6 个月后收到票息 2 元，并以 99.5 元卖出。6 个月的已实现回报率最接近：</p>
+<ul>
+<li>A. 1.53%</li>
+<li>B. 2.04%</li>
+<li>C. 3.52%</li>
+<li>D. 3.57%</li>
+</ul>
+<p><strong>27.</strong> 一只永续债每年支付票息 5 元，收益率为 4%（按年复利）。其价格是：</p>
+<ul>
+<li>A. 80 元</li>
+<li>B. 100 元</li>
+<li>C. 120 元</li>
+<li>D. 125 元</li>
+</ul>
+<p><strong>28.</strong> 交易员持有面值 1000 万美元的债券多头，每 100 面值的 DV01 为 0.08。用每 100 面值 DV01 为 0.05 的国债对冲，应卖空的面值是：</p>
+<ul>
+<li>A. 625 万美元</li>
+<li>B. 1000 万美元</li>
+<li>C. 1600 万美元</li>
+<li>D. 4000 万美元</li>
+</ul>
+<p><strong>29.</strong> 某债券的久期为 7，凸性为 60。收益率下降 1% 时，价格变动的百分比最接近：</p>
+<ul>
+<li>A. +6.7%</li>
+<li>B. +7.0%</li>
+<li>C. +7.3%</li>
+<li>D. +7.6%</li>
+</ul>
+<p><strong>30.</strong> 某债券当前价格为 100.00。收益率上升 20 个基点时价格为 98.90，下降 20 个基点时为 101.12。有效久期最接近：</p>
+<ul>
+<li>A. 2.22</li>
+<li>B. 5.55</li>
+<li>C. 11.10</li>
+<li>D. 55.5</li>
+</ul>
+<p><strong>31.</strong> 关于关键利率 01（KR01），以下哪项正确？</p>
+<ul>
+<li>A. 各关键利率的 KR01 之和近似等于平行移动下的 DV01</li>
+<li>B. 它假设收益率曲线只能平行移动</li>
+<li>C. 它只适用于零息债券</li>
+<li>D. 关键利率的个数越多，套保所需的工具越少</li>
+</ul>
+<p><strong>32.</strong> 对各期限利率的变动做主成分分析，解释力最强的第一个主成分通常对应：</p>
+<ul>
+<li>A. 曲线曲率的变化</li>
+<li>B. 曲线斜率的变化</li>
+<li>C. 各期限利率大致同向同幅的水平变动</li>
+<li>D. 短端利率的单独变动</li>
+</ul>
+<p><strong>33.</strong> 某组合对 5 年期关键利率的 KR01 为 1200 美元。用于套保的债券每 100 面值对 5 年期关键利率的 KR01 为 0.045，对其他关键利率的敞口为零。应卖空的面值最接近：</p>
+<ul>
+<li>A. 267 万美元</li>
+<li>B. 120 万美元</li>
+<li>C. 54 万美元</li>
+<li>D. 2667 万美元</li>
+</ul>
+<p><strong>34.</strong> 股票现价 50 元，1 年后要么涨到 60 元，要么跌到 40 元。无风险利率为 5%。行权价 52 元的 1 年期欧式看涨期权的价格最接近：</p>
+<ul>
+<li>A. 3.81 元</li>
+<li>B. 4.00 元</li>
+<li>C. 5.03 元</li>
+<li>D. 4.78 元</li>
+</ul>
+<p><strong>35.</strong> 沿用上题。构造无风险组合时，每卖出 1 份看涨期权需要买入的股票数量是：</p>
+<ul>
+<li>A. 0.2 股</li>
+<li>B. 0.4 股</li>
+<li>C. 0.5 股</li>
+<li>D. 0.8 股</li>
+</ul>
+<p><strong>36.</strong> 用波动率构造二叉树：年波动率为 30%，每步时长为 3 个月。上涨因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 最接近：</p>
+<ul>
+<li>A. 1.0779</li>
+<li>B. 1.1618</li>
+<li>C. 1.3000</li>
+<li>D. 1.3499</li>
+</ul>
+<p><strong>37.</strong> 某无股息股票现价 50 元。行权价 50 元、6 个月后到期的欧式看涨期权，无风险利率为 5%，已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5909</mn></mrow><annotation encoding="application/x-tex">N(d_1) = 0.5909</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5211</mn></mrow><annotation encoding="application/x-tex">N(d_2) = 0.5211</annotation></semantics></math>。该期权的 BSM 价格最接近：</p>
+<ul>
+<li>A. 3.49 元</li>
+<li>B. 4.13 元</li>
+<li>C. 4.77 元</li>
+<li>D. 5.36 元</li>
+</ul>
+<p><strong>38.</strong> 用 BSM 模型给支付连续股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> 的股票指数期权定价时，正确的调整是：</p>
+<ul>
+<li>A. 把无风险利率换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>+</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">r + q</annotation></semantics></math></li>
+<li>B. 把行权价换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">Ke^{-qT}</annotation></semantics></math></li>
+<li>C. 不需要调整，股息不影响欧式期权的价格</li>
+<li>D. 把股价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0e^{-qT}</annotation></semantics></math></li>
+</ul>
+<p><strong>39.</strong> 某机构卖出了 1000 份看涨期权，每份对应 1 股，Delta 为 0.6。要使头寸 Delta 中性，应该：</p>
+<ul>
+<li>A. 买入 600 股股票</li>
+<li>B. 卖出 600 股股票</li>
+<li>C. 买入 1000 股股票</li>
+<li>D. 买入 400 股股票</li>
+</ul>
+<p><strong>40.</strong> 某组合目前 Delta 中性，Gamma 为 −3000。市场上可交易的期权 Delta 为 0.5，Gamma 为 1.5。要使组合同时达到 Gamma 中性和 Delta 中性，应该：</p>
+<ul>
+<li>A. 买入 2000 份期权，再买入 1000 股股票</li>
+<li>B. 卖出 2000 份期权，再买入 1000 股股票</li>
+<li>C. 买入 2000 份期权，再卖出 1000 股股票</li>
+<li>D. 买入 4500 份期权，再卖出 2250 股股票</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. A。</strong>（VRM 1）累计概率在损失 10 万元处达到 98%，首次超过 97%，VaR 为 10 万元。最差的 3% 由 2% 的 50 万元和 1% 的 10 万元组成，ES <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.02</mn><mo>×</mo><mn>50</mn><mo>+</mo><mn>0.01</mn><mo>×</mo><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.03</mn><mo>=</mo><mn>36.7</mn></mrow><annotation encoding="application/x-tex">= (0.02 \times 50 + 0.01 \times 10)/0.03 = 36.7</annotation></semantics></math> 万元。</p>
+<p><strong>2. D。</strong>（VRM 1）VaR 可能出现“组合的 VaR 大于各部分 VaR 之和”，违反次可加性。预期亏损满足全部四条公理。</p>
+<p><strong>3. A。</strong>（VRM 1）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.326</mn><mo>×</mo><mn>1.2</mn><mi>%</mi><mo>×</mo><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 亿</mtext></mrow><mo>=</mo><mn>279</mn></mrow><annotation encoding="application/x-tex">2.326 \times 1.2\% \times 1 \text{ 亿} = 279</annotation></semantics></math> 万元。B 用了 95% 的分位数；D 多乘了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>10</mn></msqrt><annotation encoding="application/x-tex">\sqrt{10}</annotation></semantics></math>。</p>
+<p><strong>4. B。</strong>（VRM 2）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mo>×</mo><mn>1</mn><mi>%</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">500 \times 1\% = 5</annotation></semantics></math>，取第 5 大的损失。</p>
+<p><strong>5. C。</strong>（VRM 2）空头的 Gamma 为负，修正项要加上：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.6</mn><mo>×</mo><mn>3</mn><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>0.04</mn><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5000</mn><mo>×</mo><mn>1.98</mn><mo>=</mo><mn>9900</mn></mrow><annotation encoding="application/x-tex">5000 \times (0.6 \times 3 + \frac{1}{2} \times 0.04 \times 3^2) = 5000 \times 1.98 = 9900</annotation></semantics></math> 元。B 是 delta-normal 的结果；A 是多头的结果。</p>
+<p><strong>6. B。</strong>（VRM 2）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mo>×</mo><msqrt><mn>10</mn></msqrt><mo>=</mo><mn>632</mn></mrow><annotation encoding="application/x-tex">200 \times \sqrt{10} = 632</annotation></semantics></math> 万元。D 直接乘了 10。</p>
+<p><strong>7. A。</strong>（VRM 3）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>0.94</mn><mo>×</mo><msup><mn>0.01</mn><mn>2</mn></msup><mo>+</mo><mn>0.06</mn><mo>×</mo><msup><mn>0.02</mn><mn>2</mn></msup><mo>=</mo><mn>0.000118</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = 0.94 \times 0.01^2 + 0.06 \times 0.02^2 = 0.000118</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>1.09</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 1.09\%</annotation></semantics></math>。B 是对两个波动率直接加权（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.94</mn><mo>×</mo><mn>1</mn><mi>%</mi><mo>+</mo><mn>0.06</mn><mo>×</mo><mn>2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.94 \times 1\% + 0.06 \times 2\%</annotation></semantics></math>），应当对方差加权。</p>
+<p><strong>8. D。</strong>（VRM 3）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>L</mi></msub><mo>=</mo><mi>ω</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo>−</mo><mi>β</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.000002</mn><mi>/</mi><mn>0.02</mn><mo>=</mo><mn>0.0001</mn></mrow><annotation encoding="application/x-tex">V_L = \omega/(1 - \alpha - \beta) = 0.000002/0.02 = 0.0001</annotation></semantics></math>，波动率为 1%。</p>
+<p><strong>9. B。</strong>（VRM 3）EWMA 相当于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\omega = 0</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta = 1</annotation></semantics></math> 的 GARCH(1,1)，没有长期均值可回复。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">\alpha + \beta</annotation></semantics></math> 越接近 1 持续性越强。EWMA 的权重按指数递减。</p>
+<p><strong>10. A。</strong>（VRM 4）第 2 年的无条件违约概率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>%</mi><mo>−</mo><mn>2</mn><mi>%</mi><mo>=</mo><mn>3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">5\% - 2\% = 3\%</annotation></semantics></math>；条件概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>3</mn><mi>%</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>2</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3.06</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 3\%/(1 - 2\%) = 3.06\%</annotation></semantics></math>。B 是无条件概率。</p>
+<p><strong>11. B。</strong>（VRM 4）跨周期评级着眼于整个周期的平均水平，较稳定；时点评级反映当前状况，波动大。</p>
+<p><strong>12. C。</strong>（VRM 5）本币债务违约确实发生过。印钞会带来高通胀和货币贬值，有时政府宁可违约。主权没有破产清算机制。</p>
+<p><strong>13. D。</strong>（VRM 5）利差 ≈ 违约概率 ×（1 − 回收率），违约概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≈</mo><mn>3</mn><mi>%</mi><mi>/</mi><mn>0.6</mn><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\approx 3\%/0.6 = 5\%</annotation></semantics></math>。C 除以了回收率。</p>
+<p><strong>14. B。</strong>（VRM 6）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>L</mi><mo>=</mo><mn>2</mn><mi>%</mi><mo>×</mo><mn>60</mn><mi>%</mi><mo>×</mo><mn>500</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">EL = 2\% \times 60\% \times 500 = 6</annotation></semantics></math> 万元；标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msqrt><mrow><mn>0.02</mn><mo>×</mo><mn>0.98</mn></mrow></msqrt><mo>×</mo><mn>60</mn><mi>%</mi><mo>×</mo><mn>500</mn><mo>=</mo><mn>0.14</mn><mo>×</mo><mn>300</mn><mo>=</mo><mn>42</mn></mrow><annotation encoding="application/x-tex">= \sqrt{0.02 \times 0.98} \times 60\% \times 500 = 0.14 \times 300 = 42</annotation></semantics></math> 万元。D 忘了乘违约损失率。</p>
+<p><strong>15. D。</strong>（VRM 6）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mi>−</mi><mn>2.326</mn><mo>+</mo><msqrt><mn>0.2</mn></msqrt><mo>×</mo><mn>3.090</mn></mrow><msqrt><mn>0.8</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>−</mi><mn>2.326</mn><mo>+</mo><mn>1.382</mn></mrow><mn>0.894</mn></mfrac></mstyle><mo>=</mo><mi>−</mi><mn>1.056</mn></mrow><annotation encoding="application/x-tex">\dfrac{-2.326 + \sqrt{0.2} \times 3.090}{\sqrt{0.8}} = \dfrac{-2.326 + 1.382}{0.894} = -1.056</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>C</mi><mi>D</mi><mi>R</mi><mo>=</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1.056</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>14.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">WCDR = N(-1.056) = 14.6\%</annotation></semantics></math>。最坏情形的违约率是平均水平的十几倍。</p>
+<p><strong>16. A。</strong>（VRM 6）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><msup><mn>100</mn><mn>2</mn></msup><mo>+</mo><msup><mn>100</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.25</mn><mo>×</mo><mn>100</mn><mo>×</mo><mn>100</mn></mrow></msqrt><mo>=</mo><msqrt><mn>25000</mn></msqrt><mo>=</mo><mn>158</mn></mrow><annotation encoding="application/x-tex">\sqrt{100^2 + 100^2 + 2 \times 0.25 \times 100 \times 100} = \sqrt{25000} = 158</annotation></semantics></math> 万元。B 是相关系数为 0 的结果；D 是相关系数为 1 的结果。</p>
+<p><strong>17. D。</strong>（VRM 7）只计总收入为正的年份：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mo>+</mo><mn>80</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>×</mo><mn>15</mn><mi>%</mi><mo>=</mo><mn>13.5</mn></mrow><annotation encoding="application/x-tex">(100 + 80)/2 \times 15\% = 13.5</annotation></semantics></math> 亿元。B 的分母用了 3 年；A 把负数也算了进去。</p>
+<p><strong>18. A。</strong>（VRM 7）操作风险是由不完善或有问题的内部流程、人员、系统或外部事件造成损失的风险，包括法律风险，不包括战略风险和声誉风险。</p>
+<p><strong>19. D。</strong>（VRM 8）普通压力测试是“给定情景求损失”，反向压力测试是“给定结果找情景”，用来发现机构没有想到的脆弱点。</p>
+<p><strong>20. C。</strong>（VRM 8）压力测试回答“如果发生某种情况会损失多少”，不依赖近期数据，通常不附带概率，是对 VaR 的补充。</p>
+<p><strong>21. B。</strong>（VRM 9）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.985</mn></mrow><annotation encoding="application/x-tex">d(0.5) = 0.985</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.5</mn><mo>×</mo><mn>0.985</mn><mo>+</mo><mn>102.5</mn><mo>×</mo><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>100.40</mn></mrow><annotation encoding="application/x-tex">2.5 \times 0.985 + 102.5 \times d(1) = 100.40</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>100.40</mn><mo>−</mo><mn>2.4625</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>102.5</mn><mo>=</mo><mn>0.9555</mn></mrow><annotation encoding="application/x-tex">d(1) = (100.40 - 2.4625)/102.5 = 0.9555</annotation></semantics></math>。</p>
+<p><strong>22. A。</strong>（VRM 9）一价定律：现金流相同的两样东西价格应相同。买便宜的、卖贵的，现金流相互抵消，差价即利润。</p>
+<p><strong>23. D。</strong>（VRM 10）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mstyle displaystyle="true"><mfrac><msup><mn>1.017</mn><mn>3</mn></msup><msup><mn>1.015</mn><mn>2</mn></msup></mfrac></mstyle><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>×</mo><mn>2</mn><mo>=</mo><mn>0.02101</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4.20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\left(\dfrac{1.017^3}{1.015^2} - 1\right) \times 2 = 0.02101 \times 2 = 4.20\%</annotation></semantics></math>。A 是两个即期利率的平均。远期利率应高于较长期限的即期利率。</p>
+<p><strong>24. B。</strong>（VRM 10）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mn>2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.975</mn><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mn>0.990</mn><mo>+</mo><mn>0.975</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>0.05</mn><mn>1.965</mn></mfrac></mstyle><mo>=</mo><mn>2.54</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\dfrac{2 \times (1 - 0.975)}{0.990 + 0.975} = \dfrac{0.05}{1.965} = 2.54\%</annotation></semantics></math>。D 多乘了一个 2。</p>
+<p><strong>25. C。</strong>（VRM 11）票息率高于收益率时溢价交易；到期时价格等于面值，所以收益率不变时价格逐步向面值回落（pull to par）。</p>
+<p><strong>26. D。</strong>（VRM 11）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>99.5</mn><mo>+</mo><mn>2</mn><mo>−</mo><mn>98</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>98</mn><mo>=</mo><mn>3.57</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(99.5 + 2 - 98)/98 = 3.57\%</annotation></semantics></math>。A 只算了价差；C 的分母用了卖出价。</p>
+<p><strong>27. D。</strong>（VRM 11）永续年金的价格 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>5</mn><mi>/</mi><mn>0.04</mn><mo>=</mo><mn>125</mn></mrow><annotation encoding="application/x-tex">= 5/0.04 = 125</annotation></semantics></math> 元。</p>
+<p><strong>28. C。</strong>（VRM 12）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1000</mn><mo>×</mo><mn>0.08</mn><mi>/</mi><mn>0.05</mn><mo>=</mo><mn>1600</mn></mrow><annotation encoding="application/x-tex">1000 \times 0.08/0.05 = 1600</annotation></semantics></math> 万美元。A 把比例弄反了。</p>
+<p><strong>29. C。</strong>（VRM 12）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>7</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.01</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>60</mn><mo>×</mo><msup><mn>0.01</mn><mn>2</mn></msup><mo>=</mo><mn>7</mn><mi>%</mi><mo>+</mo><mn>0.3</mn><mi>%</mi><mo>=</mo><mn>7.3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">-7 \times (-0.01) + \frac{1}{2} \times 60 \times 0.01^2 = 7\% + 0.3\% = 7.3\%</annotation></semantics></math>。B 没加凸性；D 漏了系数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>1</mn><mn>2</mn></mfrac><annotation encoding="application/x-tex">\frac{1}{2}</annotation></semantics></math>；A 把凸性项减掉了。</p>
+<p><strong>30. B。</strong>（VRM 12）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>101.12</mn><mo>−</mo><mn>98.90</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>×</mo><mn>100</mn><mo>×</mo><mn>0.002</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2.22</mn><mi>/</mi><mn>0.4</mn><mo>=</mo><mn>5.55</mn></mrow><annotation encoding="application/x-tex">(101.12 - 98.90)/(2 \times 100 \times 0.002) = 2.22/0.4 = 5.55</annotation></semantics></math>。C 的分母漏了 2。</p>
+<p><strong>31. A。</strong>（VRM 13）所有关键利率同时移动 1 个基点，合起来近似于平行移动，所以各 KR01 之和近似等于 DV01。KR01 的用途正是处理非平行移动；关键利率越多，套保需要的工具越多。</p>
+<p><strong>32. C。</strong>（VRM 13）三个主成分依次是水平、斜率和曲率，其中水平因子解释了利率变动的绝大部分。</p>
+<p><strong>33. A。</strong>（VRM 13）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1200</mn><mi>/</mi><mn>0.045</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>2</mn><mspace width="0.167em"></mspace><mn>666</mn><mspace width="0.167em"></mspace><mn>667</mn></mrow><annotation encoding="application/x-tex">1200/0.045 \times 100 = 2\,666\,667</annotation></semantics></math> 美元，约 267 万美元。</p>
+<p><strong>34. D。</strong>（VRM 14）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1.2</mn></mrow><annotation encoding="application/x-tex">u = 1.2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">d = 0.8</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>e</mi><mn>0.05</mn></msup><mo>−</mo><mn>0.8</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.4</mn><mo>=</mo><mn>0.6282</mn></mrow><annotation encoding="application/x-tex">p = (e^{0.05} - 0.8)/0.4 = 0.6282</annotation></semantics></math>。上涨时收益 8 元，下跌时 0。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn></mrow></msup><mo>×</mo><mn>0.6282</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>4.78</mn></mrow><annotation encoding="application/x-tex">c = e^{-0.05} \times 0.6282 \times 8 = 4.78</annotation></semantics></math> 元。C 没有折现；A 把上涨和下跌的概率都当成了 50%。</p>
+<p><strong>35. B。</strong>（VRM 14）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>8</mn><mo>−</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>60</mn><mo>−</mo><mn>40</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">\Delta = (8 - 0)/(60 - 40) = 0.4</annotation></semantics></math>。</p>
+<p><strong>36. B。</strong>（VRM 14）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mn>0.30</mn><mo>×</mo><msqrt><mn>0.25</mn></msqrt></mrow></msup><mo>=</mo><msup><mi>e</mi><mn>0.15</mn></msup><mo>=</mo><mn>1.1618</mn></mrow><annotation encoding="application/x-tex">u = e^{\sigma\sqrt{\Delta t}} = e^{0.30 \times \sqrt{0.25}} = e^{0.15} = 1.1618</annotation></semantics></math>。D 用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mn>0.30</mn></msup><annotation encoding="application/x-tex">e^{0.30}</annotation></semantics></math>，没有乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{\Delta t}</annotation></semantics></math>。</p>
+<p><strong>37. B。</strong>（VRM 15）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>50</mn><mo>×</mo><mn>0.5909</mn><mo>−</mo><mn>50</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.025</mn></mrow></msup><mo>×</mo><mn>0.5211</mn><mo>=</mo><mn>29.545</mn><mo>−</mo><mn>25.412</mn><mo>=</mo><mn>4.13</mn></mrow><annotation encoding="application/x-tex">c = 50 \times 0.5909 - 50e^{-0.025} \times 0.5211 = 29.545 - 25.412 = 4.13</annotation></semantics></math> 元。A 没有对行权价折现（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>29.545</mn><mo>−</mo><mn>26.055</mn></mrow><annotation encoding="application/x-tex">29.545 - 26.055</annotation></semantics></math>）。</p>
+<p><strong>38. D。</strong>（VRM 15）持有期权的人拿不到股息，相当于买入的是扣除股息后的股票，所以把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0e^{-qT}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math> 中的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 相应换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>−</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">r - q</annotation></semantics></math>。</p>
+<p><strong>39. A。</strong>（VRM 16）卖出看涨期权的 Delta 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1000</mn><mo>×</mo><mn>0.6</mn><mo>=</mo><mi>−</mi><mn>600</mn></mrow><annotation encoding="application/x-tex">-1000 \times 0.6 = -600</annotation></semantics></math>，买入 600 股股票对冲。</p>
+<p><strong>40. C。</strong>（VRM 16）先用期权把 Gamma 补到零：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3000</mn><mi>/</mi><mn>1.5</mn><mo>=</mo><mn>2000</mn></mrow><annotation encoding="application/x-tex">3000/1.5 = 2000</annotation></semantics></math> 份，买入。买入后 Delta 增加 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2000</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>1000</mn></mrow><annotation encoding="application/x-tex">2000 \times 0.5 = 1000</annotation></semantics></math>，再卖出 1000 股股票恢复 Delta 中性。股票的 Gamma 为零，不会破坏 Gamma 中性。</p>
+</details>
+
+</article>
+
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

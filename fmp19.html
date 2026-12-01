@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 19　利率期货（Interest Rate Futures）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp19.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html" class="current" aria-current="page">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-19-利率期货interest-rate-futures">FMP 19　利率期货（Interest Rate Futures）</h1>
+<p>建议用时：3.5 小时（读讲义 120 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>掌握三种计息日惯例（day count convention），计算应计利息。</li>
+<li>理解国库券的贴现率报价，以及国债报价中净价与全价的关系。</li>
+<li>说明美国国债期货的交割机制：转换因子（conversion factor）、最便宜可交割券（cheapest-to-deliver，CTD）和空方的各种选择权。</li>
+<li>计算国债期货的理论价格。</li>
+<li>掌握欧洲美元期货和 SOFR 期货的报价方式与盈亏计算。</li>
+<li>理解期货利率与远期利率之间的凸性调整（convexity adjustment）。</li>
+<li>计算基于久期的套期保值比率，并说明其局限。</li>
+</ol>
+<p>考试重点是应计利息的计算、转换因子和最便宜可交割券的判断、短期利率期货的盈亏、基于久期的套保合约数。本章计算题多，每类计算都有固定的步骤。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-计息日惯例">1. 计息日惯例</h3>
+<p>计息日惯例规定两个付息日之间的利息如何按天数分摊，写成“X/Y”：X 是计算两个日期之间天数的方法，Y 是计算参考期间总天数的方法。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">应计利息</mtext><mo>=</mo><mtext mathvariant="normal">参考期间的利息</mtext><mo>×</mo><mfrac><mtext mathvariant="normal">上一付息日到结算日的天数</mtext><mtext mathvariant="normal">参考期间的天数</mtext></mfrac></mrow><annotation encoding="application/x-tex">\text{应计利息} = \text{参考期间的利息} \times \frac{\text{上一付息日到结算日的天数}}{\text{参考期间的天数}}</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>惯例</th>
+<th>天数怎么数</th>
+<th>适用（美国市场）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>实际天数/实际天数（actual/actual）</td>
+<td>分子、分母都用日历上的实际天数</td>
+<td>中长期国债</td>
+</tr>
+<tr>
+<td>30/360</td>
+<td>假设每月 30 天、每年 360 天</td>
+<td>公司债、市政债</td>
+</tr>
+<tr>
+<td>实际天数/360（actual/360）</td>
+<td>分子用实际天数，一年按 360 天</td>
+<td>货币市场工具：国库券、LIBOR、SOFR、回购</td>
+</tr>
+</tbody>
+</table></div>
+<p>实际天数/360 意味着一整年（365 天）的利息是报价利率的 365/360 倍。</p>
+<h3 id="2-报价方式">2. 报价方式</h3>
+<p><strong>国库券</strong>（Treasury bill）：按贴现率（discount rate）报价。设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> 是报价（年化贴现率，以百分数表示），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 是剩余的日历天数，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> 是每 100 面值的现金价格：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mfrac><mn>360</mn><mi>n</mi></mfrac><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mo>−</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mspace width="1.0em"></mspace><mo>⇔</mo><mspace width="1.0em"></mspace><mi>Y</mi><mo>=</mo><mn>100</mn><mo>−</mo><mi>P</mi><mo>×</mo><mfrac><mi>n</mi><mn>360</mn></mfrac></mrow><annotation encoding="application/x-tex">P = \frac{360}{n}(100 - Y)\quad\Longleftrightarrow\quad Y = 100 - P \times \frac{n}{360}</annotation></semantics></math></p>
+<p>贴现率是利息除以<strong>面值</strong>，而不是除以买入价格，所以它低于真实的收益率。</p>
+<p><strong>中长期国债</strong>（Treasury note、Treasury bond）：</p>
+<ul>
+<li>报价以面值 100 为基础，小数部分用 1/32 表示。“95-16”表示 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>95</mn><mo>+</mo><mn>16</mn><mi>/</mi><mn>32</mn><mo>=</mo><mn>95.50</mn></mrow><annotation encoding="application/x-tex">95 + 16/32 = 95.50</annotation></semantics></math>。</li>
+<li>报出的价格是<strong>净价</strong>（clean price，报价 quoted price）。买方实际支付的是<strong>全价</strong>（dirty price，现金价格 cash price）：</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">全价</mtext><mo>=</mo><mtext mathvariant="normal">净价</mtext><mo>+</mo><mtext mathvariant="normal">应计利息</mtext></mrow><annotation encoding="application/x-tex">\text{全价} = \text{净价} + \text{应计利息}</annotation></semantics></math></p>
+<h3 id="3-美国国债期货">3. 美国国债期货</h3>
+<p>在芝加哥商业交易所集团（CME Group）交易，合约面值 10 万美元（2 年期和 3 年期为 20 万美元），报价方式与国债相同。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>合约</th>
+<th>可交割债券的剩余期限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>超长期国债期货（Ultra T-bond）</td>
+<td>25 年以上</td>
+</tr>
+<tr>
+<td>长期国债期货（T-bond）</td>
+<td>15～25 年</td>
+</tr>
+<tr>
+<td>10 年期国债期货</td>
+<td>6.5～10 年</td>
+</tr>
+<tr>
+<td>5 年期国债期货</td>
+<td>约 4 年 2 个月～5 年 3 个月</td>
+</tr>
+</tbody>
+</table></div>
+<p>空方可以在交割月内选择交付任何一只符合条件的债券。不同债券的票息和期限不同，价值相差很大，所以用<strong>转换因子</strong>调整空方收到的金额：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">空方收到的现金</mtext><mo>=</mo><mtext mathvariant="normal">期货结算价</mtext><mo>×</mo><mtext mathvariant="normal">转换因子</mtext><mo>+</mo><mtext mathvariant="normal">应计利息</mtext></mrow><annotation encoding="application/x-tex">\text{空方收到的现金} = \text{期货结算价} \times \text{转换因子} + \text{应计利息}</annotation></semantics></math></p>
+<p><strong>转换因子</strong>：假设所有期限的利率都是 <strong>6%（半年复利）</strong>，这只债券在交割月第一天每 1 元面值的净价。计算时把债券的剩余期限向下取整到最近的 3 个月。</p>
+<ul>
+<li>票息率高于 6% 的债券，转换因子大于 1；低于 6% 的小于 1。</li>
+<li>转换因子在合约存续期内不变。</li>
+</ul>
+<p><strong>最便宜可交割券</strong>：空方交割某只债券的净成本为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">债券报价</mtext><mo>−</mo><mtext mathvariant="normal">期货结算价</mtext><mo>×</mo><mtext mathvariant="normal">转换因子</mtext></mrow><annotation encoding="application/x-tex">\text{债券报价} - \text{期货结算价} \times \text{转换因子}</annotation></semantics></math></p>
+<p>净成本最小的那只就是 CTD。（买债券要付的应计利息和交割时收到的应计利息相互抵消，所以比较时只用净价。）</p>
+<p><strong>影响 CTD 的因素</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>市场情况</th>
+<th>CTD 倾向于</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>收益率高于 6%</td>
+<td>低票息、长期限的债券</td>
+</tr>
+<tr>
+<td>收益率低于 6%</td>
+<td>高票息、短期限的债券</td>
+</tr>
+<tr>
+<td>收益率曲线向上倾斜</td>
+<td>长期限的债券</td>
+</tr>
+<tr>
+<td>收益率曲线向下倾斜</td>
+<td>短期限的债券</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>空方的选择权</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>选择权</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>品质选择权（quality option）</td>
+<td>选择交割哪一只债券</td>
+</tr>
+<tr>
+<td>时机选择权（timing option）</td>
+<td>在交割月内选择哪一天交割</td>
+</tr>
+<tr>
+<td>百搭牌选择权（wild card play）</td>
+<td>期货在下午 2 点（芝加哥时间）收盘并定出结算价，但空方可以等到当晚 8 点才发出交割通知，而国债现货下午 4 点之后仍在交易。如果 2 点后债券价格下跌，空方可以按较低的价格买入债券，再按 2 点的结算价交割</td>
+</tr>
+</tbody>
+</table></div>
+<p>这些选择权都属于空方，对空方有价值，因此期货价格<strong>低于</strong>没有这些选择权时的水平。</p>
+<h3 id="4-国债期货的理论价格">4. 国债期货的理论价格</h3>
+<p>如果已知 CTD 和交割日，国债期货就是一份标的资产有已知收入的期货：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>I</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">F_0 = (S_0 - I)\,e^{rT}</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math>：CTD 今天的<strong>全价</strong>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>：期货存续期内债券付息的现值。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 期限的无风险利率（连续复利）。</li>
+</ul>
+<p>算出的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mn>0</mn></msub><annotation encoding="application/x-tex">F_0</annotation></semantics></math> 是期货的全价。再减去交割时的应计利息得到净价，除以转换因子，才是期货的报价。</p>
+<h3 id="5-短期利率期货">5. 短期利率期货</h3>
+<p><strong>欧洲美元期货</strong>（Eurodollar futures）：标的是未来某 3 个月的美元 LIBOR，名义本金 100 万美元。</p>
+<ul>
+<li>报价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mn>100</mn><mo>−</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">Q = 100 - R</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> 是以百分数表示的 3 个月利率（年化，实际天数/360，季度复利）。</li>
+<li>利率每变动 1 个基点，合约价值变动 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>0.0001</mn><mo>×</mo><mn>0.25</mn><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">1\,000\,000 \times 0.0001 \times 0.25 = 25</annotation></semantics></math> 美元。</li>
+<li>合约价格 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>10</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">[</mo><mn>100</mn><mo>−</mo><mn>0.25</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mo>−</mo><mi>Q</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">= 10\,000 \times [100 - 0.25 \times (100 - Q)]</annotation></semantics></math>。</li>
+<li>到期时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> 等于当天实际的 3 个月 LIBOR，现金结算。</li>
+<li>利率上升则报价下跌：<strong>多头在利率下降时获利，空头在利率上升时获利</strong>。</li>
+</ul>
+<p>随着 LIBOR 退出，欧洲美元期货已于 2023 年停止交易，持仓转换成了 SOFR 期货。考题里仍可能出现欧洲美元期货，计算方法如上。</p>
+<p><strong>SOFR 期货</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>3 个月 SOFR 期货</th>
+<th>1 个月 SOFR 期货</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>报价</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">100 - R</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">100 - R</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> 的含义</td>
+<td>参考季度内每日 SOFR <strong>复利</strong>得到的年化利率</td>
+<td>合约月份内每日 SOFR 的<strong>算术平均</strong></td>
+</tr>
+<tr>
+<td>1 个基点的价值</td>
+<td>25 美元</td>
+<td>41.67 美元</td>
+</tr>
+<tr>
+<td>何时最终结算</td>
+<td>参考期间<strong>结束</strong>时</td>
+<td>合约月份结束时</td>
+</tr>
+</tbody>
+</table></div>
+<p>与欧洲美元期货的关键区别：欧洲美元期货在 3 个月计息期<strong>开始</strong>时结算（LIBOR 当时已知）；3 个月 SOFR 期货要等到这 3 个月<strong>结束</strong>、每日利率全部出来之后才能结算。</p>
+<p><strong>用途</strong>：将来要借款、担心利率上升的一方<strong>卖出</strong>短期利率期货；将来要投资、担心利率下降的一方<strong>买入</strong>。</p>
+<h3 id="6-凸性调整">6. 凸性调整</h3>
+<p>期货利率略高于同期限的远期利率。近似关系（各利率均为连续复利）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">远期利率</mtext><mo>=</mo><mtext mathvariant="normal">期货利率</mtext><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msub><mi>T</mi><mn>1</mn></msub><msub><mi>T</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\text{远期利率} = \text{期货利率} - \frac{1}{2}\sigma^2 T_1 T_2</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math>：期货合约的到期时间；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math>：期货标的利率所覆盖期间的结束时间（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>2</mn></msub><mo>=</mo><msub><mi>T</mi><mn>1</mn></msub><mo>+</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">T_2 = T_1 + 0.25</annotation></semantics></math>）。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>：短期利率一年变动的标准差。</li>
+<li>期限越长，调整越大；一两年以内的合约可以忽略。</li>
+</ul>
+<h3 id="7-基于久期的套期保值">7. 基于久期的套期保值</h3>
+<p>设被对冲组合（或资产）在套保到期日的远期价值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>、久期为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>P</mi></msub><annotation encoding="application/x-tex">D_P</annotation></semantics></math>；一份期货合约的价值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>F</mi></msub><annotation encoding="application/x-tex">V_F</annotation></semantics></math>，期货标的资产在期货到期日的久期为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>F</mi></msub><annotation encoding="application/x-tex">D_F</annotation></semantics></math>。使整体对利率的小幅平行变动不敏感所需的合约数：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mfrac><mrow><mi>P</mi><mo>⋅</mo><msub><mi>D</mi><mi>P</mi></msub></mrow><mrow><msub><mi>V</mi><mi>F</mi></msub><mo>⋅</mo><msub><mi>D</mi><mi>F</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">N^* = \frac{P \cdot D_P}{V_F \cdot D_F}</annotation></semantics></math></p>
+<p>这叫基于久期的套保比率（duration-based hedge ratio），也叫价格敏感性套保比率（price sensitivity hedge ratio）。</p>
+<ul>
+<li>持有债券、担心利率上升：<strong>卖出</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>N</mi><mo>*</mo></msup><annotation encoding="application/x-tex">N^*</annotation></semantics></math> 份期货。</li>
+<li>用国债期货套保时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>F</mi></msub><annotation encoding="application/x-tex">D_F</annotation></semantics></math> 取 CTD 的久期。</li>
+<li>要把组合久期从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>P</mi></msub><annotation encoding="application/x-tex">D_P</annotation></semantics></math> 调整到目标值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>T</mi></msub><annotation encoding="application/x-tex">D_T</annotation></semantics></math>：合约数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>D</mi><mi>T</mi></msub><mo>−</mo><msub><mi>D</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>P</mi></mrow><mrow><msub><mi>D</mi><mi>F</mi></msub><mspace width="0.167em"></mspace><msub><mi>V</mi><mi>F</mi></msub></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{(D_T - D_P)\,P}{D_F\,V_F}</annotation></semantics></math>，负数表示卖出。</li>
+</ul>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-利率期货为什么比商品和股指期货复杂">1. 利率期货为什么比商品和股指期货复杂</h3>
+<p>股指期货的标的只有一个指数，报价就是指数点位。利率期货麻烦在三处：</p>
+<ul>
+<li>债券的报价（净价）不是实际付的钱（全价），中间隔着应计利息，而应计利息又取决于计息日惯例。</li>
+<li>国债期货的标的不是一只债券，而是一篮子可交割债券，空方挑着交。需要转换因子把不同的债券折算到同一个基准上。</li>
+<li>短期利率期货报的是“100 减利率”，价格和利率的方向相反，容易搞反多空。</li>
+</ul>
+<p>这些都是制度性的细节，逻辑并不难，但考试正是在这些细节上出题。</p>
+<h3 id="2-计息日惯例的算例">2. 计息日惯例的算例</h3>
+<p>某债券票息率 8%，每半年付息一次（每次 4 元），付息日为 3 月 1 日和 9 月 1 日。结算日为 7 月 3 日。</p>
+<p><strong>按实际天数/实际天数（国债）</strong>：</p>
+<ul>
+<li>3 月 1 日到 7 月 3 日：3 月剩 31 天（到 4 月 1 日）、4 月 30 天、5 月 31 天、6 月 30 天，到 7 月 1 日共 122 天，再加 2 天，合计 124 天。</li>
+<li>3 月 1 日到 9 月 1 日：184 天。</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">应计利息</mtext><mo>=</mo><mn>4</mn><mo>×</mo><mfrac><mn>124</mn><mn>184</mn></mfrac><mo>=</mo><mn>2.6957</mn></mrow><annotation encoding="application/x-tex">\text{应计利息} = 4 \times \frac{124}{184} = 2.6957</annotation></semantics></math></p>
+<p><strong>按 30/360（公司债）</strong>：</p>
+<ul>
+<li>3 月 1 日到 7 月 3 日：4 个整月 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>×</mi><mspace width="0.222em"></mspace><mn>30</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>122</mn></mrow><annotation encoding="application/x-tex">\times\ 30 + 2 = 122</annotation></semantics></math> 天。</li>
+<li>参考期间：180 天。</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">应计利息</mtext><mo>=</mo><mn>4</mn><mo>×</mo><mfrac><mn>122</mn><mn>180</mn></mfrac><mo>=</mo><mn>2.7111</mn></mrow><annotation encoding="application/x-tex">\text{应计利息} = 4 \times \frac{122}{180} = 2.7111</annotation></semantics></math></p>
+<p>同一只债券、同一天，两种惯例下的应计利息相差约 1.5 分。</p>
+<p>30/360 有一个有名的怪现象：2 月 28 日到 3 月 1 日，按 30/360 算是 3 天，按实际天数是 1 天（非闰年）。在这一天持有公司债能“赚到”3 天的利息，持有国债只有 1 天。</p>
+<p><strong>实际天数/360 的含义</strong>：货币市场工具报价 5%，持有 91 天的利息是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>%</mi><mo>×</mo><mn>91</mn><mi>/</mi><mn>360</mn><mo>=</mo><mn>1.264</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">5\% \times 91/360 = 1.264\%</annotation></semantics></math>；持有整整 365 天的利息是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>%</mi><mo>×</mo><mn>365</mn><mi>/</mi><mn>360</mn><mo>=</mo><mn>5.069</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">5\% \times 365/360 = 5.069\%</annotation></semantics></math>。</p>
+<h3 id="3-净价全价和国库券报价的算例">3. 净价、全价和国库券报价的算例</h3>
+<p><strong>为什么报净价</strong>：全价在付息日会突然下跌一个票息的金额，但这不代表债券变便宜了。净价剔除了应计利息，走势平滑，便于比较。</p>
+<p><strong>算例</strong>：上面那只 8% 票息的国债，7 月 3 日的报价是 102-08。</p>
+<ul>
+<li>净价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>102</mn><mo>+</mo><mn>8</mn><mi>/</mi><mn>32</mn><mo>=</mo><mn>102.25</mn></mrow><annotation encoding="application/x-tex">102 + 8/32 = 102.25</annotation></semantics></math></li>
+<li>全价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>102.25</mn><mo>+</mo><mn>2.6957</mn><mo>=</mo><mn>104.9457</mn></mrow><annotation encoding="application/x-tex">102.25 + 2.6957 = 104.9457</annotation></semantics></math></li>
+<li>面值 10 万美元的债券，买方实际支付 104 945.65 美元。</li>
+</ul>
+<p><strong>国库券</strong>：91 天后到期的国库券，报价（贴现率）为 5%。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>100</mn><mo>−</mo><mn>5</mn><mo>×</mo><mfrac><mn>91</mn><mn>360</mn></mfrac><mo>=</mo><mn>98.7361</mn></mrow><annotation encoding="application/x-tex">Y = 100 - 5 \times \frac{91}{360} = 98.7361</annotation></semantics></math></p>
+<p>投资者花 98.7361 元，91 天后得到 100 元，利息 1.2639 元。以买入价为基础、按实际天数/360 年化的真实收益率为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1.2639</mn><mn>98.7361</mn></mfrac><mo>×</mo><mfrac><mn>360</mn><mn>91</mn></mfrac><mo>=</mo><mn>5.064</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\frac{1.2639}{98.7361} \times \frac{360}{91} = 5.064\%</annotation></semantics></math></p>
+<p>高于报价的 5%，因为贴现率用面值作分母。</p>
+<h3 id="4-转换因子为什么需要怎么算">4. 转换因子：为什么需要、怎么算</h3>
+<p><strong>为什么需要</strong>：假设期货结算价是 100，如果不做调整，空方交付任何债券都收到 100。那么空方一定会交付市场上最不值钱的那只（票息最低的），多方很吃亏，也没法给期货定价。转换因子的作用是：交付票息高、更值钱的债券，就多收钱；交付票息低的，就少收钱。</p>
+<p><strong>怎么算</strong>：按 6% 的年利率（半年复利，即每半年 3%）把债券的现金流折现，除以面值。</p>
+<p><strong>算例一</strong>：票息率 8% 的债券，在交割月第一天距到期 20 年 2 个月。向下取整为 20 年整，共 40 个半年期，每期票息 4 元：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mn>40</mn></munderover><mfrac><mn>4</mn><msup><mn>1.03</mn><mi>i</mi></msup></mfrac><mo>+</mo><mfrac><mn>100</mn><msup><mn>1.03</mn><mn>40</mn></msup></mfrac><mo>=</mo><mn>123.11</mn></mrow><annotation encoding="application/x-tex">\sum_{i=1}^{40} \frac{4}{1.03^i} + \frac{100}{1.03^{40}} = 123.11</annotation></semantics></math></p>
+<p>转换因子为 1.2311。票息高于 6%，转换因子大于 1。</p>
+<p><strong>算例二</strong>：票息率 5% 的债券，距到期 18 年 4 个月。向下取整为 18 年 3 个月，不是半年的整数倍，分三步：</p>
+<p>第一步，站在 3 个月后的付息日上看：当时立刻收到一笔票息 2.5 元，之后还有 36 个半年期。价值为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.5</mn><mo>+</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mn>36</mn></munderover><mfrac><mn>2.5</mn><msup><mn>1.03</mn><mi>i</mi></msup></mfrac><mo>+</mo><mfrac><mn>100</mn><msup><mn>1.03</mn><mn>36</mn></msup></mfrac><mo>=</mo><mn>2.5</mn><mo>+</mo><mn>89.0839</mn><mo>=</mo><mn>91.5839</mn></mrow><annotation encoding="application/x-tex">2.5 + \sum_{i=1}^{36} \frac{2.5}{1.03^i} + \frac{100}{1.03^{36}} = 2.5 + 89.0839 = 91.5839</annotation></semantics></math></p>
+<p>第二步，折现 3 个月回到今天。3 个月的折现因子是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msqrt><mn>1.03</mn></msqrt></mrow><annotation encoding="application/x-tex">1/\sqrt{1.03}</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>91.5839</mn><mi>/</mi><msqrt><mn>1.03</mn></msqrt><mo>=</mo><mn>90.2403</mn></mrow><annotation encoding="application/x-tex">91.5839 / \sqrt{1.03} = 90.2403</annotation></semantics></math>。这是全价。</p>
+<p>第三步，减去应计利息。距上次付息已过 3 个月，应计利息为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.5</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>1.25</mn></mrow><annotation encoding="application/x-tex">2.5 \times 0.5 = 1.25</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>90.2403</mn><mo>−</mo><mn>1.25</mn><mo>=</mo><mn>88.9903</mn></mrow><annotation encoding="application/x-tex">90.2403 - 1.25 = 88.9903</annotation></semantics></math>。</p>
+<p>转换因子为 0.8899。考试一般直接给出转换因子，但要知道它的含义和“票息高于 6% 则大于 1”这个判断。</p>
+<p><strong>转换因子并不完美</strong>。只有当所有债券的收益率正好都是 6% 时，各债券的“报价 ÷ 转换因子”才相等，交哪只都一样。现实中收益率不是 6%，转换因子的调整就有偏差，于是总有一只债券交割起来最划算。</p>
+<h3 id="5-最便宜可交割券的算例">5. 最便宜可交割券的算例</h3>
+<p>期货结算价为 93-16（即 93.50）。空方可以交割以下三只债券：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>债券</th>
+<th>报价</th>
+<th>转换因子</th>
+<th>结算价 × 转换因子</th>
+<th>净成本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>98.25</td>
+<td>1.0420</td>
+<td>97.427</td>
+<td>0.823</td>
+</tr>
+<tr>
+<td>2</td>
+<td>125.50</td>
+<td>1.3380</td>
+<td>125.103</td>
+<td>0.397</td>
+</tr>
+<tr>
+<td>3</td>
+<td>110.00</td>
+<td>1.1695</td>
+<td>109.348</td>
+<td>0.652</td>
+</tr>
+</tbody>
+</table></div>
+<p>债券 2 的净成本最低，是最便宜可交割券。</p>
+<p>如果空方交割债券 2，交割时该债券的应计利息为每 100 面值 1.75，那么每份合约（面值 10 万美元）空方收到：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>93.50</mn><mo>×</mo><mn>1.3380</mn><mo>+</mo><mn>1.75</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>=</mo><mn>126.853</mn><mo>×</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>=</mo><mn>126</mn><mspace width="0.167em"></mspace><mn>853</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 美元</mtext></mrow></mrow><annotation encoding="application/x-tex">(93.50 \times 1.3380 + 1.75) \times 1\,000 = 126.853 \times 1\,000 = 126\,853 \text{ 美元}</annotation></semantics></math></p>
+<p><strong>为什么收益率高于 6% 时 CTD 是低票息、长期限的债券</strong>：转换因子是按 6% 算的。实际收益率高于 6% 时，所有债券的真实价格都低于按 6% 算的价格，但久期越长的债券跌得越多，也就是相对于它的转换因子“便宜”得最多。低票息、长期限的债券久期最长，所以最便宜。收益率低于 6% 时反过来，久期最短（高票息、短期限）的债券相对最便宜。</p>
+<p>CTD 会随利率变动而更换，这对套保很重要：期货的价格跟着 CTD 走，CTD 换了，期货的久期就跳变。</p>
+<h3 id="6-国债期货理论价格的完整算例">6. 国债期货理论价格的完整算例</h3>
+<p>已知 CTD 的票息率为 8%（每半年付 4 元），转换因子 1.25，当前报价 112.00。上次付息在 50 天前，下次付息在 132 天后（本付息期共 182 天），再下一次付息在 315 天后（下一付息期共 183 天）。期货在 240 天后交割。无风险利率为 4%（连续复利，期限结构水平），一年按 365 天计。</p>
+<p><strong>第一步，求债券今天的全价</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>112.00</mn><mo>+</mo><mn>4</mn><mo>×</mo><mfrac><mn>50</mn><mn>182</mn></mfrac><mo>=</mo><mn>113.0989</mn></mrow><annotation encoding="application/x-tex">S_0 = 112.00 + 4 \times \frac{50}{182} = 113.0989</annotation></semantics></math></p>
+<p><strong>第二步，求期货存续期内票息的现值</strong>。240 天内只有 132 天后的一次付息：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mn>4</mn><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn><mo>×</mo><mn>132</mn><mi>/</mi><mn>365</mn></mrow></msup><mo>=</mo><mn>3.9426</mn></mrow><annotation encoding="application/x-tex">I = 4\,e^{-0.04 \times 132/365} = 3.9426</annotation></semantics></math></p>
+<p><strong>第三步，求期货的全价</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>113.0989</mn><mo>−</mo><mn>3.9426</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mn>0.04</mn><mo>×</mo><mn>240</mn><mi>/</mi><mn>365</mn></mrow></msup><mo>=</mo><mn>109.1563</mn><mo>×</mo><mn>1.026650</mn><mo>=</mo><mn>112.0654</mn></mrow><annotation encoding="application/x-tex">F_0 = (113.0989 - 3.9426)\,e^{0.04 \times 240/365} = 109.1563 \times 1.026650 = 112.0654</annotation></semantics></math></p>
+<p><strong>第四步，减去交割时的应计利息</strong>。交割日距上次付息（132 天后那次）已过 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>240</mn><mo>−</mo><mn>132</mn><mo>=</mo><mn>108</mn></mrow><annotation encoding="application/x-tex">240 - 132 = 108</annotation></semantics></math> 天：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>112.0654</mn><mo>−</mo><mn>4</mn><mo>×</mo><mfrac><mn>108</mn><mn>183</mn></mfrac><mo>=</mo><mn>112.0654</mn><mo>−</mo><mn>2.3607</mn><mo>=</mo><mn>109.7047</mn></mrow><annotation encoding="application/x-tex">112.0654 - 4 \times \frac{108}{183} = 112.0654 - 2.3607 = 109.7047</annotation></semantics></math></p>
+<p>这是以 CTD 为标的的期货净价。</p>
+<p><strong>第五步，除以转换因子</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>109.7047</mn><mn>1.25</mn></mfrac><mo>=</mo><mn>87.76</mn></mrow><annotation encoding="application/x-tex">\frac{109.7047}{1.25} = 87.76</annotation></semantics></math></p>
+<p>期货的理论报价为 87.76（约 87-24）。五个步骤概括为：净价变全价 → 减去票息现值 → 按无风险利率增长到交割日 → 全价变回净价 → 除以转换因子。实际的期货价格会比这个数略低，因为空方持有的各种选择权有价值。</p>
+<h3 id="7-短期利率期货的盈亏">7. 短期利率期货的盈亏</h3>
+<p><strong>算例一</strong>：欧洲美元期货报价 96.50，对应的 3 个月利率为 3.5%。合约价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">[</mo><mn>100</mn><mo>−</mo><mn>0.25</mn><mo>×</mo><mn>3.5</mn><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>991</mn><mspace width="0.167em"></mspace><mn>250</mn></mrow><annotation encoding="application/x-tex">10\,000 \times [100 - 0.25 \times 3.5] = 991\,250</annotation></semantics></math> 美元。某交易者买入 20 份，之后报价跌到 96.38（利率升到 3.62%）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">盈亏</mtext><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>96.38</mn><mo>−</mo><mn>96.50</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>100</mn><mo>×</mo><mn>25</mn><mo>×</mo><mn>20</mn><mo>=</mo><mi>−</mi><mn>12</mn><mo>×</mo><mn>25</mn><mo>×</mo><mn>20</mn><mo>=</mo><mi>−</mi><mn>6</mn><mspace width="0.167em"></mspace><mn>000</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 美元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{盈亏} = (96.38 - 96.50) \times 100 \times 25 \times 20 = -12 \times 25 \times 20 = -6\,000 \text{ 美元}</annotation></semantics></math></p>
+<p>多头在利率上升时亏损。</p>
+<p><strong>算例二：锁定借款利率</strong>。某公司 3 个月后要借入 5 000 万美元、期限 3 个月，担心利率上升。它卖出 50 份 3 个月期的利率期货（每份名义本金 100 万美元），报价 95.20（利率 4.80%）。到期时利率升到 5.30%，报价 94.70。</p>
+<ul>
+<li>期货盈利：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 个基点</mtext></mrow><mo>×</mo><mn>25</mn><mo>×</mo><mn>50</mn><mo>=</mo><mn>62</mn><mspace width="0.167em"></mspace><mn>500</mn></mrow><annotation encoding="application/x-tex">50 \text{ 个基点} \times 25 \times 50 = 62\,500</annotation></semantics></math> 美元。</li>
+<li>借款多付的利息：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>0.50</mn><mi>%</mi><mo>×</mo><mn>0.25</mn><mo>=</mo><mn>62</mn><mspace width="0.167em"></mspace><mn>500</mn></mrow><annotation encoding="application/x-tex">50\,000\,000 \times 0.50\% \times 0.25 = 62\,500</annotation></semantics></math> 美元。</li>
+</ul>
+<p>两者抵消，公司实际的借款利率锁定在 4.80% 左右。（细节上的差别：期货盈利每日结算、提前到手，而多付的利息在借款到期时才付，严格的套保会把合约数略微调低。）</p>
+<p><strong>用 DV01 确定合约数</strong>是最直接的办法：敞口的 DV01 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>0.25</mn><mo>×</mo><mn>0.0001</mn><mo>=</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>250</mn></mrow><annotation encoding="application/x-tex">50\,000\,000 \times 0.25 \times 0.0001 = 1\,250</annotation></semantics></math> 美元，每份合约 25 美元，需要 50 份。如果借款期限是 6 个月，敞口的 DV01 为 2 500 美元，需要 100 份（可以用连续两个季度的合约各 50 份，称为条式套保）。</p>
+<p><strong>SOFR 期货的差别</strong>。3 个月 SOFR 期货报价 95.20 表示市场预期参考季度内 SOFR 复利后的年化利率为 4.80%。在参考季度开始之前，它的用法和盈亏计算与欧洲美元期货完全一样（每基点 25 美元）。进入参考季度之后，已公布的每日 SOFR 逐步确定，报价的波动越来越小，到季度末收敛于实际的复利结果。1 个月合约每基点 41.67 美元，来自 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>0.0001</mn><mo>×</mo><mn>1</mn><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">5\,000\,000 \times 0.0001 \times 1/12</annotation></semantics></math>。</p>
+<h3 id="8-凸性调整的直观解释和算例">8. 凸性调整的直观解释和算例</h3>
+<p><strong>为什么期货利率高于远期利率</strong>：考虑短期利率期货的空头（利率上升时获利）。期货每日结算：</p>
+<ul>
+<li>利率上升时，空头当天收到盈利，可以立即以<strong>较高</strong>的利率投资。</li>
+<li>利率下降时，空头当天要补亏损，可以以<strong>较低</strong>的利率融资。</li>
+</ul>
+<p>两头都占便宜。远期合约到期才结算，没有这个好处。市场均衡时，期货空头得为这个好处“付费”，办法就是接受一个更高的期货利率（即更低的期货价格）。另外，远期利率协议的损益是在计息期末支付（或折现到期初），而期货的损益不折现，这也使两者有差别。</p>
+<p><strong>算例</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>1.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 1.2\%</annotation></semantics></math>，期货 4 年后到期，标的是 4 年到 4.25 年的利率，期货利率为 5.00%（连续复利）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">调整</mtext><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><msup><mn>0.012</mn><mn>2</mn></msup><mo>×</mo><mn>4</mn><mo>×</mo><mn>4.25</mn><mo>=</mo><mn>0.1224</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\text{调整} = \frac{1}{2} \times 0.012^2 \times 4 \times 4.25 = 0.1224\%</annotation></semantics></math></p>
+<p>远期利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>5.00</mn><mi>%</mi><mo>−</mo><mn>0.1224</mn><mi>%</mi><mo>=</mo><mn>4.878</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 5.00\% - 0.1224\% = 4.878\%</annotation></semantics></math>。</p>
+<p>不同期限的调整量（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>1.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 1.2\%</annotation></semantics></math>）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期货到期时间（年）</th>
+<th>2</th>
+<th>4</th>
+<th>6</th>
+<th>8</th>
+<th>10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>凸性调整（基点）</td>
+<td>3.2</td>
+<td>12.2</td>
+<td>27.0</td>
+<td>47.5</td>
+<td>73.8</td>
+</tr>
+</tbody>
+</table></div>
+<p>调整量大致与期限的平方成正比。</p>
+<p><strong>用期货利率延伸零息利率曲线</strong>：短期利率期货一个接一个，覆盖未来若干年的每个季度。把每个期货利率做凸性调整后当作远期利率，再用远期利率公式的变形一段一段向外推：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mfrac><mrow><msub><mi>F</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>T</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msub><mi>R</mi><mi>i</mi></msub><msub><mi>T</mi><mi>i</mi></msub></mrow><msub><mi>T</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub></mfrac></mrow><annotation encoding="application/x-tex">R_{i+1} = \frac{F_i\,(T_{i+1} - T_i) + R_i T_i}{T_{i+1}}</annotation></semantics></math></p>
+<p>例如 400 天的零息利率为 4.80%，400 天到 491 天的远期利率为 5.30%（均为连续复利），则 491 天的零息利率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>5.30</mn><mi>%</mi><mo>×</mo><mn>91</mn><mo>+</mo><mn>4.80</mn><mi>%</mi><mo>×</mo><mn>400</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>491</mn><mo>=</mo><mn>4.893</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(5.30\% \times 91 + 4.80\% \times 400)/491 = 4.893\%</annotation></semantics></math>。</p>
+<h3 id="9-基于久期的套保推导算例和局限">9. 基于久期的套保：推导、算例和局限</h3>
+<p><strong>推导</strong>：收益率变动 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">\Delta y</annotation></semantics></math> 时，组合价值变动约 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>P</mi><msub><mi>D</mi><mi>P</mi></msub><mi mathvariant="normal">Δ</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">-P D_P \Delta y</annotation></semantics></math>，一份期货的价值变动约 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msub><mi>V</mi><mi>F</mi></msub><msub><mi>D</mi><mi>F</mi></msub><mi mathvariant="normal">Δ</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">-V_F D_F \Delta y</annotation></semantics></math>。卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> 份期货后，总变动为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>P</mi><msub><mi>D</mi><mi>P</mi></msub><mi mathvariant="normal">Δ</mi><mi>y</mi><mo>+</mo><mi>N</mi><msub><mi>V</mi><mi>F</mi></msub><msub><mi>D</mi><mi>F</mi></msub><mi mathvariant="normal">Δ</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">-P D_P \Delta y + N V_F D_F \Delta y</annotation></semantics></math>。令其为 0 即得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mi>P</mi><msub><mi>D</mi><mi>P</mi></msub><mi>/</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>V</mi><mi>F</mi></msub><msub><mi>D</mi><mi>F</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N^* = P D_P / (V_F D_F)</annotation></semantics></math>。</p>
+<p><strong>算例</strong>：某基金经理持有市值 1 000 万美元的债券组合，3 个月后的久期预计为 6.8 年。他用国债期货套保，期货报价 93-02（即 93.0625），每份合约价值 93 062.50 美元；预计 CTD 在期货到期时的久期为 9.2 年。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mfrac><mrow><mn>10</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>6.8</mn></mrow><mrow><mn>93</mn><mspace width="0.167em"></mspace><mn>062.50</mn><mo>×</mo><mn>9.2</mn></mrow></mfrac><mo>=</mo><mn>79.4</mn></mrow><annotation encoding="application/x-tex">N^* = \frac{10\,000\,000 \times 6.8}{93\,062.50 \times 9.2} = 79.4</annotation></semantics></math></p>
+<p>卖出 79 份。</p>
+<p>如果他不想完全对冲，只想把久期从 6.8 降到 4.0：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>4.0</mn><mo>−</mo><mn>6.8</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>10</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><mrow><mn>9.2</mn><mo>×</mo><mn>93</mn><mspace width="0.167em"></mspace><mn>062.50</mn></mrow></mfrac><mo>=</mo><mi>−</mi><mn>32.7</mn></mrow><annotation encoding="application/x-tex">\frac{(4.0 - 6.8) \times 10\,000\,000}{9.2 \times 93\,062.50} = -32.7</annotation></semantics></math></p>
+<p>卖出 33 份。</p>
+<p><strong>局限</strong></p>
+<ul>
+<li>公式假设所有期限的收益率变动相同（平行移动）。组合的久期是 6.8、CTD 的久期是 9.2，两者对应收益率曲线上不同的位置，曲线变陡或变平时套保会失效。</li>
+<li>久期是一阶近似，利率变动大时凸性的影响不能忽略。</li>
+<li>要事先判断哪只债券是 CTD。利率变动后 CTD 可能更换，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mi>F</mi></msub><annotation encoding="application/x-tex">D_F</annotation></semantics></math> 随之改变，要调整合约数。</li>
+<li>组合如果是公司债，利差的变动对冲不了。</li>
+</ul>
+<p>这些局限的应对办法是把收益率曲线分段，分别对冲各段的敏感度，在估值与风险模型部分会讲到。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　公司债的应计利息</strong></p>
+<p>某公司债票息率 6%，每半年付息一次，付息日为 5 月 15 日和 11 月 15 日。结算日为 8 月 28 日，计息日惯例为 30/360。</p>
+<p>5 月 15 日到 8 月 28 日：3 个整月 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>×</mi><mspace width="0.222em"></mspace><mn>30</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>103</mn></mrow><annotation encoding="application/x-tex">\times\ 30 + 13 = 103</annotation></semantics></math> 天。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">应计利息</mtext><mo>=</mo><mn>3</mn><mo>×</mo><mfrac><mn>103</mn><mn>180</mn></mfrac><mo>=</mo><mn>1.717</mn></mrow><annotation encoding="application/x-tex">\text{应计利息} = 3 \times \frac{103}{180} = 1.717</annotation></semantics></math></p>
+<p>如果这是一只国债（实际天数/实际天数）：实际天数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mo>+</mo><mn>30</mn><mo>+</mo><mn>31</mn><mo>+</mo><mn>28</mn><mo>=</mo><mn>105</mn></mrow><annotation encoding="application/x-tex">16 + 30 + 31 + 28 = 105</annotation></semantics></math> 天，参考期间 184 天，应计利息为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>105</mn><mi>/</mi><mn>184</mn><mo>=</mo><mn>1.712</mn></mrow><annotation encoding="application/x-tex">3 \times 105/184 = 1.712</annotation></semantics></math>。</p>
+<p><strong>例 2　判断多空方向</strong></p>
+<p>某货币市场基金经理 2 个月后将有一笔资金到账，准备投资 3 个月，担心届时利率下降。</p>
+<p>利率下降时短期利率期货的报价（100 − 利率）上涨，多头获利。所以应<strong>买入</strong>短期利率期货。反过来，将来要借款的一方应卖出。</p>
+<p><strong>例 3　空方交割收到的金额</strong></p>
+<p>期货结算价为 95-00，空方选择交割的债券转换因子为 1.2000，交割时该债券每 100 面值的应计利息为 2.00。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>95.00</mn><mo>×</mo><mn>1.2000</mn><mo>+</mo><mn>2.00</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>=</mo><mn>116</mn><mspace width="0.167em"></mspace><mn>000</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 美元</mtext></mrow></mrow><annotation encoding="application/x-tex">(95.00 \times 1.2000 + 2.00) \times 1\,000 = 116\,000 \text{ 美元}</annotation></semantics></math></p>
+<p><strong>例 4　凸性调整的方向</strong></p>
+<p>8 年后到期的短期利率期货，期货利率为 6.00%（连续复利），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>1.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 1.2\%</annotation></semantics></math>。</p>
+<p>调整量为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><msup><mn>0.012</mn><mn>2</mn></msup><mo>×</mo><mn>8</mn><mo>×</mo><mn>8.25</mn><mo>=</mo><mn>0.4752</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\frac{1}{2} \times 0.012^2 \times 8 \times 8.25 = 0.4752\%</annotation></semantics></math>，远期利率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.00</mn><mi>%</mi><mo>−</mo><mn>0.48</mn><mi>%</mi><mo>=</mo><mn>5.52</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6.00\% - 0.48\% = 5.52\%</annotation></semantics></math>。远期利率<strong>低于</strong>期货利率。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>计息日惯例与品种对应：国债用实际天数/实际天数，公司债用 30/360，货币市场工具用实际天数/360。</li>
+<li>国债报价的小数是 32 分之几：“95-16”是 95.50，不是 95.16。</li>
+<li>全价 = 净价 + 应计利息。买方付的是全价；比较最便宜可交割券时用净价。</li>
+<li>最便宜可交割券的判断公式是“报价 − 结算价 × 转换因子”取最小，不是报价最低的债券，也不是转换因子最小的债券。</li>
+<li>短期利率期货的报价是 100 − 利率。利率上升则报价下跌，<strong>担心利率上升的人卖出期货</strong>。</li>
+<li>欧洲美元期货和 3 个月 SOFR 期货每基点 25 美元，不是 100 美元：名义本金 100 万美元、期限四分之一年。</li>
+<li>凸性调整是从期货利率里<strong>减去</strong>，远期利率低于期货利率。</li>
+<li>基于久期的套保公式里，分母的久期是期货标的（CTD）的久期，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>F</mi></msub><annotation encoding="application/x-tex">V_F</annotation></semantics></math> 是一份合约的价值（报价 × 1 000），不是面值 10 万美元。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某公司债票息率 6%，每半年付息一次，上一付息日为 5 月 15 日，下一付息日为 11 月 15 日。结算日为 8 月 28 日，按 30/360 计息。每 100 面值的应计利息最接近：</p>
+<ul>
+<li>A. 1.500</li>
+<li>B. 1.712</li>
+<li>C. 1.717</li>
+<li>D. 1.750</li>
+</ul>
+<p><strong>2.</strong> 一张 180 天后到期的国库券，报价（贴现率）为 4%。每 100 面值的现金价格是：</p>
+<ul>
+<li>A. 96.00</li>
+<li>B. 98.00</li>
+<li>C. 98.04</li>
+<li>D. 99.00</li>
+</ul>
+<p><strong>3.</strong> 某国债的报价为 98-12，每 100 面值的应计利息为 1.20。购买面值 10 万美元的该国债，买方实际支付：</p>
+<ul>
+<li>A. 98 120 美元</li>
+<li>B. 98 375 美元</li>
+<li>C. 99 320 美元</li>
+<li>D. 99 575 美元</li>
+</ul>
+<p><strong>4.</strong> 国债期货结算价为 92.00。四只可交割债券的报价和转换因子如下：甲 101.00、1.0850；乙 118.50、1.2800；丙 95.00、1.0250；丁 131.00、1.4150。最便宜可交割券是：</p>
+<ul>
+<li>A. 甲</li>
+<li>B. 乙</li>
+<li>C. 丙</li>
+<li>D. 丁</li>
+</ul>
+<p><strong>5.</strong> 某债券票息率 7%，每半年付息一次，在交割月第一天距到期正好 10 年。它的转换因子最接近：</p>
+<ul>
+<li>A. 0.9256</li>
+<li>B. 1.0000</li>
+<li>C. 1.0744</li>
+<li>D. 1.1667</li>
+</ul>
+<p><strong>6.</strong> 某交易者买入 10 份 3 个月期利率期货（每份名义本金 100 万美元），买入时报价 95.85，平仓时报价 96.10。他的盈亏是：</p>
+<ul>
+<li>A. 盈利 2 500 美元</li>
+<li>B. 盈利 6 250 美元</li>
+<li>C. 亏损 6 250 美元</li>
+<li>D. 盈利 25 000 美元</li>
+</ul>
+<p><strong>7.</strong> 5 年后到期的短期利率期货，期货利率为 6.00%（连续复利），标的利率覆盖第 5 年到第 5.25 年。短期利率变动的年标准差为 1.5%。经凸性调整后的远期利率最接近：</p>
+<ul>
+<li>A. 5.705%</li>
+<li>B. 5.719%</li>
+<li>C. 6.000%</li>
+<li>D. 6.295%</li>
+</ul>
+<p><strong>8.</strong> 某债券组合市值 2 000 万美元，在套保到期日的久期为 5.5 年。国债期货每份合约价值 11 万美元，最便宜可交割券在期货到期日的久期为 8.0 年。为对冲利率上升的风险，应：</p>
+<ul>
+<li>A. 卖出 125 份</li>
+<li>B. 买入 125 份</li>
+<li>C. 卖出 182 份</li>
+<li>D. 卖出 264 份</li>
+</ul>
+<p><strong>9.</strong> 当市场收益率明显高于 6% 时，国债期货的最便宜可交割券倾向于是：</p>
+<ul>
+<li>A. 高票息、短期限的债券</li>
+<li>B. 高票息、长期限的债券</li>
+<li>C. 低票息、短期限的债券</li>
+<li>D. 低票息、长期限的债券</li>
+</ul>
+<p><strong>10.</strong> 关于 3 个月 SOFR 期货和欧洲美元期货，以下哪项正确？</p>
+<ul>
+<li>A. 两者都在标的利率的 3 个月计息期开始时最终结算</li>
+<li>B. 3 个月 SOFR 期货按参考季度内每日 SOFR 的复利结果结算，结算发生在季度结束时</li>
+<li>C. 3 个月 SOFR 期货每个基点的价值是 41.67 美元</li>
+<li>D. 利率上升时，两种期货的多头都获利</li>
+</ul>
+<p><strong>11.</strong> 关于国债期货空方的百搭牌选择权，以下哪项正确？</p>
+<ul>
+<li>A. 它使期货价格高于没有该选择权时的水平</li>
+<li>B. 它指空方可以在期货收盘、结算价确定之后，观察债券现货价格的变动再决定是否发出交割通知</li>
+<li>C. 它是多方的权利</li>
+<li>D. 它指空方可以选择交割任何一只符合条件的债券</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 30/360 下 5 月 15 日到 8 月 28 日为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>30</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>103</mn></mrow><annotation encoding="application/x-tex">3 \times 30 + 13 = 103</annotation></semantics></math> 天，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>103</mn><mi>/</mi><mn>180</mn><mo>=</mo><mn>1.717</mn></mrow><annotation encoding="application/x-tex">3 \times 103/180 = 1.717</annotation></semantics></math>。B 是按实际天数/实际天数算的（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>105</mn><mi>/</mi><mn>184</mn></mrow><annotation encoding="application/x-tex">3 \times 105/184</annotation></semantics></math>）；D 是把实际天数 105 除以 180；A 是直接按 3 个月算。</p>
+<p><strong>2. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>4</mn><mo>×</mo><mn>180</mn><mi>/</mi><mn>360</mn><mo>=</mo><mn>98.00</mn></mrow><annotation encoding="application/x-tex">100 - 4 \times 180/360 = 98.00</annotation></semantics></math>。A 忘了乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>/</mi><mn>360</mn></mrow><annotation encoding="application/x-tex">n/360</annotation></semantics></math>；C 是把 4% 当作收益率折现（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mi>/</mi><mn>1.02</mn></mrow><annotation encoding="application/x-tex">100/1.02</annotation></semantics></math>）。</p>
+<p><strong>3. D。</strong> 净价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>98</mn><mo>+</mo><mn>12</mn><mi>/</mi><mn>32</mn><mo>=</mo><mn>98.375</mn></mrow><annotation encoding="application/x-tex">98 + 12/32 = 98.375</annotation></semantics></math>，全价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>98.375</mn><mo>+</mo><mn>1.20</mn><mo>=</mo><mn>99.575</mn></mrow><annotation encoding="application/x-tex">98.375 + 1.20 = 99.575</annotation></semantics></math>，乘以 1 000 得 99 575 美元。B 没有加应计利息；A 和 C 把“98-12”当成了 98.12。</p>
+<p><strong>4. C。</strong> 净成本：甲 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101.00</mn><mo>−</mo><mn>92</mn><mo>×</mo><mn>1.0850</mn><mo>=</mo><mn>1.18</mn></mrow><annotation encoding="application/x-tex">101.00 - 92 \times 1.0850 = 1.18</annotation></semantics></math>；乙 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>118.50</mn><mo>−</mo><mn>117.76</mn><mo>=</mo><mn>0.74</mn></mrow><annotation encoding="application/x-tex">118.50 - 117.76 = 0.74</annotation></semantics></math>；丙 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>95.00</mn><mo>−</mo><mn>94.30</mn><mo>=</mo><mn>0.70</mn></mrow><annotation encoding="application/x-tex">95.00 - 94.30 = 0.70</annotation></semantics></math>；丁 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>131.00</mn><mo>−</mo><mn>130.18</mn><mo>=</mo><mn>0.82</mn></mrow><annotation encoding="application/x-tex">131.00 - 130.18 = 0.82</annotation></semantics></math>。丙最小。本题中丙恰好也是报价最低的，但判断依据是净成本，不是报价。</p>
+<p><strong>5. C。</strong> 按每半年 3% 折现：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mn>20</mn></msubsup><mn>3.5</mn><mi>/</mi><msup><mn>1.03</mn><mi>i</mi></msup><mo>+</mo><mn>100</mn><mi>/</mi><msup><mn>1.03</mn><mn>20</mn></msup><mo>=</mo><mn>107.44</mn></mrow><annotation encoding="application/x-tex">\sum_{i=1}^{20} 3.5/1.03^i + 100/1.03^{20} = 107.44</annotation></semantics></math>，转换因子 1.0744。票息高于 6%，转换因子必然大于 1，可排除 A、B。D 是简单用 7/6。</p>
+<p><strong>6. B。</strong> 报价上涨 25 个基点，多头盈利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mo>×</mo><mn>25</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>6</mn><mspace width="0.167em"></mspace><mn>250</mn></mrow><annotation encoding="application/x-tex">25 \times 25 \times 10 = 6\,250</annotation></semantics></math> 美元。A 把每基点当成 100 美元，又漏乘了合约数（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">25 \times 100</annotation></semantics></math>）；C 方向错；D 把每基点当成 100 美元。</p>
+<p><strong>7. A。</strong> 调整量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><msup><mn>0.015</mn><mn>2</mn></msup><mo>×</mo><mn>5</mn><mo>×</mo><mn>5.25</mn><mo>=</mo><mn>0.295</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= \frac{1}{2} \times 0.015^2 \times 5 \times 5.25 = 0.295\%</annotation></semantics></math>，远期利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>6.00</mn><mi>%</mi><mo>−</mo><mn>0.295</mn><mi>%</mi><mo>=</mo><mn>5.705</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 6.00\% - 0.295\% = 5.705\%</annotation></semantics></math>。B 用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>T</mi><mn>1</mn><mn>2</mn></msubsup><annotation encoding="application/x-tex">T_1^2</annotation></semantics></math> 而不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub><msub><mi>T</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">T_1 T_2</annotation></semantics></math>；D 把调整加上去了。</p>
+<p><strong>8. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mn>20</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>5.5</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>110</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>8.0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>125</mn></mrow><annotation encoding="application/x-tex">N^* = 20\,000\,000 \times 5.5 / (110\,000 \times 8.0) = 125</annotation></semantics></math>。持有债券怕利率上升，应卖出期货。C 没有考虑久期，只用市值相除；D 把两个久期的位置写反了。</p>
+<p><strong>9. D。</strong> 收益率高于 6% 时，久期长的债券相对于转换因子最便宜，即低票息、长期限。收益率低于 6% 时是 A。</p>
+<p><strong>10. B。</strong> 3 个月 SOFR 期货以参考季度内每日 SOFR 的复利结果结算，要等季度结束。A 错：欧洲美元期货在计息期开始时结算，SOFR 期货在结束时结算。C 错：41.67 美元是 1 个月合约的，3 个月合约是 25 美元。D 错：利率上升报价下跌，多头亏损。</p>
+<p><strong>11. B。</strong> 期货下午 2 点收盘，空方可以等到晚上再发交割通知，其间债券价格下跌就对空方有利。A 错：空方的选择权使期货价格更低。C 错：这是空方的权利。D 描述的是品质选择权。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp18.html">上一章：FMP 18　抵押贷款与抵押贷款支持证券</a><a class="next" href="fmp20.html">下一章：FMP 20　互换</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

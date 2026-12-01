@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 11　债券收益率与回报的计算（Bond Yields and Return Calculations）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm11.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html" class="current" aria-current="page">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-11-债券收益率与回报的计算bond-yields-and-return-calculations">VRM 11　债券收益率与回报的计算（Bond Yields and Return Calculations）</h1>
+<p>建议用时：3.5 小时（读讲义 120 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>计算债券在一个持有期内的总已实现回报（gross realized return）和净已实现回报（net realized return），包括票息再投资的情形。</li>
+<li>到期收益率（yield to maturity，YTM）的定义、计算和解读。</li>
+<li>票息率、到期收益率与价格三者的关系，价格向面值回归（pull to par）。</li>
+<li>年金（annuity）和永续年金（perpetuity）的定价。</li>
+<li>到期收益率与即期利率的关系，票息效应（coupon effect）。</li>
+<li>再投资风险（reinvestment risk）：到期收益率在什么条件下才是实际回报。</li>
+<li>利差（spread）的定义和计算。</li>
+<li>把债券的盈亏分解为持有与下滑回报（carry-roll-down）、利率变动、利差变动三部分。</li>
+<li>计算持有与下滑回报时常用的几种情景假设。</li>
+</ol>
+<p>考试重点是到期收益率的计算和性质、已实现回报、盈亏分解。本章默认每半年付息、每半年复利，价格指每 100 面值的全价，题目另有说明的除外。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-已实现回报">1. 已实现回报</h3>
+<p>设期初价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mi>t</mi></msub><annotation encoding="application/x-tex">P_t</annotation></semantics></math>，期末价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">P_{t+1}</annotation></semantics></math>，期间收到的票息为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">总已实现回报</mtext><mo>=</mo><mfrac><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>+</mo><mi>c</mi><mo>−</mo><msub><mi>P</mi><mi>t</mi></msub></mrow><msub><mi>P</mi><mi>t</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\text{总已实现回报} = \frac{P_{t+1} + c - P_t}{P_t}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">净已实现回报</mtext><mo>=</mo><mfrac><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>+</mo><mi>c</mi><mo>−</mo><msub><mi>P</mi><mi>t</mi></msub><mo>−</mo><mtext mathvariant="normal">融资成本</mtext></mrow><msub><mi>P</mi><mi>t</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\text{净已实现回报} = \frac{P_{t+1} + c - P_t - \text{融资成本}}{P_t}</annotation></semantics></math></p>
+<ul>
+<li>总回报不考虑买债券的钱从哪里来；净回报扣除借钱买债券的利息。</li>
+<li>持有期跨越多个付息日时，先收到的票息要按实际的再投资利率滚存到期末，再与期末价格相加。</li>
+</ul>
+<h3 id="2-到期收益率">2. 到期收益率</h3>
+<p><strong>到期收益率</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>：用同一个利率折现债券的全部现金流，使现值等于市场价格（全价）的那个利率。票息率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>、每半年付息、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 年到期、面值 100 的债券：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mn>2</mn><mi>T</mi></mrow></munderover><mfrac><mrow><mn>100</mn><mspace width="0.167em"></mspace><mi>c</mi><mi>/</mi><mn>2</mn></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>y</mi><mi>/</mi><mn>2</mn><msup><mo stretchy="false" form="postfix">)</mo><mi>i</mi></msup></mrow></mfrac><mo>+</mo><mfrac><mn>100</mn><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>y</mi><mi>/</mi><mn>2</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>2</mn><mi>T</mi></mrow></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">P = \sum_{i=1}^{2T} \frac{100\,c/2}{(1 + y/2)^{i}} + \frac{100}{(1 + y/2)^{2T}}</annotation></semantics></math></p>
+<ul>
+<li>价格与收益率一一对应、反向变动。报出收益率等于报出价格。</li>
+<li>收益率没有解析解，要用试错法或计算器求。</li>
+<li>到期收益率是这只债券的内部收益率（IRR），是一个把各期限利率“揉在一起”的汇总数字。</li>
+</ul>
+<h3 id="3-票息率收益率与价格">3. 票息率、收益率与价格</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>关系</th>
+<th>价格</th>
+<th>名称</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>票息率 &gt; 到期收益率</td>
+<td>高于面值</td>
+<td>溢价（premium）</td>
+</tr>
+<tr>
+<td>票息率 = 到期收益率</td>
+<td>等于面值</td>
+<td>平价（par）</td>
+</tr>
+<tr>
+<td>票息率 &lt; 到期收益率</td>
+<td>低于面值</td>
+<td>折价（discount）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>向面值回归</strong>：如果收益率保持不变，溢价债券的价格随时间逐渐下降到面值，折价债券的价格逐渐上升到面值。到期日价格必定等于面值。</p>
+<h3 id="4-年金与永续年金">4. 年金与永续年金</h3>
+<p><strong>年金</strong>：在固定期限内定期支付固定金额、到期不还本金的现金流。每半年支付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mspace width="0.167em"></mspace><mi>c</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">100\,c/2</annotation></semantics></math>、共 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>T</mi></mrow><annotation encoding="application/x-tex">2T</annotation></semantics></math> 期的年金，按收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 折现：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mn>100</mn><mspace width="0.167em"></mspace><mi>c</mi></mrow><mi>y</mi></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>y</mi><mi>/</mi><mn>2</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>2</mn><mi>T</mi></mrow></msup></mrow></mfrac><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">A = \frac{100\,c}{y}\left[1 - \frac{1}{(1 + y/2)^{2T}}\right]</annotation></semantics></math></p>
+<p>付息债券等于一份年金加一笔到期本金，所以：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mfrac><mrow><mn>100</mn><mspace width="0.167em"></mspace><mi>c</mi></mrow><mi>y</mi></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>y</mi><mi>/</mi><mn>2</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>2</mn><mi>T</mi></mrow></msup></mrow></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mo>+</mo><mfrac><mn>100</mn><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>y</mi><mi>/</mi><mn>2</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>2</mn><mi>T</mi></mrow></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">P = \frac{100\,c}{y}\left[1 - \frac{1}{(1 + y/2)^{2T}}\right] + \frac{100}{(1 + y/2)^{2T}}</annotation></semantics></math></p>
+<p><strong>永续年金</strong>：永远支付下去的年金。令 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>→</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">T \to \infty</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mfrac><mrow><mn>100</mn><mspace width="0.167em"></mspace><mi>c</mi></mrow><mi>y</mi></mfrac></mrow><annotation encoding="application/x-tex">P = \frac{100\,c}{y}</annotation></semantics></math></p>
+<p>即“每年的现金流除以收益率”。</p>
+<h3 id="5-到期收益率与即期利率票息效应">5. 到期收益率与即期利率、票息效应</h3>
+<ul>
+<li>到期收益率是各期即期利率的一种加权平均，权重取决于现金流的分布。零息债券的到期收益率就是对应期限的即期利率。</li>
+<li>即期利率曲线水平时，所有债券的到期收益率都等于这个利率。</li>
+<li><strong>票息效应</strong>：到期日相同、定价都合理的债券，票息率不同，到期收益率就不同。曲线向上倾斜时，票息率越高，到期收益率越低；曲线向下倾斜时相反。</li>
+<li>所以到期收益率高不等于“更便宜”，不能只凭到期收益率比较两只债券的价值。</li>
+</ul>
+<h3 id="6-再投资风险">6. 再投资风险</h3>
+<p>到期收益率等于实际回报需要同时满足：</p>
+<ol type="1">
+<li>债券持有到期，且不违约。</li>
+<li>每一笔票息都能按到期收益率再投资，直到到期日。</li>
+</ol>
+<p>第二条通常做不到。票息实际的再投资利率不确定带来的风险叫再投资风险。票息率越高、期限越长，再投资风险越大；零息债券没有再投资风险。</p>
+<h3 id="7-利差">7. 利差</h3>
+<p><strong>利差</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>：在基准曲线（国债或互换曲线）的每一段利率上加一个相同的数，使折现后的现值等于债券的市场价格，这个数就是利差。用远期利率表示：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mn>2</mn><mi>T</mi></mrow></munderover><mfrac><mrow><mi>C</mi><msub><mi>F</mi><mi>i</mi></msub></mrow><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mstyle displaystyle="true"><mfrac><mrow><msub><mi>f</mi><mn>1</mn></msub><mo>+</mo><mi>s</mi></mrow><mn>2</mn></mfrac></mstyle><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mstyle displaystyle="true"><mfrac><mrow><msub><mi>f</mi><mn>2</mn></msub><mo>+</mo><mi>s</mi></mrow><mn>2</mn></mfrac></mstyle><mo stretchy="true" form="postfix">)</mo></mrow><mi>⋯</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mstyle displaystyle="true"><mfrac><mrow><msub><mi>f</mi><mi>i</mi></msub><mo>+</mo><mi>s</mi></mrow><mn>2</mn></mfrac></mstyle><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow><annotation encoding="application/x-tex">P = \sum_{i=1}^{2T} \frac{CF_i}{\left(1 + \dfrac{f_1 + s}{2}\right)\left(1 + \dfrac{f_2 + s}{2}\right)\cdots\left(1 + \dfrac{f_i + s}{2}\right)}</annotation></semantics></math></p>
+<ul>
+<li>债券的市场价格低于按基准曲线算出的价格，利差为正；利差越大，相对于基准越便宜。</li>
+<li>利差反映信用风险、流动性等基准曲线没有包含的因素。</li>
+<li>加在即期利率上的类似指标叫零波动率利差（zero-volatility spread，Z-spread）。更粗略的做法是用债券的到期收益率减去同期限基准债券的到期收益率，叫收益率利差（yield spread）。</li>
+</ul>
+<h3 id="8-盈亏分解">8. 盈亏分解</h3>
+<p>把债券价格写成期限结构 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> 和利差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> 的函数。从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t + 1</annotation></semantics></math>，价格变动加票息可以拆成三部分：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>组成部分</th>
+<th>计算</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>持有与下滑回报</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">(</mo><msup><mi>R</mi><mi>e</mi></msup><mo>,</mo><msub><mi>s</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>P</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>t</mi></msub><mo>,</mo><msub><mi>s</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">P_{t+1}(R^{e}, s_t) - P_t(R_t, s_t) + c</annotation></semantics></math></td>
+<td>利率走势完全符合预设情景、利差不变时，单纯因为时间流逝得到的盈亏</td>
+</tr>
+<tr>
+<td>利率变动</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>s</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">(</mo><msup><mi>R</mi><mi>e</mi></msup><mo>,</mo><msub><mi>s</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P_{t+1}(R_{t+1}, s_t) - P_{t+1}(R^{e}, s_t)</annotation></semantics></math></td>
+<td>实际的期限结构与预设情景不同带来的盈亏</td>
+</tr>
+<tr>
+<td>利差变动</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>s</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>s</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P_{t+1}(R_{t+1}, s_{t+1}) - P_{t+1}(R_{t+1}, s_t)</annotation></semantics></math></td>
+<td>利差变化带来的盈亏</td>
+</tr>
+</tbody>
+</table></div>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mi>e</mi></msup><annotation encoding="application/x-tex">R^{e}</annotation></semantics></math> 是预设情景下期末的期限结构。三项相加等于总盈亏 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>s</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>c</mi><mo>−</mo><msub><mi>P</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>t</mi></msub><mo>,</mo><msub><mi>s</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P_{t+1}(R_{t+1}, s_{t+1}) + c - P_t(R_t, s_t)</annotation></semantics></math>。计算净盈亏时再减去融资成本。</p>
+<h3 id="9-持有与下滑回报的情景假设">9. 持有与下滑回报的情景假设</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>假设</th>
+<th>内容</th>
+<th>持有一期的总回报</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>远期利率实现（realized forwards）</td>
+<td>未来各期的短期利率正好等于今天的远期利率</td>
+<td>所有债券都等于当期的短期利率（加利差）</td>
+</tr>
+<tr>
+<td>期限结构不变（unchanged term structure）</td>
+<td>期末各期限的利率与期初相同，如 1 年期利率仍是今天的 1 年期利率</td>
+<td>曲线向上倾斜时高于当期短期利率，多出的部分是下滑回报（roll-down）</td>
+</tr>
+<tr>
+<td>收益率不变（unchanged yields）</td>
+<td>这只债券的到期收益率不变</td>
+<td>等于它的到期收益率（一期为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">y/2</annotation></semantics></math>）</td>
+</tr>
+</tbody>
+</table></div>
+<p>三种假设中，收益率不变最简单，但在逻辑上最弱：曲线不是水平的时候，同一只债券随着期限缩短，收益率本来就该变。分析师也可以代入自己对未来利率的预期作为情景。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么要有到期收益率又为什么不能只看它">1. 为什么要有到期收益率，又为什么不能只看它</h3>
+<p>VRM 10 的三种利率描述的是整条曲线。交易一只具体的债券时，人们希望有一个数字概括“按这个价格买入，大致能赚多少”。到期收益率就是这个数字：把价格翻译成利率，使不同票息、不同价格的债券有了一个粗略可比的口径。市场上债券常常直接按收益率报价。</p>
+<p>但它有三个局限，本章后面逐一展开：</p>
+<ul>
+<li>它是事前承诺的回报，实际回报还取决于票息的再投资利率和是否持有到期（第 5 节）。</li>
+<li>它是各期即期利率的平均，受票息高低影响，不能直接用来比较贵贱（第 6 节）。</li>
+<li>它不区分回报的来源。风险管理和业绩归因需要知道赚的钱是来自时间流逝、利率变动还是利差变动（第 8 节）。</li>
+</ul>
+<h3 id="2-已实现回报的算例">2. 已实现回报的算例</h3>
+<p><strong>半年持有期</strong>。某投资者以 98.50 买入一只票息率 4% 的债券，半年后收到票息 2，债券价格为 99.20。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">总已实现回报</mtext><mo>=</mo><mfrac><mrow><mn>99.20</mn><mo>+</mo><mn>2</mn><mo>−</mo><mn>98.50</mn></mrow><mn>98.50</mn></mfrac><mo>=</mo><mn>2.74</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\text{总已实现回报} = \frac{99.20 + 2 - 98.50}{98.50} = 2.74\%</annotation></semantics></math></p>
+<p>如果买债券的钱全部是借来的，半年的借款利率为 1%（年化 2%），融资成本为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>98.50</mn><mo>×</mo><mn>1</mn><mi>%</mi><mo>=</mo><mn>0.985</mn></mrow><annotation encoding="application/x-tex">98.50 \times 1\% = 0.985</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">净已实现回报</mtext><mo>=</mo><mfrac><mrow><mn>99.20</mn><mo>+</mo><mn>2</mn><mo>−</mo><mn>98.50</mn><mo>−</mo><mn>0.985</mn></mrow><mn>98.50</mn></mfrac><mo>=</mo><mn>1.74</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\text{净已实现回报} = \frac{99.20 + 2 - 98.50 - 0.985}{98.50} = 1.74\%</annotation></semantics></math></p>
+<p>这是半年的回报，没有年化。</p>
+<p><strong>一年持有期，含再投资</strong>。同一只债券持有一年：半年后和一年后各收到票息 2，第一笔票息按年化 3%（每半年复利）再投资半年，一年后债券价格为 99.60。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>期末金额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>卖出债券</td>
+<td>99.60</td>
+</tr>
+<tr>
+<td>第二笔票息</td>
+<td>2.00</td>
+</tr>
+<tr>
+<td>第一笔票息及再投资收益</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>1.015</mn><mo>=</mo><mn>2.03</mn></mrow><annotation encoding="application/x-tex">2 \times 1.015 = 2.03</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>合计</td>
+<td>103.63</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">一年的总已实现回报</mtext><mo>=</mo><mfrac><mrow><mn>103.63</mn><mo>−</mo><mn>98.50</mn></mrow><mn>98.50</mn></mfrac><mo>=</mo><mn>5.21</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\text{一年的总已实现回报} = \frac{103.63 - 98.50}{98.50} = 5.21\%</annotation></semantics></math></p>
+<p>如果第一笔票息只能按 1% 再投资，期末合计是 103.61，回报略低。再投资利率越高，已实现回报越高。</p>
+<h3 id="3-到期收益率的计算">3. 到期收益率的计算</h3>
+<p><strong>由收益率求价格</strong>。2 年期、票息率 6% 的债券，到期收益率 5%。每期票息 3，每期折现率 2.5%。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>现金流</th>
+<th>现值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5 年</td>
+<td>3</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><mn>1.025</mn><mo>=</mo><mn>2.927</mn></mrow><annotation encoding="application/x-tex">3/1.025 = 2.927</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>1 年</td>
+<td>3</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><msup><mn>1.025</mn><mn>2</mn></msup><mo>=</mo><mn>2.855</mn></mrow><annotation encoding="application/x-tex">3/1.025^2 = 2.855</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>1.5 年</td>
+<td>3</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><msup><mn>1.025</mn><mn>3</mn></msup><mo>=</mo><mn>2.786</mn></mrow><annotation encoding="application/x-tex">3/1.025^3 = 2.786</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>2 年</td>
+<td>103</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>103</mn><mi>/</mi><msup><mn>1.025</mn><mn>4</mn></msup><mo>=</mo><mn>93.313</mn></mrow><annotation encoding="application/x-tex">103/1.025^4 = 93.313</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>合计</td>
+<td></td>
+<td>101.88</td>
+</tr>
+</tbody>
+</table></div>
+<p>票息率高于收益率，价格高于面值。</p>
+<p><strong>由价格求收益率</strong>。3 年期、票息率 5% 的债券，价格 97.50。</p>
+<p>价格低于面值，收益率一定高于 5%。试错：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>试用的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math></th>
+<th>算出的价格</th>
+<th>与 97.50 比较</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5.00%</td>
+<td>100.00</td>
+<td>偏高，收益率要调高</td>
+</tr>
+<tr>
+<td>6.00%</td>
+<td>97.29</td>
+<td>偏低，收益率要调低</td>
+</tr>
+<tr>
+<td>5.90%</td>
+<td>97.56</td>
+<td>略高</td>
+</tr>
+<tr>
+<td>5.92%</td>
+<td>97.50</td>
+<td>吻合</td>
+</tr>
+</tbody>
+</table></div>
+<p>到期收益率约为 5.92%。</p>
+<p>用计算器的货币时间价值功能：N = 6，PMT = 2.5，PV = −97.50，FV = 100，求出 I/Y = 2.96，这是每半年的收益率，乘以 2 得到 5.92%。按键顺序见《计算器教程》的货币时间价值部分。注意期数是半年的个数，票息是每期的金额，求出的利率要乘以 2。</p>
+<p><strong>两个付息日之间</strong>。原理不变：全价等于各笔现金流按到期收益率折现之和，只是第一笔现金流不足一期，折现的指数是分数。先用全价（报价加应计利息，VRM 9）求收益率，不能直接用净价。</p>
+<h3 id="4-年金公式价格与票息的关系向面值回归">4. 年金公式、价格与票息的关系、向面值回归</h3>
+<p><strong>年金公式的由来</strong>。每期支付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>、共 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 期，每期折现率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>。永续年金的现值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">a/k</annotation></semantics></math>（下面说明）。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 期的年金等于“从现在开始的永续年金”减去“从第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 期之后才开始的永续年金”，后者在第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 期值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">a/k</annotation></semantics></math>，折现到今天是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>/</mi><mi>k</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>k</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">(a/k)/(1 + k)^n</annotation></semantics></math>。所以：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mfrac><mi>a</mi><mi>k</mi></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>k</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup></mrow></mfrac><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">A = \frac{a}{k}\left[1 - \frac{1}{(1 + k)^n}\right]</annotation></semantics></math></p>
+<p>代入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>100</mn><mi>c</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">a = 100c/2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mi>y</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">k = y/2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn><mi>T</mi></mrow><annotation encoding="application/x-tex">n = 2T</annotation></semantics></math>，就是“核心概念”里的公式。</p>
+<p>永续年金为什么值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">a/k</annotation></semantics></math>：把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">a/k</annotation></semantics></math> 这笔钱按每期利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> 存起来，每期的利息正好是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>，本金永远不动，所以它正好能支撑永远每期支付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>。</p>
+<p><strong>算例</strong>。10 年期、每半年支付 2.5 的年金，收益率 4%：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mfrac><mn>5</mn><mn>0.04</mn></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><msup><mn>1.02</mn><mn>20</mn></msup></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>125</mn><mo>×</mo><mn>0.3270</mn><mo>=</mo><mn>40.88</mn></mrow><annotation encoding="application/x-tex">A = \frac{5}{0.04}\left[1 - \frac{1}{1.02^{20}}\right] = 125 \times 0.3270 = 40.88</annotation></semantics></math></p>
+<p>10 年期、票息率 5% 的债券，收益率 4%：年金部分 40.88，本金的现值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mi>/</mi><msup><mn>1.02</mn><mn>20</mn></msup><mo>=</mo><mn>67.30</mn></mrow><annotation encoding="application/x-tex">100/1.02^{20} = 67.30</annotation></semantics></math>，价格为 108.18。</p>
+<p>每年支付 5 的永续年金，收益率 4%：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>0.04</mn><mo>=</mo><mn>125</mn></mrow><annotation encoding="application/x-tex">5/0.04 = 125</annotation></semantics></math>。</p>
+<p><strong>从公式看票息率与收益率的关系</strong>。把债券价格公式改写一下：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>100</mn><mo>+</mo><mn>100</mn><mo>×</mo><mfrac><mrow><mi>c</mi><mo>−</mo><mi>y</mi></mrow><mi>y</mi></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>y</mi><mi>/</mi><mn>2</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>2</mn><mi>T</mi></mrow></msup></mrow></mfrac><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">P = 100 + 100 \times \frac{c - y}{y}\left[1 - \frac{1}{(1 + y/2)^{2T}}\right]</annotation></semantics></math></p>
+<p>方括号里的数在 0 和 1 之间。于是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>&gt;</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">c &gt; y</annotation></semantics></math> 时价格高于 100，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">c = y</annotation></semantics></math> 时等于 100，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>&lt;</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">c &lt; y</annotation></semantics></math> 时低于 100；而且期限 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 越长，方括号越大，溢价或折价的幅度越大。</p>
+<p><strong>向面值回归</strong>。收益率保持 4% 不变，两只债券的价格随剩余期限的变化：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>剩余期限</th>
+<th>票息率 5%（溢价）</th>
+<th>票息率 3%（折价）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 年</td>
+<td>108.18</td>
+<td>91.82</td>
+</tr>
+<tr>
+<td>5 年</td>
+<td>104.49</td>
+<td>95.51</td>
+</tr>
+<tr>
+<td>2 年</td>
+<td>101.90</td>
+<td>98.10</td>
+</tr>
+<tr>
+<td>1 年</td>
+<td>100.97</td>
+<td>99.03</td>
+</tr>
+<tr>
+<td>0.5 年</td>
+<td>100.49</td>
+<td>99.51</td>
+</tr>
+<tr>
+<td>到期</td>
+<td>100.00</td>
+<td>100.00</td>
+</tr>
+</tbody>
+</table></div>
+<p>溢价债券的持有人每期收到高于市场水平的票息，代价是价格逐期下跌；两者合计，每期的回报正好是收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">y/2</annotation></semantics></math>。折价债券相反：票息偏低，由价格上升补足。</p>
+<h3 id="5-再投资风险到期收益率什么时候等于实际回报">5. 再投资风险：到期收益率什么时候等于实际回报</h3>
+<p>某投资者按面值买入 2 年期、票息率 6% 的债券，到期收益率 6%。持有到期，四笔票息各为 3。比较三种再投资利率下 2 年后的总金额。</p>
+<p>再投资利率为 6% 时：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><msup><mn>1.03</mn><mn>3</mn></msup><mo>+</mo><mn>3</mn><mo>×</mo><msup><mn>1.03</mn><mn>2</mn></msup><mo>+</mo><mn>3</mn><mo>×</mo><mn>1.03</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>100</mn><mo>=</mo><mn>112.55</mn></mrow><annotation encoding="application/x-tex">3 \times 1.03^3 + 3 \times 1.03^2 + 3 \times 1.03 + 3 + 100 = 112.55</annotation></semantics></math></p>
+<p>把期末金额换算成年化回报（每半年复利）：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mn>112.55</mn><mi>/</mi><mn>100</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow></msup><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">2 \times [(112.55/100)^{1/4} - 1]</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>再投资利率</th>
+<th>2 年后的总金额</th>
+<th>已实现的年化回报</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4%</td>
+<td>112.36</td>
+<td>5.91%</td>
+</tr>
+<tr>
+<td>6%</td>
+<td>112.55</td>
+<td>6.00%</td>
+</tr>
+<tr>
+<td>8%</td>
+<td>112.74</td>
+<td>6.09%</td>
+</tr>
+</tbody>
+</table></div>
+<p>只有再投资利率等于到期收益率时，实际回报才等于到期收益率。再投资利率偏低，实际回报低于到期收益率。</p>
+<p>这只债券期限短，差别不大。30 年期的高票息债券，期末财富的大半来自票息的利滚利，再投资利率的影响就很大。</p>
+<p>再投资风险与价格风险方向相反：利率上升，债券价格下跌，但票息可以按更高的利率再投资；利率下降则相反。持有期较短时价格风险占主导，持有期很长时再投资风险占主导。两者大致抵消的那个持有期，与下一章的久期有关（VRM 12）。</p>
+<h3 id="6-到期收益率与即期利率票息效应的算例">6. 到期收益率与即期利率：票息效应的算例</h3>
+<p>沿用 VRM 10 的曲线：0.5 年、1 年、1.5 年、2 年的即期利率分别为 2.0%、2.4%、2.8%、3.1%，折现因子为 0.9901、0.9764、0.9591、0.9403。下面几只 2 年期债券都按这条曲线合理定价。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>票息率</th>
+<th>价格</th>
+<th>到期收益率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0%（零息）</td>
+<td>94.03</td>
+<td>3.100%</td>
+</tr>
+<tr>
+<td>3%</td>
+<td>99.83</td>
+<td>3.087%</td>
+</tr>
+<tr>
+<td>6%</td>
+<td>105.63</td>
+<td>3.075%</td>
+</tr>
+<tr>
+<td>10%</td>
+<td>113.36</td>
+<td>3.061%</td>
+</tr>
+</tbody>
+</table></div>
+<p>以票息率 6% 为例：价格是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.9901</mn><mo>+</mo><mn>0.9764</mn><mo>+</mo><mn>0.9591</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>103</mn><mo>×</mo><mn>0.9403</mn><mo>=</mo><mn>105.63</mn></mrow><annotation encoding="application/x-tex">3 \times (0.9901 + 0.9764 + 0.9591) + 103 \times 0.9403 = 105.63</annotation></semantics></math>，再由价格解出收益率 3.075%。</p>
+<p>四只债券到期日相同，定价都没有偏差，到期收益率却不同。原因是：到期收益率是各期即期利率的加权平均。票息越高，前几期的现金流占比越大，这些现金流对应的即期利率较低（曲线向上倾斜），把平均数拉低。零息债券只有最后一笔现金流，收益率就是 2 年期即期利率 3.1%。</p>
+<p>由此得到两个结论：</p>
+<ul>
+<li>不能说票息率 10% 的那只债券“收益率低所以贵”。四只债券都是合理定价。</li>
+<li>平价利率是到期收益率的特例：按面值交易的债券，到期收益率等于票息率，也就是平价利率（VRM 10 算出 2 年期平价利率为 3.09%，落在上表 3% 和 6% 两行之间）。</li>
+</ul>
+<h3 id="7-利差的算例">7. 利差的算例</h3>
+<p>基准曲线的四段远期利率（每半年复利）为 2.0%、2.8%、3.6%、4.0%，与上一节是同一条曲线，只是远期利率取了整数位。某公司发行的 2 年期债券，票息率 4%，市场价格为 100.80。</p>
+<p><strong>第一步，按基准曲线定价</strong>。由远期利率连乘得到折现因子 0.99010、0.97643、0.95916、0.94036，价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.99010</mn><mo>+</mo><mn>0.97643</mn><mo>+</mo><mn>0.95916</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>102</mn><mo>×</mo><mn>0.94036</mn><mo>=</mo><mn>101.77</mn></mrow><annotation encoding="application/x-tex">2 \times (0.99010 + 0.97643 + 0.95916) + 102 \times 0.94036 = 101.77</annotation></semantics></math>。市场价格比它低 0.97，说明市场要求更高的折现率。</p>
+<p><strong>第二步，求利差</strong>。给每段远期利率加上 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>，试错找到使现值等于 100.80 的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>。当 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>0.50</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">s = 0.50\%</annotation></semantics></math> 时，四段利率变成 2.5%、3.3%、4.1%、4.5%：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期限</th>
+<th>折现因子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5 年</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>1.0125</mn><mo>=</mo><mn>0.98765</mn></mrow><annotation encoding="application/x-tex">1/1.0125 = 0.98765</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>1 年</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.98765</mn><mi>/</mi><mn>1.0165</mn><mo>=</mo><mn>0.97162</mn></mrow><annotation encoding="application/x-tex">0.98765/1.0165 = 0.97162</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>1.5 年</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.97162</mn><mi>/</mi><mn>1.0205</mn><mo>=</mo><mn>0.95210</mn></mrow><annotation encoding="application/x-tex">0.97162/1.0205 = 0.95210</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>2 年</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.95210</mn><mi>/</mi><mn>1.0225</mn><mo>=</mo><mn>0.93115</mn></mrow><annotation encoding="application/x-tex">0.95210/1.0225 = 0.93115</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.98765</mn><mo>+</mo><mn>0.97162</mn><mo>+</mo><mn>0.95210</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>102</mn><mo>×</mo><mn>0.93115</mn><mo>=</mo><mn>100.80</mn></mrow><annotation encoding="application/x-tex">P = 2 \times (0.98765 + 0.97162 + 0.95210) + 102 \times 0.93115 = 100.80</annotation></semantics></math></p>
+<p>所以利差是 50 个基点。</p>
+<p>对照：这只债券的到期收益率是 3.58%，按基准曲线定价的同类债券到期收益率是 3.08%，收益率之差也约为 50 个基点。期限短、曲线不太陡时两种算法接近；一般情况下，加在整条曲线上的利差更准确，因为它考虑了每笔现金流各自的期限。</p>
+<h3 id="8-盈亏分解的完整算例">8. 盈亏分解的完整算例</h3>
+<p>继续用上一节的公司债：期初价格 100.80，利差 0.50%。持有半年，收到票息 2。预设情景采用“远期利率实现”。半年后债券剩余 1.5 年。</p>
+<p><strong>期末三个价格</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>价格</th>
+<th>期限结构（三段远期利率）</th>
+<th>利差</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">(</mo><msup><mi>R</mi><mi>e</mi></msup><mo>,</mo><msub><mi>s</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P_{t+1}(R^{e}, s_t)</annotation></semantics></math></td>
+<td>预设情景：2.8%、3.6%、4.0%</td>
+<td>0.50%</td>
+<td>100.06</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>s</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P_{t+1}(R_{t+1}, s_t)</annotation></semantics></math></td>
+<td>实际：2.5%、3.2%、3.9%</td>
+<td>0.50%</td>
+<td>100.45</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>s</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P_{t+1}(R_{t+1}, s_{t+1})</annotation></semantics></math></td>
+<td>实际：2.5%、3.2%、3.9%</td>
+<td>0.40%</td>
+<td>100.59</td>
+</tr>
+</tbody>
+</table></div>
+<p>第一个价格的算法：三段折现率为 3.3%、4.1%、4.5%，折现因子依次为 0.9838、0.9640、0.9428，价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.9838</mn><mo>+</mo><mn>0.9640</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>102</mn><mo>×</mo><mn>0.9428</mn><mo>=</mo><mn>100.06</mn></mrow><annotation encoding="application/x-tex">2 \times (0.9838 + 0.9640) + 102 \times 0.9428 = 100.06</annotation></semantics></math>。其余两个同理。</p>
+<p><strong>分解</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>组成部分</th>
+<th>计算</th>
+<th>盈亏</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>持有与下滑回报</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100.06</mn><mo>+</mo><mn>2</mn><mo>−</mo><mn>100.80</mn></mrow><annotation encoding="application/x-tex">100.06 + 2 - 100.80</annotation></semantics></math></td>
+<td>+1.26</td>
+</tr>
+<tr>
+<td>利率变动</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100.45</mn><mo>−</mo><mn>100.06</mn></mrow><annotation encoding="application/x-tex">100.45 - 100.06</annotation></semantics></math></td>
+<td>+0.39</td>
+</tr>
+<tr>
+<td>利差变动</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100.59</mn><mo>−</mo><mn>100.45</mn></mrow><annotation encoding="application/x-tex">100.59 - 100.45</annotation></semantics></math></td>
+<td>+0.14</td>
+</tr>
+<tr>
+<td>合计</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100.59</mn><mo>+</mo><mn>2</mn><mo>−</mo><mn>100.80</mn></mrow><annotation encoding="application/x-tex">100.59 + 2 - 100.80</annotation></semantics></math></td>
+<td>+1.79</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>解读</strong>：</p>
+<ul>
+<li>持有与下滑回报 1.26 相当于期初价格的 1.25%，正好是当期短期利率加利差的一半：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>2.0</mn><mi>%</mi><mo>+</mo><mn>0.5</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">(2.0\% + 0.5\%)/2</annotation></semantics></math>。这是“远期利率实现”假设的特点。</li>
+<li>实际的远期利率比预设的低（2.5% 对 2.8%，3.2% 对 3.6%，3.9% 对 4.0%），价格比预设的高，利率变动贡献 +0.39。</li>
+<li>利差从 0.50% 收窄到 0.40%，价格再升 0.14。</li>
+</ul>
+<p>计算顺序是固定的：先只让时间流逝，再换成实际的利率，最后换成实际的利差。每一步只改变一个因素。</p>
+<p>银行的交易台每天做的损益归因（P&amp;L attribution）就是这种分解的扩展版。如果某天的盈亏无法被这些因素解释，说明风险模型漏掉了某种敞口，或者头寸、定价有误。</p>
+<h3 id="9-三种情景假设下的持有与下滑回报">9. 三种情景假设下的持有与下滑回报</h3>
+<p>同一只债券（期初价格 100.80，到期收益率 3.58%），持有半年，三种假设的结果：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>假设</th>
+<th>半年后的定价依据</th>
+<th>期末价格</th>
+<th>盈亏（含票息 2）</th>
+<th>回报</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>远期利率实现</td>
+<td>远期利率 2.8%、3.6%、4.0% 加利差</td>
+<td>100.06</td>
+<td>1.26</td>
+<td>1.25%</td>
+</tr>
+<tr>
+<td>期限结构不变</td>
+<td>远期利率 2.0%、2.8%、3.6% 加利差</td>
+<td>101.03</td>
+<td>2.23</td>
+<td>2.22%</td>
+</tr>
+<tr>
+<td>收益率不变</td>
+<td>到期收益率仍为 3.58%</td>
+<td>100.61</td>
+<td>1.81</td>
+<td>1.79%</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>远期利率实现</strong>：回报等于当期的短期利率加利差。在这个假设下，长期债券不比短期债券多赚（VRM 10 讲过远期利率是盈亏平衡利率）。</li>
+<li><strong>期限结构不变</strong>：半年后这只债券变成 1.5 年期，按今天 1.5 年期的利率定价。曲线向上倾斜，较短期限的利率更低，价格被抬高。相比第一种假设多出的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.23</mn><mo>−</mo><mn>1.26</mn><mo>=</mo><mn>0.97</mn></mrow><annotation encoding="application/x-tex">2.23 - 1.26 = 0.97</annotation></semantics></math> 就是沿曲线下滑的回报。</li>
+<li><strong>收益率不变</strong>：回报等于到期收益率的一半，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.58</mn><mi>%</mi><mi>/</mi><mn>2</mn><mo>=</mo><mn>1.79</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">3.58\%/2 = 1.79\%</annotation></semantics></math>。</li>
+</ul>
+<p>哪个假设合适取决于对市场的看法。认为远期利率里包含风险溢价、未来的即期利率不会升到远期利率那么高的人，会用期限结构不变的假设；认为远期利率是对未来利率的无偏预期的人，会用远期利率实现的假设。</p>
+<h3 id="10-与其他章节的联系">10. 与其他章节的联系</h3>
+<ul>
+<li><strong>VRM 9、VRM 10</strong>：到期收益率、利差都建立在折现因子和远期利率之上。</li>
+<li><strong>VRM 12</strong>：久期和 DV01 衡量的正是盈亏分解里“利率变动”这一项的大小；对利差的敏感度可以类似地定义。</li>
+<li><strong>金融市场与产品第 17 章</strong>：公司债的利差补偿信用风险和流动性风险。</li>
+<li><strong>风险管理实务</strong>：到期收益率常被误读为“预期回报”。它其实是不违约、持有到期、按同一利率再投资这三个条件下的承诺回报；对有信用风险的债券，预期回报还要扣除预期违约损失。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　净已实现回报</strong></p>
+<p>某交易员以 102.40 买入一只票息率 5.5% 的国债，半年后收到票息 2.75，以 101.90 卖出。买券资金通过回购融入，半年的融资成本为期初价格的 0.8%。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">总已实现回报</mtext><mo>=</mo><mfrac><mrow><mn>101.90</mn><mo>+</mo><mn>2.75</mn><mo>−</mo><mn>102.40</mn></mrow><mn>102.40</mn></mfrac><mo>=</mo><mn>2.20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\text{总已实现回报} = \frac{101.90 + 2.75 - 102.40}{102.40} = 2.20\%</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">净已实现回报</mtext><mo>=</mo><mn>2.20</mn><mi>%</mi><mo>−</mo><mn>0.80</mn><mi>%</mi><mo>=</mo><mn>1.40</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\text{净已实现回报} = 2.20\% - 0.80\% = 1.40\%</annotation></semantics></math></p>
+<p>价格下跌了 0.50，但票息 2.75 超过了价格损失，总回报为正。</p>
+<p><strong>例 2　年金与债券定价</strong></p>
+<p>某债券 5 年到期，票息率 8%，每半年付息，到期收益率 6%。</p>
+<p>年金部分：每期 4，共 10 期，每期折现率 3%。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mfrac><mn>4</mn><mn>0.03</mn></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><msup><mn>1.03</mn><mn>10</mn></msup></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>133.33</mn><mo>×</mo><mn>0.2559</mn><mo>=</mo><mn>34.12</mn></mrow><annotation encoding="application/x-tex">A = \frac{4}{0.03}\left[1 - \frac{1}{1.03^{10}}\right] = 133.33 \times 0.2559 = 34.12</annotation></semantics></math></p>
+<p>本金的现值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mi>/</mi><msup><mn>1.03</mn><mn>10</mn></msup><mo>=</mo><mn>74.41</mn></mrow><annotation encoding="application/x-tex">100/1.03^{10} = 74.41</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>34.12</mn><mo>+</mo><mn>74.41</mn><mo>=</mo><mn>108.53</mn></mrow><annotation encoding="application/x-tex">P = 34.12 + 74.41 = 108.53</annotation></semantics></math></p>
+<p>票息率高于收益率，溢价交易。</p>
+<p><strong>例 3　盈亏分解</strong></p>
+<p>某债券期初价格为 99.00。持有半年收到票息 1.50。按预设的利率情景和期初利差计算，期末价格应为 99.30；按实际的期末利率和期初利差计算为 98.60；按实际的期末利率和期末利差计算为 98.85（这也是实际的期末价格）。</p>
+<ul>
+<li>持有与下滑回报：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>99.30</mn><mo>+</mo><mn>1.50</mn><mo>−</mo><mn>99.00</mn><mo>=</mo><mi>+</mi><mn>1.80</mn></mrow><annotation encoding="application/x-tex">99.30 + 1.50 - 99.00 = +1.80</annotation></semantics></math></li>
+<li>利率变动：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>98.60</mn><mo>−</mo><mn>99.30</mn><mo>=</mo><mi>−</mi><mn>0.70</mn></mrow><annotation encoding="application/x-tex">98.60 - 99.30 = -0.70</annotation></semantics></math></li>
+<li>利差变动：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>98.85</mn><mo>−</mo><mn>98.60</mn><mo>=</mo><mi>+</mi><mn>0.25</mn></mrow><annotation encoding="application/x-tex">98.85 - 98.60 = +0.25</annotation></semantics></math></li>
+<li>合计：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>98.85</mn><mo>+</mo><mn>1.50</mn><mo>−</mo><mn>99.00</mn><mo>=</mo><mi>+</mi><mn>1.35</mn></mrow><annotation encoding="application/x-tex">98.85 + 1.50 - 99.00 = +1.35</annotation></semantics></math></li>
+</ul>
+<p>利率上升造成了损失，但持有回报和利差收窄抵消了它，总盈亏仍为正。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>每半年付息的债券，折现率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">y/2</annotation></semantics></math>，期数是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>T</mi></mrow><annotation encoding="application/x-tex">2T</annotation></semantics></math>，每期票息是年票息的一半。用计算器求出的 I/Y 是半年的，要乘以 2。</li>
+<li>票息率高于到期收益率是溢价，低于是折价，不要记反。</li>
+<li>到期收益率不是实际回报。它隐含持有到期、不违约、票息按到期收益率再投资三个条件。</li>
+<li>曲线向上倾斜时，同期限的债券票息率越高，到期收益率越<strong>低</strong>；这不代表它定价偏贵。</li>
+<li>已实现回报的分母是<strong>期初价格</strong>，不是面值；净回报还要减去融资成本。</li>
+<li>盈亏分解的顺序是先时间、再利率、最后利差；持有与下滑回报里包含票息。</li>
+<li>“远期利率实现”假设下，所有债券的回报都等于当期短期利率；多出来的下滑回报只在“期限结构不变”假设下才有。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某投资者以 102.40 买入一只债券，半年后收到票息 2.75，并以 101.90 卖出。这半年的总已实现回报最接近：</p>
+<ul>
+<li>A. −0.49%</li>
+<li>B. 2.20%</li>
+<li>C. 2.25%</li>
+<li>D. 2.69%</li>
+</ul>
+<p><strong>2.</strong> 某公司债的市场价格低于用国债曲线折现其现金流算出的价格。关于该债券相对于国债曲线的利差，以下哪项正确？</p>
+<ul>
+<li>A. 利差为零，因为现金流是确定的</li>
+<li>B. 利差为负，因为价格更低</li>
+<li>C. 无法判断利差的正负</li>
+<li>D. 利差为正，在每段基准利率上加上这个利差后折现，才能得到市场价格</li>
+</ul>
+<p><strong>3.</strong> 某债券 3 年到期，票息率 4%，每半年付息，到期收益率为 6%（每半年复利）。每 100 面值的价格最接近：</p>
+<ul>
+<li>A. 94.00</li>
+<li>B. 94.58</li>
+<li>C. 94.65</li>
+<li>D. 105.60</li>
+</ul>
+<p><strong>4.</strong> 某永续年金每年支付 6 美元，收益率为 4.8%。它的价格是：</p>
+<ul>
+<li>A. 28.80 美元</li>
+<li>B. 62.50 美元</li>
+<li>C. 100.00 美元</li>
+<li>D. 125.00 美元</li>
+</ul>
+<p><strong>5.</strong> 某年金在 5 年内每半年支付 4 美元，到期不还本金。收益率为 6%（每半年复利）。它的现值最接近：</p>
+<ul>
+<li>A. 16.85 美元</li>
+<li>B. 18.32 美元</li>
+<li>C. 34.12 美元</li>
+<li>D. 40.00 美元</li>
+</ul>
+<p><strong>6.</strong> 某投资者按面值 100 买入 1 年期、票息率 8%、每半年付息的债券并持有到期。半年后收到的第一笔票息按 4%（年化，每半年复利）再投资。1 年持有期的总已实现回报为：</p>
+<ul>
+<li>A. 7.92%</li>
+<li>B. 8.00%</li>
+<li>C. 8.08%</li>
+<li>D. 8.16%</li>
+</ul>
+<p><strong>7.</strong> 某债券的票息率为 5%，到期收益率为 4%。假设到期收益率保持不变，以下哪项正确？</p>
+<ul>
+<li>A. 债券溢价交易，价格随到期日临近逐渐下降到面值</li>
+<li>B. 债券折价交易，价格随到期日临近逐渐上升到面值</li>
+<li>C. 债券溢价交易，价格保持不变直到到期</li>
+<li>D. 债券折价交易，价格保持不变直到到期</li>
+</ul>
+<p><strong>8.</strong> 即期利率曲线向上倾斜。两只国债到期日相同，都按曲线合理定价，甲的票息率为 2%，乙的票息率为 8%。以下哪项正确？</p>
+<ul>
+<li>A. 两只债券的到期收益率相同</li>
+<li>B. 乙的到期收益率更高</li>
+<li>C. 乙的到期收益率更低，说明乙定价偏贵</li>
+<li>D. 乙的到期收益率更低，但两只债券定价都合理</li>
+</ul>
+<p><strong>9.</strong> 某债券价格为 96.00，到期收益率为 5%（每半年复利）。在“收益率不变”的假设下，持有半年的持有与下滑回报（含票息，每 100 面值）最接近：</p>
+<ul>
+<li>A. 2.40</li>
+<li>B. 2.50</li>
+<li>C. 4.80</li>
+<li>D. 5.00</li>
+</ul>
+<p><strong>10.</strong> 在“远期利率实现”的假设下，当前 0.5 年期利率为 3%，1 年期和 5 年期国债（均无利差）在未来半年的总回报分别为：</p>
+<ul>
+<li>A. 1.5% 和高于 1.5%，因为长期债券有下滑回报</li>
+<li>B. 都是 1.5%</li>
+<li>C. 都等于各自的到期收益率的一半</li>
+<li>D. 1.5% 和低于 1.5%，因为远期利率高于即期利率</li>
+</ul>
+<p><strong>11.</strong> 某债券期初价格为 99.00，持有半年收到票息 1.50。按预设的利率情景和期初利差，期末价格应为 99.30；按实际期末利率和期初利差为 98.60；实际期末价格（实际利率和实际利差）为 98.85。盈亏中归因于利率变动的部分是：</p>
+<ul>
+<li>A. −0.70</li>
+<li>B. −0.45</li>
+<li>C. +0.25</li>
+<li>D. +1.80</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>101.90</mn><mo>+</mo><mn>2.75</mn><mo>−</mo><mn>102.40</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>102.40</mn><mo>=</mo><mn>2.25</mn><mi>/</mi><mn>102.40</mn><mo>=</mo><mn>2.20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(101.90 + 2.75 - 102.40)/102.40 = 2.25/102.40 = 2.20\%</annotation></semantics></math>。C 用面值 100 做分母；A 只算了价格变动，漏了票息；D 只算了票息。</p>
+<p><strong>2. D。</strong> 市场价格更低，说明市场用了更高的折现率，利差为正。利差补偿的是信用风险和流动性风险等。B 把价格和利差的方向弄反了。</p>
+<p><strong>3. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mstyle displaystyle="true"><mfrac><mrow><mn>1</mn><mo>−</mo><msup><mn>1.03</mn><mrow><mi>−</mi><mn>6</mn></mrow></msup></mrow><mn>0.03</mn></mfrac></mstyle><mo>+</mo><mstyle displaystyle="true"><mfrac><mn>100</mn><msup><mn>1.03</mn><mn>6</mn></msup></mfrac></mstyle><mo>=</mo><mn>10.83</mn><mo>+</mo><mn>83.75</mn><mo>=</mo><mn>94.58</mn></mrow><annotation encoding="application/x-tex">2 \times \dfrac{1 - 1.03^{-6}}{0.03} + \dfrac{100}{1.03^6} = 10.83 + 83.75 = 94.58</annotation></semantics></math>。C 是按每年付息一次算的；D 把票息率和收益率用反了；A 是简单地用 100 减去每年 2 个点的差额。</p>
+<p><strong>4. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>/</mi><mn>0.048</mn><mo>=</mo><mn>125</mn></mrow><annotation encoding="application/x-tex">6/0.048 = 125</annotation></semantics></math> 美元。A 是相乘；B 用了半年的现金流除以全年的收益率。</p>
+<p><strong>5. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mn>4</mn><mn>0.03</mn></mfrac></mstyle><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>−</mo><msup><mn>1.03</mn><mrow><mi>−</mi><mn>10</mn></mrow></msup><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>34.12</mn></mrow><annotation encoding="application/x-tex">\dfrac{4}{0.03}\left[1 - 1.03^{-10}\right] = 34.12</annotation></semantics></math> 美元。D 没有折现（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">4 \times 10</annotation></semantics></math>）；A 把它当成每年付 4、共 5 期、折现率 6%；B 只用了 5 期。</p>
+<p><strong>6. C。</strong> 期末金额：本金和第二笔票息 104，加上第一笔票息 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>1.02</mn><mo>=</mo><mn>4.08</mn></mrow><annotation encoding="application/x-tex">4 \times 1.02 = 4.08</annotation></semantics></math>，共 108.08，回报 8.08%。D 是票息按 8% 再投资的结果（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>1.04</mn><mn>2</mn></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1.04^2 - 1</annotation></semantics></math>），再投资利率低于到期收益率，实际回报就达不到它；B 忽略了再投资收益。</p>
+<p><strong>7. A。</strong> 票息率高于收益率，溢价交易；收益率不变时价格向面值回归。溢价债券的高票息被逐期的价格下跌抵消，每期总回报仍是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">y/2</annotation></semantics></math>。</p>
+<p><strong>8. D。</strong> 票息效应：曲线向上倾斜时，票息越高，前期现金流占比越大，对应的即期利率较低，到期收益率也较低。两只债券都按同一条曲线定价，没有贵贱之分。C 的前半句对，结论错。</p>
+<p><strong>9. A。</strong> 收益率不变时，半年的回报等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>/</mi><mn>2</mn><mo>=</mo><mn>2.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">y/2 = 2.5\%</annotation></semantics></math>，金额为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>96.00</mn><mo>×</mo><mn>2.5</mn><mi>%</mi><mo>=</mo><mn>2.40</mn></mrow><annotation encoding="application/x-tex">96.00 \times 2.5\% = 2.40</annotation></semantics></math>。B 用面值算；C、D 用了全年的收益率。</p>
+<p><strong>10. B。</strong> 远期利率实现时，任何期限的债券在一期内的回报都等于当期短期利率，半年为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>%</mi><mi>/</mi><mn>2</mn><mo>=</mo><mn>1.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">3\%/2 = 1.5\%</annotation></semantics></math>。A 描述的是“期限结构不变”假设；C 描述的是“收益率不变”假设。</p>
+<p><strong>11. A。</strong> 利率变动 = <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>98.60</mn><mo>−</mo><mn>99.30</mn><mo>=</mo><mi>−</mi><mn>0.70</mn></mrow><annotation encoding="application/x-tex">98.60 - 99.30 = -0.70</annotation></semantics></math>。D 是持有与下滑回报（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>99.30</mn><mo>+</mo><mn>1.50</mn><mo>−</mo><mn>99.00</mn></mrow><annotation encoding="application/x-tex">99.30 + 1.50 - 99.00</annotation></semantics></math>）；C 是利差变动（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>98.85</mn><mo>−</mo><mn>98.60</mn></mrow><annotation encoding="application/x-tex">98.85 - 98.60</annotation></semantics></math>）；B 是利率变动和利差变动之和。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm10.html">上一章：VRM 10　利率</a><a class="next" href="vrm12.html">下一章：VRM 12　久期凸性与DV01的应用</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

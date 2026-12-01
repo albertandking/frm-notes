@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 4　多元随机变量（Multivariate Random Variables）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa04.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html" class="current" aria-current="page">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-4-多元随机变量multivariate-random-variables">QA 4　多元随机变量（Multivariate Random Variables）</h1>
+<p>建议用时：3 小时（读讲义 90 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>联合分布、边缘分布、条件分布之间的关系。</li>
+<li>协方差和相关系数的计算与含义。</li>
+<li>两个随机变量线性组合的均值和方差（组合方差公式）。</li>
+<li>条件期望。</li>
+<li>独立同分布（i.i.d.）变量之和与均值的性质。</li>
+</ol>
+<p>考试重点是组合方差的计算、从联合概率表求协方差和条件概率，以及“独立”和“不相关”的区别。组合方差公式在后面三门课里会反复用到。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-联合边缘条件分布">1. 联合、边缘、条件分布</h3>
+<p>以离散型为例：</p>
+<ul>
+<li><strong>联合分布</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mi>x</mi><mo>,</mo><mi>Y</mi><mo>=</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(x, y) = P(X = x, Y = y)</annotation></semantics></math>，所有格子的概率之和为 1。</li>
+<li><strong>边缘分布</strong>：把另一个变量加总掉，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>X</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mo>∑</mo><mi>y</mi></msub><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f_X(x) = \sum_y f(x, y)</annotation></semantics></math>。</li>
+<li><strong>条件分布</strong>：</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo>∣</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><msub><mi>f</mi><mi>X</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">f(y \mid x) = \frac{f(x, y)}{f_X(x)}</annotation></semantics></math></p>
+<p><strong>独立</strong>的充要条件：对所有取值都有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>f</mi><mi>X</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>f</mi><mi>Y</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f(x, y) = f_X(x)\,f_Y(y)</annotation></semantics></math>，等价于条件分布等于边缘分布。</p>
+<h3 id="2-协方差与相关系数">2. 协方差与相关系数</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><msub><mi>μ</mi><mi>X</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo>−</mo><msub><mi>μ</mi><mi>Y</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mi>Y</mi><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(X, Y) = E[(X - \mu_X)(Y - \mu_Y)] = E[XY] - E[X]\,E[Y]</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mrow><mi>X</mi><mi>Y</mi></mrow></msub><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><msub><mi>σ</mi><mi>X</mi></msub><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>Y</mi></msub></mrow></mfrac><mo>,</mo><mspace width="1.0em"></mspace><mo>−</mo><mn>1</mn><mo>≤</mo><mi>ρ</mi><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho_{XY} = \frac{\mathrm{Cov}(X, Y)}{\sigma_X\,\sigma_Y},\quad -1 \le \rho \le 1</annotation></semantics></math></p>
+<p>性质：</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(X, X) = \mathrm{Var}(X)</annotation></semantics></math></li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>X</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>c</mi><mo>+</mo><mi>d</mi><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>b</mi><mi>d</mi><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(a + bX,\ c + dY) = bd\,\mathrm{Cov}(X, Y)</annotation></semantics></math></li>
+<li>相关系数没有单位；线性变换只在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mi>d</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">bd &lt; 0</annotation></semantics></math> 时改变它的符号，不改变大小</li>
+<li>相关系数只衡量<strong>线性</strong>关系</li>
+</ul>
+<p><strong>独立与不相关</strong></p>
+<ul>
+<li>独立 ⇒ 不相关（协方差为 0）。独立时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mi>Y</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[XY] = E[X]\,E[Y]</annotation></semantics></math>。</li>
+<li>不相关 ⇏ 独立。例如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 关于 0 对称，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><msup><mi>X</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">Y = X^2</annotation></semantics></math>，两者完全相依，但协方差为 0。</li>
+<li>例外：如果两个变量服从<strong>联合正态分布</strong>，不相关就等价于独立。</li>
+</ul>
+<h3 id="3-线性组合的均值和方差">3. 线性组合的均值和方差</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>a</mi><mi>X</mi><mo>+</mo><mi>b</mi><mi>Y</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>a</mi><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>+</mo><mi>b</mi><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[aX + bY] = a\,E[X] + b\,E[Y]</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>X</mi><mo>+</mo><mi>b</mi><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><msubsup><mi>σ</mi><mi>X</mi><mn>2</mn></msubsup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><msubsup><mi>σ</mi><mi>Y</mi><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(aX + bY) = a^2\sigma_X^2 + b^2\sigma_Y^2 + 2ab\,\mathrm{Cov}(X, Y)</annotation></semantics></math></p>
+<p>常用特例：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>+</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msubsup><mi>σ</mi><mi>X</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mi>Y</mi><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X + Y) = \sigma_X^2 + \sigma_Y^2 + 2\,\mathrm{Cov}(X, Y)</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msubsup><mi>σ</mi><mi>X</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mi>Y</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X - Y) = \sigma_X^2 + \sigma_Y^2 - 2\,\mathrm{Cov}(X, Y)</annotation></semantics></math></p>
+<p><strong>两资产组合</strong>（权重 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mn>1</mn></msub><mo>+</mo><msub><mi>w</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">w_1 + w_2 = 1</annotation></semantics></math>）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>p</mi><mn>2</mn></msubsup><mo>=</mo><msubsup><mi>w</mi><mn>1</mn><mn>2</mn></msubsup><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>w</mi><mn>2</mn><mn>2</mn></msubsup><msubsup><mi>σ</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><msub><mi>w</mi><mn>1</mn></msub><msub><mi>w</mi><mn>2</mn></msub><mspace width="0.167em"></mspace><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>σ</mi><mn>1</mn></msub><msub><mi>σ</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\sigma_p^2 = w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2 w_1 w_2\,\rho\,\sigma_1\sigma_2</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho = 1</annotation></semantics></math> 时组合标准差是两者标准差的加权平均，没有分散化效果。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho &lt; 1</annotation></semantics></math> 时组合标准差小于加权平均，这就是分散化（diversification）。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho = -1</annotation></semantics></math> 时可以构造出方差为 0 的组合。</li>
+</ul>
+<p><strong>最小方差组合</strong>中资产 1 的权重：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>w</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><mfrac><mrow><msubsup><mi>σ</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><msub><mi>X</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><mrow><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mn>2</mn><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><msub><mi>X</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">w_1^* = \frac{\sigma_2^2 - \mathrm{Cov}(X_1, X_2)}{\sigma_1^2 + \sigma_2^2 - 2\,\mathrm{Cov}(X_1, X_2)}</annotation></semantics></math></p>
+<h3 id="4-条件期望">4. 条件期望</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo>∣</mo><mi>X</mi><mo>=</mo><mi>x</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><munder><mo>∑</mo><mi>y</mi></munder><mi>y</mi><mspace width="0.167em"></mspace><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo>∣</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E[Y \mid X = x] = \sum_y y\,f(y \mid x)</annotation></semantics></math></p>
+<p>条件期望是 x 的函数。迭代期望定律（law of iterated expectations）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo>∣</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E\big[E[Y \mid X]\big] = E[Y]</annotation></semantics></math></p>
+<h3 id="5-独立同分布iid变量">5. 独立同分布（i.i.d.）变量</h3>
+<p>设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>X</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">X_1, \dots, X_n</annotation></semantics></math> 独立同分布，均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>，方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>量</th>
+<th>均值</th>
+<th>方差</th>
+<th>标准差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msub><mi>X</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\sum X_i</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>μ</mi></mrow><annotation encoding="application/x-tex">n\mu</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">n\sigma^2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>n</mi></msqrt><mspace width="0.167em"></mspace><mi>σ</mi></mrow><annotation encoding="application/x-tex">\sqrt{n}\,\sigma</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>X</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar{X}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\sigma^2 / n</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma / \sqrt{n}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>这就是波动率的<strong>平方根法则</strong>：如果日收益率独立同分布，T 日波动率等于日波动率乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>T</mi></msqrt><annotation encoding="application/x-tex">\sqrt{T}</annotation></semantics></math>。前提是独立同分布，收益率有自相关时不成立。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么要研究两个以上的变量">1. 为什么要研究两个以上的变量</h3>
+<p>单个资产的风险用方差就够了，但没有人只持有一个资产。组合的风险不等于各资产风险的简单相加，中间差的那一块完全由资产之间“一起动”的程度决定。这一章的协方差和相关系数，就是用来度量“一起动”的。分散化、对冲、贝塔、组合 VaR，全都建立在这一章的公式上。</p>
+<h3 id="2-协方差的符号和大小">2. 协方差的符号和大小</h3>
+<p>协方差是“X 的离差乘以 Y 的离差”的平均：</p>
+<ul>
+<li>X 高于均值时 Y 也往往高于均值，乘积多为正，协方差为正。</li>
+<li>X 高于均值时 Y 往往低于均值，乘积多为负，协方差为负。</li>
+<li>两者没有线性上的规律，正负相抵，协方差接近 0。</li>
+</ul>
+<p>协方差的大小依赖于单位，收益率用百分数还是小数表示，协方差会差一万倍，所以它不便于比较。除以两个标准差之后得到相关系数，没有单位，取值固定在 −1 到 1 之间。</p>
+<h3 id="3-组合方差公式的推导">3. 组合方差公式的推导</h3>
+<p>设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>a</mi><mi>X</mi><mo>+</mo><mi>b</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">P = aX + bY</annotation></semantics></math>，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>−</mo><msub><mi>μ</mi><mi>P</mi></msub><mo>=</mo><mi>a</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><msub><mi>μ</mi><mi>X</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>b</mi><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo>−</mo><msub><mi>μ</mi><mi>Y</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P - \mu_P = a(X - \mu_X) + b(Y - \mu_Y)</annotation></semantics></math>。两边平方再取期望：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><msub><mi>μ</mi><mi>X</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo>−</mo><msub><mi>μ</mi><mi>Y</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><msub><mi>μ</mi><mi>X</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo>−</mo><msub><mi>μ</mi><mi>Y</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(P) = a^2 E[(X-\mu_X)^2] + b^2 E[(Y-\mu_Y)^2] + 2ab\,E[(X-\mu_X)(Y-\mu_Y)]</annotation></semantics></math></p>
+<p>三项分别是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><msubsup><mi>σ</mi><mi>X</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">a^2\sigma_X^2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><msubsup><mi>σ</mi><mi>Y</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">b^2\sigma_Y^2</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>a</mi><mi>b</mi><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">2ab\,\mathrm{Cov}(X, Y)</annotation></semantics></math>。这就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">(a + b)^2 = a^2 + b^2 + 2ab</annotation></semantics></math> 的结构，交叉项前面的 2 由此而来。</p>
+<p>三个资产时有 3 个方差项和 3 个协方差项（每项前面都有 2）；n 个资产时有 n 个方差项和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">n(n-1)/2</annotation></semantics></math> 个协方差项。资产一多，协方差项的数量远超方差项，组合风险主要由协方差决定。</p>
+<h3 id="4-分散化的极限">4. 分散化的极限</h3>
+<p>n 个资产等权重，每个资产的标准差都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>，两两相关系数都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>p</mi><mn>2</mn></msubsup><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>n</mi></mfrac><mo>+</mo><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mi>n</mi></mfrac><mspace width="0.167em"></mspace><mi>ρ</mi><mspace width="0.167em"></mspace><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sigma_p^2 = \frac{\sigma^2}{n} + \frac{n-1}{n}\,\rho\,\sigma^2</annotation></semantics></math></p>
+<p>n 趋于无穷时，第一项消失，第二项趋于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\rho\sigma^2</annotation></semantics></math>，所以组合标准差的下限是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>ρ</mi></msqrt><mspace width="0.167em"></mspace><mi>σ</mi></mrow><annotation encoding="application/x-tex">\sqrt{\rho}\,\sigma</annotation></semantics></math>。</p>
+<p>算例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>30</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 30\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">\rho = 0.25</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>资产个数</th>
+<th>组合标准差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>30.0%</td>
+</tr>
+<tr>
+<td>10</td>
+<td>17.1%</td>
+</tr>
+<tr>
+<td>无穷多</td>
+<td>15.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p>从 1 只到 10 只，风险下降了很多；之后再怎么增加，也降不到 15% 以下。能被分散掉的部分是各资产特有的风险（非系统性风险），分散不掉的部分来自资产之间的共同波动（系统性风险）。这是风险管理基础那门课里 CAPM 的出发点：只有系统性风险才有风险溢价。</p>
+<h3 id="5-对冲是负权重的组合">5. 对冲是“负权重”的组合</h3>
+<p>持有资产 X，卖出 h 份 Y 来对冲，组合为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>−</mo><mi>h</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">X - hY</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>h</mi><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msubsup><mi>σ</mi><mi>X</mi><mn>2</mn></msubsup><mo>+</mo><msup><mi>h</mi><mn>2</mn></msup><msubsup><mi>σ</mi><mi>Y</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><mi>h</mi><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X - hY) = \sigma_X^2 + h^2\sigma_Y^2 - 2h\,\mathrm{Cov}(X, Y)</annotation></semantics></math></p>
+<p>对 h 求导并令其为 0，得到使方差最小的对冲比率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><msubsup><mi>σ</mi><mi>Y</mi><mn>2</mn></msubsup></mfrac><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><mfrac><msub><mi>σ</mi><mi>X</mi></msub><msub><mi>σ</mi><mi>Y</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">h^* = \frac{\mathrm{Cov}(X, Y)}{\sigma_Y^2} = \rho\,\frac{\sigma_X}{\sigma_Y}</annotation></semantics></math></p>
+<p>这个式子和 QA 7 里回归斜率的公式完全一样：最优对冲比率就是 X 对 Y 回归的斜率。相关系数越接近 1，对冲后剩下的风险越小；相关系数为 0 时对冲没有任何作用。</p>
+<h3 id="6-相关系数的三个陷阱">6. 相关系数的三个陷阱</h3>
+<ol type="1">
+<li><strong>只衡量线性关系</strong>。期权价值与标的价格的关系是弯曲的，相关系数会低估它们的相依程度。</li>
+<li><strong>相关不代表因果</strong>。两个变量可能只是共同受第三个因素影响。</li>
+<li><strong>相关系数不稳定</strong>。平时相关性不高的资产，在市场大跌时往往一起跌，相关系数急剧上升。分散化在最需要它的时候效果最差。用平静时期估计的相关系数做风险测算，会低估危机中的损失。</li>
+</ol>
+<h3 id="7-条件期望和迭代期望">7. 条件期望和迭代期望</h3>
+<p>条件期望是“知道了 X 之后，对 Y 的最佳预测”。用例 1 的联合概率表验证迭代期望定律：</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo>∣</mo><mi>X</mi><mo>=</mo><mn>0</mn><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>0.2</mn><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">E[Y \mid X = 0] = 0.2/0.5 = 0.4</annotation></semantics></math></li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo>∣</mo><mi>X</mi><mo>=</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>0.4</mn><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">E[Y \mid X = 1] = 0.4/0.5 = 0.8</annotation></semantics></math></li>
+<li>再按 X 的分布加权：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>×</mo><mn>0.4</mn><mo>+</mo><mn>0.5</mn><mo>×</mo><mn>0.8</mn><mo>=</mo><mn>0.6</mn><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">0.5 \times 0.4 + 0.5 \times 0.8 = 0.6 = E[Y]</annotation></semantics></math></li>
+</ul>
+<p>含义：把各种情形下的预测按情形出现的概率平均，得到的就是不分情形时的预测。前面算无条件违约概率时（经济好与差两种状态加权），用的就是这个定律。</p>
+<h3 id="8-平方根法则什么时候失效">8. 平方根法则什么时候失效</h3>
+<p>平方根法则要求各期收益率互不相关。如果相邻两天的收益率相关系数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>r</mi><mn>1</mn></msub><mo>+</mo><msub><mi>r</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><msup><mi>σ</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>2</mn><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>ρ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(r_1 + r_2) = 2\sigma^2 + 2\rho\sigma^2 = 2\sigma^2(1 + \rho)</annotation></semantics></math></p>
+<p>算例：日波动率 1%，相邻两日收益率的相关系数为 0.2。</p>
+<ul>
+<li>按平方根法则：两日波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1</mn><mi>%</mi><mo>×</mo><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>1.41</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 1\% \times \sqrt{2} = 1.41\%</annotation></semantics></math></li>
+<li>实际：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>%</mi><mo>×</mo><msqrt><mrow><mn>2</mn><mo>×</mo><mn>1.2</mn></mrow></msqrt><mo>=</mo><mn>1.55</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1\% \times \sqrt{2 \times 1.2} = 1.55\%</annotation></semantics></math></li>
+</ul>
+<p>收益率正自相关（趋势）时，平方根法则低估长期风险；负自相关（均值回复）时高估。流动性差的资产常有正自相关，用日波动率乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>T</mi></msqrt><annotation encoding="application/x-tex">\sqrt{T}</annotation></semantics></math> 推算长期风险时要特别小心。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　联合概率表</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">Y=0</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">Y=1</annotation></semantics></math></th>
+<th>合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">X=0</annotation></semantics></math></td>
+<td>0.3</td>
+<td>0.2</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">X=1</annotation></semantics></math></td>
+<td>0.1</td>
+<td>0.4</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>合计</td>
+<td>0.4</td>
+<td>0.6</td>
+<td>1.0</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>边缘分布：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">P(X=1) = 0.5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo>=</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">P(Y=1) = 0.6</annotation></semantics></math>。</li>
+<li>条件概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo>=</mo><mn>1</mn><mo>∣</mo><mi>X</mi><mo>=</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4</mn><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">P(Y=1 \mid X=1) = 0.4/0.5 = 0.8</annotation></semantics></math>。</li>
+<li>条件期望：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Y</mi><mo>∣</mo><mi>X</mi><mo>=</mo><mn>0</mn><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>0.2</mn><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">E[Y \mid X=0] = 0.2/0.5 = 0.4</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mi>Y</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">E[XY] = 0.4</annotation></semantics></math>（只有两者都为 1 的格子有贡献）。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4</mn><mo>−</mo><mn>0.5</mn><mo>×</mo><mn>0.6</mn><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(X, Y) = 0.4 - 0.5 \times 0.6 = 0.1</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X) = 0.5 \times 0.5 = 0.25</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6</mn><mo>×</mo><mn>0.4</mn><mo>=</mo><mn>0.24</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(Y) = 0.6 \times 0.4 = 0.24</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.1</mn><mi>/</mi><msqrt><mrow><mn>0.25</mn><mo>×</mo><mn>0.24</mn></mrow></msqrt><mo>=</mo><mn>0.1</mn><mi>/</mi><mn>0.2449</mn><mo>=</mo><mn>0.408</mn></mrow><annotation encoding="application/x-tex">\rho = 0.1 / \sqrt{0.25 \times 0.24} = 0.1 / 0.2449 = 0.408</annotation></semantics></math>。</li>
+<li>是否独立：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>Y</mi><mo>=</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4</mn><mo>≠</mo><mn>0.5</mn><mo>×</mo><mn>0.6</mn><mo>=</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">P(X=1, Y=1) = 0.4 \ne 0.5 \times 0.6 = 0.3</annotation></semantics></math>，不独立。</li>
+</ul>
+<p><strong>例 2　组合方差</strong></p>
+<p>资产 1 权重 60%、标准差 20%；资产 2 权重 40%、标准差 10%；相关系数 0.3。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>p</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.36</mn><mo>×</mo><mn>0.04</mn><mo>+</mo><mn>0.16</mn><mo>×</mo><mn>0.01</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.6</mn><mo>×</mo><mn>0.4</mn><mo>×</mo><mn>0.3</mn><mo>×</mo><mn>0.2</mn><mo>×</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">\sigma_p^2 = 0.36 \times 0.04 + 0.16 \times 0.01 + 2 \times 0.6 \times 0.4 \times 0.3 \times 0.2 \times 0.1</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.0144</mn><mo>+</mo><mn>0.0016</mn><mo>+</mo><mn>0.00288</mn><mo>=</mo><mn>0.01888</mn></mrow><annotation encoding="application/x-tex">= 0.0144 + 0.0016 + 0.00288 = 0.01888</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>p</mi></msub><mo>=</mo><mn>13.74</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma_p = 13.74\%</annotation></semantics></math></p>
+<p>加权平均标准差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.6</mn><mo>×</mo><mn>20</mn><mi>%</mi><mo>+</mo><mn>0.4</mn><mo>×</mo><mn>10</mn><mi>%</mi><mo>=</mo><mn>16</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.6 \times 20\% + 0.4 \times 10\% = 16\%</annotation></semantics></math>，组合标准差更低，差额来自分散化。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>组合方差公式里权重要平方，交叉项前面有系数 2。</li>
+<li>题目给的是相关系数还是协方差要看清：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>X</mi></msub><msub><mi>σ</mi><mi>Y</mi></msub></mrow><annotation encoding="application/x-tex">\mathrm{Cov} = \rho\,\sigma_X\sigma_Y</annotation></semantics></math>。</li>
+<li>题目给的是方差还是标准差要看清，这是最常见的失分原因。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X - Y)</annotation></semantics></math> 中两个方差是相加的，只有协方差项变成减号。</li>
+<li>不相关不等于独立，除非是联合正态分布。</li>
+<li>平方根法则只适用于独立同分布的收益率。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X) = 9</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(Y) = 16</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(X, Y) = 6</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X - Y)</annotation></semantics></math> 和相关系数分别是：</p>
+<ul>
+<li>A. 13，0.5</li>
+<li>B. 37，0.5</li>
+<li>C. 13，0.042</li>
+<li>D. −7，0.5</li>
+</ul>
+<p><strong>2.</strong> 组合中资产 A 占 50%、标准差 30%，资产 B 占 50%、标准差 20%，相关系数为 0。组合标准差最接近：</p>
+<ul>
+<li>A. 18.0%</li>
+<li>B. 25.0%</li>
+<li>C. 3.25%</li>
+<li>D. 36.1%</li>
+</ul>
+<p><strong>3.</strong> 某资产日收益率独立同分布，日波动率为 1%。假设一个月有 25 个交易日，月波动率最接近：</p>
+<ul>
+<li>A. 1%</li>
+<li>B. 5%</li>
+<li>C. 12.5%</li>
+<li>D. 25%</li>
+</ul>
+<p><strong>4.</strong> 以下哪项陈述正确？</p>
+<ul>
+<li>A. 两个随机变量的协方差为 0，则它们一定独立</li>
+<li>B. 两个独立的随机变量，协方差一定为 0</li>
+<li>C. 相关系数为 0 意味着两个变量之间不存在任何关系</li>
+<li>D. 相关系数的取值范围是 0 到 1</li>
+</ul>
+<p><strong>5.</strong> 用例 1 的联合概率表，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mn>1</mn><mo>∣</mo><mi>Y</mi><mo>=</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(X = 1 \mid Y = 0)</annotation></semantics></math> 等于：</p>
+<ul>
+<li>A. 0.10</li>
+<li>B. 0.20</li>
+<li>C. 0.25</li>
+<li>D. 0.40</li>
+</ul>
+<p><strong>6.</strong> 资产 1 的标准差为 20%，资产 2 的标准差为 10%，相关系数为 0.3。最小方差组合中资产 1 的权重最接近：</p>
+<ul>
+<li>A. 10.5%</li>
+<li>B. 20.0%</li>
+<li>C. 33.3%</li>
+<li>D. 50.0%</li>
+</ul>
+<p><strong>7.</strong> 一个等权重组合包含很多只股票，每只股票的标准差都是 40%，任意两只股票之间的相关系数都是 0.25。充分分散后，组合的标准差最接近：</p>
+<ul>
+<li>A. 0%</li>
+<li>B. 10%</li>
+<li>C. 20%</li>
+<li>D. 40%</li>
+</ul>
+<p><strong>8.</strong> 资产 1 的标准差为 10%，资产 2 的标准差为 20%，相关系数为 −1。要构造方差为 0 的组合，资产 1 的权重应为：</p>
+<ul>
+<li>A. 33.3%</li>
+<li>B. 50.0%</li>
+<li>C. 66.7%</li>
+<li>D. 100%</li>
+</ul>
+<p><strong>9.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(X, Y) = 4</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mi>X</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(2X,\ 3Y)</annotation></semantics></math> 等于：</p>
+<ul>
+<li>A. 4</li>
+<li>B. 10</li>
+<li>C. 20</li>
+<li>D. 24</li>
+</ul>
+<p><strong>10.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X) = 4</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(Y) = 9</annotation></semantics></math>，相关系数为 0.5。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mi>X</mi><mo>+</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(2X + Y)</annotation></semantics></math> 等于：</p>
+<ul>
+<li>A. 25</li>
+<li>B. 31</li>
+<li>C. 37</li>
+<li>D. 43</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>9</mn><mo>+</mo><mn>16</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X - Y) = 9 + 16 - 2 \times 6 = 13</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>6</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>×</mo><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\rho = 6 / (3 \times 4) = 0.5</annotation></semantics></math>。</p>
+<p><strong>2. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>p</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.25</mn><mo>×</mo><mn>0.09</mn><mo>+</mo><mn>0.25</mn><mo>×</mo><mn>0.04</mn><mo>=</mo><mn>0.0325</mn></mrow><annotation encoding="application/x-tex">\sigma_p^2 = 0.25 \times 0.09 + 0.25 \times 0.04 = 0.0325</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>p</mi></msub><mo>=</mo><mn>18.03</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma_p = 18.03\%</annotation></semantics></math>。C 是方差的百分数形式。</p>
+<p><strong>3. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>%</mi><mo>×</mo><msqrt><mn>25</mn></msqrt><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1\% \times \sqrt{25} = 5\%</annotation></semantics></math>。</p>
+<p><strong>4. B。</strong> 独立一定不相关，反之不成立；相关系数为 0 只说明没有线性关系；取值范围是 −1 到 1。</p>
+<p><strong>5. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>Y</mi><mo>=</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo>=</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.1</mn><mi>/</mi><mn>0.4</mn><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">P(X=1, Y=0) / P(Y=0) = 0.1 / 0.4 = 0.25</annotation></semantics></math>。</p>
+<p><strong>6. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo>=</mo><mn>0.3</mn><mo>×</mo><mn>0.2</mn><mo>×</mo><mn>0.1</mn><mo>=</mo><mn>0.006</mn></mrow><annotation encoding="application/x-tex">\mathrm{Cov} = 0.3 \times 0.2 \times 0.1 = 0.006</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>w</mi><mn>1</mn><mo>*</mo></msubsup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.01</mn><mo>−</mo><mn>0.006</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>0.04</mn><mo>+</mo><mn>0.01</mn><mo>−</mo><mn>0.012</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.004</mn><mi>/</mi><mn>0.038</mn><mo>=</mo><mn>10.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">w_1^* = (0.01 - 0.006) / (0.04 + 0.01 - 0.012) = 0.004 / 0.038 = 10.5\%</annotation></semantics></math>。</p>
+<p><strong>7. C。</strong> 充分分散后方差趋于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>0.25</mn><mo>×</mo><mn>0.16</mn><mo>=</mo><mn>0.04</mn></mrow><annotation encoding="application/x-tex">\rho\sigma^2 = 0.25 \times 0.16 = 0.04</annotation></semantics></math>，标准差为 20%。分散化消除不了共同波动带来的风险。</p>
+<p><strong>8. C。</strong> 相关系数为 −1 时组合标准差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>w</mi><mn>1</mn></msub><msub><mi>σ</mi><mn>1</mn></msub><mo>−</mo><msub><mi>w</mi><mn>2</mn></msub><msub><mi>σ</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">\lvert w_1\sigma_1 - w_2\sigma_2 \rvert</annotation></semantics></math>，令其为 0：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mn>1</mn></msub><mo>=</mo><msub><mi>σ</mi><mn>2</mn></msub><mi>/</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>σ</mi><mn>1</mn></msub><mo>+</mo><msub><mi>σ</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>20</mn><mi>/</mi><mn>30</mn><mo>=</mo><mn>66.7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">w_1 = \sigma_2/(\sigma_1 + \sigma_2) = 20/30 = 66.7\%</annotation></semantics></math>。波动小的资产要多配。</p>
+<p><strong>9. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>3</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">2 \times 3 \times 4 = 24</annotation></semantics></math>。</p>
+<p><strong>10. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo>=</mo><mn>0.5</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\mathrm{Cov} = 0.5 \times 2 \times 3 = 3</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mi>X</mi><mo>+</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><mo>×</mo><mn>4</mn><mo>+</mo><mn>9</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>1</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>37</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(2X + Y) = 4 \times 4 + 9 + 2 \times 2 \times 1 \times 3 = 37</annotation></semantics></math>。A 漏了协方差项。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa03.html">上一章：QA 3　常见单变量分布</a><a class="next" href="qa05.html">下一章：QA 5　样本矩</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

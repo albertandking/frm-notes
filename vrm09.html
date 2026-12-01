@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 9　定价惯例、贴现与套利（Pricing Conventions, Discounting, and Arbitrage）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm09.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html" class="current" aria-current="page">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-9-定价惯例贴现与套利pricing-conventions-discounting-and-arbitrage">VRM 9　定价惯例、贴现与套利（Pricing Conventions, Discounting, and Arbitrage）</h1>
+<p>建议用时：3 小时（读讲义 100 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>美国国债的种类、报价方式，净价、全价和应计利息的关系与计算。</li>
+<li>常见的计息日惯例及其适用的券种。</li>
+<li>折现因子（discount factor）的含义，用它计算现值和终值，从付息债券的价格中求出折现因子。</li>
+<li>一价定律（law of one price）的内容，以及它为什么要靠套利来维持。</li>
+<li>用几只债券构造复制组合（replicating portfolio），判断债券定价偏高还是偏低并设计套利交易。</li>
+<li>本息分离债券（STRIPS）的构成，C-STRIPS 与 P-STRIPS 的区别。</li>
+</ol>
+<p>考试重点是三类计算：应计利息和全价，从债券价格逐个解出折现因子，用复制组合判断套利方向。每道题先看清付息频率（美国国债每半年付息一次）和计息日惯例。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-美国国债的种类和报价">1. 美国国债的种类和报价</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>券种</th>
+<th>发行期限</th>
+<th>付息方式</th>
+<th>报价方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>国库券（Treasury bill，T-bill）</td>
+<td>1 年以内</td>
+<td>不付息，折价发行</td>
+<td>贴现率，实际天数/360</td>
+</tr>
+<tr>
+<td>中期国债（Treasury note，T-note）</td>
+<td>2～10 年</td>
+<td>每半年付息一次</td>
+<td>每 100 面值的净价，小数部分以 1/32 为单位</td>
+</tr>
+<tr>
+<td>长期国债（Treasury bond，T-bond）</td>
+<td>10 年以上</td>
+<td>每半年付息一次</td>
+<td>同上</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>票息率（coupon rate）是年化的。票息率 4% 的国债，每 100 面值每半年付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">4/2 = 2</annotation></semantics></math> 美元。</li>
+<li>“98-20”表示 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>98</mn><mo>+</mo><mn>20</mn><mi>/</mi><mn>32</mn><mo>=</mo><mn>98.625</mn></mrow><annotation encoding="application/x-tex">98 + 20/32 = 98.625</annotation></semantics></math>。有的报价后面带“+”，表示再加 1/64，如“98-20+”是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>98</mn><mo>+</mo><mn>20.5</mn><mi>/</mi><mn>32</mn><mo>=</mo><mn>98.640625</mn></mrow><annotation encoding="application/x-tex">98 + 20.5/32 = 98.640625</annotation></semantics></math>。</li>
+<li>国库券按贴现率报价。设报价的贴现率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>（以百分数表示），剩余 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 天，每 100 面值的现金价格为：</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>100</mn><mo>−</mo><mi>Q</mi><mo>×</mo><mfrac><mi>n</mi><mn>360</mn></mfrac></mrow><annotation encoding="application/x-tex">P = 100 - Q \times \frac{n}{360}</annotation></semantics></math></p>
+<p>国库券的这个公式在金融市场与产品第 19 章讲过，这里不再展开。</p>
+<h3 id="2-净价全价和应计利息">2. 净价、全价和应计利息</h3>
+<p>债券在两个付息日之间转手时，下一次票息全部付给买方，但其中一部分是卖方持有期间“挣到”的。买方要把这部分补给卖方，这就是<strong>应计利息</strong>（accrued interest，AI）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">全价</mtext><mo>=</mo><mtext mathvariant="normal">净价</mtext><mo>+</mo><mtext mathvariant="normal">应计利息</mtext></mrow><annotation encoding="application/x-tex">\text{全价} = \text{净价} + \text{应计利息}</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>英文</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>净价</td>
+<td>clean price、flat price、quoted price</td>
+<td>市场上的报价，不含应计利息</td>
+</tr>
+<tr>
+<td>全价</td>
+<td>dirty price、full price、invoice price、cash price</td>
+<td>买方实际支付的金额，是未来现金流的现值</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>I</mi><mo>=</mo><mtext mathvariant="normal">每期票息</mtext><mo>×</mo><mfrac><mtext mathvariant="normal">上一付息日到结算日的天数</mtext><mtext mathvariant="normal">本付息期的天数</mtext></mfrac></mrow><annotation encoding="application/x-tex">AI = \text{每期票息} \times \frac{\text{上一付息日到结算日的天数}}{\text{本付息期的天数}}</annotation></semantics></math></p>
+<p>两个要点：</p>
+<ul>
+<li>用折现方法（折现因子、即期利率、到期收益率）算出来的价格都是<strong>全价</strong>。要与报价比较，先减去应计利息。</li>
+<li>在付息日当天（付息之后），应计利息为零，净价等于全价。</li>
+</ul>
+<h3 id="3-计息日惯例">3. 计息日惯例</h3>
+<p>计息日惯例（day-count convention）规定上式里的两个“天数”怎么数。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>惯例</th>
+<th>分子（已过天数）</th>
+<th>分母（付息期天数）</th>
+<th>适用（美国市场）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>实际天数/实际天数（actual/actual）</td>
+<td>日历上的实际天数</td>
+<td>本付息期的实际天数</td>
+<td>中长期国债</td>
+</tr>
+<tr>
+<td>30/360</td>
+<td>假设每月 30 天</td>
+<td>每个半年期 180 天，每年 360 天</td>
+<td>公司债、市政债</td>
+</tr>
+<tr>
+<td>实际天数/360（actual/360）</td>
+<td>日历上的实际天数</td>
+<td>一年按 360 天</td>
+<td>货币市场工具，如国库券、回购</td>
+</tr>
+</tbody>
+</table></div>
+<p>30/360 下两个日期之间的天数：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>360</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mn>2</mn></msub><mo>−</mo><msub><mi>Y</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>30</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>M</mi><mn>2</mn></msub><mo>−</mo><msub><mi>M</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>D</mi><mn>2</mn></msub><mo>−</mo><msub><mi>D</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">360 \times (Y_2 - Y_1) + 30 \times (M_2 - M_1) + (D_2 - D_1)</annotation></semantics></math>。</p>
+<h3 id="4-折现因子">4. 折现因子</h3>
+<p><strong>折现因子</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">d(t)</annotation></semantics></math>：今天为了在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 年后确定地收到 1 元，现在要付的价格。全部期限的折现因子合在一起叫折现函数（discount function）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">现值</mtext><mo>=</mo><mtext mathvariant="normal">现金流</mtext><mo>×</mo><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mtext mathvariant="normal">终值</mtext><mo>=</mo><mfrac><mtext mathvariant="normal">今天的金额</mtext><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{现值} = \text{现金流} \times d(t) \qquad\qquad \text{终值} = \frac{\text{今天的金额}}{d(t)}</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">d(0) = 1</annotation></semantics></math>。利率为正时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">d(t) &lt; 1</annotation></semantics></math>，而且期限越长，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">d(t)</annotation></semantics></math> 越小。</li>
+<li>折现因子就是面值为 1 的零息债券的价格。</li>
+<li>一只债券的全价等于每笔现金流乘以对应期限的折现因子再求和。票息率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>、每半年付息、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 年到期、面值 100 的债券：</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mfrac><mi>c</mi><mn>2</mn></mfrac><mo>×</mo><mn>100</mn><mo>×</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mn>2</mn><mi>T</mi></mrow></munderover><mi>d</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mi>i</mi><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>100</mn><mo>×</mo><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P = \frac{c}{2} \times 100 \times \sum_{i=1}^{2T} d\!\left(\frac{i}{2}\right) + 100 \times d(T)</annotation></semantics></math></p>
+<h3 id="5-一价定律与套利">5. 一价定律与套利</h3>
+<ul>
+<li><strong>一价定律</strong>：没有其他干扰因素（流动性、融资条件、税收、信用风险的差异）时，现金流完全相同的两项资产，价格必须相同。</li>
+<li><strong>套利</strong>（arbitrage）：不需要净投入、不承担风险却有正收益的交易。如果一价定律被违反，买入便宜的、卖出贵的，就构成套利。</li>
+<li>套利交易本身会推高便宜资产的价格、压低贵的资产的价格，所以一价定律是靠套利者维持的。</li>
+<li>相对于按折现因子算出的价格，一只债券的市场价格偏高叫“偏贵”（trading rich），偏低叫“偏便宜”（trading cheap）。</li>
+</ul>
+<h3 id="6-复制组合">6. 复制组合</h3>
+<p><strong>复制组合</strong>：用其他几只债券按一定面值搭配，使组合在每个日期的现金流都与目标债券相同。</p>
+<ul>
+<li>目标债券有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 个现金流日期，一般需要 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 只到期日各不相同的债券来复制，每个日期列一个方程。</li>
+<li>从最后一个日期往前解：最后一个日期只有期限最长的那只债券有现金流，先定它的面值，再逐个往前。</li>
+<li>根据一价定律，目标债券的价格应等于复制组合的成本。不相等时，买入便宜的一方，卖出贵的一方。</li>
+</ul>
+<h3 id="7-strips">7. STRIPS</h3>
+<p><strong>STRIPS</strong>（Separate Trading of Registered Interest and Principal of Securities，本息分离债券）：交易商把一只付息国债交给财政部，换回它的每一笔票息和本金各自对应的零息债券，这些零息债券可以单独交易。反过来，凑齐全部零息债券也可以换回原来的付息国债，叫重组（reconstitution）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>C-STRIPS</th>
+<th>P-STRIPS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源</td>
+<td>票息（coupon）</td>
+<td>本金（principal）</td>
+</tr>
+<tr>
+<td>别称</td>
+<td>TINT、INT</td>
+<td>TP、P</td>
+</tr>
+<tr>
+<td>可互换性</td>
+<td>到期日相同的 C-STRIPS 彼此完全等同，不管来自哪只国债</td>
+<td>与原债券一一对应，重组某只国债必须用它自己的 P-STRIPS</td>
+</tr>
+<tr>
+<td>定价特点</td>
+<td>最接近“纯粹”的折现因子</td>
+<td>会继承原债券定价偏贵或偏便宜的特点</td>
+</tr>
+</tbody>
+</table></div>
+<p>一只 10 年期国债可以拆成 20 个 C-STRIPS 和 1 个 P-STRIPS。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么从定价惯例和折现因子讲起">1. 为什么从定价惯例和折现因子讲起</h3>
+<p>估值与风险模型的后一半讲固定收益：怎么给一串确定的现金流定价，价格对利率有多敏感，怎么对冲。本章是这一部分的地基，要解决两个问题。</p>
+<p>第一，屏幕上的报价到底对应多少钱。国债报的是净价，以 1/32 为单位，实际支付的是全价。弄错这一步，后面算出来的收益率和久期都会错。</p>
+<p>第二，确定的现金流值多少钱。答案是“每笔现金流乘以折现因子”。折现因子不需要任何模型，直接从市场上交易的债券价格里解出来。之后几章的即期利率、远期利率、平价利率、到期收益率，都是折现因子换一种说法（VRM 10、VRM 11）；DV01 和久期是问折现因子变动时价格怎么变（VRM 12、VRM 13）。</p>
+<h3 id="2-应计利息的完整算例">2. 应计利息的完整算例</h3>
+<p>某国债票息率 4%，付息日为每年 5 月 15 日和 11 月 15 日。结算日为 2026 年 8 月 5 日，报价 98-20。求每 100 面值的全价。</p>
+<p><strong>第一步，数天数</strong>（实际天数/实际天数）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>区间</th>
+<th>天数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5 月 15 日～5 月 31 日</td>
+<td>16</td>
+</tr>
+<tr>
+<td>6 月</td>
+<td>30</td>
+</tr>
+<tr>
+<td>7 月</td>
+<td>31</td>
+</tr>
+<tr>
+<td>8 月 1 日～8 月 5 日</td>
+<td>5</td>
+</tr>
+<tr>
+<td>上一付息日到结算日合计</td>
+<td>82</td>
+</tr>
+</tbody>
+</table></div>
+<p>整个付息期（5 月 15 日到 11 月 15 日）有 184 天。</p>
+<p><strong>第二步，应计利息</strong>。每期票息是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">4/2 = 2</annotation></semantics></math> 美元。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>I</mi><mo>=</mo><mn>2</mn><mo>×</mo><mfrac><mn>82</mn><mn>184</mn></mfrac><mo>=</mo><mn>0.8913</mn></mrow><annotation encoding="application/x-tex">AI = 2 \times \frac{82}{184} = 0.8913</annotation></semantics></math></p>
+<p><strong>第三步，全价</strong>。净价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>98</mn><mo>+</mo><mn>20</mn><mi>/</mi><mn>32</mn><mo>=</mo><mn>98.625</mn></mrow><annotation encoding="application/x-tex">98 + 20/32 = 98.625</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">全价</mtext><mo>=</mo><mn>98.625</mn><mo>+</mo><mn>0.8913</mn><mo>=</mo><mn>99.5163</mn></mrow><annotation encoding="application/x-tex">\text{全价} = 98.625 + 0.8913 = 99.5163</annotation></semantics></math></p>
+<p>买入面值 1,000 万美元，实际支付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>99.5163</mn><mi>%</mi><mo>×</mo><mn>10</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>9</mn><mo>,</mo><mn>951</mn><mo>,</mo><mn>630</mn></mrow><annotation encoding="application/x-tex">99.5163\% \times 10{,}000{,}000 = 9{,}951{,}630</annotation></semantics></math> 美元。</p>
+<p><strong>如果这是一只公司债</strong>，按 30/360 计：5 月 15 日到 8 月 5 日是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>8</mn><mo>−</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>−</mo><mn>15</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">30 \times (8 - 5) + (5 - 15) = 80</annotation></semantics></math> 天，付息期 180 天。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>I</mi><mo>=</mo><mn>2</mn><mo>×</mo><mfrac><mn>80</mn><mn>180</mn></mfrac><mo>=</mo><mn>0.8889</mn></mrow><annotation encoding="application/x-tex">AI = 2 \times \frac{80}{180} = 0.8889</annotation></semantics></math></p>
+<p>两种惯例的结果相差不大，但选项常常按这种差别设计，所以先看清是国债还是公司债。</p>
+<h3 id="3-为什么市场报净价而不报全价">3. 为什么市场报净价而不报全价</h3>
+<p>假设利率完全不变。全价是未来现金流的现值，随着付息日临近，下一笔票息离得越来越近，全价逐日上升；付息日当天票息付出，全价立刻下跌一笔票息的金额。于是全价的走势像锯齿，每半年跳一次，而这种跳动与利率、与债券的好坏都没有关系。</p>
+<p>应计利息恰好也是这样的锯齿：从零逐日累积到一整笔票息，付息后归零。从全价里减去应计利息，锯齿基本被抵消，剩下的净价走势平滑，只反映利率和信用状况的变化。报净价是为了让不同日期的价格可以直接比较。</p>
+<p>两点补充：</p>
+<ul>
+<li>应计利息是按天数线性分摊的，而现值是按复利增长的，两者不完全一致。这是市场惯例，不是严格的理论结果，差别很小。</li>
+<li>买方支付了应计利息，并没有吃亏：到下一个付息日他会收到整笔票息，其中属于卖方的部分已经提前补给了卖方。</li>
+</ul>
+<h3 id="4-从债券价格求折现因子的完整算例">4. 从债券价格求折现因子的完整算例</h3>
+<p>市场上有四只国债，都是每半年付息，今天正好是付息日之后（应计利息为零，净价等于全价）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>债券</th>
+<th>期限</th>
+<th>票息率</th>
+<th>价格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>0.5 年</td>
+<td>2%</td>
+<td>100.20</td>
+</tr>
+<tr>
+<td>B</td>
+<td>1 年</td>
+<td>3%</td>
+<td>100.55</td>
+</tr>
+<tr>
+<td>C</td>
+<td>1.5 年</td>
+<td>4%</td>
+<td>101.70</td>
+</tr>
+<tr>
+<td>D</td>
+<td>2 年</td>
+<td>4.5%</td>
+<td>102.60</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>第一步，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">d(0.5)</annotation></semantics></math></strong>。债券 A 只剩一笔现金流：半年后的本金 100 加票息 1。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100.20</mn><mo>=</mo><mn>101</mn><mo>×</mo><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.9921</mn></mrow><annotation encoding="application/x-tex">100.20 = 101 \times d(0.5) \quad\Rightarrow\quad d(0.5) = 0.9921</annotation></semantics></math></p>
+<p><strong>第二步，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">d(1)</annotation></semantics></math></strong>。债券 B 半年后付 1.5，一年后付 101.5。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100.55</mn><mo>=</mo><mn>1.5</mn><mo>×</mo><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>101.5</mn><mo>×</mo><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mn>100.55</mn><mo>−</mo><mn>1.5</mn><mo>×</mo><mn>0.9921</mn></mrow><mn>101.5</mn></mfrac><mo>=</mo><mn>0.9760</mn></mrow><annotation encoding="application/x-tex">100.55 = 1.5 \times d(0.5) + 101.5 \times d(1) \quad\Rightarrow\quad d(1) = \frac{100.55 - 1.5 \times 0.9921}{101.5} = 0.9760</annotation></semantics></math></p>
+<p><strong>第三步，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1.5</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">d(1.5)</annotation></semantics></math></strong>。债券 C 每期票息 2。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101.70</mn><mo>=</mo><mn>2</mn><mo>×</mo><mo stretchy="false" form="prefix">[</mo><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>+</mo><mn>102</mn><mo>×</mo><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1.5</mn><mo stretchy="false" form="postfix">)</mo><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mn>101.70</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>1.9681</mn></mrow><mn>102</mn></mfrac><mo>=</mo><mn>0.9585</mn></mrow><annotation encoding="application/x-tex">101.70 = 2 \times [d(0.5) + d(1)] + 102 \times d(1.5) \quad\Rightarrow\quad d(1.5) = \frac{101.70 - 2 \times 1.9681}{102} = 0.9585</annotation></semantics></math></p>
+<p><strong>第四步，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">d(2)</annotation></semantics></math></strong>。债券 D 每期票息 2.25。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mn>102.60</mn><mo>−</mo><mn>2.25</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.9921</mn><mo>+</mo><mn>0.9760</mn><mo>+</mo><mn>0.9585</mn><mo stretchy="false" form="postfix">)</mo></mrow><mn>102.25</mn></mfrac><mo>=</mo><mn>0.9390</mn></mrow><annotation encoding="application/x-tex">d(2) = \frac{102.60 - 2.25 \times (0.9921 + 0.9760 + 0.9585)}{102.25} = 0.9390</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期限</th>
+<th>0.5 年</th>
+<th>1 年</th>
+<th>1.5 年</th>
+<th>2 年</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>折现因子</td>
+<td>0.9921</td>
+<td>0.9760</td>
+<td>0.9585</td>
+<td>0.9390</td>
+</tr>
+</tbody>
+</table></div>
+<p>这个方法叫票息剥离法（bootstrapping），金融市场与产品第 16 章用它求过零息利率，原理相同：按期限从短到长，每一步只有一个未知数。</p>
+<p><strong>折现因子的用法</strong>：</p>
+<ul>
+<li>1.5 年后确定收到的 1,000 美元，现值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.9585</mn><mo>=</mo><mn>958.50</mn></mrow><annotation encoding="application/x-tex">1{,}000 \times 0.9585 = 958.50</annotation></semantics></math> 美元。</li>
+<li>今天的 1,000 美元投资 2 年，终值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>0.9390</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>064.96</mn></mrow><annotation encoding="application/x-tex">1{,}000 / 0.9390 = 1{,}064.96</annotation></semantics></math> 美元。</li>
+<li>一只 2 年期、票息率 3% 的国债应该值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.9921</mn><mo>+</mo><mn>0.9760</mn><mo>+</mo><mn>0.9585</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>101.5</mn><mo>×</mo><mn>0.9390</mn><mo>=</mo><mn>99.70</mn></mrow><annotation encoding="application/x-tex">1.5 \times (0.9921 + 0.9760 + 0.9585) + 101.5 \times 0.9390 = 99.70</annotation></semantics></math>。</li>
+</ul>
+<h3 id="5-一价定律用复制组合找套利">5. 一价定律：用复制组合找套利</h3>
+<p>市场上还有一只债券 E：1.5 年期，票息率 6%，报价 104.90（今天也是付息日之后）。它定价合理吗？</p>
+<p><strong>方法一，直接用折现因子</strong>。E 的现金流是半年后 3、一年后 3、一年半后 103。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>E</mi></msub><mo>=</mo><mn>3</mn><mo>×</mo><mn>0.9921</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>0.9760</mn><mo>+</mo><mn>103</mn><mo>×</mo><mn>0.9585</mn><mo>=</mo><mn>104.63</mn></mrow><annotation encoding="application/x-tex">P_E = 3 \times 0.9921 + 3 \times 0.9760 + 103 \times 0.9585 = 104.63</annotation></semantics></math></p>
+<p>市场价 104.90 高于 104.63，E 偏贵。</p>
+<p><strong>方法二，构造复制组合</strong>。用 A、B、C 三只债券复制面值 100 的 E。设三只债券的面值分别为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mi>A</mi></msub><annotation encoding="application/x-tex">F_A</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mi>B</mi></msub><annotation encoding="application/x-tex">F_B</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mi>C</mi></msub><annotation encoding="application/x-tex">F_C</annotation></semantics></math>，在三个日期各列一个方程：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>日期</th>
+<th>A 的现金流</th>
+<th>B 的现金流</th>
+<th>C 的现金流</th>
+<th>目标（E）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5 年</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.01</mn><mspace width="0.167em"></mspace><msub><mi>F</mi><mi>A</mi></msub></mrow><annotation encoding="application/x-tex">1.01\,F_A</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.015</mn><mspace width="0.167em"></mspace><msub><mi>F</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">0.015\,F_B</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.02</mn><mspace width="0.167em"></mspace><msub><mi>F</mi><mi>C</mi></msub></mrow><annotation encoding="application/x-tex">0.02\,F_C</annotation></semantics></math></td>
+<td>3</td>
+</tr>
+<tr>
+<td>1 年</td>
+<td>—</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.015</mn><mspace width="0.167em"></mspace><msub><mi>F</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">1.015\,F_B</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.02</mn><mspace width="0.167em"></mspace><msub><mi>F</mi><mi>C</mi></msub></mrow><annotation encoding="application/x-tex">0.02\,F_C</annotation></semantics></math></td>
+<td>3</td>
+</tr>
+<tr>
+<td>1.5 年</td>
+<td>—</td>
+<td>—</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.02</mn><mspace width="0.167em"></mspace><msub><mi>F</mi><mi>C</mi></msub></mrow><annotation encoding="application/x-tex">1.02\,F_C</annotation></semantics></math></td>
+<td>103</td>
+</tr>
+</tbody>
+</table></div>
+<p>从最后一行往前解：</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>C</mi></msub><mo>=</mo><mn>103</mn><mi>/</mi><mn>1.02</mn><mo>=</mo><mn>100.98</mn></mrow><annotation encoding="application/x-tex">F_C = 103/1.02 = 100.98</annotation></semantics></math></li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>B</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>−</mo><mn>0.02</mn><mo>×</mo><mn>100.98</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>1.015</mn><mo>=</mo><mn>0.9659</mn></mrow><annotation encoding="application/x-tex">F_B = (3 - 0.02 \times 100.98)/1.015 = 0.9659</annotation></semantics></math></li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>A</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>−</mo><mn>0.015</mn><mo>×</mo><mn>0.9659</mn><mo>−</mo><mn>0.02</mn><mo>×</mo><mn>100.98</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>1.01</mn><mo>=</mo><mn>0.9563</mn></mrow><annotation encoding="application/x-tex">F_A = (3 - 0.015 \times 0.9659 - 0.02 \times 100.98)/1.01 = 0.9563</annotation></semantics></math></li>
+</ul>
+<p>复制组合的成本：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.9563</mn><mo>×</mo><mn>1.0020</mn><mo>+</mo><mn>0.9659</mn><mo>×</mo><mn>1.0055</mn><mo>+</mo><mn>100.98</mn><mo>×</mo><mn>1.0170</mn><mo>=</mo><mn>0.96</mn><mo>+</mo><mn>0.97</mn><mo>+</mo><mn>102.70</mn><mo>=</mo><mn>104.63</mn></mrow><annotation encoding="application/x-tex">0.9563 \times 1.0020 + 0.9659 \times 1.0055 + 100.98 \times 1.0170 = 0.96 + 0.97 + 102.70 = 104.63</annotation></semantics></math></p>
+<p>与方法一的结果相同。这不是巧合：折现因子本来就是从 A、B、C 的价格里解出来的，用折现因子定价等于隐含地做了一次复制。</p>
+<p><strong>套利交易</strong>。E 偏贵，卖出 E，买入复制组合：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>交易</th>
+<th>今天</th>
+<th>0.5 年</th>
+<th>1 年</th>
+<th>1.5 年</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>卖空面值 100 的 E</td>
+<td>+104.90</td>
+<td>−3</td>
+<td>−3</td>
+<td>−103</td>
+</tr>
+<tr>
+<td>买入复制组合</td>
+<td>−104.63</td>
+<td>+3</td>
+<td>+3</td>
+<td>+103</td>
+</tr>
+<tr>
+<td>净现金流</td>
+<td>+0.27</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>今天收到 0.27，以后任何日期的现金流都是零。如果 E 的报价低于 104.63，就反过来：买入 E，卖空复制组合。</p>
+<h3 id="6-现实中为什么价格不会完全一致">6. 现实中为什么价格不会完全一致</h3>
+<p>上面的套利在现实中未必做得成，一价定律只在“没有其他干扰因素”时严格成立。常见的干扰因素：</p>
+<ul>
+<li><strong>流动性</strong>。最新发行的国债（on-the-run，新券）交易最活跃，投资者愿意为流动性多付一点，所以新券往往比现金流相近的老券（off-the-run）贵一些。</li>
+<li><strong>融资条件</strong>。卖空债券要在回购市场上借券。某只券特别抢手（special）时，借券成本很高，卖空它的“套利”利润会被融资成本吃掉。</li>
+<li><strong>税收</strong>。不同票息、不同价格的债券，税后现金流不一样。</li>
+<li><strong>交易成本</strong>。买卖价差和要同时交易好几只券的执行风险。</li>
+</ul>
+<p>所以实务中说一只券“偏贵”或“偏便宜”，是相对于一条拟合出来的折现曲线而言的；偏离不大时并不是真正的无风险利润。考试题目默认没有这些摩擦，除非题干特别说明。</p>
+<p>复制组合的思路在后面会反复出现：远期和期货的持有成本定价（金融市场与产品第 10 章）、期权的二叉树定价、互换的估值，都是“找到一个现金流相同的组合，价格必须相同”。</p>
+<h3 id="7-strips-的用处和缺点">7. STRIPS 的用处和缺点</h3>
+<p>付息债券是一串现金流打包在一起卖。有的投资者只想要其中一笔，例如养老金想要 20 年后的一笔确定的钱来对应一笔负债，STRIPS 正好提供这种“单笔现金流”。</p>
+<p><strong>用处</strong>：</p>
+<ul>
+<li>可以精确地搭配出任何想要的现金流形状，方便资产负债匹配。</li>
+<li>中间没有票息，没有再投资风险（VRM 11）。</li>
+<li>价格直接就是折现因子，是观察期限结构的一个窗口。</li>
+<li>期限长的零息债券对利率非常敏感，适合想放大利率敞口的投资者。</li>
+</ul>
+<p><strong>缺点</strong>：</p>
+<ul>
+<li>流动性不如付息国债，有些期限买卖价差较大。</li>
+<li>价格与用付息国债算出的折现因子并不完全一致。教材的例子中，期限短的 C-STRIPS 相对偏贵，期限长的相对偏便宜；这是特定时期的市场现象，不是定理。</li>
+<li>对利率敏感既是用处也是风险。</li>
+<li>在美国，零息债券每年“累积”的利息即使没有收到现金也要交税。</li>
+</ul>
+<p><strong>C-STRIPS 为什么可以互换而 P-STRIPS 不行</strong>。2030 年 5 月 15 日到期的 C-STRIPS，不管是从哪只国债的票息里拆出来的，都只是“那一天的 1 美元”，重组任何一只在那天付息的国债都可以用它。P-STRIPS 则带着原债券的身份：要重组某只国债，必须交回这只国债自己的 P-STRIPS。于是，如果原债券因为流动性好而偏贵，它的 P-STRIPS 也会偏贵。</p>
+<p><strong>用 STRIPS 套利的逻辑</strong>。如果一只付息国债的价格高于它拆出的全部 STRIPS 的价格之和，就买入这些 STRIPS、重组成国债卖出；如果低于，就买入国债、拆开卖出。这就是一价定律在付息债券和零息债券之间的应用。</p>
+<h3 id="8-报价换算成结算金额">8. 报价换算成结算金额</h3>
+<p>某交易员买入面值 500 万美元的国债，报价 101-12，应计利息为每 100 面值 0.75。</p>
+<ul>
+<li>净价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101</mn><mo>+</mo><mn>12</mn><mi>/</mi><mn>32</mn><mo>=</mo><mn>101.375</mn></mrow><annotation encoding="application/x-tex">101 + 12/32 = 101.375</annotation></semantics></math></li>
+<li>全价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101.375</mn><mo>+</mo><mn>0.75</mn><mo>=</mo><mn>102.125</mn></mrow><annotation encoding="application/x-tex">101.375 + 0.75 = 102.125</annotation></semantics></math></li>
+<li>结算金额：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>102.125</mn><mi>%</mi><mo>×</mo><mn>5</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>5</mn><mo>,</mo><mn>106</mn><mo>,</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">102.125\% \times 5{,}000{,}000 = 5{,}106{,}250</annotation></semantics></math> 美元</li>
+</ul>
+<p>常见错误是把“101-12”读成 101.12。小数部分的单位是 1/32，12/32 是 0.375。</p>
+<p>国库券的例子：剩余 90 天，贴现率报价 4.8%。现金价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>4.8</mn><mo>×</mo><mn>90</mn><mi>/</mi><mn>360</mn><mo>=</mo><mn>98.80</mn></mrow><annotation encoding="application/x-tex">100 - 4.8 \times 90/360 = 98.80</annotation></semantics></math>。贴现率是利息除以面值，所以低于真实的收益率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mi>/</mi><mn>98.80</mn><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>360</mn><mi>/</mi><mn>90</mn><mo>=</mo><mn>4.86</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(100/98.80 - 1) \times 360/90 = 4.86\%</annotation></semantics></math>。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　全价与结算金额</strong></p>
+<p>某国债票息率 5%，付息日为每年 2 月 15 日和 8 月 15 日，付息期共 181 天。结算日距上一付息日 60 天（实际天数/实际天数），报价 103-08。求面值 200 万美元的结算金额。</p>
+<p>每期票息 2.5。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>I</mi><mo>=</mo><mn>2.5</mn><mo>×</mo><mfrac><mn>60</mn><mn>181</mn></mfrac><mo>=</mo><mn>0.8287</mn></mrow><annotation encoding="application/x-tex">AI = 2.5 \times \frac{60}{181} = 0.8287</annotation></semantics></math></p>
+<p>净价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>103</mn><mo>+</mo><mn>8</mn><mi>/</mi><mn>32</mn><mo>=</mo><mn>103.25</mn></mrow><annotation encoding="application/x-tex">103 + 8/32 = 103.25</annotation></semantics></math>，全价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>103.25</mn><mo>+</mo><mn>0.8287</mn><mo>=</mo><mn>104.0787</mn></mrow><annotation encoding="application/x-tex">103.25 + 0.8287 = 104.0787</annotation></semantics></math>。</p>
+<p>结算金额：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>104.0787</mn><mi>%</mi><mo>×</mo><mn>2</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>2</mn><mo>,</mo><mn>081</mn><mo>,</mo><mn>574</mn></mrow><annotation encoding="application/x-tex">104.0787\% \times 2{,}000{,}000 = 2{,}081{,}574</annotation></semantics></math> 美元。</p>
+<p><strong>例 2　用折现因子给债券定价并判断贵贱</strong></p>
+<p>沿用“深入理解”第 4 节的折现因子：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.9921</mn></mrow><annotation encoding="application/x-tex">d(0.5) = 0.9921</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.9760</mn></mrow><annotation encoding="application/x-tex">d(1) = 0.9760</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.9585</mn></mrow><annotation encoding="application/x-tex">d(1.5) = 0.9585</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.9390</mn></mrow><annotation encoding="application/x-tex">d(2) = 0.9390</annotation></semantics></math>。一只 2 年期、票息率 3% 的国债（每半年付息，今天是付息日之后）报价 99.40。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>1.5</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.9921</mn><mo>+</mo><mn>0.9760</mn><mo>+</mo><mn>0.9585</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>101.5</mn><mo>×</mo><mn>0.9390</mn><mo>=</mo><mn>4.39</mn><mo>+</mo><mn>95.31</mn><mo>=</mo><mn>99.70</mn></mrow><annotation encoding="application/x-tex">P = 1.5 \times (0.9921 + 0.9760 + 0.9585) + 101.5 \times 0.9390 = 4.39 + 95.31 = 99.70</annotation></semantics></math></p>
+<p>市场价 99.40 低于 99.70，这只债券偏便宜。套利方向：买入这只债券，卖空由 A、B、C、D 构成的复制组合，今天每 100 面值净收入约 0.30，以后的现金流全部相抵。</p>
+<p><strong>例 3　两只债券的复制</strong></p>
+<p>债券 X：0.5 年期，票息率 4%，价格 100.50。债券 Y：1 年期，票息率 6%，价格 101.90。都是每半年付息，今天是付息日之后。用 X 和 Y 复制一只面值 100、1 年期、票息率 2% 的债券 Z，并求 Z 的无套利价格。</p>
+<p>Z 的现金流：半年后 1，一年后 101。</p>
+<ul>
+<li>一年后：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.03</mn><mspace width="0.167em"></mspace><msub><mi>F</mi><mi>Y</mi></msub><mo>=</mo><mn>101</mn></mrow><annotation encoding="application/x-tex">1.03\,F_Y = 101</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>Y</mi></msub><mo>=</mo><mn>98.06</mn></mrow><annotation encoding="application/x-tex">F_Y = 98.06</annotation></semantics></math></li>
+<li>半年后：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.02</mn><mspace width="0.167em"></mspace><msub><mi>F</mi><mi>X</mi></msub><mo>+</mo><mn>0.03</mn><mo>×</mo><mn>98.06</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1.02\,F_X + 0.03 \times 98.06 = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>X</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>2.94</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>1.02</mn><mo>=</mo><mi>−</mi><mn>1.90</mn></mrow><annotation encoding="application/x-tex">F_X = (1 - 2.94)/1.02 = -1.90</annotation></semantics></math></li>
+</ul>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mi>X</mi></msub><annotation encoding="application/x-tex">F_X</annotation></semantics></math> 是负数，表示要<strong>卖空</strong>面值 1.90 的 X：Y 的票息比 Z 高，半年后多出来的现金流要用 X 的空头抵掉。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>Z</mi></msub><mo>=</mo><mn>98.06</mn><mo>×</mo><mn>1.0190</mn><mo>−</mo><mn>1.90</mn><mo>×</mo><mn>1.0050</mn><mo>=</mo><mn>99.92</mn><mo>−</mo><mn>1.91</mn><mo>=</mo><mn>98.01</mn></mrow><annotation encoding="application/x-tex">P_Z = 98.06 \times 1.0190 - 1.90 \times 1.0050 = 99.92 - 1.91 = 98.01</annotation></semantics></math></p>
+<p>验证：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>100.50</mn><mi>/</mi><mn>102</mn><mo>=</mo><mn>0.9853</mn></mrow><annotation encoding="application/x-tex">d(0.5) = 100.50/102 = 0.9853</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>101.90</mn><mo>−</mo><mn>3</mn><mo>×</mo><mn>0.9853</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>103</mn><mo>=</mo><mn>0.9606</mn></mrow><annotation encoding="application/x-tex">d(1) = (101.90 - 3 \times 0.9853)/103 = 0.9606</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>Z</mi></msub><mo>=</mo><mn>1</mn><mo>×</mo><mn>0.9853</mn><mo>+</mo><mn>101</mn><mo>×</mo><mn>0.9606</mn><mo>=</mo><mn>98.01</mn></mrow><annotation encoding="application/x-tex">P_Z = 1 \times 0.9853 + 101 \times 0.9606 = 98.01</annotation></semantics></math>。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>报价“98-20”是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>98</mn><mo>+</mo><mn>20</mn><mi>/</mi><mn>32</mn></mrow><annotation encoding="application/x-tex">98 + 20/32</annotation></semantics></math>，不是 98.20。</li>
+<li>折现算出来的是全价。题目给报价（净价）、问支付金额时要<strong>加上</strong>应计利息；给全价、问报价时要<strong>减去</strong>。</li>
+<li>美国国债的票息率是年化的，每期付一半。算应计利息用的是每期票息，不是全年票息。</li>
+<li>国债用实际天数/实际天数，公司债和市政债用 30/360，货币市场工具用实际天数/360，不要混用。</li>
+<li>求折现因子时，前面各期的票息要用已经求出的折现因子折现后扣除，不能直接用价格除以最后一笔现金流。</li>
+<li>判断套利方向：市场价高于复制组合的成本，卖出债券、买入复制组合；反之相反。复制组合里的面值可以是负数，表示卖空。</li>
+<li>C-STRIPS 到期日相同就可以互换；P-STRIPS 与原债券一一对应。不要记反。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某美国国债票息率为 6%，每半年付息，付息日为 3 月 1 日和 9 月 1 日。结算日为 6 月 12 日，上一付息日到结算日共 103 天，本付息期共 184 天。报价为 101-08。每 100 面值的全价最接近：</p>
+<ul>
+<li>A. 99.57</li>
+<li>B. 101.25</li>
+<li>C. 102.93</li>
+<li>D. 104.25</li>
+</ul>
+<p><strong>2.</strong> 债券 X 为 0.5 年期，票息率 4%，价格 100.50；债券 Y 为 1 年期，票息率 6%，价格 101.90。两只债券都是每半年付息，今天是付息日之后。1 年期折现因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">d(1)</annotation></semantics></math> 最接近：</p>
+<ul>
+<li>A. 0.9319</li>
+<li>B. 0.9606</li>
+<li>C. 0.9853</li>
+<li>D. 0.9893</li>
+</ul>
+<p><strong>3.</strong> 1.5 年期折现因子为 0.9560。一笔 1.5 年后确定收到的 500 万美元，现值最接近：</p>
+<ul>
+<li>A. 478 万美元</li>
+<li>B. 489 万美元</li>
+<li>C. 500 万美元</li>
+<li>D. 523 万美元</li>
+</ul>
+<p><strong>4.</strong> 关于 STRIPS，以下哪项正确？</p>
+<ul>
+<li>A. P-STRIPS 由票息拆分而来，C-STRIPS 由本金拆分而来</li>
+<li>B. 到期日相同的 P-STRIPS 可以互换，用于重组任何一只国债</li>
+<li>C. STRIPS 每半年支付一次利息</li>
+<li>D. 到期日相同的 C-STRIPS 可以互换，而 P-STRIPS 与原债券一一对应</li>
+</ul>
+<p><strong>5.</strong> 根据第 2 题的两只债券，一只 1 年期、票息率 2%、每半年付息的债券的无套利价格约为 98.01。如果它的市场价格为 98.40，忽略交易成本，套利者应该：</p>
+<ul>
+<li>A. 卖出该债券，买入由 X 和 Y 构成的复制组合</li>
+<li>B. 买入该债券，卖出由 X 和 Y 构成的复制组合</li>
+<li>C. 同时买入该债券和复制组合</li>
+<li>D. 没有套利机会，因为票息率不同的债券不能比较</li>
+</ul>
+<p><strong>6.</strong> 某公司债票息率为 5%，每半年付息，付息日为 2 月 15 日和 8 月 15 日，采用 30/360 惯例。结算日为 5 月 9 日。每 100 面值的应计利息最接近：</p>
+<ul>
+<li>A. 1.1464</li>
+<li>B. 1.1667</li>
+<li>C. 1.2500</li>
+<li>D. 2.3333</li>
+</ul>
+<p><strong>7.</strong> 沿用第 2 题的债券 X 和 Y。要复制一只面值 100、1 年期、票息率 2%（每半年付息）的债券，需要债券 Y 的面值最接近：</p>
+<ul>
+<li>A. 95.28</li>
+<li>B. 98.06</li>
+<li>C. 100.00</li>
+<li>D. 101.98</li>
+</ul>
+<p><strong>8.</strong> 关于一价定律，以下哪项表述最准确？</p>
+<ul>
+<li>A. 票息率相同的债券价格必须相同</li>
+<li>B. 到期日相同的债券价格必须相同</li>
+<li>C. 在没有流动性、融资、税收等差异时，未来现金流完全相同的两个组合价格必须相同，否则存在套利机会</li>
+<li>D. 一价定律要求所有期限的折现因子相等</li>
+</ul>
+<p><strong>9.</strong> 某国库券剩余 150 天到期，报价的贴现率为 5.2%。每 100 面值的现金价格最接近：</p>
+<ul>
+<li>A. 94.80</li>
+<li>B. 97.40</li>
+<li>C. 97.83</li>
+<li>D. 97.88</li>
+</ul>
+<p><strong>10.</strong> 某交易员买入面值 100 万美元的国债，报价为 102-24，每 100 面值的应计利息为 1.35。应支付的金额是：</p>
+<ul>
+<li>A. 1,014,000 美元</li>
+<li>B. 1,027,500 美元</li>
+<li>C. 1,035,900 美元</li>
+<li>D. 1,041,000 美元</li>
+</ul>
+<p><strong>11.</strong> 假设利率保持不变。在两个付息日之间以及付息日当天，一只付息债券的全价和净价的表现是：</p>
+<ul>
+<li>A. 全价逐日上升，付息日下跌一笔票息的金额；净价大致平稳</li>
+<li>B. 净价逐日上升，付息日下跌一笔票息的金额；全价大致平稳</li>
+<li>C. 全价和净价都在付息日下跌一笔票息的金额</li>
+<li>D. 全价和净价都大致平稳</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 每期票息为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">6/2 = 3</annotation></semantics></math>，应计利息 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>103</mn><mi>/</mi><mn>184</mn><mo>=</mo><mn>1.6793</mn></mrow><annotation encoding="application/x-tex">3 \times 103/184 = 1.6793</annotation></semantics></math>。净价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101</mn><mo>+</mo><mn>8</mn><mi>/</mi><mn>32</mn><mo>=</mo><mn>101.25</mn></mrow><annotation encoding="application/x-tex">101 + 8/32 = 101.25</annotation></semantics></math>，全价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101.25</mn><mo>+</mo><mn>1.68</mn><mo>=</mo><mn>102.93</mn></mrow><annotation encoding="application/x-tex">101.25 + 1.68 = 102.93</annotation></semantics></math>。B 是净价，没有加应计利息；A 把应计利息减掉了；D 加了整笔票息。</p>
+<p><strong>2. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>100.50</mn><mi>/</mi><mn>102</mn><mo>=</mo><mn>0.9853</mn></mrow><annotation encoding="application/x-tex">d(0.5) = 100.50/102 = 0.9853</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>101.90</mn><mo>−</mo><mn>3</mn><mo>×</mo><mn>0.9853</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>103</mn><mo>=</mo><mn>0.9606</mn></mrow><annotation encoding="application/x-tex">d(1) = (101.90 - 3 \times 0.9853)/103 = 0.9606</annotation></semantics></math>。D 是直接用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101.90</mn><mi>/</mi><mn>103</mn></mrow><annotation encoding="application/x-tex">101.90/103</annotation></semantics></math>，没有扣除半年后那笔票息的现值；C 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">d(0.5)</annotation></semantics></math>；A 把半年后的票息当成了 6。</p>
+<p><strong>3. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mo>×</mo><mn>0.9560</mn><mo>=</mo><mn>478</mn></mrow><annotation encoding="application/x-tex">500 \times 0.9560 = 478</annotation></semantics></math> 万美元。D 是除以折现因子，那是终值的算法。</p>
+<p><strong>4. D。</strong> C-STRIPS 来自票息，同一到期日的可以互换；P-STRIPS 来自本金，重组时必须用原债券自己的 P-STRIPS。A 把两者的来源说反了；B 把可互换性说反了；C 错，STRIPS 是零息债券，中间不付息。</p>
+<p><strong>5. A。</strong> 市场价 98.40 高于无套利价格 98.01，债券偏贵，应卖出债券、买入复制组合，今天每 100 面值净收入约 0.39，以后各期现金流相抵。B 的方向相反，会锁定亏损。D 错：只要现金流能被复制，票息率不同的债券之间同样受一价定律约束。</p>
+<p><strong>6. B。</strong> 30/360 下，2 月 15 日到 5 月 9 日为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>9</mn><mo>−</mo><mn>15</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>84</mn></mrow><annotation encoding="application/x-tex">30 \times (5 - 2) + (9 - 15) = 84</annotation></semantics></math> 天；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>I</mi><mo>=</mo><mn>2.5</mn><mo>×</mo><mn>84</mn><mi>/</mi><mn>180</mn><mo>=</mo><mn>1.1667</mn></mrow><annotation encoding="application/x-tex">AI = 2.5 \times 84/180 = 1.1667</annotation></semantics></math>。A 是按实际天数/实际天数算的（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.5</mn><mo>×</mo><mn>83</mn><mi>/</mi><mn>181</mn></mrow><annotation encoding="application/x-tex">2.5 \times 83/181</annotation></semantics></math>），那是国债的惯例；D 用了全年票息 5。</p>
+<p><strong>7. B。</strong> 一年后的现金流要相等：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.03</mn><mspace width="0.167em"></mspace><msub><mi>F</mi><mi>Y</mi></msub><mo>=</mo><mn>101</mn></mrow><annotation encoding="application/x-tex">1.03\,F_Y = 101</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>Y</mi></msub><mo>=</mo><mn>98.06</mn></mrow><annotation encoding="application/x-tex">F_Y = 98.06</annotation></semantics></math>。A 是用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101</mn><mi>/</mi><mn>1.06</mn></mrow><annotation encoding="application/x-tex">101/1.06</annotation></semantics></math>，把 Y 的半年票息当成了 6；C 以为面值相同即可，但 Y 到期时每 100 面值付 103，面值 100 会多付。</p>
+<p><strong>8. C。</strong> 一价定律比较的是现金流，不是票息率或到期日；并且以没有流动性、融资、税收等差异为前提。D 错：不同期限的折现因子本来就不同。</p>
+<p><strong>9. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>5.2</mn><mo>×</mo><mn>150</mn><mi>/</mi><mn>360</mn><mo>=</mo><mn>97.83</mn></mrow><annotation encoding="application/x-tex">100 - 5.2 \times 150/360 = 97.83</annotation></semantics></math>。A 没有按天数折算；B 把期限当成了 180 天；D 是把 5.2% 当成收益率来折现（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.052</mn><mo>×</mo><mn>150</mn><mi>/</mi><mn>360</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">100/(1 + 0.052 \times 150/360)</annotation></semantics></math>），而国库券的报价是贴现率，用面值乘以贴现率直接相减。</p>
+<p><strong>10. D。</strong> 净价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>102</mn><mo>+</mo><mn>24</mn><mi>/</mi><mn>32</mn><mo>=</mo><mn>102.75</mn></mrow><annotation encoding="application/x-tex">102 + 24/32 = 102.75</annotation></semantics></math>，全价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>102.75</mn><mo>+</mo><mn>1.35</mn><mo>=</mo><mn>104.10</mn></mrow><annotation encoding="application/x-tex">102.75 + 1.35 = 104.10</annotation></semantics></math>，支付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>104.10</mn><mi>%</mi><mo>×</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>041</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">104.10\% \times 1{,}000{,}000 = 1{,}041{,}000</annotation></semantics></math> 美元。B 没有加应计利息；C 把 102-24 读成了 102.24；A 把应计利息减掉了。</p>
+<p><strong>11. A。</strong> 全价是未来现金流的现值，临近付息日时上升，付息后下跌一笔票息。应计利息的变化与之同步，相减后的净价大致平稳。这正是市场报净价的原因。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm08.html">上一章：VRM 8　压力测试</a><a class="next" href="vrm10.html">下一章：VRM 10　利率</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

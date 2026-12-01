@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRM 5　现代投资组合理论与 CAPM（Modern Portfolio Theory and the Capital Asset Pricing Model）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="frm05.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html" class="current" aria-current="page">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="frm-5-现代投资组合理论与-capmmodern-portfolio-theory-and-the-capital-asset-pricing-model">FRM 5　现代投资组合理论与 CAPM（Modern Portfolio Theory and the Capital Asset Pricing Model）</h1>
+<p>建议用时：3.5 小时（读讲义 120 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>解释马科维茨（Markowitz）的现代投资组合理论：分散化为什么能降低风险，有效前沿（efficient frontier）是什么。</li>
+<li>理解加入无风险资产后的资本配置线和资本市场线（capital market line，CML），会用它计算组合的期望收益和标准差。</li>
+<li>说出资本资产定价模型（capital asset pricing model，CAPM）的假设，写出公式并解释每一项。</li>
+<li>用协方差或相关系数计算贝塔（beta），理解系统性风险和非系统性风险的区别。</li>
+<li>用证券市场线（security market line，SML）判断资产被高估还是低估。</li>
+<li>计算并比较业绩指标：夏普比率、特雷诺比率、詹森阿尔法、索提诺比率、跟踪误差、信息比率，说出各自适用的场合。</li>
+</ol>
+<p>考试重点是计算：两资产组合的标准差、CML 上组合的收益和风险、贝塔、CAPM 期望收益、各业绩指标。概念题常考 CML 与 SML 的区别（横轴不同、适用对象不同）、CAPM 的假设、哪个业绩指标适合哪种组合。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-收益风险和投资者的偏好">1. 收益、风险和投资者的偏好</h3>
+<p>单个资产的期望收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E(R)</annotation></semantics></math> 用均值衡量，风险用收益率的方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math> 或标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 衡量（数量分析第 2 章、第 5 章讲过）。现代投资组合理论假设投资者只看这两个量，并且厌恶风险（risk averse）：期望收益相同时选风险小的，风险相同时选期望收益高的。</p>
+<p>这种偏好可以用一个效用函数（utility function）表示：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>λ</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">U = E(R) - \frac{1}{2}\lambda\sigma^2</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 是风险厌恶系数，越大表示越怕风险，同样的风险要求更多的收益补偿。</p>
+<p>“只看均值和方差”要成立，需要收益率服从正态分布（正态分布完全由这两个参数决定），同时假设市场没有税和交易成本、信息人人可得。收益分布有偏或厚尾时，方差就不足以描述风险，这是后面要引入下行风险指标的原因。</p>
+<h3 id="2-组合的期望收益和方差">2. 组合的期望收益和方差</h3>
+<p>两个风险资产 A、B，权重 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>A</mi></msub><mo>+</mo><msub><mi>w</mi><mi>B</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">w_A + w_B = 1</annotation></semantics></math>（数量分析第 4 章讲过）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>w</mi><mi>A</mi></msub><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>A</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msub><mi>w</mi><mi>B</mi></msub><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>B</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E(R_P) = w_A E(R_A) + w_B E(R_B)</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>P</mi><mn>2</mn></msubsup><mo>=</mo><msubsup><mi>w</mi><mi>A</mi><mn>2</mn></msubsup><msubsup><mi>σ</mi><mi>A</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>w</mi><mi>B</mi><mn>2</mn></msubsup><msubsup><mi>σ</mi><mi>B</mi><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><msub><mi>w</mi><mi>A</mi></msub><msub><mi>w</mi><mi>B</mi></msub><msub><mi>ρ</mi><mrow><mi>A</mi><mi>B</mi></mrow></msub><msub><mi>σ</mi><mi>A</mi></msub><msub><mi>σ</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_P^2 = w_A^2\sigma_A^2 + w_B^2\sigma_B^2 + 2 w_A w_B \rho_{AB}\sigma_A\sigma_B</annotation></semantics></math></p>
+<ul>
+<li>期望收益是加权平均；标准差只有在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho = 1</annotation></semantics></math> 时才是加权平均，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho &lt; 1</annotation></semantics></math> 时小于加权平均。这就是分散化（diversification）的好处。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 越低，分散化效果越好；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho = -1</annotation></semantics></math> 时可以配出标准差为 0 的组合。</li>
+</ul>
+<h3 id="3-有效前沿">3. 有效前沿</h3>
+<p>把所有风险资产按各种权重组合，画在“标准差（横轴）—期望收益（纵轴）”的图上，可行的组合构成一个区域，它的左边界是一条开口向右的曲线，叫最小方差前沿（minimum variance frontier）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>最小方差前沿</td>
+<td>每个期望收益水平上方差最小的组合</td>
+</tr>
+<tr>
+<td>全局最小方差组合（global minimum variance portfolio）</td>
+<td>整条前沿上最靠左的点，所有风险资产组合中方差最小的一个</td>
+</tr>
+<tr>
+<td>有效前沿</td>
+<td>最小方差前沿上从全局最小方差组合往上的那一半：每个风险水平上期望收益最高的组合</td>
+</tr>
+</tbody>
+</table></div>
+<p>前沿的下半段是无效的：同样的风险，上半段有收益更高的组合。理性的投资者只会选有效前沿上的点，具体选哪一点取决于各自的风险厌恶程度。</p>
+<h3 id="4-加入无风险资产资本配置线和资本市场线">4. 加入无风险资产：资本配置线和资本市场线</h3>
+<p>把无风险资产（收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>f</mi></msub><annotation encoding="application/x-tex">R_f</annotation></semantics></math>，标准差为 0）和某个风险组合 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 混合，风险组合的权重为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>R</mi><mi>f</mi></msub><mo>+</mo><mi>w</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">]</mo><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>σ</mi><mi>P</mi></msub><mo>=</mo><mi>w</mi><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">E(R_P) = R_f + w\,[E(R_i) - R_f],\qquad \sigma_P = w\,\sigma_i</annotation></semantics></math></p>
+<p>消去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> 得到一条直线，叫资本配置线（capital allocation line，CAL）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>R</mi><mi>f</mi></msub><mo>+</mo><mfrac><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub></mrow><msub><mi>σ</mi><mi>i</mi></msub></mfrac><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">E(R_P) = R_f + \frac{E(R_i) - R_f}{\sigma_i}\,\sigma_P</annotation></semantics></math></p>
+<p>斜率就是风险组合 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 的夏普比率。投资者当然想要最陡的那条线，它是从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>f</mi></msub><annotation encoding="application/x-tex">R_f</annotation></semantics></math> 出发、与有效前沿相切的直线。在 CAPM 的假设下，切点组合就是市场组合（market portfolio）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>，这条线叫资本市场线：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>R</mi><mi>f</mi></msub><mo>+</mo><mfrac><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub></mrow><msub><mi>σ</mi><mi>M</mi></msub></mfrac><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">E(R_P) = R_f + \frac{E(R_M) - R_f}{\sigma_M}\,\sigma_P</annotation></semantics></math></p>
+<ul>
+<li>市场组合包含所有风险资产，权重为各自市值占总市值的比例。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">w &lt; 1</annotation></semantics></math> 是把一部分钱贷出去（买国债），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">w &gt; 1</annotation></semantics></math> 是按无风险利率借钱加杠杆买市场组合。</li>
+<li>两基金分离定理（two-fund separation）：所有投资者持有的都是“无风险资产 + 市场组合”，区别只在比例。选哪个风险组合与个人偏好无关，偏好只决定比例。</li>
+</ul>
+<h3 id="5-系统性风险非系统性风险和贝塔">5. 系统性风险、非系统性风险和贝塔</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>系统性风险（systematic risk）</th>
+<th>非系统性风险（unsystematic / idiosyncratic risk）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源</td>
+<td>影响整个市场的因素：利率、经济增长、通胀等</td>
+<td>单个公司或行业特有的事件</td>
+</tr>
+<tr>
+<td>能否分散</td>
+<td>不能</td>
+<td>能，持有足够多的资产后趋于消失</td>
+</tr>
+<tr>
+<td>是否有风险溢价</td>
+<td>有</td>
+<td>没有，因为不花成本就能消除</td>
+</tr>
+<tr>
+<td>衡量指标</td>
+<td>贝塔</td>
+<td>回归残差的标准差</td>
+</tr>
+</tbody>
+</table></div>
+<p>贝塔衡量资产收益对市场收益的敏感程度，等于用资产收益对市场收益做回归得到的斜率（数量分析第 7 章讲过）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mi>i</mi></msub><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo>,</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><msubsup><mi>σ</mi><mi>M</mi><mn>2</mn></msubsup></mfrac><mo>=</mo><msub><mi>ρ</mi><mrow><mi>i</mi><mi>M</mi></mrow></msub><mspace width="0.167em"></mspace><mfrac><msub><mi>σ</mi><mi>i</mi></msub><msub><mi>σ</mi><mi>M</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\beta_i = \frac{\mathrm{Cov}(R_i, R_M)}{\sigma_M^2} = \rho_{iM}\,\frac{\sigma_i}{\sigma_M}</annotation></semantics></math></p>
+<ul>
+<li>市场组合的贝塔为 1，无风险资产的贝塔为 0。</li>
+<li>贝塔的符号由相关系数决定，可以为负。</li>
+<li>组合的贝塔是各资产贝塔的加权平均：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mi>P</mi></msub><mo>=</mo><mo>∑</mo><msub><mi>w</mi><mi>i</mi></msub><msub><mi>β</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\beta_P = \sum w_i\beta_i</annotation></semantics></math>。</li>
+</ul>
+<h3 id="6-capm-和证券市场线">6. CAPM 和证券市场线</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>R</mi><mi>f</mi></msub><mo>+</mo><msub><mi>β</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E(R_i) = R_f + \beta_i\,[E(R_M) - R_f]</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub></mrow><annotation encoding="application/x-tex">E(R_M) - R_f</annotation></semantics></math> 叫市场风险溢价（market risk premium）。把这个式子画在“贝塔（横轴）—期望收益（纵轴）”的图上，就是证券市场线，截距为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>f</mi></msub><annotation encoding="application/x-tex">R_f</annotation></semantics></math>，斜率为市场风险溢价。</p>
+<p>CAPM 的假设：</p>
+<ol type="1">
+<li>投资者厌恶风险，只根据期望收益和方差做决策（均值—方差决策）。</li>
+<li>所有投资者的投资期限相同，且只有一期。</li>
+<li>所有投资者对各资产的期望收益、方差、协方差看法一致（同质预期，homogeneous expectations）。</li>
+<li>没有交易成本和税，资产可以无限细分，允许卖空。</li>
+<li>所有资产（包括人力资本）都可以交易。</li>
+<li>所有人都能以同一个无风险利率无限制地借入和贷出。</li>
+<li>市场完全竞争，每个投资者都是价格接受者，信息免费且人人可得。</li>
+</ol>
+<p>CML 与 SML 的区别：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>资本市场线 CML</th>
+<th>证券市场线 SML</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>横轴</td>
+<td>总风险 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math></td>
+<td>系统性风险 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>斜率</td>
+<td>市场组合的夏普比率</td>
+<td>市场风险溢价</td>
+</tr>
+<tr>
+<td>线上有什么</td>
+<td>只有无风险资产与市场组合构成的有效组合</td>
+<td>所有正确定价的资产和组合，无论是否有效</td>
+</tr>
+<tr>
+<td>用途</td>
+<td>资产配置：给定风险水平能得到的最高收益</td>
+<td>定价：给定贝塔应得的收益，判断高估或低估</td>
+</tr>
+</tbody>
+</table></div>
+<p>用 SML 判断定价：把分析师预测的收益率与 CAPM 给出的要求收益率比较。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>预测收益率与 SML 的关系</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高于 SML</td>
+<td>价格被低估（underpriced），买入</td>
+</tr>
+<tr>
+<td>低于 SML</td>
+<td>价格被高估（overpriced），卖出</td>
+</tr>
+<tr>
+<td>落在 SML 上</td>
+<td>定价合理</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-业绩指标">7. 业绩指标</h3>
+<p>记组合收益为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>P</mi></msub><annotation encoding="application/x-tex">R_P</annotation></semantics></math>，基准收益为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>B</mi></msub><annotation encoding="application/x-tex">R_B</annotation></semantics></math>，目标收益（最低可接受收益）为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>公式</th>
+<th>风险的口径</th>
+<th>适用场合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>夏普比率（Sharpe ratio）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub></mrow><msub><mi>σ</mi><mi>P</mi></msub></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{E(R_P) - R_f}{\sigma_P}</annotation></semantics></math></td>
+<td>总风险</td>
+<td>这个组合就是投资者的全部资产，或者组合没有充分分散</td>
+</tr>
+<tr>
+<td>特雷诺比率（Treynor ratio）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub></mrow><msub><mi>β</mi><mi>P</mi></msub></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{E(R_P) - R_f}{\beta_P}</annotation></semantics></math></td>
+<td>系统性风险</td>
+<td>组合只是一个充分分散的大组合中的一部分</td>
+</tr>
+<tr>
+<td>詹森阿尔法（Jensen's alpha）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>R</mi><mi>f</mi></msub><mo>+</mo><msub><mi>β</mi><mi>P</mi></msub><mo stretchy="false" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">]</mo><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">E(R_P) - \{R_f + \beta_P[E(R_M) - R_f]\}</annotation></semantics></math></td>
+<td>系统性风险</td>
+<td>同特雷诺；结果是收益率，比较时贝塔应相近</td>
+</tr>
+<tr>
+<td>索提诺比率（Sortino ratio）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>T</mi></mrow><mtext mathvariant="normal">下行标准差</mtext></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{E(R_P) - T}{\text{下行标准差}}</annotation></semantics></math></td>
+<td>下行风险</td>
+<td>收益分布不对称，或投资者只在意跌破目标的风险</td>
+</tr>
+<tr>
+<td>信息比率（information ratio，IR）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo>−</mo><msub><mi>R</mi><mi>B</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi>σ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo>−</mo><msub><mi>R</mi><mi>B</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{E(R_P - R_B)}{\sigma(R_P - R_B)}</annotation></semantics></math></td>
+<td>主动风险</td>
+<td>评价相对于基准的主动管理能力</td>
+</tr>
+</tbody>
+</table></div>
+<p>其中：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">下行标准差</mtext><mo>=</mo><msqrt><mrow><mfrac><mn>1</mn><mi>N</mi></mfrac><munderover><mo>∑</mo><mrow><mi>t</mi><mo>=</mo><mn>1</mn></mrow><mi>N</mi></munderover><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mspace width="0.167em"></mspace><msub><mi>R</mi><mrow><mi>P</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>−</mo><mi>T</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">\text{下行标准差} = \sqrt{\frac{1}{N}\sum_{t=1}^{N}\min(0,\,R_{P,t} - T)^2}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">跟踪误差（tracking error，TE）</mtext><mo>=</mo><mi>σ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo>−</mo><msub><mi>R</mi><mi>B</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\text{跟踪误差（tracking error，TE）} = \sigma(R_P - R_B)</annotation></semantics></math></p>
+<ul>
+<li>所有指标都是越大越好。夏普、特雷诺、索提诺、信息比率都是“每承担一单位风险换来多少超额收益”，区别在于分子减什么、分母用哪种风险。</li>
+<li>跟踪误差是主动收益（active return）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>P</mi></msub><mo>−</mo><msub><mi>R</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">R_P - R_B</annotation></semantics></math> 的标准差，不是主动收益本身。指数基金追求跟踪误差尽量小。</li>
+<li>特雷诺比率与詹森阿尔法的关系：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">特雷诺</mtext><mi>P</mi></msub><mo>−</mo><msub><mtext mathvariant="normal">特雷诺</mtext><mi>M</mi></msub><mo>=</mo><msub><mi>α</mi><mi>P</mi></msub><mi>/</mi><msub><mi>β</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">\text{特雷诺}_P - \text{特雷诺}_M = \alpha_P / \beta_P</annotation></semantics></math>，其中市场组合的特雷诺比率就是市场风险溢价。所以贝塔为正时两者对“是否跑赢市场”的判断一致，但对多个组合的排序可能不同。</li>
+</ul>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么风险管理要学组合理论">1. 为什么风险管理要学组合理论</h3>
+<p>这一章给出了整个 FRM 课程里“风险”一词最基本的两层含义。第一，风险要放在组合里看：一个头寸对组合风险的贡献取决于它和其他头寸的相关性，而不是它自己的波动。后面学 VaR 的加总、信用组合的集中度、经济资本的分配，用的都是这个思想。第二，只有无法分散的风险才有回报。这解释了为什么银行不应该因为某笔业务“波动大”就要求高回报，而要看它给整个机构增加了多少风险；RAROC 的门槛收益率通常就来自 CAPM。</p>
+<h3 id="2-完整算例两资产组合与分散化">2. 完整算例：两资产组合与分散化</h3>
+<p>资产 A：期望收益 8%，标准差 12%。资产 B：期望收益 14%，标准差 20%。相关系数 0.3。组合为 60% 的 A 加 40% 的 B。</p>
+<ol type="1">
+<li>期望收益 = 0.6 × 8% + 0.4 × 14% = 10.4%</li>
+<li>协方差 = 0.3 × 0.12 × 0.20 = 0.0072</li>
+<li>方差 = 0.6² × 0.12² + 0.4² × 0.20² + 2 × 0.6 × 0.4 × 0.0072 = 0.005184 + 0.0064 + 0.003456 = 0.01504</li>
+<li>标准差 = √0.01504 = 12.26%</li>
+</ol>
+<p>标准差的加权平均是 0.6 × 12% + 0.4 × 20% = 15.2%，组合只有 12.26%。同样的权重在不同相关系数下：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>相关系数</th>
+<th>组合标准差</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>15.20%</td>
+<td>等于加权平均，没有分散化效果</td>
+</tr>
+<tr>
+<td>0.3</td>
+<td>12.26%</td>
+<td></td>
+</tr>
+<tr>
+<td>0</td>
+<td>10.76%</td>
+<td>比两个资产各自的标准差都低</td>
+</tr>
+<tr>
+<td>−1</td>
+<td>0.80%</td>
+<td>等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mn>0.6</mn><mo>×</mo><mn>12</mn><mi>%</mi><mo>−</mo><mn>0.4</mn><mo>×</mo><mn>20</mn><mi>%</mi><mo stretchy="false" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">\lvert 0.6 \times 12\% - 0.4 \times 20\% \rvert</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>期望收益在四种情况下都是 10.4%，相关系数只影响风险。</p>
+<p>最小方差组合。对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mi>A</mi></msub><annotation encoding="application/x-tex">w_A</annotation></semantics></math> 求导并令导数为 0，得到使方差最小的权重：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>w</mi><mi>A</mi><mo>*</mo></msubsup><mo>=</mo><mfrac><mrow><msubsup><mi>σ</mi><mi>B</mi><mn>2</mn></msubsup><mo>−</mo><msub><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mrow><mi>A</mi><mi>B</mi></mrow></msub></mrow><mrow><msubsup><mi>σ</mi><mi>A</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mi>B</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><mspace width="0.167em"></mspace><msub><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mrow><mi>A</mi><mi>B</mi></mrow></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">w_A^{*} = \frac{\sigma_B^2 - \mathrm{Cov}_{AB}}{\sigma_A^2 + \sigma_B^2 - 2\,\mathrm{Cov}_{AB}}</annotation></semantics></math></p>
+<p>代入：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>w</mi><mi>A</mi><mo>*</mo></msubsup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.04</mn><mo>−</mo><mn>0.0072</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>0.0144</mn><mo>+</mo><mn>0.04</mn><mo>−</mo><mn>0.0144</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.82</mn></mrow><annotation encoding="application/x-tex">w_A^{*} = (0.04 - 0.0072) / (0.0144 + 0.04 - 0.0144) = 0.82</annotation></semantics></math>。此时期望收益 = 0.82 × 8% + 0.18 × 14% = 9.08%，方差 = 0.013104，标准差 = 11.45%，比单独持有 A 的 12% 还低。也就是说，全部持有 A 是无效的：加一点更“危险”的 B，风险反而下降，收益还提高。有效前沿从 82% A 这个点开始，往 B 的方向延伸。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="资产 A 和 B 按不同权重组合时的标准差与期望收益，相关系数分别为 1、0.3 和 −1" data-plot="58,616,46,296,0,22" data-x="标准差|2|" data-y="2|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="264.8" x2="616" y2="264.8"/>
+<text class="fg-tick" x="50" y="268.8" text-anchor="end">8%</text>
+<line class="fg-grid" x1="58" y1="202.2" x2="616" y2="202.2"/>
+<text class="fg-tick" x="50" y="206.2" text-anchor="end">10%</text>
+<line class="fg-grid" x1="58" y1="139.8" x2="616" y2="139.8"/>
+<text class="fg-tick" x="50" y="143.8" text-anchor="end">12%</text>
+<line class="fg-grid" x1="58" y1="77.2" x2="616" y2="77.2"/>
+<text class="fg-tick" x="50" y="81.2" text-anchor="end">14%</text>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">0</text>
+<line class="fg-axis" x1="159.5" y1="296" x2="159.5" y2="300"/>
+<text class="fg-tick" x="159.5" y="314" text-anchor="middle">4</text>
+<line class="fg-axis" x1="260.9" y1="296" x2="260.9" y2="300"/>
+<text class="fg-tick" x="260.9" y="314" text-anchor="middle">8</text>
+<line class="fg-axis" x1="362.4" y1="296" x2="362.4" y2="300"/>
+<text class="fg-tick" x="362.4" y="314" text-anchor="middle">12</text>
+<line class="fg-axis" x1="463.8" y1="296" x2="463.8" y2="300"/>
+<text class="fg-tick" x="463.8" y="314" text-anchor="middle">16</text>
+<line class="fg-axis" x1="565.3" y1="296" x2="565.3" y2="300"/>
+<text class="fg-tick" x="565.3" y="314" text-anchor="middle">20</text>
+<path class="fg-line fg-s3" d="M565.3,77.2 L563.2,79.1 L561.2,81.0 L559.2,82.9 L557.2,84.8 L555.1,86.6 L553.1,88.5 L551.1,90.4 L549.0,92.2 L547.0,94.1 L545.0,96.0 L543.0,97.9 L540.9,99.7 L538.9,101.6 L536.9,103.5 L534.8,105.4 L532.8,107.3 L530.8,109.1 L528.7,111.0 L526.7,112.9 L524.7,114.7 L522.7,116.6 L520.6,118.5 L518.6,120.4 L516.6,122.2 L514.5,124.1 L512.5,126.0 L510.5,127.9 L508.5,129.8 L506.4,131.6 L504.4,133.5 L502.4,135.4 L500.3,137.2 L498.3,139.1 L496.3,141.0 L494.3,142.9 L492.2,144.8 L490.2,146.6 L488.2,148.5 L486.1,150.4 L484.1,152.2 L482.1,154.1 L480.1,156.0 L478.0,157.9 L476.0,159.7 L474.0,161.6 L471.9,163.5 L469.9,165.4 L467.9,167.2 L465.8,169.1 L463.8,171.0 L461.8,172.9 L459.8,174.8 L457.7,176.6 L455.7,178.5 L453.7,180.4 L451.6,182.2 L449.6,184.1 L447.6,186.0 L445.6,187.9 L443.5,189.8 L441.5,191.6 L439.5,193.5 L437.4,195.4 L435.4,197.2 L433.4,199.1 L431.4,201.0 L429.3,202.9 L427.3,204.8 L425.3,206.6 L423.2,208.5 L421.2,210.4 L419.2,212.2 L417.1,214.1 L415.1,216.0 L413.1,217.9 L411.1,219.8 L409.0,221.6 L407.0,223.5 L405.0,225.4 L402.9,227.3 L400.9,229.1 L398.9,231.0 L396.9,232.9 L394.8,234.7 L392.8,236.6 L390.8,238.5 L388.7,240.4 L386.7,242.2 L384.7,244.1 L382.7,246.0 L380.6,247.9 L378.6,249.8 L376.6,251.6 L374.5,253.5 L372.5,255.4 L370.5,257.2 L368.5,259.1 L366.4,261.0 L364.4,262.9 L362.4,264.8"/>
+<path class="fg-line fg-s1" d="M565.3,77.2 L561.1,79.1 L557.0,81.0 L552.9,82.9 L548.8,84.8 L544.7,86.6 L540.6,88.5 L536.6,90.4 L532.6,92.2 L528.6,94.1 L524.6,96.0 L520.6,97.9 L516.7,99.7 L512.8,101.6 L508.9,103.5 L505.0,105.4 L501.2,107.3 L497.3,109.1 L493.5,111.0 L489.8,112.9 L486.0,114.7 L482.3,116.6 L478.6,118.5 L475.0,120.4 L471.4,122.2 L467.8,124.1 L464.2,126.0 L460.7,127.9 L457.2,129.8 L453.7,131.6 L450.3,133.5 L446.9,135.4 L443.5,137.2 L440.2,139.1 L436.9,141.0 L433.7,142.9 L430.5,144.8 L427.3,146.6 L424.2,148.5 L421.2,150.4 L418.1,152.2 L415.2,154.1 L412.2,156.0 L409.3,157.9 L406.5,159.7 L403.7,161.6 L401.0,163.5 L398.3,165.4 L395.7,167.2 L393.1,169.1 L390.6,171.0 L388.2,172.9 L385.8,174.8 L383.5,176.6 L381.2,178.5 L379.0,180.4 L376.9,182.2 L374.8,184.1 L372.8,186.0 L370.9,187.9 L369.1,189.8 L367.3,191.6 L365.6,193.5 L363.9,195.4 L362.4,197.2 L360.9,199.1 L359.5,201.0 L358.1,202.9 L356.9,204.8 L355.7,206.6 L354.7,208.5 L353.7,210.4 L352.7,212.2 L351.9,214.1 L351.2,216.0 L350.5,217.9 L349.9,219.8 L349.5,221.6 L349.1,223.5 L348.7,225.4 L348.5,227.3 L348.4,229.1 L348.3,231.0 L348.4,232.9 L348.5,234.7 L348.7,236.6 L349.1,238.5 L349.5,240.4 L349.9,242.2 L350.5,244.1 L351.2,246.0 L351.9,247.9 L352.7,249.8 L353.7,251.6 L354.7,253.5 L355.7,255.4 L356.9,257.2 L358.1,259.1 L359.5,261.0 L360.9,262.9 L362.4,264.8"/>
+<path class="fg-line fg-s2" d="M565.3,77.2 L557.2,79.1 L549.0,81.0 L540.9,82.9 L532.8,84.8 L524.7,86.6 L516.6,88.5 L508.5,90.4 L500.3,92.2 L492.2,94.1 L484.1,96.0 L476.0,97.9 L467.9,99.7 L459.8,101.6 L451.6,103.5 L443.5,105.4 L435.4,107.3 L427.3,109.1 L419.2,111.0 L411.1,112.9 L402.9,114.7 L394.8,116.6 L386.7,118.5 L378.6,120.4 L370.5,122.2 L362.4,124.1 L354.2,126.0 L346.1,127.9 L338.0,129.8 L329.9,131.6 L321.8,133.5 L313.7,135.4 L305.5,137.2 L297.4,139.1 L289.3,141.0 L281.2,142.9 L273.1,144.8 L265.0,146.6 L256.9,148.5 L248.7,150.4 L240.6,152.2 L232.5,154.1 L224.4,156.0 L216.3,157.9 L208.2,159.7 L200.0,161.6 L191.9,163.5 L183.8,165.4 L175.7,167.2 L167.6,169.1 L159.5,171.0 L151.3,172.9 L143.2,174.8 L135.1,176.6 L127.0,178.5 L118.9,180.4 L110.8,182.2 L102.6,184.1 L94.5,186.0 L86.4,187.9 L78.3,189.8 L70.2,191.6 L62.1,193.5 L62.1,195.4 L70.2,197.2 L78.3,199.1 L86.4,201.0 L94.5,202.9 L102.6,204.8 L110.8,206.6 L118.9,208.5 L127.0,210.4 L135.1,212.2 L143.2,214.1 L151.3,216.0 L159.5,217.9 L167.6,219.8 L175.7,221.6 L183.8,223.5 L191.9,225.4 L200.0,227.3 L208.2,229.1 L216.3,231.0 L224.4,232.9 L232.5,234.7 L240.6,236.6 L248.7,238.5 L256.9,240.4 L265.0,242.2 L273.1,244.1 L281.2,246.0 L289.3,247.9 L297.4,249.8 L305.5,251.6 L313.7,253.5 L321.8,255.4 L329.9,257.2 L338.0,259.1 L346.1,261.0 L354.2,262.9 L362.4,264.8"/>
+<circle class="fg-dot fg-f1" cx="362.4" cy="264.8" r="5"><title>资产 A</title></circle>
+<text class="fg-lab" x="372.4" y="278.8" text-anchor="start">资产 A</text>
+<circle class="fg-dot fg-f1" cx="565.3" cy="77.2" r="5"><title>资产 B</title></circle>
+<text class="fg-lab" x="555.3" y="69.2" text-anchor="end">资产 B</text>
+<circle class="fg-dot fg-f1" cx="369.0" cy="189.8" r="5"><title>A 占 60%：标准差 12.26%</title></circle>
+<text class="fg-lab" x="359.0" y="193.8" text-anchor="end">A 占 60%：标准差 12.26%</text>
+<circle class="fg-dot fg-f1" cx="348.4" cy="231.0" r="5"><title>最小方差 11.45%</title></circle>
+<text class="fg-lab" x="338.4" y="221.0" text-anchor="end">最小方差 11.45%</text>
+<line class="fg-line fg-s3" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">相关系数 1</text>
+<line class="fg-line fg-s1" x1="165" y1="12" x2="183" y2="12"/>
+<text class="fg-lab" x="189" y="16">相关系数 0.3</text>
+<line class="fg-line fg-s2" x1="286" y1="12" x2="304" y2="12"/>
+<text class="fg-lab" x="310" y="16">相关系数 −1</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">组合的标准差（%）</text>
+<text class="fg-tick" x="8" y="34">期望收益</text>
+</svg>
+<figcaption>图 1　资产 A 和 B 按不同权重组合时的标准差与期望收益。三条线对应相关系数 1、0.3 和 −1。相关系数越低，曲线越向左弯，同样的期望收益对应的风险越小。</figcaption>
+</figure>
+<p>图 1 把上面的数字画在了“风险—收益”平面上：</p>
+<ul>
+<li>相关系数为 1 时，组合落在连接 A 和 B 的直线上，没有分散化效果。</li>
+<li>相关系数为 0.3 时，曲线向左弯。从 A 出发加入一些 B，曲线先向左上方走：风险下降，收益上升。最左边的点是最小方差组合，它下方的那一小段（包括全部持有 A）是无效的。</li>
+<li>相关系数为 −1 时是两条折线，折点在纵轴上：存在一个权重使组合完全没有风险。</li>
+</ul>
+<p>任何相关系数下的曲线，都夹在这两种极端情形之间。</p>
+<h3 id="3-分散化的极限为什么系统性风险消不掉">3. 分散化的极限：为什么系统性风险消不掉</h3>
+<p>设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 只股票等权重，每只的标准差都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>，两两相关系数都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>。组合方差为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>P</mi><mn>2</mn></msubsup><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>n</mi></mfrac><mo>+</mo><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mi>n</mi></mfrac><mspace width="0.167em"></mspace><mi>ρ</mi><mspace width="0.167em"></mspace><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sigma_P^2 = \frac{\sigma^2}{n} + \frac{n-1}{n}\,\rho\,\sigma^2</annotation></semantics></math></p>
+<p>第一项随 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 增大趋于 0，是可以分散掉的部分；第二项趋于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\rho\sigma^2</annotation></semantics></math>，是分散不掉的部分。取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>30</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 30\%</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">\rho = 0.2</annotation></semantics></math>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>股票数 n</th>
+<th>组合标准差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>30.00%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>23.24%</td>
+</tr>
+<tr>
+<td>5</td>
+<td>18.00%</td>
+</tr>
+<tr>
+<td>10</td>
+<td>15.87%</td>
+</tr>
+<tr>
+<td>30</td>
+<td>14.28%</td>
+</tr>
+<tr>
+<td>100</td>
+<td>13.68%</td>
+</tr>
+<tr>
+<td>极限</td>
+<td>13.42%</td>
+</tr>
+</tbody>
+</table></div>
+<p>头 10 只股票把标准差从 30% 降到约 16%，再往后效果越来越小，永远降不到 13.42% 以下。这块降不下去的风险来自股票之间的共同波动，也就是系统性风险。既然非系统性风险可以近乎免费地消除，市场就不会为它付风险溢价，这是 CAPM 只用贝塔定价的逻辑起点。</p>
+<p>2008 年的教训是这个结论的另一面：危机中各类风险资产的相关系数同时升高，原本以为充分分散的组合一起下跌。分散化消除的是特有风险，对市场整体的下跌没有保护作用。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="等权重组合的标准差随股票数增加而下降，但降不到 13.42% 以下" data-plot="58,616,46,296,1,60" data-x="股票数|0|" data-y="2|%">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">10%</text>
+<line class="fg-grid" x1="58" y1="239.2" x2="616" y2="239.2"/>
+<text class="fg-tick" x="50" y="243.2" text-anchor="end">15%</text>
+<line class="fg-grid" x1="58" y1="182.4" x2="616" y2="182.4"/>
+<text class="fg-tick" x="50" y="186.4" text-anchor="end">20%</text>
+<line class="fg-grid" x1="58" y1="125.5" x2="616" y2="125.5"/>
+<text class="fg-tick" x="50" y="129.5" text-anchor="end">25%</text>
+<line class="fg-grid" x1="58" y1="68.7" x2="616" y2="68.7"/>
+<text class="fg-tick" x="50" y="72.7" text-anchor="end">30%</text>
+<line class="fg-ref" x1="58" y1="257.1" x2="616" y2="257.1"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">1</text>
+<line class="fg-axis" x1="143.1" y1="296" x2="143.1" y2="300"/>
+<text class="fg-tick" x="143.1" y="314" text-anchor="middle">10</text>
+<line class="fg-axis" x1="237.7" y1="296" x2="237.7" y2="300"/>
+<text class="fg-tick" x="237.7" y="314" text-anchor="middle">20</text>
+<line class="fg-axis" x1="332.3" y1="296" x2="332.3" y2="300"/>
+<text class="fg-tick" x="332.3" y="314" text-anchor="middle">30</text>
+<line class="fg-axis" x1="426.8" y1="296" x2="426.8" y2="300"/>
+<text class="fg-tick" x="426.8" y="314" text-anchor="middle">40</text>
+<line class="fg-axis" x1="521.4" y1="296" x2="521.4" y2="300"/>
+<text class="fg-tick" x="521.4" y="314" text-anchor="middle">50</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">60</text>
+<path class="fg-line fg-s1" d="M58.0,68.7 L67.5,145.6 L76.9,176.8 L86.4,194.0 L95.8,205.1 L105.3,212.8 L114.7,218.5 L124.2,222.9 L133.7,226.4 L143.1,229.2 L152.6,231.6 L162.0,233.6 L171.5,235.3 L180.9,236.8 L190.4,238.0 L199.9,239.2 L209.3,240.2 L218.8,241.1 L228.2,241.9 L237.7,242.6 L247.2,243.3 L256.6,243.9 L266.1,244.5 L275.5,245.0 L285.0,245.4 L294.4,245.9 L303.9,246.3 L313.4,246.7 L322.8,247.0 L332.3,247.3 L341.7,247.6 L351.2,247.9 L360.6,248.2 L370.1,248.5 L379.6,248.7 L389.0,248.9 L398.5,249.1 L407.9,249.4 L417.4,249.5 L426.8,249.7 L436.3,249.9 L445.8,250.1 L455.2,250.2 L464.7,250.4 L474.1,250.5 L483.6,250.7 L493.1,250.8 L502.5,251.0 L512.0,251.1 L521.4,251.2 L530.9,251.3 L540.3,251.4 L549.8,251.5 L559.3,251.6 L568.7,251.7 L578.2,251.8 L587.6,251.9 L597.1,252.0 L606.5,252.1 L616.0,252.2" data-name="等权重组合的标准差" data-v="30.00,23.24,20.49,18.97,18.00,17.32,16.82,16.43,16.12,15.87,15.67,15.49,15.34,15.21,15.10,15.00,14.91,14.83,14.76,14.70,14.64,14.59,14.54,14.49,14.45,14.41,14.38,14.34,14.31,14.28,14.26,14.23,14.21,14.18,14.16,14.14,14.12,14.10,14.09,14.07,14.06,14.04,14.03,14.01,14.00,13.99,13.98,13.96,13.95,13.94,13.93,13.92,13.91,13.90,13.90,13.89,13.88,13.87,13.86,13.86"/>
+<text class="fg-lab" x="612" y="251.1" text-anchor="end"></text>
+<text class="fg-lab" x="611.3" y="275.1" text-anchor="end">极限 13.42%：系统性风险，分散不掉</text>
+<circle class="fg-dot fg-f1" cx="58.0" cy="68.7" r="5"><title>1 只：30.00%</title></circle>
+<text class="fg-lab" x="68.0" y="72.7" text-anchor="start">1 只：30.00%</text>
+<circle class="fg-dot fg-f1" cx="143.1" cy="229.2" r="5"><title>10 只：15.87%</title></circle>
+<text class="fg-lab" x="151.1" y="219.2" text-anchor="start">10 只：15.87%</text>
+<circle class="fg-dot fg-f1" cx="332.3" cy="247.3" r="5"><title>30 只：14.28%</title></circle>
+<text class="fg-lab" x="332.3" y="235.3" text-anchor="middle">30 只：14.28%</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">组合中的股票数 n</text>
+<text class="fg-tick" x="8" y="34">组合标准差</text>
+</svg>
+<figcaption>图 2　等权重组合的标准差随股票数的变化（每只股票标准差 30%，两两相关系数 0.2）。把鼠标移到图上可以读出各个 n 对应的标准差。</figcaption>
+</figure>
+<h3 id="4-完整算例在资本市场线上配置">4. 完整算例：在资本市场线上配置</h3>
+<p>无风险利率 3%，市场组合期望收益 10%、标准差 16%。CML 的斜率 = (10% − 3%) / 16% = 0.4375，即每多承担 1 个百分点的标准差，期望收益增加 0.4375 个百分点。</p>
+<p>保守的投资者只能接受 12% 的标准差：</p>
+<ol type="1">
+<li>市场组合的权重 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> = 12% / 16% = 0.75，另外 25% 买无风险资产。</li>
+<li>期望收益 = 3% + 0.75 × 7% = 8.25%，也等于 3% + 0.4375 × 12%。</li>
+</ol>
+<p>激进的投资者愿意承担 24% 的标准差：</p>
+<ol type="1">
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> = 24% / 16% = 1.5，即自有资金 100，再借 50，全部买入市场组合。</li>
+<li>期望收益 = 1.5 × 10% − 0.5 × 3% = 13.5%，也等于 3% + 0.4375 × 24%。</li>
+</ol>
+<p>两个人持有的风险资产构成完全相同，都是市场组合，这就是两基金分离。现实中的对应物是“指数基金 + 货币基金”的配置思路。</p>
+<h3 id="5-capm-的推导">5. CAPM 的推导</h3>
+<p>思路：市场组合是切点组合，已经是最优的，所以往里面多加一点任何资产 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>，都不应该让“收益—风险”的交换比率变得比 CML 更好，否则投资者会继续增持 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>，市场组合就不是均衡的了。</p>
+<p>构造一个组合：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> 投在资产 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>w</mi></mrow><annotation encoding="application/x-tex">1-w</annotation></semantics></math> 投在市场组合。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>w</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><mo stretchy="false" form="postfix">)</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E(R_P) = wE(R_i) + (1-w)E(R_M)</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>P</mi><mn>2</mn></msubsup><mo>=</mo><msup><mi>w</mi><mn>2</mn></msup><msubsup><mi>σ</mi><mi>i</mi><mn>2</mn></msubsup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><msubsup><mi>σ</mi><mi>M</mi><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mi>w</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>w</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo>,</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sigma_P^2 = w^2\sigma_i^2 + (1-w)^2\sigma_M^2 + 2w(1-w)\,\mathrm{Cov}(R_i, R_M)</annotation></semantics></math></p>
+<p>对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> 求导，并在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w = 0</annotation></semantics></math>（即市场组合本身）处取值：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi>d</mi><mi>w</mi></mrow></mfrac><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><mfrac><mrow><mi>d</mi><msub><mi>σ</mi><mi>P</mi></msub></mrow><mrow><mi>d</mi><mi>w</mi></mrow></mfrac><msub><mo minsize="240%" maxsize="240%" stretchy="true" form="prefix">|</mo><mrow><mi>w</mi><mo>=</mo><mn>0</mn></mrow></msub><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo>,</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msubsup><mi>σ</mi><mi>M</mi><mn>2</mn></msubsup></mrow><msub><mi>σ</mi><mi>M</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\frac{dE(R_P)}{dw} = E(R_i) - E(R_M),\qquad \frac{d\sigma_P}{dw}\bigg|_{w=0} = \frac{\mathrm{Cov}(R_i, R_M) - \sigma_M^2}{\sigma_M}</annotation></semantics></math></p>
+<p>两者相除是这条曲线在市场组合处的斜率，它必须等于 CML 的斜率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mo stretchy="false" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>M</mi></msub></mrow><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo>,</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msubsup><mi>σ</mi><mi>M</mi><mn>2</mn></msubsup></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub></mrow><msub><mi>σ</mi><mi>M</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\frac{[E(R_i) - E(R_M)]\,\sigma_M}{\mathrm{Cov}(R_i, R_M) - \sigma_M^2} = \frac{E(R_M) - R_f}{\sigma_M}</annotation></semantics></math></p>
+<p>整理并代入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mi>i</mi></msub><mo>=</mo><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo>,</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><msubsup><mi>σ</mi><mi>M</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\beta_i = \mathrm{Cov}(R_i, R_M)/\sigma_M^2</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">]</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>β</mi><mi>i</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.278em"></mspace><mo>⇒</mo><mspace width="0.278em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>R</mi><mi>f</mi></msub><mo>+</mo><msub><mi>β</mi><mi>i</mi></msub><mo stretchy="false" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E(R_i) - E(R_M) = [E(R_M) - R_f](\beta_i - 1)\;\Longrightarrow\; E(R_i) = R_f + \beta_i[E(R_M) - R_f]</annotation></semantics></math></p>
+<p>推导中出现的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo>,</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(R_i, R_M)</annotation></semantics></math> 就是资产 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 对市场组合风险的边际贡献。结论的含义是：资产的风险溢价与它对市场组合风险的贡献成正比，与它自身的总波动无关。</p>
+<h3 id="6-完整算例贝塔capm-与定价判断">6. 完整算例：贝塔、CAPM 与定价判断</h3>
+<p>市场组合标准差 20%，无风险利率 3%，市场期望收益 10%。股票 X 的标准差 30%，与市场的相关系数 0.6。</p>
+<ol type="1">
+<li>贝塔 = 0.6 × 30% / 20% = 0.9。也可以先算协方差 0.6 × 0.30 × 0.20 = 0.036，再除以市场方差 0.04，同样得 0.9。</li>
+<li>要求收益率 = 3% + 0.9 × (10% − 3%) = 9.3%</li>
+<li>分析师根据盈利预测，认为 X 未来一年的收益率为 11%。11% 高于 9.3%，X 在 SML 上方，价格被低估，应买入。差额 1.7% 就是预期的阿尔法。</li>
+</ol>
+<p>注意 X 的标准差（30%）比市场（20%）高一半，贝塔却小于 1。它的总风险里有很大一部分是特有风险：系统性部分的标准差是 0.9 × 20% = 18%，由 30² = 18² + 24² 可知特有部分是 24%。CAPM 只为那 18% 付溢价。</p>
+<p>为什么“高于 SML”是低估？预测收益高于要求收益，说明现在的价格相对于未来的现金流太便宜；投资者买入会推高价格，直到预测收益回落到 SML 上。</p>
+<p>再看组合贝塔：40% 投 X（贝塔 0.9），35% 投 Y（贝塔 1.6），25% 投国债（贝塔 0）。组合贝塔 = 0.4 × 0.9 + 0.35 × 1.6 + 0 = 0.92，要求收益率 = 3% + 0.92 × 7% = 9.44%。</p>
+<h3 id="7-完整算例五个业绩指标">7. 完整算例：五个业绩指标</h3>
+<p>无风险利率 3%，市场组合收益 10%、标准差 16%。两位基金经理过去的业绩：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>基金 P</th>
+<th>基金 Q</th>
+<th>市场</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>平均收益</td>
+<td>12%</td>
+<td>11%</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>标准差</td>
+<td>18%</td>
+<td>24%</td>
+<td>16%</td>
+</tr>
+<tr>
+<td>贝塔</td>
+<td>1.1</td>
+<td>0.8</td>
+<td>1.0</td>
+</tr>
+</tbody>
+</table></div>
+<ol type="1">
+<li>夏普比率：P = (12 − 3) / 18 = 0.500；Q = (11 − 3) / 24 = 0.333；市场 = 7 / 16 = 0.4375。</li>
+<li>特雷诺比率：P = 9% / 1.1 = 8.18%；Q = 8% / 0.8 = 10.00%；市场 = 7%。</li>
+<li>詹森阿尔法：P = 12% − (3% + 1.1 × 7%) = 1.3%；Q = 11% − (3% + 0.8 × 7%) = 2.4%。</li>
+<li>验证关系式：P 的特雷诺比率超出市场 8.18% − 7% = 1.18%，等于 1.3% / 1.1。</li>
+</ol>
+<p>按夏普比率 P 更好，而且 Q 不如市场；按特雷诺比率和阿尔法 Q 更好。原因在于 Q 的总风险大而贝塔小，它与市场的相关系数只有 0.8 × 16 / 24 = 0.53，组合里有大量没分散掉的特有风险。夏普比率把这部分风险算进分母，特雷诺比率不算。</p>
+<p>该听谁的，取决于投资者怎么用这只基金：</p>
+<ul>
+<li>如果全部身家都放在一只基金里，没分散掉的风险是实实在在要承担的，应看夏普比率，选 P。</li>
+<li>如果是养老金这类机构，把资金分给几十个经理，各经理的特有风险在总组合里相互抵消，只剩系统性风险，应看特雷诺比率或阿尔法，选 Q。</li>
+</ul>
+<p>索提诺比率。某基金 6 个月的月收益率为 4%、−2%、3%、−5%、6%、1%，目标收益率为每月 0.5%。</p>
+<ol type="1">
+<li>平均收益 = (4 − 2 + 3 − 5 + 6 + 1) / 6 = 1.167%</li>
+<li>只有低于 0.5% 的月份计入下行偏差：−2% 对应 −2.5，−5% 对应 −5.5，其余月份记 0。</li>
+<li>下行标准差 = √[(2.5² + 5.5²) / 6] = √(36.5 / 6) = 2.466%</li>
+<li>索提诺比率 = (1.167 − 0.5) / 2.466 = 0.27</li>
+</ol>
+<p>注意分母除以的是全部期数 6，不是下跌的月数 2。普通标准差把 +6% 这样的上涨也算作“风险”，索提诺比率不算，所以对卖出期权、持有对冲基金这类收益分布明显偏斜的策略更公平。</p>
+<p>跟踪误差和信息比率。某基金相对基准的年度主动收益连续 5 年为 2%、−1%、3%、0%、1%。</p>
+<ol type="1">
+<li>平均主动收益 = 5% / 5 = 1%</li>
+<li>跟踪误差（样本标准差）= √[(1² + 2² + 2² + 1² + 0²) / 4] = √2.5 = 1.58%</li>
+<li>信息比率 = 1% / 1.58% = 0.63</li>
+</ol>
+<p>信息比率衡量的是主动收益的稳定程度：每年稳定跑赢 1% 的经理，信息比率高于平均跑赢 2% 但时赢时输的经理。</p>
+<h3 id="8-capm-的局限和实务用法">8. CAPM 的局限和实务用法</h3>
+<p>CAPM 的假设显然不符合现实：借款利率高于贷款利率，投资者预期各不相同，有税和交易成本。实证上也有问题：真正的市场组合包含所有资产（房地产、未上市股权、人力资本），无法观测，只能用股票指数代替；低贝塔股票的实际收益比 CAPM 预测的高，高贝塔股票则偏低；小市值和高账面市值比的股票长期有 CAPM 解释不了的超额收益，这引出了下一章的多因子模型。</p>
+<p>即便如此，CAPM 在实务里仍然到处使用：估计股权资本成本，做资本预算的折现率，给 RAROC 定门槛收益率，把基金收益拆成“贝塔收益”和“阿尔法”。它给出的核心判断（只有系统性风险有回报）比具体数字更重要。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　两资产组合</strong></p>
+<p>股票基金期望收益 12%、标准差 22%，债券基金期望收益 5%、标准差 8%，相关系数 0.1。组合为 30% 股票加 70% 债券。</p>
+<ul>
+<li>期望收益 = 0.3 × 12% + 0.7 × 5% = 7.1%</li>
+<li>方差 = 0.09 × 0.0484 + 0.49 × 0.0064 + 2 × 0.3 × 0.7 × 0.1 × 0.22 × 0.08 = 0.004356 + 0.003136 + 0.000739 = 0.008231</li>
+<li>标准差 = 9.07%，低于加权平均 12.2%。</li>
+</ul>
+<p><strong>例 2　杠杆与 CML</strong></p>
+<p>无风险利率 2%，市场期望收益 9%、标准差 15%。投资者想要 12.5% 的期望收益。</p>
+<ul>
+<li>2% + <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> × 7% = 12.5%，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> = 1.5，即借入自有资金的 50% 买市场组合。</li>
+<li>标准差 = 1.5 × 15% = 22.5%。</li>
+</ul>
+<p><strong>例 3　由协方差求贝塔和要求收益率</strong></p>
+<p>股票与市场的协方差为 0.03，市场标准差 18%，无风险利率 4%，市场风险溢价 6%。</p>
+<ul>
+<li>贝塔 = 0.03 / 0.18² = 0.03 / 0.0324 = 0.926</li>
+<li>要求收益率 = 4% + 0.926 × 6% = 9.56%</li>
+</ul>
+<p>题目给的是“市场风险溢价 6%”，直接乘贝塔；如果给的是“市场收益率”，要先减去无风险利率。</p>
+<p><strong>例 4　业绩比较</strong></p>
+<p>基金收益 15%、标准差 25%、贝塔 1.4；市场收益 11%；无风险利率 3%。</p>
+<ul>
+<li>夏普比率 = 12 / 25 = 0.48</li>
+<li>特雷诺比率 = 12% / 1.4 = 8.57%，高于市场的 8%</li>
+<li>詹森阿尔法 = 15% − (3% + 1.4 × 8%) = 0.8%，与特雷诺的结论一致：8.57% − 8% = 0.57% = 0.8% / 1.4</li>
+</ul>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>组合的期望收益是加权平均，标准差不是。只有相关系数为 1 时标准差才等于加权平均。</li>
+<li>CML 的横轴是标准差，SML 的横轴是贝塔。CML 上只有有效组合；单个股票一般在 CML 下方，但只要定价正确就在 SML 上。</li>
+<li>CAPM 里乘贝塔的是市场风险溢价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub></mrow><annotation encoding="application/x-tex">E(R_M) - R_f</annotation></semantics></math>，不是市场收益率。读题时看清给的是哪一个。</li>
+<li>预测收益高于 SML 是低估（该买），低于 SML 是高估（该卖）。不要按“高就是高估”去记。</li>
+<li>贝塔等于协方差除以市场的方差，不是除以市场的标准差，也不是相关系数本身。</li>
+<li>夏普比率用总风险，特雷诺比率用贝塔。没有充分分散的组合用特雷诺会高估业绩。</li>
+<li>跟踪误差是主动收益的标准差。索提诺比率的分子减的是目标收益而不是无风险利率，分母的下行标准差除以全部期数。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 资产 A 的标准差为 10%，资产 B 的标准差为 20%，相关系数 0.25。各投 50% 的组合，标准差最接近：</p>
+<ul>
+<li>A. 1.50%</li>
+<li>B. 11.18%</li>
+<li>C. 12.25%</li>
+<li>D. 15.00%</li>
+</ul>
+<p><strong>2.</strong> 关于有效前沿，以下哪项正确？</p>
+<ul>
+<li>A. 最小方差前沿上的所有组合都是有效的</li>
+<li>B. 有效前沿上的组合在给定风险水平下期望收益最高</li>
+<li>C. 全局最小方差组合是期望收益最高的组合</li>
+<li>D. 风险厌恶的投资者都会选择全局最小方差组合</li>
+</ul>
+<p><strong>3.</strong> 无风险利率 2%，市场组合期望收益 9%、标准差 14%。某投资者借入相当于自有资金 50% 的款项，连同自有资金全部投入市场组合。其组合的期望收益和标准差分别为：</p>
+<ul>
+<li>A. 10.5% 和 14%</li>
+<li>B. 12.5% 和 14%</li>
+<li>C. 13.5% 和 21%</li>
+<li>D. 12.5% 和 21%</li>
+</ul>
+<p><strong>4.</strong> 某股票收益与市场收益的协方差为 0.018，市场收益的标准差为 15%。该股票的贝塔为：</p>
+<ul>
+<li>A. 0.80</li>
+<li>B. 0.12</li>
+<li>C. 1.20</li>
+<li>D. 1.25</li>
+</ul>
+<p><strong>5.</strong> 无风险利率 4%，市场组合的期望收益率 11%，某股票贝塔为 1.3。按 CAPM，该股票的期望收益率为：</p>
+<ul>
+<li>A. 9.1%</li>
+<li>B. 13.1%</li>
+<li>C. 14.3%</li>
+<li>D. 18.3%</li>
+</ul>
+<p><strong>6.</strong> 无风险利率 3%，市场风险溢价 8%。某股票贝塔为 0.8，分析师预测其未来一年收益率为 10%。以下哪项正确？</p>
+<ul>
+<li>A. 该股票位于证券市场线上方，价格被低估</li>
+<li>B. 该股票位于证券市场线上方，价格被高估</li>
+<li>C. 该股票位于证券市场线下方，价格被高估</li>
+<li>D. 该股票位于证券市场线下方，价格被低估</li>
+</ul>
+<p><strong>7.</strong> 某基金年收益 14%，标准差 20%，贝塔 1.25，无风险利率 4%。其夏普比率和特雷诺比率分别为：</p>
+<ul>
+<li>A. 0.70 和 11.2%</li>
+<li>B. 0.50 和 11.2%</li>
+<li>C. 0.70 和 8.0%</li>
+<li>D. 0.50 和 8.0%</li>
+</ul>
+<p><strong>8.</strong> 某基金去年收益率 13%，贝塔 1.2。同期市场组合收益率 10%，无风险利率 3%。该基金的詹森阿尔法为：</p>
+<ul>
+<li>A. 1.0%</li>
+<li>B. 3.0%</li>
+<li>C. 1.6%</li>
+<li>D. −1.4%</li>
+</ul>
+<p><strong>9.</strong> 某投资者把全部资产投在一只集中持有少数几个行业的基金上。评价这只基金的业绩，最合适的指标是：</p>
+<ul>
+<li>A. 夏普比率，因为投资者承担的是组合的总风险</li>
+<li>B. 特雷诺比率，因为只有系统性风险才有回报</li>
+<li>C. 詹森阿尔法，因为它直接给出超额收益率</li>
+<li>D. 信息比率，因为它考虑了相对基准的风险</li>
+</ul>
+<p><strong>10.</strong> 某主动管理基金过去几年的平均收益率为 9%，其基准指数的平均收益率为 7.5%，无风险利率 3%，基金与基准收益之差的标准差为 3%，基金收益的标准差为 12%。信息比率为：</p>
+<ul>
+<li>A. 0.125</li>
+<li>B. 2.00</li>
+<li>C. 0.375</li>
+<li>D. 0.50</li>
+</ul>
+<p><strong>11.</strong> 某基金平均年收益 9%，标准差 12%，下行标准差 8%（按目标收益率 5% 计算），无风险利率 2%。索提诺比率最接近：</p>
+<ul>
+<li>A. 0.33</li>
+<li>B. 0.58</li>
+<li>C. 0.50</li>
+<li>D. 0.88</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 方差 = 0.25 × 0.01 + 0.25 × 0.04 + 2 × 0.5 × 0.5 × 0.25 × 0.1 × 0.2 = 0.0025 + 0.01 + 0.0025 = 0.015，标准差 = 12.25%。A 把方差当成了标准差；B 漏了协方差项（相当于相关系数为 0）；D 是标准差的加权平均，只有相关系数为 1 时才成立。</p>
+<p><strong>2. B。</strong> 有效前沿是最小方差前沿的上半段。A 错在下半段无效；C 错在全局最小方差组合是方差最小的，期望收益在有效前沿上反而最低；D 错在选哪一点取决于各人的风险厌恶程度。</p>
+<p><strong>3. D。</strong> 市场组合的权重为 1.5。期望收益 = 1.5 × 9% − 0.5 × 2% = 12.5%，标准差 = 1.5 × 14% = 21%。C 忘了扣除借款利息；A、B 没有把标准差按杠杆放大。</p>
+<p><strong>4. A。</strong> 贝塔 = 0.018 / 0.15² = 0.018 / 0.0225 = 0.80。B 除以的是标准差而不是方差；D 把分子分母颠倒了。</p>
+<p><strong>5. B。</strong> 4% + 1.3 × (11% − 4%) = 13.1%。D 把 11% 当成了风险溢价；C 只算了 1.3 × 11%；A 只算了 1.3 × 7%，漏了无风险利率。</p>
+<p><strong>6. A。</strong> 要求收益率 = 3% + 0.8 × 8% = 9.4%，预测的 10% 更高，位于 SML 上方，说明价格偏低，应买入。B 把方向记反了：预测收益高于要求收益说明现价便宜，不是贵。C、D 的位置判断错了，常见原因是漏加无风险利率或把要求收益率算成 3% + 8% = 11%（忘了乘贝塔），于是误以为 10% 在线的下方。</p>
+<p><strong>7. D。</strong> 夏普比率 = (14% − 4%) / 20% = 0.50；特雷诺比率 = 10% / 1.25 = 8.0%。0.70 和 11.2% 是分子没减无风险利率的结果。</p>
+<p><strong>8. C。</strong> 13% − [3% + 1.2 × (10% − 3%)] = 13% − 11.4% = 1.6%。B 是直接与市场收益相减；A 是 13% − 1.2 × 10%，漏了无风险利率的处理。</p>
+<p><strong>9. A。</strong> 这只基金是投资者的全部资产，且没有充分分散，特有风险无处抵消，应该用总风险来衡量。B、C 只看系统性风险，适合基金只占充分分散的大组合中一小部分的情形；D 评价的是相对基准的主动管理，不回答“总风险是否值得”。</p>
+<p><strong>10. D。</strong> 信息比率 = (9% − 7.5%) / 3% = 0.50。A 用了基金自身的标准差 12% 做分母；B 用无风险利率代替基准做分子；C 是 (7.5% − 3%) / 12%，两处都错。</p>
+<p><strong>11. C。</strong> 索提诺比率 = (9% − 5%) / 8% = 0.50。A 用了普通标准差做分母；B 是夏普比率 (9% − 2%) / 12%；D 的分子减了无风险利率而不是目标收益率。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="frm04.html">上一章：FRM 4　信用风险转移机制</a><a class="next" href="frm06.html">下一章：FRM 6　套利定价理论与多因子模型</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

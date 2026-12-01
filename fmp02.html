@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 2　保险公司与养老金计划（Insurance Companies and Pension Plans）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp02.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html" class="current" aria-current="page">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-2-保险公司与养老金计划insurance-companies-and-pension-plans">FMP 2　保险公司与养老金计划（Insurance Companies and Pension Plans）</h1>
+<p>建议用时：3 小时（读讲义 100 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>区分人寿保险、财产与责任保险、健康保险，说出各类保险公司面临的风险。</li>
+<li>比较各种寿险保单：定期寿险、终身寿险、两全保险、万能寿险、变额寿险、年金。</li>
+<li>使用生命表（mortality table）计算保单的盈亏平衡保费。</li>
+<li>区分死亡率风险（mortality risk）和长寿风险（longevity risk），知道如何对冲。</li>
+<li>计算并解释财产保险公司的损失率、费用率、综合成本率和营业比率。</li>
+<li>解释道德风险（moral hazard）和逆向选择（adverse selection），举例并说明应对办法。</li>
+<li>比较寿险公司和财险公司的资本要求，比较保险业与银行业的保障机制和监管。</li>
+<li>区分收益确定型（defined benefit）和缴费确定型（defined contribution）养老金计划。</li>
+</ol>
+<p>考试重点是用生命表算保费、财险的几个比率、道德风险与逆向选择的辨析、长寿风险与死亡率风险的方向、两类养老金计划中谁承担投资风险。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-保险公司的分类">1. 保险公司的分类</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>保什么</th>
+<th>合同期限</th>
+<th>赔付的可预测性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>人寿保险（life insurance）</td>
+<td>死亡或生存</td>
+<td>很长，几十年</td>
+<td>高：投保人数多时，每年死亡人数很稳定</td>
+</tr>
+<tr>
+<td>财产与责任保险（property-casualty insurance）</td>
+<td>财产损失、对他人的赔偿责任</td>
+<td>短，通常一年一续</td>
+<td>低：巨灾和责任诉讼会造成大额集中赔付</td>
+</tr>
+<tr>
+<td>健康保险（health insurance）</td>
+<td>医疗费用</td>
+<td>通常一年一续</td>
+<td>介于两者之间</td>
+</tr>
+</tbody>
+</table></div>
+<p>保险的基本原理是风险分摊：许多人各交一点保费，补偿其中少数遭受损失的人。它成立的前提是各个保单的损失相互独立或接近独立，这样大数定律才起作用。</p>
+<h3 id="2-寿险的种类">2. 寿险的种类</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>险种</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>定期寿险（term life）</td>
+<td>只保约定期限（如 10 年、20 年）。期限内死亡赔付保额，期满生存则没有任何给付。保费最便宜，没有储蓄成分</td>
+</tr>
+<tr>
+<td>终身寿险（whole life）</td>
+<td>保终身，一定会赔。每年保费固定，早年多交的部分由保险公司投资，形成现金价值（cash value）；退保可领取退保金</td>
+</tr>
+<tr>
+<td>两全保险（endowment）</td>
+<td>期限内死亡赔付，期满生存也给付保额</td>
+</tr>
+<tr>
+<td>变额寿险（variable life）</td>
+<td>多交的保费投入投保人选择的基金，死亡给付有最低保证，投资好时可以更高</td>
+</tr>
+<tr>
+<td>万能寿险（universal life）</td>
+<td>保费可以在一定范围内灵活调整，保险公司对现金价值保证最低收益率</td>
+</tr>
+<tr>
+<td>变额万能寿险（variable-universal life）</td>
+<td>兼有前两者的特点：保费灵活，投资方向由投保人选</td>
+</tr>
+<tr>
+<td>团体寿险（group life）</td>
+<td>通常由雇主为员工统一投保，一般不需要逐个体检</td>
+</tr>
+</tbody>
+</table></div>
+<p>年金（annuity）与寿险方向相反：投保人先交一笔钱，保险公司此后按期给付，直到投保人去世。</p>
+<ul>
+<li>即期年金交钱后马上开始领取；延期年金（deferred annuity）先积累若干年再领取。</li>
+<li>寿险保的是“死得太早”，年金保的是“活得太久”。</li>
+</ul>
+<h3 id="3-生命表">3. 生命表</h3>
+<p>生命表按年龄和性别列出：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>列</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一年内死亡概率</td>
+<td>活到该年龄的人在接下来一年内死亡的概率（条件概率）</td>
+</tr>
+<tr>
+<td>生存概率</td>
+<td>从出生活到该年龄的概率</td>
+</tr>
+<tr>
+<td>预期剩余寿命</td>
+<td>活到该年龄的人平均还能活多少年</td>
+</tr>
+</tbody>
+</table></div>
+<p>用生命表算概率时要分清条件概率和无条件概率。设 60 岁的人一年内死亡概率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>q</mi><mn>60</mn></msub><annotation encoding="application/x-tex">q_{60}</annotation></semantics></math>，61 岁的人一年内死亡概率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>q</mi><mn>61</mn></msub><annotation encoding="application/x-tex">q_{61}</annotation></semantics></math>，则一个现在 60 岁的人：</p>
+<ul>
+<li>第 1 年内死亡的概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>q</mi><mn>60</mn></msub><annotation encoding="application/x-tex">q_{60}</annotation></semantics></math></li>
+<li>活过第 1 年的概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msub><mi>q</mi><mn>60</mn></msub></mrow><annotation encoding="application/x-tex">1 - q_{60}</annotation></semantics></math></li>
+<li>第 2 年内死亡的概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>q</mi><mn>60</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>×</mo><msub><mi>q</mi><mn>61</mn></msub></mrow><annotation encoding="application/x-tex">(1 - q_{60}) \times q_{61}</annotation></semantics></math></li>
+</ul>
+<h3 id="4-盈亏平衡保费">4. 盈亏平衡保费</h3>
+<p>盈亏平衡保费（break-even premium）让保费收入的现值等于预期赔付的现值，不含费用和利润。通常的简化假设：保费在每年年初交，死亡平均发生在年中。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munder><mo>∑</mo><mi>t</mi></munder><mfrac><mrow><mtext mathvariant="normal">保费</mtext><mo>×</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mrow><mtext mathvariant="normal">第 </mtext><mspace width="0.333em"></mspace></mrow><mi>t</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 年年初仍生存</mtext></mrow><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow></mfrac><mo>=</mo><munder><mo>∑</mo><mi>t</mi></munder><mfrac><mrow><mtext mathvariant="normal">保额</mtext><mo>×</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mrow><mtext mathvariant="normal">第 </mtext><mspace width="0.333em"></mspace></mrow><mi>t</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 年内死亡</mtext></mrow><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>t</mi><mo>−</mo><mn>0.5</mn></mrow></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\sum_t \frac{\text{保费} \times P(\text{第 } t \text{ 年年初仍生存})}{(1+r)^{t-1}} = \sum_t \frac{\text{保额} \times P(\text{第 } t \text{ 年内死亡})}{(1+r)^{t-0.5}}</annotation></semantics></math></p>
+<p>实际保费还要在此基础上加上经营费用和利润。</p>
+<h3 id="5-死亡率风险和长寿风险">5. 死亡率风险和长寿风险</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>死亡率风险</th>
+<th>长寿风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>含义</td>
+<td>人们比预期死得早</td>
+<td>人们比预期活得久</td>
+</tr>
+<tr>
+<td>起因</td>
+<td>战争、流行病</td>
+<td>医疗进步、生活方式改善</td>
+</tr>
+<tr>
+<td>谁受损</td>
+<td>寿险业务（提前赔付）</td>
+<td>年金业务、收益确定型养老金（给付时间拉长）</td>
+</tr>
+<tr>
+<td>谁受益</td>
+<td>年金业务</td>
+<td>寿险业务</td>
+</tr>
+</tbody>
+</table></div>
+<p>对冲办法：</p>
+<ul>
+<li>同时经营寿险和年金，两类业务的风险部分抵消（自然对冲）。</li>
+<li>再保险（reinsurance）：把一部分风险转给再保险公司。</li>
+<li>长寿衍生品：例如长寿债券（longevity bond），票息与某一人群中仍在世的人数挂钩，活着的人越多，票息越高。年金提供者买入它，给付增加时收入也增加。</li>
+</ul>
+<h3 id="6-财产与责任保险">6. 财产与责任保险</h3>
+<ul>
+<li>财产险（property）：赔付火灾、盗窃、水灾等造成的自身财产损失。</li>
+<li>责任险（casualty）：赔付被保险人对他人造成伤害或损失时的法律责任。</li>
+</ul>
+<p>财险公司面临两类特别的风险：</p>
+<ul>
+<li>巨灾风险（catastrophe risk）：地震、飓风使大量保单同时出险，保单之间不再独立，大数定律失效。</li>
+<li>长尾责任风险：责任险的索赔可能在多年后才出现，金额很难预估（如石棉致病的索赔）。</li>
+</ul>
+<p>转移巨灾风险的工具：</p>
+<ul>
+<li>再保险。</li>
+<li>巨灾债券（CAT bond）：保险公司的子公司发行的高息债券。如果约定的巨灾损失超过门槛，投资者损失利息乃至本金。巨灾的发生与金融市场的涨跌基本不相关，这类债券的风险几乎没有系统性成分，对投资者有分散化的价值。</li>
+</ul>
+<h3 id="7-财险公司的比率">7. 财险公司的比率</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">损失率（loss ratio）</mtext><mo>=</mo><mfrac><mtext mathvariant="normal">赔付支出</mtext><mtext mathvariant="normal">已赚保费</mtext></mfrac></mrow><annotation encoding="application/x-tex">\text{损失率（loss ratio）} = \frac{\text{赔付支出}}{\text{已赚保费}}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">费用率（expense ratio）</mtext><mo>=</mo><mfrac><mtext mathvariant="normal">经营费用</mtext><mtext mathvariant="normal">已赚保费</mtext></mfrac></mrow><annotation encoding="application/x-tex">\text{费用率（expense ratio）} = \frac{\text{经营费用}}{\text{已赚保费}}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">综合成本率（combined ratio）</mtext><mo>=</mo><mtext mathvariant="normal">损失率</mtext><mo>+</mo><mtext mathvariant="normal">费用率</mtext></mrow><annotation encoding="application/x-tex">\text{综合成本率（combined ratio）} = \text{损失率} + \text{费用率}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">分红后综合成本率（combined ratio after dividends）</mtext><mo>=</mo><mtext mathvariant="normal">综合成本率</mtext><mo>+</mo><mtext mathvariant="normal">分红率</mtext></mrow><annotation encoding="application/x-tex">\text{分红后综合成本率（combined ratio after dividends）} = \text{综合成本率} + \text{分红率}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">营业比率（operating ratio）</mtext><mo>=</mo><mtext mathvariant="normal">分红后综合成本率</mtext><mo>−</mo><mtext mathvariant="normal">投资收益率</mtext></mrow><annotation encoding="application/x-tex">\text{营业比率（operating ratio）} = \text{分红后综合成本率} - \text{投资收益率}</annotation></semantics></math></p>
+<ul>
+<li>费用包括两大块：理赔费用（查勘定损、处理索赔的成本）和销售费用（代理人佣金等）。</li>
+<li>分红是指付给保单持有人的红利，投资收益率是投资收益占保费的比例。</li>
+<li>综合成本率超过 100% 表示承保业务本身亏损；营业比率低于 100% 表示算上投资收益后仍然盈利。</li>
+<li>财险公司收到保费在前、赔付在后，这段时间差里的投资收益是利润的重要来源。</li>
+</ul>
+<h3 id="8-健康保险">8. 健康保险</h3>
+<ul>
+<li>可以由政府提供（公共医疗体系），也可以由私营保险公司提供，或两者混合。</li>
+<li>与寿险不同，健康险的保费通常可以因为整体医疗成本上升而上调，但不能因为某个投保人自己健康状况变差而单独上调。</li>
+</ul>
+<h3 id="9-道德风险和逆向选择">9. 道德风险和逆向选择</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>道德风险</th>
+<th>逆向选择</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发生时间</td>
+<td>投保之后</td>
+<td>投保之前</td>
+</tr>
+<tr>
+<td>实质</td>
+<td>有了保险，行为变得不小心</td>
+<td>保险公司分不清好坏风险，坏风险更愿意投保</td>
+</tr>
+<tr>
+<td>例子</td>
+<td>买了车损险后不再锁车；有了医疗保险后小病也频繁就医</td>
+<td>健康状况差的人更愿意买健康险；开车不稳的人更愿意买全险</td>
+</tr>
+<tr>
+<td>应对</td>
+<td>免赔额（deductible）、共保条款（co-insurance）、保单限额（policy limit）</td>
+<td>投保前体检、收集驾驶记录等信息，按风险分类定价</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>免赔额：损失的前一部分由投保人自己承担。</li>
+<li>共保条款：超过免赔额的损失，保险公司只赔一定比例。</li>
+<li>保单限额：赔付有上限。</li>
+</ul>
+<p>三者的共同思路是让投保人自己也承担一部分损失。</p>
+<h3 id="10-资本要求和资产负债表">10. 资本要求和资产负债表</h3>
+<p>下面是简化的资产负债表结构（各项占总资产的百分比，数字只为说明量级）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>寿险公司</th>
+<th>财险公司</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资产：投资</td>
+<td>90</td>
+<td>90</td>
+</tr>
+<tr>
+<td>资产：其他</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>负债：保单准备金</td>
+<td>80</td>
+<td>45</td>
+</tr>
+<tr>
+<td>负债：未到期保费准备金</td>
+<td>—</td>
+<td>15</td>
+</tr>
+<tr>
+<td>负债：次级长期债</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>权益</td>
+<td>10</td>
+<td>30</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>保单准备金（policy reserves）：对未来赔付现值的精算估计。</li>
+<li>未到期保费准备金（unearned premiums）：已收到但对应的保险期间尚未过去的保费。</li>
+<li>寿险公司的负债期限长，资产以长期公司债为主，尽量让资产和负债的期限匹配。</li>
+<li>财险公司的赔付时间和金额都不确定，资产要更有流动性，权益占比明显更高。</li>
+</ul>
+<h3 id="11-保险业的监管与保障机制">11. 保险业的监管与保障机制</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>美国保险业</th>
+<th>美国银行业</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>监管层级</td>
+<td>以州为单位监管，全国保险监督官协会（NAIC）协调并提供统计和标准</td>
+<td>联邦层面监管为主</td>
+</tr>
+<tr>
+<td>保障机制</td>
+<td>各州的保险保障协会（guaranty association）</td>
+<td>联邦存款保险公司（FDIC）</td>
+</tr>
+<tr>
+<td>资金来源</td>
+<td>没有常设基金；有保险公司倒闭后，向在该州经营的其他保险公司摊派</td>
+<td>常设基金，银行平时按期缴纳保费</td>
+</tr>
+<tr>
+<td>赔付</td>
+<td>有上限，各州不同</td>
+<td>有全国统一的上限</td>
+</tr>
+</tbody>
+</table></div>
+<p>欧洲由欧盟统一监管，现行框架是偿付能力 II（Solvency II）：</p>
+<ul>
+<li>结构类似巴塞尔 II 的三大支柱。</li>
+<li>规定两个资本水平：偿付能力资本要求（SCR）和更低的最低资本要求（MCR）。资本低于 SCR 时，保险公司要提交恢复计划；低于 MCR 时，可能被禁止承接新业务。</li>
+<li>资本要覆盖投资风险、承保风险和操作风险，可以用标准法或经批准的内部模型计算。</li>
+</ul>
+<h3 id="12-养老金计划">12. 养老金计划</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>收益确定型（DB）</th>
+<th>缴费确定型（DC）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>确定的是什么</td>
+<td>退休后领多少（通常按工龄和最终工资的公式计算）</td>
+<td>每期缴多少（雇主和雇员各缴工资的一定比例）</td>
+</tr>
+<tr>
+<td>资金如何管理</td>
+<td>所有缴费汇入一个资金池，统一投资</td>
+<td>每个员工有独立账户，通常可以自选投资方向</td>
+</tr>
+<tr>
+<td>投资风险谁承担</td>
+<td>雇主</td>
+<td>员工</td>
+</tr>
+<tr>
+<td>长寿风险谁承担</td>
+<td>雇主</td>
+<td>员工（除非退休时买成年金）</td>
+</tr>
+<tr>
+<td>资金不足的后果</td>
+<td>雇主要补缴</td>
+<td>员工的退休金减少</td>
+</tr>
+</tbody>
+</table></div>
+<p>DB 计划的资金状况（funded status）= 计划资产 − 养老金负债的现值。负债现值对折现率非常敏感，因为给付在很远的将来。</p>
+<p>趋势是从 DB 转向 DC：雇主不愿再承担投资风险和长寿风险。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么要学保险公司和养老金">1. 为什么要学保险公司和养老金</h3>
+<p>有三个原因。</p>
+<p>第一，保险公司和养老金是金融市场上最大的机构投资者之一，是长期债券的主要买家，也是很多衍生品和证券化产品的最终持有者。</p>
+<p>第二，它们的风险结构与银行相反。银行是“负债短、资产长”，怕挤兑；寿险公司和养老金是“负债很长”，怕的是利率下降（负债的现值上升得比资产快）和人们活得比预期久。把两类机构放在一起看，才能理解谁在市场上需要什么期限的资产、利率互换的另一边是谁。</p>
+<p>第三，保险里的两个概念——道德风险和逆向选择——贯穿整个风险管理：存款保险、证券化、中央清算、信用衍生品，到处都会用到。</p>
+<h3 id="2-完整算例用生命表算保费">2. 完整算例：用生命表算保费</h3>
+<p>假设生命表给出（数字为说明用）：60 岁男性一年内死亡的概率为 0.011，61 岁男性一年内死亡的概率为 0.012。利率 4%（按年复利）。保额 10 万元。</p>
+<p><strong>一年期定期寿险</strong></p>
+<p>预期赔付 = 100000 × 0.011 = 1100 元，平均在年中支付，现值为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1100</mn><msup><mn>1.04</mn><mn>0.5</mn></msup></mfrac><mo>=</mo><mn>1078.64</mn></mrow><annotation encoding="application/x-tex">\frac{1100}{1.04^{0.5}} = 1078.64</annotation></semantics></math></p>
+<p>保费在年初一次交清，所以盈亏平衡保费就是 1078.64 元。</p>
+<p><strong>两年期定期寿险，每年年初交一次保费</strong></p>
+<p>第一步，算各年的死亡概率：</p>
+<ul>
+<li>第 1 年内死亡：0.011</li>
+<li>第 2 年内死亡：(1 − 0.011) × 0.012 = 0.989 × 0.012 = 0.011868</li>
+</ul>
+<p>第二步，算预期赔付的现值：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>100000</mn><mo>×</mo><mn>0.011</mn></mrow><msup><mn>1.04</mn><mn>0.5</mn></msup></mfrac><mo>+</mo><mfrac><mrow><mn>100000</mn><mo>×</mo><mn>0.011868</mn></mrow><msup><mn>1.04</mn><mn>1.5</mn></msup></mfrac><mo>=</mo><mn>1078.64</mn><mo>+</mo><mn>1118.99</mn><mo>=</mo><mn>2197.63</mn></mrow><annotation encoding="application/x-tex">\frac{100000 \times 0.011}{1.04^{0.5}} + \frac{100000 \times 0.011868}{1.04^{1.5}} = 1078.64 + 1118.99 = 2197.63</annotation></semantics></math></p>
+<p>第三步，算保费的现值。设每年保费为 X。第一笔保费一定会交；第二笔在第 1 年年末交，只有活到那时的人才交，概率为 0.989：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>+</mo><mfrac><mrow><mn>0.989</mn><mspace width="0.167em"></mspace><mi>X</mi></mrow><mn>1.04</mn></mfrac><mo>=</mo><mn>1.95096</mn><mspace width="0.167em"></mspace><mi>X</mi></mrow><annotation encoding="application/x-tex">X + \frac{0.989\,X}{1.04} = 1.95096\,X</annotation></semantics></math></p>
+<p>第四步，令两者相等：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mfrac><mn>2197.63</mn><mn>1.95096</mn></mfrac><mo>=</mo><mn>1126.44</mn></mrow><annotation encoding="application/x-tex">X = \frac{2197.63}{1.95096} = 1126.44</annotation></semantics></math></p>
+<p>几点观察：</p>
+<ul>
+<li>第 2 年的死亡概率要用无条件概率 0.011868，不是表里直接查到的 0.012。</li>
+<li>两年期的年保费（1126.44）高于一年期的保费（1078.64），因为第 2 年的死亡率更高，均衡保费把两年的成本摊平了。</li>
+<li>把这个逻辑延伸到终身寿险：年轻时交的保费远高于当年的死亡成本，多出来的部分由保险公司投资，用来弥补年老时保费低于死亡成本的缺口。这就是终身寿险有储蓄成分和现金价值的原因。</li>
+</ul>
+<h3 id="3-寿险公司的两类风险精算风险和投资风险">3. 寿险公司的两类风险：精算风险和投资风险</h3>
+<p>寿险公司算保费时做了两方面的假设：人们的死亡率，以及保费的投资收益率。两者都可能出错。</p>
+<p><strong>死亡率和长寿</strong>。生命表是根据历史数据编的，而人的寿命一直在延长。一家卖年金的公司如果按 20 年前的生命表定价，就会系统性地少收钱。举个量级的例子：一份每年给付 5 万元的终身年金，如果领取人平均多活 2 年，每份保单就要多付约 10 万元（不考虑折现）。</p>
+<p><strong>投资收益</strong>。终身寿险和年金里往往有保证的最低收益率。保险公司收到的保费要再投资几十年，如果市场利率长期低于保证利率，保险公司就要自己贴钱。这相当于保险公司向投保人卖出了利率期权。20 世纪 90 年代以后日本和欧洲的一些寿险公司就因为早年承诺了高保证利率、后来利率持续下降而陷入困境。</p>
+<p>这就是寿险公司重视资产负债管理的原因：负债的久期可能有十几年甚至更长，资产要尽量买长期债券来匹配。</p>
+<h3 id="4-完整算例财险公司的比率">4. 完整算例：财险公司的比率</h3>
+<p>某财险公司当年的数据（亿元）：已赚保费 800，赔付支出 600，经营费用 240，保单分红 8，投资收益 72。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>计算</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>损失率</td>
+<td>600 / 800</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>费用率</td>
+<td>240 / 800</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>综合成本率</td>
+<td>75% + 30%</td>
+<td>105%</td>
+</tr>
+<tr>
+<td>分红率</td>
+<td>8 / 800</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>分红后综合成本率</td>
+<td>105% + 1%</td>
+<td>106%</td>
+</tr>
+<tr>
+<td>投资收益率</td>
+<td>72 / 800</td>
+<td>9%</td>
+</tr>
+<tr>
+<td>营业比率</td>
+<td>106% − 9%</td>
+<td>97%</td>
+</tr>
+</tbody>
+</table></div>
+<p>解读：</p>
+<ul>
+<li>每收 100 元保费，赔付和费用合计 105 元，承保本身亏 5 元。</li>
+<li>加上分红亏 6 元，但保费在赔出去之前的投资收益有 9 元，最终每 100 元保费赚 3 元。</li>
+<li>营业比率 97% 小于 100%，公司整体盈利。</li>
+</ul>
+<p>财险行业的综合成本率经常在 100% 上下，靠投资收益盈利是常态。这也意味着财险公司的利润对利率和资本市场很敏感：利率低的年份，公司必须把承保做得更严。</p>
+<h3 id="5-巨灾风险为什么特别">5. 巨灾风险为什么特别</h3>
+<p>车险里，一个城市十万辆车，每辆车出事故的概率大致独立，每年的总赔付非常稳定，这是大数定律的功劳。</p>
+<p>飓风保险不同。一场飓风来了，一个地区所有保单同时出险。设想保险公司卖了 10 万份保单，每份保额 100 万元，每年出险概率 1%：</p>
+<ul>
+<li>如果各保单独立，预期赔付 = 10 万 × 1% × 100 万 = 10 亿元，实际赔付会很接近这个数。</li>
+<li>如果风险是“1% 的概率发生巨灾，所有保单同时出险”，预期赔付还是 10 亿元，但实际结果是 99% 的年份不赔、1% 的年份赔 1000 亿元。</li>
+</ul>
+<p>预期值一样，风险完全不同。后一种情况下保险公司需要多得多的资本，或者把风险转出去。再保险和巨灾债券就是为此设计的。</p>
+<p>从投资者的角度看，巨灾债券的吸引力在于地震不看股市脸色：它的违约与市场收益几乎不相关，放进组合里可以分散风险，按照资本资产定价模型的逻辑，这种风险是非系统性的。</p>
+<h3 id="6-道德风险与逆向选择怎么分清">6. 道德风险与逆向选择：怎么分清</h3>
+<p>两者都源于信息不对称，区别在时间点和内容。</p>
+<ul>
+<li>逆向选择发生在签约之前，问题是“隐藏的信息”：投保人比保险公司更了解自己的风险。</li>
+<li>道德风险发生在签约之后，问题是“隐藏的行为”：保险公司没法监督投保人是否小心。</li>
+</ul>
+<p>逆向选择的机制可以用一个数字例子看清楚。假设人群中一半是低风险（每年预期医疗支出 2000 元），一半是高风险（预期支出 10000 元），保险公司分不清谁是谁：</p>
+<ol type="1">
+<li>按平均水平定价，保费 6000 元。</li>
+<li>对低风险的人来说，6000 元远高于自己的预期支出，很多人选择不买。</li>
+<li>剩下的投保人以高风险为主，保险公司亏损，只好涨价。</li>
+<li>涨价后又有一批相对健康的人退出，如此循环。</li>
+</ol>
+<p>最坏的结果是市场上只剩下高风险的人，或者市场干脆消失。解决办法是获取信息、分类定价（体检、驾驶记录），或者强制所有人参保（团体保险、强制医保），让低风险的人无法退出。</p>
+<p>辨析题的快速判断方法：题目描述的是“什么样的人来投保”，是逆向选择；描述的是“投保后行为怎么变”，是道德风险。</p>
+<p>这两个概念在别处的对应：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>场合</th>
+<th>道德风险</th>
+<th>逆向选择</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>存款保险</td>
+<td>银行承担更多风险</td>
+<td>—</td>
+</tr>
+<tr>
+<td>证券化</td>
+<td>发起人放松审贷标准</td>
+<td>发起人把质量差的贷款卖掉，好的留下</td>
+</tr>
+<tr>
+<td>中央清算</td>
+<td>成员不再关心对手方的信用</td>
+<td>成员把清算所定价偏低的风险交易送去清算</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-为什么财险公司需要更多的权益">7. 为什么财险公司需要更多的权益</h3>
+<p>回到两张资产负债表：寿险公司权益占资产的 10%，财险公司占 30%。</p>
+<p>寿险公司的赔付取决于死亡率，而死亡率在大群体里非常稳定，一年之内出现大幅偏离的可能性很小（流行病是例外）。它的主要风险是慢变量：长寿趋势和利率。</p>
+<p>财险公司的赔付取决于自然灾害和法律诉讼，一年之内就可能出现数倍于正常水平的赔付。赔付的波动大，就需要更厚的权益来缓冲。同时财险公司的资产必须有流动性，因为巨灾过后要在短时间内支付大量赔款。</p>
+<h3 id="8-保险保障机制与存款保险的比较">8. 保险保障机制与存款保险的比较</h3>
+<p>银行的存款保险是事前筹资：银行平时交保费，积累成一个常设基金。美国保险业的保障协会是事后筹资：平时没有基金，某家保险公司倒闭后，再向同一个州的其他保险公司按保费规模摊派，每年摊派的金额有上限，所以保单持有人可能要等较长时间才能拿到赔付，金额也可能打折。</p>
+<p>为什么保险业可以接受较弱的保障机制？因为保险公司不容易被挤兑：</p>
+<ul>
+<li>银行存款可以随时取走，一有风吹草动存款人就会跑。</li>
+<li>保单不能随时兑现；退保有损失，财险保单只有出险了才能索赔。</li>
+</ul>
+<p>所以保险公司倒闭对整个体系的传染性比银行小，监管的重点是保护保单持有人，而不是防止系统性挤兑。2008 年美国国际集团（AIG）出事是例外，但问题出在它的金融产品子公司卖出的大量信用违约互换上，而不是传统保险业务。</p>
+<h3 id="9-完整算例db-计划为什么难以为继">9. 完整算例：DB 计划为什么难以为继</h3>
+<p><strong>利率对资金状况的影响</strong></p>
+<p>某 DB 计划资产 85 亿元（主要是股票和中期债券，久期按 5 年算），负债现值 100 亿元，久期 15 年。当前缺口 15 亿元。如果利率下降 1 个百分点：</p>
+<ul>
+<li>负债现值约上升 15% × 100 = 15 亿元，变为 115 亿元。</li>
+<li>资产约上升 5% × 85 = 4.25 亿元，变为 89.25 亿元。</li>
+<li>缺口扩大到 115 − 89.25 = 25.75 亿元。</li>
+</ul>
+<p>利率只降了 1 个百分点，缺口扩大了七成。负债久期远长于资产久期，是 DB 计划的典型状况。</p>
+<p><strong>缴费率够不够</strong></p>
+<p>设想一个员工工作 40 年，退休后活 20 年，退休金是最终工资的 75%。为简化，假设实际工资不增长。</p>
+<ul>
+<li>如果投资的实际收益率为 0：40 年的缴费总额要等于 20 年的给付总额，缴费率 = 0.75 × 20 / 40 = 37.5%。</li>
+<li>如果实际收益率为 2%：40 年缴费的终值系数为 60.40，20 年给付在退休时的现值系数为 16.35，缴费率 = 0.75 × 16.35 / 60.40 = 20.3%。</li>
+</ul>
+<p>现实中雇主和雇员的合计缴费率往往只有工资的 10%～15%。要靠这样的缴费率兑现承诺，就得假设很高的投资收益率，这解释了为什么很多 DB 计划重仓股票，也解释了为什么它们普遍资金不足。预期寿命每延长一年，缺口还会再扩大。</p>
+<p>DC 计划没有这个问题：账户里有多少钱，退休后就领多少。风险并没有消失，只是从雇主转移到了员工身上。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　生命表中的概率</strong></p>
+<p>70 岁的人一年内死亡概率为 0.020，71 岁为 0.022，72 岁为 0.025。一个现在 70 岁的人：</p>
+<ul>
+<li>活过两年的概率：0.980 × 0.978 = 0.95844</li>
+<li>在第 3 年内死亡的概率：0.95844 × 0.025 = 0.02396</li>
+</ul>
+<p><strong>例 2　一年期定期寿险的保费</strong></p>
+<p>接例 1，保额 5 万元，利率 3%（按年复利），赔付平均发生在年中。一年期定期寿险的盈亏平衡保费：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>50000</mn><mo>×</mo><mn>0.020</mn></mrow><msup><mn>1.03</mn><mn>0.5</mn></msup></mfrac><mo>=</mo><mn>985.33</mn></mrow><annotation encoding="application/x-tex">\frac{50000 \times 0.020}{1.03^{0.5}} = 985.33</annotation></semantics></math></p>
+<p>如果是两年期、每年年初交费：第 2 年内死亡的概率为 0.980 × 0.022 = 0.02156，赔付现值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>985.33</mn><mo>+</mo><mn>50000</mn><mo>×</mo><mn>0.02156</mn><mi>/</mi><msup><mn>1.03</mn><mn>1.5</mn></msup><mo>=</mo><mn>2016.58</mn></mrow><annotation encoding="application/x-tex">985.33 + 50000 \times 0.02156 / 1.03^{1.5} = 2016.58</annotation></semantics></math>，保费现值系数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>0.980</mn><mi>/</mi><mn>1.03</mn><mo>=</mo><mn>1.95146</mn></mrow><annotation encoding="application/x-tex">1 + 0.980/1.03 = 1.95146</annotation></semantics></math>，年保费为 2016.58 / 1.95146 = 1033.37 元。</p>
+<p><strong>例 3　财险比率</strong></p>
+<p>损失率 72%，费用率 27%，分红率 2%，投资收益率 6%。</p>
+<ul>
+<li>综合成本率 = 99%</li>
+<li>分红后综合成本率 = 101%</li>
+<li>营业比率 = 101% − 6% = 95%</li>
+</ul>
+<p>承保业务在分红后略有亏损，算上投资收益后盈利。</p>
+<p><strong>例 4　免赔额和共保</strong></p>
+<p>某医疗保单的免赔额为 2000 元，超过部分保险公司赔 80%，单次赔付上限 10 万元。投保人发生医疗费 30000 元。</p>
+<ul>
+<li>超过免赔额的部分：30000 − 2000 = 28000 元</li>
+<li>保险公司赔付：28000 × 80% = 22400 元（未达上限）</li>
+<li>投保人自付：2000 + 5600 = 7600 元</li>
+</ul>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>生命表里查到的是条件概率。算“现在 60 岁的人在第 2 年内死亡”的概率，要先乘上活过第 1 年的概率。</li>
+<li>保费在年初交，赔付假设在年中付，折现的期数不同；第 2 年及以后的保费还要乘上届时仍然生存的概率。</li>
+<li>长寿风险伤害的是年金和 DB 养老金，死亡率风险伤害的是寿险。两者方向相反，不要混淆。</li>
+<li>营业比率是在分红后综合成本率的基础上<strong>减去</strong>投资收益率。综合成本率超过 100% 不等于公司亏损。</li>
+<li>逆向选择在投保前（谁来买），道德风险在投保后（买了之后怎么做）。免赔额和共保主要针对道德风险，体检和分类定价针对逆向选择。</li>
+<li>DB 计划由雇主承担投资风险和长寿风险，DC 计划由员工承担。“确定”的东西不同：DB 确定的是给付，DC 确定的是缴费。</li>
+<li>美国保险业以州为单位监管，保障协会是事后向同业摊派，没有常设基金；这与 FDIC 的事前收费、常设基金不同。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 生命表显示，80 岁的人一年内死亡的概率为 0.060，81 岁的人一年内死亡的概率为 0.066。一个现在 80 岁的人在第 2 年内（81 岁到 82 岁之间）死亡的概率最接近：</p>
+<ul>
+<li>A. 0.0040</li>
+<li>B. 0.0620</li>
+<li>C. 0.0660</li>
+<li>D. 0.1260</li>
+</ul>
+<p><strong>2.</strong> 50 岁的人一年内死亡的概率为 0.005。保额 20 万元的一年期定期寿险，假设赔付平均发生在年中，利率 4%（按年复利），保费在年初一次交清。盈亏平衡保费最接近：</p>
+<ul>
+<li>A. 961.54 元</li>
+<li>B. 980.58 元</li>
+<li>C. 1000.00 元</li>
+<li>D. 1019.80 元</li>
+</ul>
+<p><strong>3.</strong> 某财险公司已赚保费 500 亿元，赔付支出 340 亿元，经营费用 145 亿元。该公司的综合成本率是：</p>
+<ul>
+<li>A. 68%</li>
+<li>B. 87%</li>
+<li>C. 97%</li>
+<li>D. 103%</li>
+</ul>
+<p><strong>4.</strong> 某财险公司的损失率为 74%，费用率为 28%，分红率为 1%，投资收益率为 7%。营业比率是：</p>
+<ul>
+<li>A. 94%</li>
+<li>B. 96%</li>
+<li>C. 102%</li>
+<li>D. 110%</li>
+</ul>
+<p><strong>5.</strong> 以下哪种情形属于逆向选择？</p>
+<ul>
+<li>A. 购买了手机碎屏险的人使用手机时不再小心</li>
+<li>B. 有家族病史的人比其他人更愿意购买重疾险</li>
+<li>C. 企业购买火灾保险后削减了消防设备的维护开支</li>
+<li>D. 有医疗保险的人更频繁地去医院做不必要的检查</li>
+</ul>
+<p><strong>6.</strong> 保险公司在保单中设置免赔额和共保条款，主要是为了：</p>
+<ul>
+<li>A. 减轻道德风险，让投保人自己承担一部分损失</li>
+<li>B. 消除巨灾风险</li>
+<li>C. 对冲长寿风险</li>
+<li>D. 提高投资收益率</li>
+</ul>
+<p><strong>7.</strong> 医疗技术进步使人们的寿命普遍比生命表预期的更长。受到不利影响的业务是：</p>
+<ul>
+<li>A. 定期寿险</li>
+<li>B. 终身寿险</li>
+<li>C. 终身年金和收益确定型养老金计划</li>
+<li>D. 缴费确定型养老金计划的雇主</li>
+</ul>
+<p><strong>8.</strong> 关于定期寿险和终身寿险，以下哪项正确？</p>
+<ul>
+<li>A. 定期寿险期满时被保险人仍生存，保险公司返还保额</li>
+<li>B. 终身寿险早期的保费高于当年的死亡成本，差额形成现金价值</li>
+<li>C. 同样的保额和年龄，定期寿险的年保费高于终身寿险</li>
+<li>D. 终身寿险没有储蓄成分</li>
+</ul>
+<p><strong>9.</strong> 与寿险公司相比，财险公司的权益占总资产的比例通常更高，主要原因是：</p>
+<ul>
+<li>A. 财险公司的负债期限更长</li>
+<li>B. 财险公司的赔付金额波动更大、更难预测</li>
+<li>C. 财险公司不能购买再保险</li>
+<li>D. 财险公司的投资以长期公司债为主</li>
+</ul>
+<p><strong>10.</strong> 关于美国保险业的保障机制与银行存款保险的比较，以下哪项正确？</p>
+<ul>
+<li>A. 两者都由联邦政府管理的常设基金提供保障</li>
+<li>B. 保险保障协会平时向保险公司收取保费，积累常设基金</li>
+<li>C. 保险保障协会没有常设基金，保险公司倒闭后向在该州经营的其他保险公司摊派</li>
+<li>D. 保险业由联邦统一监管，银行业以州为单位监管</li>
+</ul>
+<p><strong>11.</strong> 某收益确定型养老金计划的资产为 180 亿元（久期 6 年），负债现值为 200 亿元（久期 14 年）。如果利率下降 0.5 个百分点，按久期近似计算，资金缺口将变为：</p>
+<ul>
+<li>A. 11.4 亿元</li>
+<li>B. 20.0 亿元</li>
+<li>C. 28.6 亿元</li>
+<li>D. 34.0 亿元</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> (1 − 0.060) × 0.066 = 0.94 × 0.066 = 0.06204。C 直接用了条件概率，没有乘上活过第 1 年的概率；D 是两年内死亡的近似累计概率；A 是两个概率的乘积。</p>
+<p><strong>2. B。</strong> 预期赔付 = 200000 × 0.005 = 1000 元，按半年折现：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1000</mn><mi>/</mi><msup><mn>1.04</mn><mn>0.5</mn></msup><mo>=</mo><mn>980.58</mn></mrow><annotation encoding="application/x-tex">1000 / 1.04^{0.5} = 980.58</annotation></semantics></math> 元。A 按一整年折现；C 没有折现；D 把折现做成了复利增长。</p>
+<p><strong>3. C。</strong> 损失率 = 340 / 500 = 68%，费用率 = 145 / 500 = 29%，综合成本率 = 97%。A 只算了损失率。</p>
+<p><strong>4. B。</strong> 综合成本率 = 102%，分红后为 103%，营业比率 = 103% − 7% = 96%。D 把投资收益率加上去了；C 只算到综合成本率。</p>
+<p><strong>5. B。</strong> 逆向选择是投保前的问题：风险高的人更愿意投保。A、C、D 都是投保后行为的改变，属于道德风险。</p>
+<p><strong>6. A。</strong> 让投保人分担损失，保持其防损的动力。</p>
+<p><strong>7. C。</strong> 寿命延长使年金和 DB 养老金的给付期拉长，这是长寿风险。寿险业务反而受益（赔付推迟）。DC 计划的雇主不承担长寿风险。</p>
+<p><strong>8. B。</strong> 终身寿险每年保费固定，早年多交的部分用于投资，弥补晚年的不足。A 描述的是两全保险；C 说反了；D 错，终身寿险有储蓄成分。</p>
+<p><strong>9. B。</strong> 巨灾和责任索赔使财险赔付的波动远大于寿险，需要更厚的资本缓冲。A、D 描述的是寿险公司的特点。</p>
+<p><strong>10. C。</strong> 保障协会是事后摊派。A、B 错在保险业没有常设的联邦基金；D 把两个行业说反了。</p>
+<p><strong>11. C。</strong> 负债上升 200 × 14 × 0.5% = 14，变为 214；资产上升 180 × 6 × 0.5% = 5.4，变为 185.4；缺口 = 214 − 185.4 = 28.6 亿元。B 是原来的缺口；A 把方向弄反了（以为利率下降会缩小缺口）。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp01.html">上一章：FMP 1　银行</a><a class="next" href="fmp03.html">下一章：FMP 3　基金管理</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

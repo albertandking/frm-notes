@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数学 3　微分方程与复数｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="math03.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html" class="current" aria-current="page">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="数学-3-微分方程与复数">数学 3　微分方程与复数</h1>
+<p>建议用时：3.5 小时（读正文 160 分钟，做题 50 分钟）</p>
+<p>对应 CQF 数学预备课的“微分方程”和“复数”部分。需要先读<a href="math01.html">数学 1</a> 和<a href="math02.html">数学 2</a>。这是选读内容，FRM 一级不考。</p>
+<h2 id="本篇要掌握什么">本篇要掌握什么</h2>
+<ol type="1">
+<li>什么是微分方程，通解和特解的区别，初始条件的作用。</li>
+<li>一阶方程的两种解法：分离变量法和积分因子法。</li>
+<li>均值回归方程的解和半衰期，这是利率模型的确定性骨架。</li>
+<li>复数的基本运算、几何含义（旋转）、极坐标形式和欧拉公式。</li>
+<li>二阶常系数线性方程：特征方程的三种情形。</li>
+<li>欧拉型方程 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mo>″</mo></msup><mo>+</mo><mi>⋯</mi></mrow><annotation encoding="application/x-tex">x^2 y&#39;&#39; + \cdots</annotation></semantics></math> 的解法，以及它在永续期权定价中的应用。</li>
+<li>偏微分方程的初步认识：热传导方程和它的基本解。</li>
+</ol>
+<h2 id="正文">正文</h2>
+<h3 id="1-什么是微分方程">1. 什么是微分方程</h3>
+<p>含有未知函数及其导数的方程，叫微分方程。未知函数只有一个自变量时叫常微分方程（ordinary differential equation，ODE），有多个自变量时叫偏微分方程（partial differential equation，PDE）。</p>
+<p>微分方程描述的是“变化的规律”，解方程是由变化的规律求出函数本身。例如“存款的增长速度与存款余额成正比”是一条规律，写成方程是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></mstyle><mo>=</mo><mi>r</mi><mspace width="0.167em"></mspace><mi>y</mi></mrow><annotation encoding="application/x-tex">\dfrac{dy}{dt} = r\,y</annotation></semantics></math>，解出来是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>y</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>r</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y(t) = y_0 e^{rt}</annotation></semantics></math>。</p>
+<ul>
+<li><strong>通解</strong>：包含任意常数的解，代表满足这条规律的所有函数。一阶方程的通解有一个任意常数，二阶方程有两个。</li>
+<li><strong>特解</strong>：由初始条件（或边界条件）定出常数后的那一个解。</li>
+</ul>
+<p>量化金融里，微分方程无处不在：BSM 方程是偏微分方程；债券定价、利率模型、最优执行问题都归结为解微分方程。</p>
+<p><strong>怎样理解微分方程</strong>。普通的方程，未知的是一个数，比如“<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">2x + 1 = 7</annotation></semantics></math>，求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>”。微分方程未知的是一整个函数，已知的是它的变化规律。打个比方：告诉你一辆车每个时刻的速度，问它的位置随时间怎样变化。速度是位置的导数，所以这是一个微分方程。</p>
+<p>要定出位置，光有速度不够，还得知道出发点。这就是初始条件的作用：变化规律相同、出发点不同，得到的是不同的路径。通解里的任意常数，对应的就是“出发点还没定”。</p>
+<p><strong>怎样检验一个解</strong>。解微分方程可能要用到各种技巧，但检验很简单：把候选的函数求导，代回方程，看等式是否成立。本篇里每个解都可以这样验证，读的时候不妨动手代一遍。</p>
+<h3 id="2-一阶方程分离变量法">2. 一阶方程：分离变量法</h3>
+<p>如果方程能写成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></mstyle><mo>=</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>g</mi><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\dfrac{dy}{dt} = f(t)\,g(y)</annotation></semantics></math> 的形式，把含 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 的移到一边，含 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 的移到另一边，两边分别积分。</p>
+<p><strong>例：指数增长</strong>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></mstyle><mo>=</mo><mi>r</mi><mspace width="0.167em"></mspace><mi>y</mi></mrow><annotation encoding="application/x-tex">\dfrac{dy}{dt} = r\,y</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mi>y</mi></mfrac><mo>=</mo><mi>r</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>y</mi><mo>=</mo><mi>r</mi><mi>t</mi><mo>+</mo><mi>C</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>y</mi><mo>=</mo><mi>A</mi><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>r</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\frac{dy}{y} = r\,dt \quad\Rightarrow\quad \ln y = rt + C \quad\Rightarrow\quad y = A\,e^{rt}</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><msup><mi>e</mi><mi>C</mi></msup></mrow><annotation encoding="application/x-tex">A = e^{C}</annotation></semantics></math> 是任意常数。由初始条件 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>y</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">y(0) = y_0</annotation></semantics></math> 得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><msub><mi>y</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">A = y_0</annotation></semantics></math>，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>y</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>r</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y(t) = y_0 e^{rt}</annotation></semantics></math>。这就是连续复利。</p>
+<p>同样的方程在信用风险里也出现：违约强度为常数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 时，生存概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(t)</annotation></semantics></math> 满足 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mi>d</mi><mi>Q</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></mstyle><mo>=</mo><mi>−</mi><mi>λ</mi><mspace width="0.167em"></mspace><mi>Q</mi></mrow><annotation encoding="application/x-tex">\dfrac{dQ}{dt} = -\lambda\,Q</annotation></semantics></math>，解为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">Q(t) = e^{-\lambda t}</annotation></semantics></math>（生存概率见 <a href="vrm04.html">VRM 4</a>）。</p>
+<p><strong>为什么解是指数函数</strong>。方程 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>y</mi><mi>/</mi><mi>d</mi><mi>t</mi><mo>=</mo><mi>r</mi><mspace width="0.167em"></mspace><mi>y</mi></mrow><annotation encoding="application/x-tex">dy/dt = r\,y</annotation></semantics></math> 说的是“增长的速度与当前的大小成正比”。存款越多利息越多，利息又变成存款，这种自我强化的增长只能是指数增长。反过来，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>Q</mi><mi>/</mi><mi>d</mi><mi>t</mi><mo>=</mo><mi>−</mi><mi>λ</mi><mi>Q</mi></mrow><annotation encoding="application/x-tex">dQ/dt = -\lambda Q</annotation></semantics></math> 是“减少的速度与剩余的数量成正比”，对应指数衰减：剩得越少，减少得越慢，永远不会真正减到 0。凡是看到“变化率正比于自身”，解就是指数函数，不必每次重新推导。</p>
+<h3 id="3-一阶线性方程积分因子法">3. 一阶线性方程：积分因子法</h3>
+<p>一阶线性方程的标准形式是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>+</mo><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>y</mi><mo>=</mo><mi>q</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\frac{dy}{dt} + p(t)\,y = q(t)</annotation></semantics></math></p>
+<p>解法：两边乘以积分因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo>∫</mo><mi>p</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{\int p\,dt}</annotation></semantics></math>，左边恰好变成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mi>y</mi><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mo>∫</mo><mi>p</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow></msup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\bigl(y\,e^{\int p\,dt}\bigr)</annotation></semantics></math> 的导数，然后直接积分。</p>
+<p><strong>例</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></mstyle><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\dfrac{dy}{dt} + 2y = 4</annotation></semantics></math>。积分因子是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mn>2</mn><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{2t}</annotation></semantics></math>。两边乘以它：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>d</mi><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mi>y</mi><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mn>2</mn><mi>t</mi></mrow></msup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mo>=</mo><mn>4</mn><msup><mi>e</mi><mrow><mn>2</mn><mi>t</mi></mrow></msup><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>y</mi><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mn>2</mn><mi>t</mi></mrow></msup><mo>=</mo><mn>2</mn><msup><mi>e</mi><mrow><mn>2</mn><mi>t</mi></mrow></msup><mo>+</mo><mi>C</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>y</mi><mo>=</mo><mn>2</mn><mo>+</mo><mi>C</mi><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\frac{d}{dt}\bigl(y\,e^{2t}\bigr) = 4e^{2t} \quad\Rightarrow\quad y\,e^{2t} = 2e^{2t} + C \quad\Rightarrow\quad y = 2 + C\,e^{-2t}</annotation></semantics></math></p>
+<p>验证：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>′</mo></msup><mo>=</mo><mi>−</mi><mn>2</mn><mi>C</mi><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y&#39; = -2Ce^{-2t}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>′</mo></msup><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mi>−</mi><mn>2</mn><mi>C</mi><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>t</mi></mrow></msup><mo>+</mo><mn>4</mn><mo>+</mo><mn>2</mn><mi>C</mi><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>t</mi></mrow></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y&#39; + 2y = -2Ce^{-2t} + 4 + 2Ce^{-2t} = 4</annotation></semantics></math>，成立。</p>
+<p><strong>积分因子在做什么</strong>。方程左边 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>′</mo></msup><mo>+</mo><mn>2</mn><mi>y</mi></mrow><annotation encoding="application/x-tex">y&#39; + 2y</annotation></semantics></math> 不是任何一个简单函数的导数，所以没法直接积分。乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mn>2</mn><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{2t}</annotation></semantics></math> 之后，左边变成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>′</mo></msup><msup><mi>e</mi><mrow><mn>2</mn><mi>t</mi></mrow></msup><mo>+</mo><mn>2</mn><mi>y</mi><msup><mi>e</mi><mrow><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y&#39;e^{2t} + 2ye^{2t}</annotation></semantics></math>，这恰好是乘积 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y\,e^{2t}</annotation></semantics></math> 的导数（用乘积法则展开就能看到）。积分因子就是专门挑出来、让左边凑成“某个乘积的导数”的那个函数。</p>
+<p><strong>怎样读这个解</strong>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><mo>+</mo><mi>C</mi><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y = 2 + Ce^{-2t}</annotation></semantics></math> 由两部分组成：2 是方程的长期水平（令 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>′</mo></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&#39; = 0</annotation></semantics></math>，得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>y</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">2y = 4</annotation></semantics></math>）；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">Ce^{-2t}</annotation></semantics></math> 是随时间消失的部分，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> 由出发点决定。很多金融模型的解都是这种结构：一个长期水平，加上一个按指数衰减的初始偏离。下一节的均值回归就是它。</p>
+<h3 id="4-均值回归">4. 均值回归</h3>
+<p>利率、波动率、价差这类变量不会无限增长，而是围绕某个长期水平波动。描述这种行为最简单的方程是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mi>κ</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>θ</mi><mo>−</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\frac{dx}{dt} = \kappa\,(\theta - x)</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> 是长期均值，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\kappa &gt; 0</annotation></semantics></math> 是回归速度。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> 高于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> 时右边为负，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> 下降；低于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> 时上升。</p>
+<p><strong>求解</strong>。令 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mi>x</mi><mo>−</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">u = x - \theta</annotation></semantics></math>，方程变成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mi>d</mi><mi>u</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></mstyle><mo>=</mo><mi>−</mi><mi>κ</mi><mi>u</mi></mrow><annotation encoding="application/x-tex">\dfrac{du}{dt} = -\kappa u</annotation></semantics></math>，解是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msub><mi>u</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>κ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">u = u_0 e^{-\kappa t}</annotation></semantics></math>，所以</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>θ</mi><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mn>0</mn></msub><mo>−</mo><mi>θ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mi>κ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">x(t) = \theta + (x_0 - \theta)\,e^{-\kappa t}</annotation></semantics></math></p>
+<p>偏离均值的距离按指数衰减。</p>
+<p><strong>半衰期</strong>：偏离缩小一半所需的时间。令 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mi>κ</mi><mi>t</mi></mrow></msup><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">e^{-\kappa t} = 1/2</annotation></semantics></math>，得</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msub><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>2</mn></mrow><mi>κ</mi></mfrac></mrow><annotation encoding="application/x-tex">t_{1/2} = \frac{\ln 2}{\kappa}</annotation></semantics></math></p>
+<p><strong>算例</strong>：短期利率的长期均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>=</mo><mn>3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\theta = 3\%</annotation></semantics></math>，当前为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">x_0 = 5\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\kappa = 2</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>计算</th>
+<th>利率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>半衰期</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>2</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>0.347</mn></mrow><annotation encoding="application/x-tex">\ln 2/2 = 0.347</annotation></semantics></math> 年，约 4 个月</td>
+<td>4.00%（偏离从 2% 缩小到 1%）</td>
+</tr>
+<tr>
+<td>半年后</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>%</mi><mo>+</mo><mn>2</mn><mi>%</mi><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">3\% + 2\%\times e^{-1}</annotation></semantics></math></td>
+<td>3.74%</td>
+</tr>
+</tbody>
+</table></div>
+<p>在这个方程右边加一个随机项 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">\sigma\,dW</annotation></semantics></math>，就是 Vasicek 利率模型 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>r</mi><mo>=</mo><mi>κ</mi><mo stretchy="false" form="prefix">(</mo><mi>θ</mi><mo>−</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>+</mo><mi>σ</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>W</mi></mrow><annotation encoding="application/x-tex">dr = \kappa(\theta - r)\,dt + \sigma\,dW</annotation></semantics></math>（专题 10 会讲）。配对交易里估计价差的回归速度、GARCH 模型里波动率向长期水平回归（<a href="vrm03.html">VRM 3</a>），都是同一个结构。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="均值回归：不论从上方还是下方出发，都按指数速度靠近长期均值" data-plot="58,616,46,296,0,2.5" data-x="时间|2| 年" data-y="2|%">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="271.0" x2="616" y2="271.0"/>
+<text class="fg-tick" x="50" y="275.0" text-anchor="end">1%</text>
+<line class="fg-grid" x1="58" y1="221.0" x2="616" y2="221.0"/>
+<text class="fg-tick" x="50" y="225.0" text-anchor="end">2%</text>
+<line class="fg-grid" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<text class="fg-tick" x="50" y="175.0" text-anchor="end">3%</text>
+<line class="fg-grid" x1="58" y1="121.0" x2="616" y2="121.0"/>
+<text class="fg-tick" x="50" y="125.0" text-anchor="end">4%</text>
+<line class="fg-grid" x1="58" y1="71.0" x2="616" y2="71.0"/>
+<text class="fg-tick" x="50" y="75.0" text-anchor="end">5%</text>
+<line class="fg-ref" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">0.0</text>
+<line class="fg-axis" x1="169.6" y1="296" x2="169.6" y2="300"/>
+<text class="fg-tick" x="169.6" y="314" text-anchor="middle">0.5</text>
+<line class="fg-axis" x1="281.2" y1="296" x2="281.2" y2="300"/>
+<text class="fg-tick" x="281.2" y="314" text-anchor="middle">1.0</text>
+<line class="fg-axis" x1="392.8" y1="296" x2="392.8" y2="300"/>
+<text class="fg-tick" x="392.8" y="314" text-anchor="middle">1.5</text>
+<line class="fg-axis" x1="504.4" y1="296" x2="504.4" y2="300"/>
+<text class="fg-tick" x="504.4" y="314" text-anchor="middle">2.0</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">2.5</text>
+<path class="fg-line fg-s1" d="M58.0,71.0 L60.3,73.1 L62.6,75.1 L65.0,77.1 L67.3,79.0 L69.6,80.9 L72.0,82.8 L74.3,84.6 L76.6,86.4 L78.9,88.1 L81.2,89.8 L83.6,91.5 L85.9,93.1 L88.2,94.7 L90.5,96.3 L92.9,97.8 L95.2,99.3 L97.5,100.8 L99.8,102.3 L102.2,103.7 L104.5,105.1 L106.8,106.4 L109.2,107.8 L111.5,109.1 L113.8,110.3 L116.1,111.6 L118.4,112.8 L120.8,114.0 L123.1,115.2 L125.4,116.3 L127.8,117.5 L130.1,118.6 L132.4,119.7 L134.7,120.7 L137.1,121.8 L139.4,122.8 L141.7,123.8 L144.0,124.7 L146.3,125.7 L148.7,126.6 L151.0,127.5 L153.3,128.4 L155.6,129.3 L158.0,130.2 L160.3,131.0 L162.6,131.8 L164.9,132.6 L167.3,133.4 L169.6,134.2 L171.9,135.0 L174.2,135.7 L176.6,136.4 L178.9,137.2 L181.2,137.9 L183.6,138.5 L185.9,139.2 L188.2,139.9 L190.5,140.5 L192.8,141.1 L195.2,141.7 L197.5,142.3 L199.8,142.9 L202.2,143.5 L204.5,144.1 L206.8,144.6 L209.1,145.2 L211.5,145.7 L213.8,146.2 L216.1,146.7 L218.4,147.2 L220.7,147.7 L223.1,148.2 L225.4,148.7 L227.7,149.1 L230.1,149.6 L232.4,150.0 L234.7,150.5 L237.0,150.9 L239.3,151.3 L241.7,151.7 L244.0,152.1 L246.3,152.5 L248.7,152.9 L251.0,153.3 L253.3,153.6 L255.6,154.0 L257.9,154.3 L260.3,154.7 L262.6,155.0 L264.9,155.3 L267.2,155.7 L269.6,156.0 L271.9,156.3 L274.2,156.6 L276.6,156.9 L278.9,157.2 L281.2,157.5 L283.5,157.7 L285.9,158.0 L288.2,158.3 L290.5,158.5 L292.8,158.8 L295.1,159.1 L297.5,159.3 L299.8,159.5 L302.1,159.8 L304.5,160.0 L306.8,160.2 L309.1,160.5 L311.4,160.7 L313.8,160.9 L316.1,161.1 L318.4,161.3 L320.7,161.5 L323.1,161.7 L325.4,161.9 L327.7,162.1 L330.0,162.3 L332.4,162.4 L334.7,162.6 L337.0,162.8 L339.3,163.0 L341.6,163.1 L344.0,163.3 L346.3,163.4 L348.6,163.6 L350.9,163.8 L353.3,163.9 L355.6,164.1 L357.9,164.2 L360.3,164.3 L362.6,164.5 L364.9,164.6 L367.2,164.7 L369.6,164.9 L371.9,165.0 L374.2,165.1 L376.5,165.2 L378.8,165.4 L381.2,165.5 L383.5,165.6 L385.8,165.7 L388.1,165.8 L390.5,165.9 L392.8,166.0 L395.1,166.1 L397.4,166.2 L399.8,166.3 L402.1,166.4 L404.4,166.5 L406.8,166.6 L409.1,166.7 L411.4,166.8 L413.7,166.9 L416.1,167.0 L418.4,167.0 L420.7,167.1 L423.0,167.2 L425.4,167.3 L427.7,167.4 L430.0,167.4 L432.3,167.5 L434.7,167.6 L437.0,167.6 L439.3,167.7 L441.6,167.8 L443.9,167.9 L446.3,167.9 L448.6,168.0 L450.9,168.0 L453.2,168.1 L455.6,168.2 L457.9,168.2 L460.2,168.3 L462.6,168.3 L464.9,168.4 L467.2,168.4 L469.5,168.5 L471.9,168.5 L474.2,168.6 L476.5,168.6 L478.8,168.7 L481.1,168.7 L483.5,168.8 L485.8,168.8 L488.1,168.9 L490.4,168.9 L492.8,169.0 L495.1,169.0 L497.4,169.1 L499.8,169.1 L502.1,169.1 L504.4,169.2 L506.7,169.2 L509.1,169.2 L511.4,169.3 L513.7,169.3 L516.0,169.3 L518.3,169.4 L520.7,169.4 L523.0,169.4 L525.3,169.5 L527.6,169.5 L530.0,169.5 L532.3,169.6 L534.6,169.6 L537.0,169.6 L539.3,169.7 L541.6,169.7 L543.9,169.7 L546.2,169.7 L548.6,169.8 L550.9,169.8 L553.2,169.8 L555.5,169.8 L557.9,169.9 L560.2,169.9 L562.5,169.9 L564.9,169.9 L567.2,170.0 L569.5,170.0 L571.8,170.0 L574.1,170.0 L576.5,170.0 L578.8,170.1 L581.1,170.1 L583.5,170.1 L585.8,170.1 L588.1,170.1 L590.4,170.2 L592.8,170.2 L595.1,170.2 L597.4,170.2 L599.7,170.2 L602.0,170.2 L604.4,170.3 L606.7,170.3 L609.0,170.3 L611.3,170.3 L613.7,170.3 L616.0,170.3" data-name="从 5% 出发" data-v="5.00,4.92,4.84,4.76,4.69,4.62,4.56,4.49,4.43,4.37,4.32,4.26,4.21,4.16,4.12,4.07,4.03,3.98,3.94,3.91,3.87,3.83,3.80,3.77,3.74,3.71,3.68,3.65,3.62,3.60,3.57,3.55,3.53,3.51,3.49,3.47,3.45,3.43,3.41,3.39,3.38,3.36,3.35,3.33,3.32,3.31,3.29,3.28,3.27,3.26,3.25,3.24,3.23,3.22,3.21,3.20,3.19,3.19,3.18,3.17,3.16,3.16,3.15,3.14,3.14,3.13,3.13,3.12,3.12,3.11,3.11,3.10,3.10,3.10,3.09,3.09,3.08,3.08,3.08,3.07,3.07,3.07,3.07,3.06,3.06,3.06,3.06,3.05,3.05,3.05,3.05,3.05,3.04,3.04,3.04,3.04,3.04,3.04,3.03,3.03,3.03,3.03,3.03,3.03,3.03,3.03,3.02,3.02,3.02,3.02,3.02,3.02,3.02,3.02,3.02,3.02,3.02,3.02,3.01,3.01,3.01"/>
+<path class="fg-line fg-s2" d="M58.0,271.0 L60.3,268.9 L62.6,266.9 L65.0,264.9 L67.3,263.0 L69.6,261.1 L72.0,259.2 L74.3,257.4 L76.6,255.6 L78.9,253.9 L81.2,252.2 L83.6,250.5 L85.9,248.9 L88.2,247.3 L90.5,245.7 L92.9,244.2 L95.2,242.7 L97.5,241.2 L99.8,239.7 L102.2,238.3 L104.5,236.9 L106.8,235.6 L109.2,234.2 L111.5,232.9 L113.8,231.7 L116.1,230.4 L118.4,229.2 L120.8,228.0 L123.1,226.8 L125.4,225.7 L127.8,224.5 L130.1,223.4 L132.4,222.3 L134.7,221.3 L137.1,220.2 L139.4,219.2 L141.7,218.2 L144.0,217.3 L146.3,216.3 L148.7,215.4 L151.0,214.5 L153.3,213.6 L155.6,212.7 L158.0,211.8 L160.3,211.0 L162.6,210.2 L164.9,209.4 L167.3,208.6 L169.6,207.8 L171.9,207.0 L174.2,206.3 L176.6,205.6 L178.9,204.8 L181.2,204.1 L183.6,203.5 L185.9,202.8 L188.2,202.1 L190.5,201.5 L192.8,200.9 L195.2,200.3 L197.5,199.7 L199.8,199.1 L202.2,198.5 L204.5,197.9 L206.8,197.4 L209.1,196.8 L211.5,196.3 L213.8,195.8 L216.1,195.3 L218.4,194.8 L220.7,194.3 L223.1,193.8 L225.4,193.3 L227.7,192.9 L230.1,192.4 L232.4,192.0 L234.7,191.5 L237.0,191.1 L239.3,190.7 L241.7,190.3 L244.0,189.9 L246.3,189.5 L248.7,189.1 L251.0,188.7 L253.3,188.4 L255.6,188.0 L257.9,187.7 L260.3,187.3 L262.6,187.0 L264.9,186.7 L267.2,186.3 L269.6,186.0 L271.9,185.7 L274.2,185.4 L276.6,185.1 L278.9,184.8 L281.2,184.5 L283.5,184.3 L285.9,184.0 L288.2,183.7 L290.5,183.5 L292.8,183.2 L295.1,182.9 L297.5,182.7 L299.8,182.5 L302.1,182.2 L304.5,182.0 L306.8,181.8 L309.1,181.5 L311.4,181.3 L313.8,181.1 L316.1,180.9 L318.4,180.7 L320.7,180.5 L323.1,180.3 L325.4,180.1 L327.7,179.9 L330.0,179.7 L332.4,179.6 L334.7,179.4 L337.0,179.2 L339.3,179.0 L341.6,178.9 L344.0,178.7 L346.3,178.6 L348.6,178.4 L350.9,178.2 L353.3,178.1 L355.6,177.9 L357.9,177.8 L360.3,177.7 L362.6,177.5 L364.9,177.4 L367.2,177.3 L369.6,177.1 L371.9,177.0 L374.2,176.9 L376.5,176.8 L378.8,176.6 L381.2,176.5 L383.5,176.4 L385.8,176.3 L388.1,176.2 L390.5,176.1 L392.8,176.0 L395.1,175.9 L397.4,175.8 L399.8,175.7 L402.1,175.6 L404.4,175.5 L406.8,175.4 L409.1,175.3 L411.4,175.2 L413.7,175.1 L416.1,175.0 L418.4,175.0 L420.7,174.9 L423.0,174.8 L425.4,174.7 L427.7,174.6 L430.0,174.6 L432.3,174.5 L434.7,174.4 L437.0,174.4 L439.3,174.3 L441.6,174.2 L443.9,174.1 L446.3,174.1 L448.6,174.0 L450.9,174.0 L453.2,173.9 L455.6,173.8 L457.9,173.8 L460.2,173.7 L462.6,173.7 L464.9,173.6 L467.2,173.6 L469.5,173.5 L471.9,173.5 L474.2,173.4 L476.5,173.4 L478.8,173.3 L481.1,173.3 L483.5,173.2 L485.8,173.2 L488.1,173.1 L490.4,173.1 L492.8,173.0 L495.1,173.0 L497.4,172.9 L499.8,172.9 L502.1,172.9 L504.4,172.8 L506.7,172.8 L509.1,172.8 L511.4,172.7 L513.7,172.7 L516.0,172.7 L518.3,172.6 L520.7,172.6 L523.0,172.6 L525.3,172.5 L527.6,172.5 L530.0,172.5 L532.3,172.4 L534.6,172.4 L537.0,172.4 L539.3,172.3 L541.6,172.3 L543.9,172.3 L546.2,172.3 L548.6,172.2 L550.9,172.2 L553.2,172.2 L555.5,172.2 L557.9,172.1 L560.2,172.1 L562.5,172.1 L564.9,172.1 L567.2,172.0 L569.5,172.0 L571.8,172.0 L574.1,172.0 L576.5,172.0 L578.8,171.9 L581.1,171.9 L583.5,171.9 L585.8,171.9 L588.1,171.9 L590.4,171.8 L592.8,171.8 L595.1,171.8 L597.4,171.8 L599.7,171.8 L602.0,171.8 L604.4,171.7 L606.7,171.7 L609.0,171.7 L611.3,171.7 L613.7,171.7 L616.0,171.7" data-name="从 1% 出发" data-v="1.00,1.08,1.16,1.24,1.31,1.38,1.44,1.51,1.57,1.63,1.68,1.74,1.79,1.84,1.88,1.93,1.97,2.02,2.06,2.09,2.13,2.17,2.20,2.23,2.26,2.29,2.32,2.35,2.38,2.40,2.43,2.45,2.47,2.49,2.51,2.53,2.55,2.57,2.59,2.61,2.62,2.64,2.65,2.67,2.68,2.69,2.71,2.72,2.73,2.74,2.75,2.76,2.77,2.78,2.79,2.80,2.81,2.81,2.82,2.83,2.84,2.84,2.85,2.86,2.86,2.87,2.87,2.88,2.88,2.89,2.89,2.90,2.90,2.90,2.91,2.91,2.92,2.92,2.92,2.93,2.93,2.93,2.93,2.94,2.94,2.94,2.94,2.95,2.95,2.95,2.95,2.95,2.96,2.96,2.96,2.96,2.96,2.96,2.97,2.97,2.97,2.97,2.97,2.97,2.97,2.97,2.98,2.98,2.98,2.98,2.98,2.98,2.98,2.98,2.98,2.98,2.98,2.98,2.99,2.99,2.99"/>
+<text class="fg-lab" x="64" y="165.0" text-anchor="start">长期均值 θ = 3%</text>
+<circle class="fg-dot fg-f1" cx="135.4" cy="121.0" r="5"><title>半衰期 0.35 年：偏离从 2% 缩小到 1%</title></circle>
+<text class="fg-lab" x="145.4" y="115.0" text-anchor="start">半衰期 0.35 年：偏离从 2% 缩小到 1%</text>
+<circle class="fg-dot fg-f2" cx="135.4" cy="221.0" r="5"><title></title></circle>
+<line class="fg-line fg-s1" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">从 5% 出发</text>
+<line class="fg-line fg-s2" x1="167" y1="12" x2="185" y2="12"/>
+<text class="fg-lab" x="191" y="16">从 1% 出发</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">时间 t（年）</text>
+<text class="fg-tick" x="8" y="34">利率</text>
+</svg>
+<figcaption>图 1　回归速度 κ = 2、长期均值 3% 的均值回归路径。不论从 5% 还是从 1% 出发，偏离都按同样的指数速度缩小。把鼠标移到图上可以读出各时刻的利率。</figcaption>
+</figure>
+<p><strong>从图上读出三件事</strong></p>
+<ul>
+<li>离均值越远，回归得越快。曲线一开始很陡，越靠近 3% 越平。方程右边的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo stretchy="false" form="prefix">(</mo><mi>θ</mi><mo>−</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\kappa(\theta - x)</annotation></semantics></math> 说的正是这一点：拉回来的力量与偏离的大小成正比，像一根弹簧。</li>
+<li>半衰期与起点无关。从 5% 出发和从 1% 出发，偏离缩小一半所用的时间都是 0.35 年。再过 0.35 年，又缩小一半。</li>
+<li>永远到不了均值，只是无限接近。实际的利率会围绕均值上下波动，那是随机项的作用；这里画的是没有随机项时的“骨架”。</li>
+</ul>
+<p><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>κ</mi><annotation encoding="application/x-tex">\kappa</annotation></semantics></math> 的大小怎么理解</strong>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>κ</mi><annotation encoding="application/x-tex">\kappa</annotation></semantics></math> 的单位是“每年”，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>κ</mi></mrow><annotation encoding="application/x-tex">1/\kappa</annotation></semantics></math> 是一个时间尺度。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\kappa = 2</annotation></semantics></math> 表示大约半年就回归了大半；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">\kappa = 0.1</annotation></semantics></math> 表示要好几年。用数据估计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>κ</mi><annotation encoding="application/x-tex">\kappa</annotation></semantics></math> 时，直接看半衰期更直观：半衰期如果长达十几年，说明数据里几乎看不出均值回归，这个序列接近随机游走（<a href="qa11.html">QA 11</a>）。</p>
+<h3 id="5-复数">5. 复数</h3>
+<p>解二阶方程时会遇到负数开平方，所以先介绍复数。</p>
+<p>规定 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>i</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">i^2 = -1</annotation></semantics></math>。形如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi></mrow><annotation encoding="application/x-tex">z = a + bi</annotation></semantics></math> 的数叫复数，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> 是实部，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> 是虚部。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>运算</th>
+<th>规则</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>加法</td>
+<td>实部、虚部分别相加</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>i</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>−</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><mo>+</mo><mi>i</mi></mrow><annotation encoding="application/x-tex">(1 + 2i) + (3 - i) = 4 + i</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>乘法</td>
+<td>按多项式展开，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>i</mi><mn>2</mn></msup><annotation encoding="application/x-tex">i^2</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>i</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>−</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3</mn><mo>−</mo><mi>i</mi><mo>+</mo><mn>6</mn><mi>i</mi><mo>−</mo><mn>2</mn><msup><mi>i</mi><mn>2</mn></msup><mo>=</mo><mn>5</mn><mo>+</mo><mn>5</mn><mi>i</mi></mrow><annotation encoding="application/x-tex">(1 + 2i)(3 - i) = 3 - i + 6i - 2i^2 = 5 + 5i</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>共轭</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>z</mi><mo accent="true">‾</mo></mover><mo>=</mo><mi>a</mi><mo>−</mo><mi>b</mi><mi>i</mi></mrow><annotation encoding="application/x-tex">\bar z = a - bi</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mrow><mn>3</mn><mo>+</mo><mn>4</mn><mi>i</mi></mrow><mo accent="true">¯</mo></mover><mo>=</mo><mn>3</mn><mo>−</mo><mn>4</mn><mi>i</mi></mrow><annotation encoding="application/x-tex">\overline{3 + 4i} = 3 - 4i</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>模</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>z</mi><mo stretchy="false" form="postfix">|</mo><mo>=</mo><msqrt><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">\lvert z\rvert = \sqrt{a^2 + b^2}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mn>3</mn><mo>+</mo><mn>4</mn><mi>i</mi><mo stretchy="false" form="postfix">|</mo><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\lvert 3 + 4i\rvert = 5</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>复数可以画在平面上：横轴是实部，纵轴是虚部。模是这个点到原点的距离。</p>
+<p><strong>欧拉公式</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>i</mi><mi>θ</mi></mrow></msup><mo>=</mo><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mi>θ</mi><mo>+</mo><mi>i</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>θ</mi></mrow><annotation encoding="application/x-tex">e^{i\theta} = \cos\theta + i\sin\theta</annotation></semantics></math></p>
+<p>它把指数函数和三角函数联系起来。取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>=</mo><mi>π</mi></mrow><annotation encoding="application/x-tex">\theta = \pi</annotation></semantics></math> 得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>i</mi><mi>π</mi></mrow></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">e^{i\pi} = -1</annotation></semantics></math>。它的用处是：指数为复数的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi><mo stretchy="false" form="postfix">)</mo><mi>t</mi></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>a</mi><mi>t</mi></mrow></msup><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mi>b</mi><mi>t</mi><mo>+</mo><mi>i</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>b</mi><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">e^{(a + bi)t} = e^{at}(\cos bt + i\sin bt)</annotation></semantics></math>，实部决定增长或衰减，虚部决定振荡。</p>
+<p>在量化金融里，复数主要出现在两处：解微分方程，以及用傅里叶变换给期权定价（特征函数方法，CQF 的进阶波动率建模选修课里用到）。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" class="fg" role="img" aria-label="复平面上的 3+4i、它的共轭和乘以 i 之后的结果">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-axis" x1="170.0" y1="178.0" x2="470.0" y2="178.0"/>
+<line class="fg-axis" x1="320.0" y1="328.0" x2="320.0" y2="28.0"/>
+<line class="fg-axis" x1="210.9" y1="178.0" x2="210.9" y2="182.0"/>
+<text class="fg-tick" x="210.9" y="195.0" text-anchor="middle">-4</text>
+<line class="fg-axis" x1="316.0" y1="287.1" x2="320.0" y2="287.1"/>
+<text class="fg-tick" x="312.0" y="291.1" text-anchor="end">-4</text>
+<line class="fg-axis" x1="265.5" y1="178.0" x2="265.5" y2="182.0"/>
+<text class="fg-tick" x="265.5" y="195.0" text-anchor="middle">-2</text>
+<line class="fg-axis" x1="316.0" y1="232.5" x2="320.0" y2="232.5"/>
+<text class="fg-tick" x="312.0" y="236.5" text-anchor="end">-2</text>
+<line class="fg-axis" x1="374.5" y1="178.0" x2="374.5" y2="182.0"/>
+<text class="fg-tick" x="374.5" y="195.0" text-anchor="middle">2</text>
+<line class="fg-axis" x1="316.0" y1="123.5" x2="320.0" y2="123.5"/>
+<text class="fg-tick" x="312.0" y="127.5" text-anchor="end">2</text>
+<line class="fg-axis" x1="429.1" y1="178.0" x2="429.1" y2="182.0"/>
+<text class="fg-tick" x="429.1" y="195.0" text-anchor="middle">4</text>
+<line class="fg-axis" x1="316.0" y1="68.9" x2="320.0" y2="68.9"/>
+<text class="fg-tick" x="312.0" y="72.9" text-anchor="end">4</text>
+<text class="fg-tick" x="476.0" y="182.0">实部</text>
+<text class="fg-tick" x="320.0" y="20.0" text-anchor="middle">虚部</text>
+<line class="fg-ref" x1="401.8" y1="178.0" x2="401.8" y2="68.9"/>
+<line class="fg-ref" x1="320.0" y1="68.9" x2="401.8" y2="68.9"/>
+<line class="fg-line fg-s1" x1="320.0" y1="178.0" x2="401.8" y2="68.9"/>
+<line class="fg-line fg-s2" x1="320.0" y1="178.0" x2="210.9" y2="96.2"/>
+<line class="fg-line fg-s3" x1="320.0" y1="178.0" x2="401.8" y2="287.1"/>
+<path class="fg-ref" fill="none" d="M350.0,178.0 A30.0,30.0 0 0 0 338.0,154.0"/>
+<text class="fg-lab" x="356.8" y="163.0">θ</text>
+<circle class="fg-dot fg-f1" cx="401.8" cy="68.9" r="5"><title>z = 3 + 4i，模 |z| = 5</title></circle>
+<text class="fg-lab" x="411.8" y="62.9" text-anchor="start">z = 3 + 4i，模 |z| = 5</text>
+<circle class="fg-dot fg-f2" cx="210.9" cy="96.2" r="5"><title>i·z = −4 + 3i（逆时针转 90°）</title></circle>
+<text class="fg-lab" x="200.9" y="88.2" text-anchor="end">i·z = −4 + 3i（逆时针转 90°）</text>
+<circle class="fg-dot fg-f3" cx="401.8" cy="287.1" r="5"><title>共轭 3 − 4i（上下翻转）</title></circle>
+<text class="fg-lab" x="411.8" y="301.1" text-anchor="start">共轭 3 − 4i（上下翻转）</text>
+</svg>
+<figcaption>图 2　复平面：横轴是实部，纵轴是虚部。蓝线是 3 + 4i，它到原点的距离 5 是模；青线是它的共轭，相当于沿横轴上下翻转；橙线是它乘以 i 的结果，相当于逆时针旋转 90°。</figcaption>
+</figure>
+<p><strong>怎样理解 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>：旋转 90°</strong>。实数在一条直线上，乘以 −1 相当于掉头，转了 180°。那么，有没有一种运算，做两次等于掉头？有，就是转 90°，转两次正好 180°。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 就是“逆时针转 90°”，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>i</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">i^2 = -1</annotation></semantics></math> 一点也不神秘。图 2 里 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>+</mo><mn>4</mn><mi>i</mi></mrow><annotation encoding="application/x-tex">3 + 4i</annotation></semantics></math> 乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>4</mn><mo>+</mo><mn>3</mn><mi>i</mi></mrow><annotation encoding="application/x-tex">-4 + 3i</annotation></semantics></math>，正是转了 90°，长度不变。</p>
+<p>所以复数不是“虚构的数”，而是平面上的点，或者说带方向的量。实数只能表示大小和正负，复数还能表示旋转，这就是它适合描述振荡和周期现象的原因。</p>
+<p><strong>除法</strong>。分子分母同乘以分母的共轭，把分母变成实数：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mi>i</mi></mrow><mrow><mn>3</mn><mo>−</mo><mi>i</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>i</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>+</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>−</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>+</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><mo>+</mo><mi>i</mi><mo>+</mo><mn>6</mn><mi>i</mi><mo>+</mo><mn>2</mn><msup><mi>i</mi><mn>2</mn></msup></mrow><mrow><mn>9</mn><mo>+</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mn>7</mn><mi>i</mi></mrow><mn>10</mn></mfrac><mo>=</mo><mn>0.1</mn><mo>+</mo><mn>0.7</mn><mi>i</mi></mrow><annotation encoding="application/x-tex">\frac{1 + 2i}{3 - i} = \frac{(1 + 2i)(3 + i)}{(3 - i)(3 + i)} = \frac{3 + i + 6i + 2i^2}{9 + 1} = \frac{1 + 7i}{10} = 0.1 + 0.7i</annotation></semantics></math></p>
+<p><strong>极坐标形式</strong>。平面上的点除了用横纵坐标表示，也可以用“到原点的距离 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>”和“与横轴的夹角 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>”表示：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mi>r</mi><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mi>θ</mi><mo>+</mo><mi>i</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>θ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">z = r(\cos\theta + i\sin\theta)</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>+</mo><mn>4</mn><mi>i</mi></mrow><annotation encoding="application/x-tex">3 + 4i</annotation></semantics></math> 的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">r = 5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>=</mo><mn>53.13</mn><mi>°</mi></mrow><annotation encoding="application/x-tex">\theta = 53.13°</annotation></semantics></math>。用欧拉公式可以简写成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mi>r</mi><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>i</mi><mi>θ</mi></mrow></msup></mrow><annotation encoding="application/x-tex">z = r\,e^{i\theta}</annotation></semantics></math>。</p>
+<p>这种写法下乘法特别简单：<strong>模相乘，角度相加</strong>。例如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>+</mo><mn>4</mn><mi>i</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3 + 4i)(1 + i)</annotation></semantics></math>：两个模是 5 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>2</mn></msqrt><annotation encoding="application/x-tex">\sqrt{2}</annotation></semantics></math>，乘积的模是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>7.07</mn></mrow><annotation encoding="application/x-tex">5\sqrt{2} = 7.07</annotation></semantics></math>；直接展开得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mo>+</mo><mn>7</mn><mi>i</mi></mrow><annotation encoding="application/x-tex">-1 + 7i</annotation></semantics></math>，模确实是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>50</mn></msqrt><mo>=</mo><mn>7.07</mn></mrow><annotation encoding="application/x-tex">\sqrt{50} = 7.07</annotation></semantics></math>。</p>
+<p><strong>欧拉公式为什么成立</strong>。把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mi>x</mi></msup><annotation encoding="application/x-tex">e^{x}</annotation></semantics></math> 的泰勒展开式（<a href="math01.html">数学 1</a>）里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mi>θ</mi></mrow><annotation encoding="application/x-tex">i\theta</annotation></semantics></math>，再利用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>i</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">i^2 = -1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>i</mi><mn>3</mn></msup><mo>=</mo><mi>−</mi><mi>i</mi></mrow><annotation encoding="application/x-tex">i^3 = -i</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>i</mi><mn>4</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">i^4 = 1</annotation></semantics></math> 整理：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>i</mi><mi>θ</mi></mrow></msup><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mfrac><msup><mi>θ</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo>+</mo><mfrac><msup><mi>θ</mi><mn>4</mn></msup><mn>24</mn></mfrac><mo>−</mo><mi>⋯</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>i</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo>−</mo><mfrac><msup><mi>θ</mi><mn>3</mn></msup><mn>6</mn></mfrac><mo>+</mo><mi>⋯</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">e^{i\theta} = \left(1 - \frac{\theta^2}{2} + \frac{\theta^4}{24} - \cdots\right) + i\left(\theta - \frac{\theta^3}{6} + \cdots\right)</annotation></semantics></math></p>
+<p>第一个括号是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mi>θ</mi></mrow><annotation encoding="application/x-tex">\cos\theta</annotation></semantics></math> 的展开式，第二个是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>θ</mi></mrow><annotation encoding="application/x-tex">\sin\theta</annotation></semantics></math> 的。几何上，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>i</mi><mi>θ</mi></mrow></msup><annotation encoding="application/x-tex">e^{i\theta}</annotation></semantics></math> 是单位圆上角度为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> 的点，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> 增大时它绕着圆转。<strong>指数是实数时，指数函数描述增长或衰减；指数是虚数时，它描述旋转。</strong> 下一节的振荡解就来自这里。</p>
+<h3 id="6-二阶常系数线性方程">6. 二阶常系数线性方程</h3>
+<p>形式是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mspace width="0.167em"></mspace><msup><mi>y</mi><mo>″</mo></msup><mo>+</mo><mi>b</mi><mspace width="0.167em"></mspace><msup><mi>y</mi><mo>′</mo></msup><mo>+</mo><mi>c</mi><mspace width="0.167em"></mspace><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\,y&#39;&#39; + b\,y&#39; + c\,y = 0</annotation></semantics></math>。</p>
+<p><strong>解法</strong>：猜解的形式为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>m</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y = e^{mt}</annotation></semantics></math>。代入后 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>′</mo></msup><mo>=</mo><mi>m</mi><msup><mi>e</mi><mrow><mi>m</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y&#39; = m e^{mt}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>″</mo></msup><mo>=</mo><msup><mi>m</mi><mn>2</mn></msup><msup><mi>e</mi><mrow><mi>m</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y&#39;&#39; = m^2 e^{mt}</annotation></semantics></math>，约去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>m</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{mt}</annotation></semantics></math>，得到<strong>特征方程</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mspace width="0.167em"></mspace><msup><mi>m</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mspace width="0.167em"></mspace><mi>m</mi><mo>+</mo><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\,m^2 + b\,m + c = 0</annotation></semantics></math></p>
+<p>这是一个一元二次方程，根的情况决定通解的形式：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>判别式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">b^2 - 4ac</annotation></semantics></math></th>
+<th>根</th>
+<th>通解</th>
+<th>行为</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>大于 0</td>
+<td>两个不同的实根 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mn>1</mn></msub><annotation encoding="application/x-tex">m_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mn>2</mn></msub><annotation encoding="application/x-tex">m_2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msup><mi>e</mi><mrow><msub><mi>m</mi><mn>1</mn></msub><mi>t</mi></mrow></msup><mo>+</mo><mi>B</mi><msup><mi>e</mi><mrow><msub><mi>m</mi><mn>2</mn></msub><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">A e^{m_1 t} + B e^{m_2 t}</annotation></semantics></math></td>
+<td>指数增长或衰减</td>
+</tr>
+<tr>
+<td>等于 0</td>
+<td>重根 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>m</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">(A + Bt)\,e^{mt}</annotation></semantics></math></td>
+<td></td>
+</tr>
+<tr>
+<td>小于 0</td>
+<td>一对共轭复根 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>±</mo><mi>β</mi><mi>i</mi></mrow><annotation encoding="application/x-tex">\alpha \pm \beta i</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>α</mi><mi>t</mi></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mi>β</mi><mi>t</mi><mo>+</mo><mi>B</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>β</mi><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">e^{\alpha t}(A\cos\beta t + B\sin\beta t)</annotation></semantics></math></td>
+<td>振荡，振幅按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>α</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{\alpha t}</annotation></semantics></math> 变化</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>例一</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>″</mo></msup><mo>−</mo><mn>3</mn><msup><mi>y</mi><mo>′</mo></msup><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&#39;&#39; - 3y&#39; + 2y = 0</annotation></semantics></math>。特征方程 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>m</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn><mi>m</mi><mo>+</mo><mn>2</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m^2 - 3m + 2 = 0</annotation></semantics></math>，根为 1 和 2，通解 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>A</mi><msup><mi>e</mi><mi>t</mi></msup><mo>+</mo><mi>B</mi><msup><mi>e</mi><mrow><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y = A e^{t} + B e^{2t}</annotation></semantics></math>。</p>
+<p>加上初始条件 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y(0) = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&#39;(0) = 0</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>+</mo><mi>B</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">A + B = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>+</mo><mn>2</mn><mi>B</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">A + 2B = 0</annotation></semantics></math>，解得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">A = 2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">B = -1</annotation></semantics></math>，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><msup><mi>e</mi><mi>t</mi></msup><mo>−</mo><msup><mi>e</mi><mrow><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y = 2e^{t} - e^{2t}</annotation></semantics></math>。</p>
+<p><strong>例二</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>″</mo></msup><mo>+</mo><mn>4</mn><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&#39;&#39; + 4y = 0</annotation></semantics></math>。特征方程 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>m</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m^2 + 4 = 0</annotation></semantics></math>，根为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>2</mn><mi>i</mi></mrow><annotation encoding="application/x-tex">\pm 2i</annotation></semantics></math>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\alpha = 0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\beta = 2</annotation></semantics></math>），通解 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>A</mi><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mn>2</mn><mi>t</mi><mo>+</mo><mi>B</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mn>2</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">y = A\cos 2t + B\sin 2t</annotation></semantics></math>，是不衰减的振荡。</p>
+<p><strong>例三</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>″</mo></msup><mo>−</mo><mn>4</mn><msup><mi>y</mi><mo>′</mo></msup><mo>+</mo><mn>4</mn><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&#39;&#39; - 4y&#39; + 4y = 0</annotation></semantics></math>。特征方程 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>2</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(m - 2)^2 = 0</annotation></semantics></math>，重根 2，通解 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mi>t</mi><mo stretchy="false" form="postfix">)</mo><msup><mi>e</mi><mrow><mn>2</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y = (A + Bt)e^{2t}</annotation></semantics></math>。</p>
+<p><strong>为什么猜 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>m</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{mt}</annotation></semantics></math></strong>。方程 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><msup><mi>y</mi><mo>″</mo></msup><mo>+</mo><mi>b</mi><msup><mi>y</mi><mo>′</mo></msup><mo>+</mo><mi>c</mi><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">ay&#39;&#39; + by&#39; + cy = 0</annotation></semantics></math> 要求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>y</mi><mo>′</mo></msup><annotation encoding="application/x-tex">y&#39;</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>y</mi><mo>″</mo></msup><annotation encoding="application/x-tex">y&#39;&#39;</annotation></semantics></math> 三者按固定比例相加后互相抵消。要做到这一点，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 求导之后最好还是它自己的倍数，这样三项才是“同一种东西”，可以合并。求导后只差一个倍数的函数，正是指数函数。代进去之后，微分方程就降成了一个关于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 的代数方程。</p>
+<p><strong>三种情形的含义</strong></p>
+<ul>
+<li>两个实根：解是两个指数函数的组合，单调地增长或衰减，不振荡。</li>
+<li>复根 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>±</mo><mi>β</mi><mi>i</mi></mrow><annotation encoding="application/x-tex">\alpha \pm \beta i</annotation></semantics></math>：解是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>α</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{\alpha t}</annotation></semantics></math> 乘以正弦和余弦。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 决定振荡的快慢，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 决定振幅是放大（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\alpha &gt; 0</annotation></semantics></math>）、不变（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\alpha = 0</annotation></semantics></math>）还是衰减（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\alpha &lt; 0</annotation></semantics></math>）。例如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.5</mn><mi>t</mi></mrow></msup><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mn>3</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">y = e^{-0.5t}\cos 3t</annotation></semantics></math> 是一个逐渐平息的振荡。</li>
+<li>重根：两种情形的分界线。</li>
+</ul>
+<p>在时间序列里有完全对应的现象：AR(2) 模型的特征方程有复根时，序列呈现周期性的波动，这是经济周期模型的常见形式（<a href="qa10.html">QA 10</a> 讲的平稳条件，判断的就是特征根的大小）。微分方程和差分方程的这套方法是相通的。</p>
+<h3 id="7-欧拉型方程和永续期权">7. 欧拉型方程和永续期权</h3>
+<p>有一类方程，每一项中自变量的幂次和导数的阶数相同：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mspace width="0.167em"></mspace><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mo>″</mo></msup><mo>+</mo><mi>b</mi><mspace width="0.167em"></mspace><mi>x</mi><mspace width="0.167em"></mspace><msup><mi>y</mi><mo>′</mo></msup><mo>+</mo><mi>c</mi><mspace width="0.167em"></mspace><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\,x^2 y&#39;&#39; + b\,x\,y&#39; + c\,y = 0</annotation></semantics></math></p>
+<p>这叫欧拉型方程。它的解法是猜 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><msup><mi>x</mi><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">y = x^m</annotation></semantics></math>。代入后 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mspace width="0.167em"></mspace><msup><mi>y</mi><mo>′</mo></msup><mo>=</mo><mi>m</mi><msup><mi>x</mi><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">x\,y&#39; = m x^m</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mo>″</mo></msup><mo>=</mo><mi>m</mi><mo stretchy="false" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><msup><mi>x</mi><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">x^2 y&#39;&#39; = m(m-1)x^m</annotation></semantics></math>，约去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>x</mi><mi>m</mi></msup><annotation encoding="application/x-tex">x^m</annotation></semantics></math>，得到关于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 的二次方程。</p>
+<p><strong>应用：永续美式看跌期权</strong>。BSM 偏微分方程（<a href="cqf02.html">专题 2</a>）是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>t</mi></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi>V</mi></mrow><mrow><mi>∂</mi><msup><mi>S</mi><mn>2</mn></msup></mrow></mfrac><mo>+</mo><mi>r</mi><mi>S</mi><mfrac><mrow><mi>∂</mi><mi>V</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac><mo>−</mo><mi>r</mi><mi>V</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{\partial V}{\partial t} + \frac{1}{2}\sigma^2 S^2\frac{\partial^2 V}{\partial S^2} + rS\frac{\partial V}{\partial S} - rV = 0</annotation></semantics></math></p>
+<p>永续期权没有到期日，价值不随时间变化，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>V</mi><mi>/</mi><mi>∂</mi><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\partial V/\partial t = 0</annotation></semantics></math>，方程变成一个常微分方程：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><msup><mi>V</mi><mo>″</mo></msup><mo>+</mo><mi>r</mi><mi>S</mi><mspace width="0.167em"></mspace><msup><mi>V</mi><mo>′</mo></msup><mo>−</mo><mi>r</mi><mi>V</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{1}{2}\sigma^2 S^2 V&#39;&#39; + rS\,V&#39; - rV = 0</annotation></semantics></math></p>
+<p>这正是欧拉型方程。代入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><msup><mi>S</mi><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">V = S^m</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>m</mi><mo stretchy="false" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>r</mi><mi>m</mi><mo>−</mo><mi>r</mi><mo>=</mo><mn>0</mn><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>m</mi><mo>+</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{1}{2}\sigma^2 m(m - 1) + rm - r = 0 \quad\Rightarrow\quad (m - 1)\left(\frac{1}{2}\sigma^2 m + r\right) = 0</annotation></semantics></math></p>
+<p>两个根是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m = 1</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mi>−</mi><mstyle displaystyle="true"><mfrac><mrow><mn>2</mn><mi>r</mi></mrow><msup><mi>σ</mi><mn>2</mn></msup></mfrac></mstyle></mrow><annotation encoding="application/x-tex">m = -\dfrac{2r}{\sigma^2}</annotation></semantics></math>，通解为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>A</mi><mspace width="0.167em"></mspace><mi>S</mi><mo>+</mo><mi>B</mi><mspace width="0.167em"></mspace><msup><mi>S</mi><mrow><mi>−</mi><mn>2</mn><mi>r</mi><mi>/</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow></msup></mrow><annotation encoding="application/x-tex">V(S) = A\,S + B\,S^{-2r/\sigma^2}</annotation></semantics></math></p>
+<p>接下来用边界条件定常数。</p>
+<ul>
+<li>股价很高时看跌期权几乎没有价值，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">V \to 0</annotation></semantics></math>，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">A = 0</annotation></semantics></math>。</li>
+<li>持有人会在股价跌到某个水平 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>S</mi><mo>*</mo></msup><annotation encoding="application/x-tex">S^{*}</annotation></semantics></math> 时行权，此时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>S</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>K</mi><mo>−</mo><msup><mi>S</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">V(S^{*}) = K - S^{*}</annotation></semantics></math>。</li>
+<li>最优的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>S</mi><mo>*</mo></msup><annotation encoding="application/x-tex">S^{*}</annotation></semantics></math> 使期权价值最大，可以证明这等价于价值曲线在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>S</mi><mo>*</mo></msup><annotation encoding="application/x-tex">S^{*}</annotation></semantics></math> 处与行权收益线相切：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>V</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><msup><mi>S</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">V&#39;(S^{*}) = -1</annotation></semantics></math>。</li>
+</ul>
+<p>记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>=</mo><mn>2</mn><mi>r</mi><mi>/</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\gamma = 2r/\sigma^2</annotation></semantics></math>。由后两个条件解出</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>S</mi><mo>*</mo></msup><mo>=</mo><mfrac><mi>γ</mi><mrow><mn>1</mn><mo>+</mo><mi>γ</mi></mrow></mfrac><mspace width="0.167em"></mspace><mi>K</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>V</mi><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo>−</mo><msup><mi>S</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mi>S</mi><msup><mi>S</mi><mo>*</mo></msup></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>−</mi><mi>γ</mi></mrow></msup><mspace width="1.0em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mo>≥</mo><msup><mi>S</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S^{*} = \frac{\gamma}{1 + \gamma}\,K, \qquad V(S) = (K - S^{*})\left(\frac{S}{S^{*}}\right)^{-\gamma}\quad (S \ge S^{*})</annotation></semantics></math></p>
+<p><strong>算例</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">K = 100</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 5\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 20\%</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>=</mo><mn>0.10</mn><mi>/</mi><mn>0.04</mn><mo>=</mo><mn>2.5</mn></mrow><annotation encoding="application/x-tex">\gamma = 0.10/0.04 = 2.5</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>量</th>
+<th>计算</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>最优行权边界 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>S</mi><mo>*</mo></msup><annotation encoding="application/x-tex">S^{*}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>2.5</mn><mi>/</mi><mn>3.5</mn></mrow><annotation encoding="application/x-tex">100\times 2.5/3.5</annotation></semantics></math></td>
+<td>71.43</td>
+</tr>
+<tr>
+<td>边界处的价值</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>71.43</mn></mrow><annotation encoding="application/x-tex">100 - 71.43</annotation></semantics></math></td>
+<td>28.57</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">S = 100</annotation></semantics></math> 时的期权价值</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>28.57</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mi>/</mi><mn>71.43</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>2.5</mn></mrow></msup></mrow><annotation encoding="application/x-tex">28.57\times(100/71.43)^{-2.5}</annotation></semantics></math></td>
+<td>12.32</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">S = 80</annotation></semantics></math> 时的期权价值</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>28.57</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>80</mn><mi>/</mi><mn>71.43</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>2.5</mn></mrow></msup></mrow><annotation encoding="application/x-tex">28.57\times(80/71.43)^{-2.5}</annotation></semantics></math></td>
+<td>21.52（高于立即行权的 20）</td>
+</tr>
+</tbody>
+</table></div>
+<p>验证相切条件：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>V</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><msup><mi>S</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mi>γ</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo>−</mo><msup><mi>S</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo><mi>/</mi><msup><mi>S</mi><mo>*</mo></msup><mo>=</mo><mi>−</mi><mn>2.5</mn><mo>×</mo><mn>28.57</mn><mi>/</mi><mn>71.43</mn><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">V&#39;(S^{*}) = -\gamma\,(K - S^{*})/S^{*} = -2.5\times 28.57/71.43 = -1</annotation></semantics></math>。</p>
+<p>这个例子展示了量化金融里一类典型的做法：把定价问题化成微分方程，求出通解，再用金融含义明确的边界条件定出常数。<a href="vrm14.html">VRM 14</a> 里用二叉树处理美式期权的提前行权，这里是同一个问题能写出公式的特殊情形。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="永续美式看跌期权的价值曲线与行权收益线在行权边界处相切" data-plot="58,616,46,296,50,150" data-x="股价|1|" data-y="2|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0</text>
+<line class="fg-grid" x1="58" y1="250.5" x2="616" y2="250.5"/>
+<text class="fg-tick" x="50" y="254.5" text-anchor="end">10</text>
+<line class="fg-grid" x1="58" y1="205.1" x2="616" y2="205.1"/>
+<text class="fg-tick" x="50" y="209.1" text-anchor="end">20</text>
+<line class="fg-grid" x1="58" y1="159.6" x2="616" y2="159.6"/>
+<text class="fg-tick" x="50" y="163.6" text-anchor="end">30</text>
+<line class="fg-grid" x1="58" y1="114.2" x2="616" y2="114.2"/>
+<text class="fg-tick" x="50" y="118.2" text-anchor="end">40</text>
+<line class="fg-grid" x1="58" y1="68.7" x2="616" y2="68.7"/>
+<text class="fg-tick" x="50" y="72.7" text-anchor="end">50</text>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">50</text>
+<line class="fg-axis" x1="113.8" y1="296" x2="113.8" y2="300"/>
+<text class="fg-tick" x="113.8" y="314" text-anchor="middle">60</text>
+<line class="fg-axis" x1="169.6" y1="296" x2="169.6" y2="300"/>
+<text class="fg-tick" x="169.6" y="314" text-anchor="middle">70</text>
+<line class="fg-axis" x1="225.4" y1="296" x2="225.4" y2="300"/>
+<text class="fg-tick" x="225.4" y="314" text-anchor="middle">80</text>
+<line class="fg-axis" x1="281.2" y1="296" x2="281.2" y2="300"/>
+<text class="fg-tick" x="281.2" y="314" text-anchor="middle">90</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">100</text>
+<line class="fg-axis" x1="392.8" y1="296" x2="392.8" y2="300"/>
+<text class="fg-tick" x="392.8" y="314" text-anchor="middle">110</text>
+<line class="fg-axis" x1="448.6" y1="296" x2="448.6" y2="300"/>
+<text class="fg-tick" x="448.6" y="314" text-anchor="middle">120</text>
+<line class="fg-axis" x1="504.4" y1="296" x2="504.4" y2="300"/>
+<text class="fg-tick" x="504.4" y="314" text-anchor="middle">130</text>
+<line class="fg-axis" x1="560.2" y1="296" x2="560.2" y2="300"/>
+<text class="fg-tick" x="560.2" y="314" text-anchor="middle">140</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">150</text>
+<path class="fg-line fg-s2" d="M58.0,68.7 L60.3,70.6 L62.7,72.5 L65.0,74.4 L67.3,76.3 L69.6,78.2 L72.0,80.1 L74.3,82.0 L76.6,83.9 L78.9,85.8 L81.2,87.7 L83.6,89.6 L85.9,91.5 L88.2,93.3 L90.6,95.2 L92.9,97.1 L95.2,99.0 L97.5,100.9 L99.8,102.8 L102.2,104.7 L104.5,106.6 L106.8,108.5 L109.1,110.4 L111.5,112.3 L113.8,114.2 L116.1,116.1 L118.5,118.0 L120.8,119.9 L123.1,121.8 L125.4,123.7 L127.8,125.5 L130.1,127.4 L132.4,129.3 L134.7,131.2 L137.1,133.1 L139.4,135.0 L141.7,136.9 L144.0,138.8 L146.3,140.7 L148.7,142.6 L151.0,144.5 L153.3,146.4 L155.6,148.3 L158.0,150.2 L160.3,152.1 L162.6,154.0 L165.0,155.8 L167.3,157.7 L169.6,159.6 L171.9,161.5 L174.2,163.4 L176.6,165.3 L178.9,167.2 L181.2,169.1 L183.6,171.0 L185.9,172.9 L188.2,174.8 L190.5,176.7 L192.9,178.6 L195.2,180.5 L197.5,182.4 L199.8,184.3 L202.1,186.2 L204.5,188.0 L206.8,189.9 L209.1,191.8 L211.5,193.7 L213.8,195.6 L216.1,197.5 L218.4,199.4 L220.8,201.3 L223.1,203.2 L225.4,205.1 L227.7,207.0 L230.0,208.9 L232.4,210.8 L234.7,212.7 L237.0,214.6 L239.3,216.5 L241.7,218.3 L244.0,220.2 L246.3,222.1 L248.6,224.0 L251.0,225.9 L253.3,227.8 L255.6,229.7 L258.0,231.6 L260.3,233.5 L262.6,235.4 L264.9,237.3 L267.2,239.2 L269.6,241.1 L271.9,243.0 L274.2,244.9 L276.5,246.8 L278.9,248.7 L281.2,250.5 L283.5,252.4 L285.9,254.3 L288.2,256.2 L290.5,258.1 L292.8,260.0 L295.1,261.9 L297.5,263.8 L299.8,265.7 L302.1,267.6 L304.4,269.5 L306.8,271.4 L309.1,273.3 L311.4,275.2 L313.8,277.1 L316.1,279.0 L318.4,280.8 L320.7,282.7 L323.1,284.6 L325.4,286.5 L327.7,288.4 L330.0,290.3 L332.3,292.2 L334.7,294.1 L337.0,296.0 L339.3,296.0 L341.7,296.0 L344.0,296.0 L346.3,296.0 L348.6,296.0 L350.9,296.0 L353.3,296.0 L355.6,296.0 L357.9,296.0 L360.2,296.0 L362.6,296.0 L364.9,296.0 L367.2,296.0 L369.6,296.0 L371.9,296.0 L374.2,296.0 L376.5,296.0 L378.8,296.0 L381.2,296.0 L383.5,296.0 L385.8,296.0 L388.1,296.0 L390.5,296.0 L392.8,296.0 L395.1,296.0 L397.5,296.0 L399.8,296.0 L402.1,296.0 L404.4,296.0 L406.8,296.0 L409.1,296.0 L411.4,296.0 L413.7,296.0 L416.1,296.0 L418.4,296.0 L420.7,296.0 L423.0,296.0 L425.4,296.0 L427.7,296.0 L430.0,296.0 L432.3,296.0 L434.7,296.0 L437.0,296.0 L439.3,296.0 L441.6,296.0 L444.0,296.0 L446.3,296.0 L448.6,296.0 L450.9,296.0 L453.2,296.0 L455.6,296.0 L457.9,296.0 L460.2,296.0 L462.6,296.0 L464.9,296.0 L467.2,296.0 L469.5,296.0 L471.9,296.0 L474.2,296.0 L476.5,296.0 L478.8,296.0 L481.1,296.0 L483.5,296.0 L485.8,296.0 L488.1,296.0 L490.4,296.0 L492.8,296.0 L495.1,296.0 L497.4,296.0 L499.8,296.0 L502.1,296.0 L504.4,296.0 L506.7,296.0 L509.0,296.0 L511.4,296.0 L513.7,296.0 L516.0,296.0 L518.3,296.0 L520.7,296.0 L523.0,296.0 L525.3,296.0 L527.7,296.0 L530.0,296.0 L532.3,296.0 L534.6,296.0 L536.9,296.0 L539.3,296.0 L541.6,296.0 L543.9,296.0 L546.2,296.0 L548.6,296.0 L550.9,296.0 L553.2,296.0 L555.6,296.0 L557.9,296.0 L560.2,296.0 L562.5,296.0 L564.8,296.0 L567.2,296.0 L569.5,296.0 L571.8,296.0 L574.1,296.0 L576.5,296.0 L578.8,296.0 L581.1,296.0 L583.5,296.0 L585.8,296.0 L588.1,296.0 L590.4,296.0 L592.7,296.0 L595.1,296.0 L597.4,296.0 L599.7,296.0 L602.0,296.0 L604.4,296.0 L606.7,296.0 L609.0,296.0 L611.4,296.0 L613.7,296.0 L616.0,296.0" data-name="立即行权的收益 max(K − S, 0)" data-v="50.00,49.17,48.33,47.50,46.67,45.83,45.00,44.17,43.33,42.50,41.67,40.83,40.00,39.17,38.33,37.50,36.67,35.83,35.00,34.17,33.33,32.50,31.67,30.83,30.00,29.17,28.33,27.50,26.67,25.83,25.00,24.17,23.33,22.50,21.67,20.83,20.00,19.17,18.33,17.50,16.67,15.83,15.00,14.17,13.33,12.50,11.67,10.83,10.00,9.17,8.33,7.50,6.67,5.83,5.00,4.17,3.33,2.50,1.67,0.83,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00"/>
+<path class="fg-line fg-s1" d="M58.0,68.7 L60.3,70.6 L62.7,72.5 L65.0,74.4 L67.3,76.3 L69.6,78.2 L72.0,80.1 L74.3,82.0 L76.6,83.9 L78.9,85.8 L81.2,87.7 L83.6,89.6 L85.9,91.5 L88.2,93.3 L90.6,95.2 L92.9,97.1 L95.2,99.0 L97.5,100.9 L99.8,102.8 L102.2,104.7 L104.5,106.6 L106.8,108.5 L109.1,110.4 L111.5,112.3 L113.8,114.2 L116.1,116.1 L118.5,118.0 L120.8,119.9 L123.1,121.8 L125.4,123.7 L127.8,125.5 L130.1,127.4 L132.4,129.3 L134.7,131.2 L137.1,133.1 L139.4,135.0 L141.7,136.9 L144.0,138.8 L146.3,140.7 L148.7,142.6 L151.0,144.5 L153.3,146.4 L155.6,148.3 L158.0,150.2 L160.3,152.1 L162.6,154.0 L165.0,155.8 L167.3,157.7 L169.6,159.6 L171.9,161.5 L174.2,163.4 L176.6,165.3 L178.9,167.2 L181.2,169.1 L183.6,170.9 L185.9,172.7 L188.2,174.4 L190.5,176.1 L192.9,177.8 L195.2,179.4 L197.5,181.0 L199.8,182.6 L202.1,184.2 L204.5,185.7 L206.8,187.2 L209.1,188.7 L211.5,190.1 L213.8,191.5 L216.1,192.9 L218.4,194.2 L220.8,195.6 L223.1,196.9 L225.4,198.2 L227.7,199.4 L230.0,200.7 L232.4,201.9 L234.7,203.1 L237.0,204.3 L239.3,205.4 L241.7,206.5 L244.0,207.7 L246.3,208.8 L248.6,209.8 L251.0,210.9 L253.3,211.9 L255.6,213.0 L258.0,214.0 L260.3,214.9 L262.6,215.9 L264.9,216.9 L267.2,217.8 L269.6,218.7 L271.9,219.6 L274.2,220.5 L276.5,221.4 L278.9,222.3 L281.2,223.1 L283.5,224.0 L285.9,224.8 L288.2,225.6 L290.5,226.4 L292.8,227.2 L295.1,227.9 L297.5,228.7 L299.8,229.5 L302.1,230.2 L304.4,230.9 L306.8,231.6 L309.1,232.3 L311.4,233.0 L313.8,233.7 L316.1,234.4 L318.4,235.0 L320.7,235.7 L323.1,236.3 L325.4,237.0 L327.7,237.6 L330.0,238.2 L332.3,238.8 L334.7,239.4 L337.0,240.0 L339.3,240.6 L341.7,241.1 L344.0,241.7 L346.3,242.3 L348.6,242.8 L350.9,243.4 L353.3,243.9 L355.6,244.4 L357.9,244.9 L360.2,245.4 L362.6,245.9 L364.9,246.4 L367.2,246.9 L369.6,247.4 L371.9,247.9 L374.2,248.3 L376.5,248.8 L378.8,249.3 L381.2,249.7 L383.5,250.2 L385.8,250.6 L388.1,251.0 L390.5,251.5 L392.8,251.9 L395.1,252.3 L397.5,252.7 L399.8,253.1 L402.1,253.5 L404.4,253.9 L406.8,254.3 L409.1,254.7 L411.4,255.0 L413.7,255.4 L416.1,255.8 L418.4,256.2 L420.7,256.5 L423.0,256.9 L425.4,257.2 L427.7,257.6 L430.0,257.9 L432.3,258.2 L434.7,258.6 L437.0,258.9 L439.3,259.2 L441.6,259.6 L444.0,259.9 L446.3,260.2 L448.6,260.5 L450.9,260.8 L453.2,261.1 L455.6,261.4 L457.9,261.7 L460.2,262.0 L462.6,262.3 L464.9,262.6 L467.2,262.8 L469.5,263.1 L471.9,263.4 L474.2,263.7 L476.5,263.9 L478.8,264.2 L481.1,264.5 L483.5,264.7 L485.8,265.0 L488.1,265.2 L490.4,265.5 L492.8,265.7 L495.1,266.0 L497.4,266.2 L499.8,266.5 L502.1,266.7 L504.4,266.9 L506.7,267.2 L509.0,267.4 L511.4,267.6 L513.7,267.8 L516.0,268.1 L518.3,268.3 L520.7,268.5 L523.0,268.7 L525.3,268.9 L527.7,269.1 L530.0,269.3 L532.3,269.6 L534.6,269.8 L536.9,270.0 L539.3,270.2 L541.6,270.4 L543.9,270.5 L546.2,270.7 L548.6,270.9 L550.9,271.1 L553.2,271.3 L555.6,271.5 L557.9,271.7 L560.2,271.9 L562.5,272.0 L564.8,272.2 L567.2,272.4 L569.5,272.6 L571.8,272.7 L574.1,272.9 L576.5,273.1 L578.8,273.2 L581.1,273.4 L583.5,273.6 L585.8,273.7 L588.1,273.9 L590.4,274.0 L592.7,274.2 L595.1,274.4 L597.4,274.5 L599.7,274.7 L602.0,274.8 L604.4,275.0 L606.7,275.1 L609.0,275.2 L611.4,275.4 L613.7,275.5 L616.0,275.7" data-name="永续美式看跌期权的价值" data-v="50.00,49.17,48.33,47.50,46.67,45.83,45.00,44.17,43.33,42.50,41.67,40.83,40.00,39.17,38.33,37.50,36.67,35.83,35.00,34.17,33.33,32.50,31.67,30.83,30.00,29.17,28.33,27.53,26.75,26.01,25.29,24.60,23.94,23.30,22.69,22.09,21.52,20.97,20.44,19.93,19.43,18.96,18.50,18.05,17.62,17.20,16.80,16.41,16.03,15.67,15.31,14.97,14.64,14.32,14.01,13.70,13.41,13.13,12.85,12.58,12.32,12.07,11.82,11.58,11.35,11.12,10.91,10.69,10.48,10.28,10.09,9.89,9.71,9.53,9.35,9.18,9.01,8.85,8.69,8.53,8.38,8.23,8.09,7.95,7.81,7.68,7.55,7.42,7.29,7.17,7.05,6.94,6.82,6.71,6.60,6.50,6.39,6.29,6.19,6.10,6.00,5.91,5.82,5.73,5.64,5.56,5.47,5.39,5.31,5.23,5.16,5.08,5.01,4.94,4.87,4.80,4.73,4.66,4.60,4.53,4.47"/>
+<circle class="fg-dot fg-f1" cx="177.6" cy="166.1" r="5"><title>行权边界 S* = 71.43：两条线在这里相切</title></circle>
+<text class="fg-lab" x="189.6" y="156.1" text-anchor="start">行权边界 S* = 71.43：两条线在这里相切</text>
+<circle class="fg-dot fg-f1" cx="337.0" cy="240.0" r="5"><title>S = 100 时价值 12.32，立即行权只得 0</title></circle>
+<text class="fg-lab" x="347.0" y="230.0" text-anchor="start">S = 100 时价值 12.32，立即行权只得 0</text>
+<line class="fg-line fg-s2" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">立即行权的收益 max(K − S, 0)</text>
+<line class="fg-line fg-s1" x1="282" y1="12" x2="300" y2="12"/>
+<text class="fg-lab" x="306" y="16">永续美式看跌期权的价值</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">股价 S</text>
+<text class="fg-tick" x="8" y="34">价值</text>
+</svg>
+<figcaption>图 3　永续美式看跌期权（K = 100，r = 5%，σ = 20%）。橙线是立即行权的收益，蓝线是期权的价值。在行权边界 S* = 71.43 处两条线相切；股价高于边界时，期权价值高于行权收益，应当继续持有。</figcaption>
+</figure>
+<p><strong>从图上理解边界条件</strong></p>
+<ul>
+<li>股价高于 71.43 时，蓝线在橙线上方，继续持有比立即行权划算，多出来的部分是等待的价值。</li>
+<li>股价跌到 71.43 时，两条线汇合，应当行权。行权后拿到的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><mi>S</mi></mrow><annotation encoding="application/x-tex">K - S</annotation></semantics></math> 可以存起来赚利息，再等下去反而亏了利息。</li>
+<li>两条线是平滑地接上的，没有折角。这叫<strong>平滑粘贴条件</strong>（smooth pasting），就是正文里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>V</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><msup><mi>S</mi><mo>*</mo></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">V&#39;(S^{*}) = -1</annotation></semantics></math>。直观的理由是：如果接口处有折角，持有人稍微调整一下行权的位置，就能让期权更值钱，说明原来的位置不是最优的。</li>
+</ul>
+<p><strong>三个参数怎样影响行权边界</strong>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>S</mi><mo>*</mo></msup><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>γ</mi><mrow><mn>1</mn><mo>+</mo><mi>γ</mi></mrow></mfrac></mstyle><mi>K</mi></mrow><annotation encoding="application/x-tex">S^{*} = \dfrac{\gamma}{1 + \gamma}K</annotation></semantics></math>，其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>=</mo><mn>2</mn><mi>r</mi><mi>/</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\gamma = 2r/\sigma^2</annotation></semantics></math>。利率越高，早拿到钱越划算，边界越高（越早行权）；波动率越大，等待的价值越高，边界越低（越晚行权）。</p>
+<h3 id="8-偏微分方程初步热传导方程">8. 偏微分方程初步：热传导方程</h3>
+<p>最基本的偏微分方程是热传导方程（也叫扩散方程）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>∂</mi><mi>u</mi></mrow><mrow><mi>∂</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi>u</mi></mrow><mrow><mi>∂</mi><msup><mi>x</mi><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\frac{\partial u}{\partial t} = \frac{1}{2}\frac{\partial^2 u}{\partial x^2}</annotation></semantics></math></p>
+<p>物理上它描述热量怎样从高温处向低温处扩散。它的一个基本解是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>1</mn><msqrt><mrow><mn>2</mn><mi>π</mi><mi>t</mi></mrow></msqrt></mfrac><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><msup><mi>x</mi><mn>2</mn></msup><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">u(x, t) = \frac{1}{\sqrt{2\pi t}}\,e^{-x^2/(2t)}</annotation></semantics></math></p>
+<p>这正是均值为 0、方差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 的正态密度，也就是布朗运动 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>W</mi><mi>t</mi></msub><annotation encoding="application/x-tex">W_t</annotation></semantics></math> 的概率密度。随着 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 增大，这条钟形曲线越来越矮、越来越宽，表示粒子的位置（或者股价的对数）越来越分散。</p>
+<p>可以验证它确实是解：分别算出两边的偏导数。我在点 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0.7</mn></mrow><annotation encoding="application/x-tex">x = 0.7</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>1.3</mn></mrow><annotation encoding="application/x-tex">t = 1.3</annotation></semantics></math> 处用数值差分核对过，两边都等于 −0.06945。</p>
+<p>这个联系非常重要：<strong>随机过程的概率密度满足一个偏微分方程</strong>。CQF 模块 1 里的福克—普朗克方程（Fokker-Planck equation）和柯尔莫哥洛夫方程（Kolmogorov equation）讲的就是这件事。BSM 方程经过变量代换可以化成热传导方程，BSM 公式里出现正态分布函数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>⋅</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(\cdot)</annotation></semantics></math>，根源就在这里。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="热传导方程的基本解：正态密度随时间变矮变宽" data-plot="58,616,46,296,-5,5" data-x="x|2|" data-y="4|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0.0</text>
+<line class="fg-grid" x1="58" y1="237.2" x2="616" y2="237.2"/>
+<text class="fg-tick" x="50" y="241.2" text-anchor="end">0.2</text>
+<line class="fg-grid" x1="58" y1="178.4" x2="616" y2="178.4"/>
+<text class="fg-tick" x="50" y="182.4" text-anchor="end">0.4</text>
+<line class="fg-grid" x1="58" y1="119.5" x2="616" y2="119.5"/>
+<text class="fg-tick" x="50" y="123.5" text-anchor="end">0.6</text>
+<line class="fg-grid" x1="58" y1="60.7" x2="616" y2="60.7"/>
+<text class="fg-tick" x="50" y="64.7" text-anchor="end">0.8</text>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">-5</text>
+<line class="fg-axis" x1="113.8" y1="296" x2="113.8" y2="300"/>
+<text class="fg-tick" x="113.8" y="314" text-anchor="middle">-4</text>
+<line class="fg-axis" x1="169.6" y1="296" x2="169.6" y2="300"/>
+<text class="fg-tick" x="169.6" y="314" text-anchor="middle">-3</text>
+<line class="fg-axis" x1="225.4" y1="296" x2="225.4" y2="300"/>
+<text class="fg-tick" x="225.4" y="314" text-anchor="middle">-2</text>
+<line class="fg-axis" x1="281.2" y1="296" x2="281.2" y2="300"/>
+<text class="fg-tick" x="281.2" y="314" text-anchor="middle">-1</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">0</text>
+<line class="fg-axis" x1="392.8" y1="296" x2="392.8" y2="300"/>
+<text class="fg-tick" x="392.8" y="314" text-anchor="middle">1</text>
+<line class="fg-axis" x1="448.6" y1="296" x2="448.6" y2="300"/>
+<text class="fg-tick" x="448.6" y="314" text-anchor="middle">2</text>
+<line class="fg-axis" x1="504.4" y1="296" x2="504.4" y2="300"/>
+<text class="fg-tick" x="504.4" y="314" text-anchor="middle">3</text>
+<line class="fg-axis" x1="560.2" y1="296" x2="560.2" y2="300"/>
+<text class="fg-tick" x="560.2" y="314" text-anchor="middle">4</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">5</text>
+<path class="fg-line fg-s1" d="M58.0,296.0 L60.3,296.0 L62.6,296.0 L65.0,296.0 L67.3,296.0 L69.6,296.0 L72.0,296.0 L74.3,296.0 L76.6,296.0 L78.9,296.0 L81.3,296.0 L83.6,296.0 L85.9,296.0 L88.2,296.0 L90.5,296.0 L92.9,296.0 L95.2,296.0 L97.5,296.0 L99.8,296.0 L102.2,296.0 L104.5,296.0 L106.8,296.0 L109.2,296.0 L111.5,296.0 L113.8,296.0 L116.1,296.0 L118.4,296.0 L120.8,296.0 L123.1,296.0 L125.4,296.0 L127.8,296.0 L130.1,296.0 L132.4,296.0 L134.7,296.0 L137.1,296.0 L139.4,296.0 L141.7,296.0 L144.0,296.0 L146.3,296.0 L148.7,296.0 L151.0,296.0 L153.3,296.0 L155.6,296.0 L158.0,296.0 L160.3,296.0 L162.6,296.0 L165.0,296.0 L167.3,296.0 L169.6,296.0 L171.9,296.0 L174.2,296.0 L176.6,296.0 L178.9,296.0 L181.2,296.0 L183.6,296.0 L185.9,296.0 L188.2,296.0 L190.5,296.0 L192.8,296.0 L195.2,296.0 L197.5,296.0 L199.8,296.0 L202.2,296.0 L204.5,296.0 L206.8,296.0 L209.1,296.0 L211.5,296.0 L213.8,296.0 L216.1,296.0 L218.4,296.0 L220.7,296.0 L223.1,295.9 L225.4,295.9 L227.7,295.9 L230.1,295.8 L232.4,295.8 L234.7,295.7 L237.0,295.6 L239.3,295.5 L241.7,295.3 L244.0,295.1 L246.3,294.8 L248.7,294.4 L251.0,294.0 L253.3,293.4 L255.6,292.7 L257.9,291.8 L260.3,290.7 L262.6,289.3 L264.9,287.7 L267.2,285.7 L269.6,283.3 L271.9,280.6 L274.2,277.3 L276.6,273.6 L278.9,269.2 L281.2,264.2 L283.5,258.6 L285.9,252.3 L288.2,245.2 L290.5,237.5 L292.8,229.0 L295.1,219.8 L297.5,210.0 L299.8,199.5 L302.1,188.6 L304.5,177.2 L306.8,165.5 L309.1,153.7 L311.4,141.8 L313.8,130.2 L316.1,118.9 L318.4,108.1 L320.7,98.0 L323.1,88.9 L325.4,80.8 L327.7,74.0 L330.0,68.5 L332.4,64.6 L334.7,62.1 L337.0,61.3 L339.3,62.1 L341.6,64.6 L344.0,68.5 L346.3,74.0 L348.6,80.8 L350.9,88.9 L353.3,98.0 L355.6,108.1 L357.9,118.9 L360.3,130.2 L362.6,141.8 L364.9,153.7 L367.2,165.5 L369.6,177.2 L371.9,188.6 L374.2,199.5 L376.5,210.0 L378.8,219.8 L381.2,229.0 L383.5,237.5 L385.8,245.2 L388.1,252.3 L390.5,258.6 L392.8,264.2 L395.1,269.2 L397.4,273.6 L399.8,277.3 L402.1,280.6 L404.4,283.3 L406.8,285.7 L409.1,287.7 L411.4,289.3 L413.7,290.7 L416.1,291.8 L418.4,292.7 L420.7,293.4 L423.0,294.0 L425.4,294.4 L427.7,294.8 L430.0,295.1 L432.3,295.3 L434.7,295.5 L437.0,295.6 L439.3,295.7 L441.6,295.8 L443.9,295.8 L446.3,295.9 L448.6,295.9 L450.9,295.9 L453.2,296.0 L455.6,296.0 L457.9,296.0 L460.2,296.0 L462.6,296.0 L464.9,296.0 L467.2,296.0 L469.5,296.0 L471.9,296.0 L474.2,296.0 L476.5,296.0 L478.8,296.0 L481.1,296.0 L483.5,296.0 L485.8,296.0 L488.1,296.0 L490.4,296.0 L492.8,296.0 L495.1,296.0 L497.4,296.0 L499.8,296.0 L502.1,296.0 L504.4,296.0 L506.7,296.0 L509.1,296.0 L511.4,296.0 L513.7,296.0 L516.0,296.0 L518.3,296.0 L520.7,296.0 L523.0,296.0 L525.3,296.0 L527.6,296.0 L530.0,296.0 L532.3,296.0 L534.6,296.0 L537.0,296.0 L539.3,296.0 L541.6,296.0 L543.9,296.0 L546.2,296.0 L548.6,296.0 L550.9,296.0 L553.2,296.0 L555.5,296.0 L557.9,296.0 L560.2,296.0 L562.5,296.0 L564.9,296.0 L567.2,296.0 L569.5,296.0 L571.8,296.0 L574.1,296.0 L576.5,296.0 L578.8,296.0 L581.1,296.0 L583.5,296.0 L585.8,296.0 L588.1,296.0 L590.4,296.0 L592.8,296.0 L595.1,296.0 L597.4,296.0 L599.7,296.0 L602.0,296.0 L604.4,296.0 L606.7,296.0 L609.0,296.0 L611.3,296.0 L613.7,296.0 L616.0,296.0" data-name="t = 0.25" data-v="0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0001,0.0001,0.0003,0.0005,0.0010,0.0017,0.0031,0.0053,0.0089,0.0144,0.0228,0.0351,0.0524,0.0763,0.1080,0.1486,0.1990,0.2590,0.3280,0.4040,0.4839,0.5638,0.6389,0.7041,0.7548,0.7869,0.7979,0.7869,0.7548,0.7041,0.6389,0.5638,0.4839,0.4040,0.3280,0.2590,0.1990,0.1486,0.1080,0.0763,0.0524,0.0351,0.0228,0.0144,0.0089,0.0053,0.0031,0.0017,0.0010,0.0005,0.0003,0.0001,0.0001,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000"/>
+<path class="fg-line fg-s2" d="M58.0,296.0 L60.3,296.0 L62.6,296.0 L65.0,296.0 L67.3,296.0 L69.6,296.0 L72.0,296.0 L74.3,296.0 L76.6,296.0 L78.9,296.0 L81.3,296.0 L83.6,296.0 L85.9,296.0 L88.2,296.0 L90.5,296.0 L92.9,296.0 L95.2,296.0 L97.5,296.0 L99.8,296.0 L102.2,296.0 L104.5,296.0 L106.8,296.0 L109.2,296.0 L111.5,296.0 L113.8,296.0 L116.1,296.0 L118.4,295.9 L120.8,295.9 L123.1,295.9 L125.4,295.9 L127.8,295.9 L130.1,295.9 L132.4,295.9 L134.7,295.8 L137.1,295.8 L139.4,295.8 L141.7,295.7 L144.0,295.7 L146.3,295.7 L148.7,295.6 L151.0,295.5 L153.3,295.5 L155.6,295.4 L158.0,295.3 L160.3,295.2 L162.6,295.1 L165.0,295.0 L167.3,294.9 L169.6,294.7 L171.9,294.5 L174.2,294.3 L176.6,294.1 L178.9,293.9 L181.2,293.6 L183.6,293.3 L185.9,293.0 L188.2,292.6 L190.5,292.3 L192.8,291.8 L195.2,291.4 L197.5,290.8 L199.8,290.3 L202.2,289.7 L204.5,289.0 L206.8,288.3 L209.1,287.5 L211.5,286.7 L213.8,285.8 L216.1,284.8 L218.4,283.7 L220.7,282.6 L223.1,281.4 L225.4,280.1 L227.7,278.8 L230.1,277.3 L232.4,275.8 L234.7,274.1 L237.0,272.4 L239.3,270.6 L241.7,268.7 L244.0,266.7 L246.3,264.7 L248.7,262.5 L251.0,260.2 L253.3,257.9 L255.6,255.5 L257.9,253.0 L260.3,250.4 L262.6,247.8 L264.9,245.1 L267.2,242.3 L269.6,239.5 L271.9,236.6 L274.2,233.7 L276.6,230.7 L278.9,227.8 L281.2,224.8 L283.5,221.9 L285.9,218.9 L288.2,216.0 L290.5,213.1 L292.8,210.2 L295.1,207.4 L297.5,204.7 L299.8,202.0 L302.1,199.5 L304.5,197.0 L306.8,194.7 L309.1,192.5 L311.4,190.4 L313.8,188.4 L316.1,186.6 L318.4,185.0 L320.7,183.6 L323.1,182.3 L325.4,181.2 L327.7,180.3 L330.0,179.6 L332.4,179.1 L334.7,178.8 L337.0,178.7 L339.3,178.8 L341.6,179.1 L344.0,179.6 L346.3,180.3 L348.6,181.2 L350.9,182.3 L353.3,183.6 L355.6,185.0 L357.9,186.6 L360.3,188.4 L362.6,190.4 L364.9,192.5 L367.2,194.7 L369.6,197.0 L371.9,199.5 L374.2,202.0 L376.5,204.7 L378.8,207.4 L381.2,210.2 L383.5,213.1 L385.8,216.0 L388.1,218.9 L390.5,221.9 L392.8,224.8 L395.1,227.8 L397.4,230.7 L399.8,233.7 L402.1,236.6 L404.4,239.5 L406.8,242.3 L409.1,245.1 L411.4,247.8 L413.7,250.4 L416.1,253.0 L418.4,255.5 L420.7,257.9 L423.0,260.2 L425.4,262.5 L427.7,264.7 L430.0,266.7 L432.3,268.7 L434.7,270.6 L437.0,272.4 L439.3,274.1 L441.6,275.8 L443.9,277.3 L446.3,278.8 L448.6,280.1 L450.9,281.4 L453.2,282.6 L455.6,283.7 L457.9,284.8 L460.2,285.8 L462.6,286.7 L464.9,287.5 L467.2,288.3 L469.5,289.0 L471.9,289.7 L474.2,290.3 L476.5,290.8 L478.8,291.4 L481.1,291.8 L483.5,292.3 L485.8,292.6 L488.1,293.0 L490.4,293.3 L492.8,293.6 L495.1,293.9 L497.4,294.1 L499.8,294.3 L502.1,294.5 L504.4,294.7 L506.7,294.9 L509.1,295.0 L511.4,295.1 L513.7,295.2 L516.0,295.3 L518.3,295.4 L520.7,295.5 L523.0,295.5 L525.3,295.6 L527.6,295.7 L530.0,295.7 L532.3,295.7 L534.6,295.8 L537.0,295.8 L539.3,295.8 L541.6,295.9 L543.9,295.9 L546.2,295.9 L548.6,295.9 L550.9,295.9 L553.2,295.9 L555.5,295.9 L557.9,296.0 L560.2,296.0 L562.5,296.0 L564.9,296.0 L567.2,296.0 L569.5,296.0 L571.8,296.0 L574.1,296.0 L576.5,296.0 L578.8,296.0 L581.1,296.0 L583.5,296.0 L585.8,296.0 L588.1,296.0 L590.4,296.0 L592.8,296.0 L595.1,296.0 L597.4,296.0 L599.7,296.0 L602.0,296.0 L604.4,296.0 L606.7,296.0 L609.0,296.0 L611.3,296.0 L613.7,296.0 L616.0,296.0" data-name="t = 1" data-v="0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0001,0.0001,0.0001,0.0002,0.0003,0.0004,0.0005,0.0006,0.0009,0.0012,0.0015,0.0020,0.0027,0.0034,0.0044,0.0057,0.0072,0.0091,0.0114,0.0142,0.0175,0.0215,0.0262,0.0317,0.0382,0.0455,0.0540,0.0636,0.0743,0.0863,0.0995,0.1139,0.1295,0.1463,0.1640,0.1826,0.2020,0.2219,0.2420,0.2621,0.2819,0.3011,0.3194,0.3365,0.3521,0.3658,0.3774,0.3867,0.3934,0.3976,0.3989,0.3976,0.3934,0.3867,0.3774,0.3658,0.3521,0.3365,0.3194,0.3011,0.2819,0.2621,0.2420,0.2219,0.2020,0.1826,0.1640,0.1463,0.1295,0.1139,0.0995,0.0863,0.0743,0.0636,0.0540,0.0455,0.0382,0.0317,0.0262,0.0215,0.0175,0.0142,0.0114,0.0091,0.0072,0.0057,0.0044,0.0034,0.0027,0.0020,0.0015,0.0012,0.0009,0.0006,0.0005,0.0004,0.0003,0.0002,0.0001,0.0001,0.0001,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000"/>
+<path class="fg-line fg-s3" d="M58.0,293.4 L60.3,293.3 L62.6,293.1 L65.0,293.0 L67.3,292.8 L69.6,292.7 L72.0,292.5 L74.3,292.3 L76.6,292.1 L78.9,292.0 L81.3,291.8 L83.6,291.5 L85.9,291.3 L88.2,291.1 L90.5,290.9 L92.9,290.6 L95.2,290.4 L97.5,290.1 L99.8,289.9 L102.2,289.6 L104.5,289.3 L106.8,289.0 L109.2,288.7 L111.5,288.4 L113.8,288.1 L116.1,287.7 L118.4,287.4 L120.8,287.0 L123.1,286.7 L125.4,286.3 L127.8,285.9 L130.1,285.5 L132.4,285.1 L134.7,284.6 L137.1,284.2 L139.4,283.8 L141.7,283.3 L144.0,282.8 L146.3,282.4 L148.7,281.9 L151.0,281.4 L153.3,280.9 L155.6,280.3 L158.0,279.8 L160.3,279.2 L162.6,278.7 L165.0,278.1 L167.3,277.5 L169.6,277.0 L171.9,276.4 L174.2,275.7 L176.6,275.1 L178.9,274.5 L181.2,273.9 L183.6,273.2 L185.9,272.5 L188.2,271.9 L190.5,271.2 L192.8,270.5 L195.2,269.8 L197.5,269.1 L199.8,268.4 L202.2,267.7 L204.5,267.0 L206.8,266.3 L209.1,265.6 L211.5,264.8 L213.8,264.1 L216.1,263.4 L218.4,262.6 L220.7,261.9 L223.1,261.2 L225.4,260.4 L227.7,259.7 L230.1,258.9 L232.4,258.2 L234.7,257.5 L237.0,256.7 L239.3,256.0 L241.7,255.3 L244.0,254.5 L246.3,253.8 L248.7,253.1 L251.0,252.4 L253.3,251.7 L255.6,251.0 L257.9,250.3 L260.3,249.7 L262.6,249.0 L264.9,248.4 L267.2,247.7 L269.6,247.1 L271.9,246.5 L274.2,245.9 L276.6,245.3 L278.9,244.8 L281.2,244.2 L283.5,243.7 L285.9,243.2 L288.2,242.7 L290.5,242.2 L292.8,241.8 L295.1,241.3 L297.5,240.9 L299.8,240.5 L302.1,240.1 L304.5,239.8 L306.8,239.4 L309.1,239.1 L311.4,238.9 L313.8,238.6 L316.1,238.4 L318.4,238.1 L320.7,238.0 L323.1,237.8 L325.4,237.6 L327.7,237.5 L330.0,237.4 L332.4,237.4 L334.7,237.3 L337.0,237.3 L339.3,237.3 L341.6,237.4 L344.0,237.4 L346.3,237.5 L348.6,237.6 L350.9,237.8 L353.3,238.0 L355.6,238.1 L357.9,238.4 L360.3,238.6 L362.6,238.9 L364.9,239.1 L367.2,239.4 L369.6,239.8 L371.9,240.1 L374.2,240.5 L376.5,240.9 L378.8,241.3 L381.2,241.8 L383.5,242.2 L385.8,242.7 L388.1,243.2 L390.5,243.7 L392.8,244.2 L395.1,244.8 L397.4,245.3 L399.8,245.9 L402.1,246.5 L404.4,247.1 L406.8,247.7 L409.1,248.4 L411.4,249.0 L413.7,249.7 L416.1,250.3 L418.4,251.0 L420.7,251.7 L423.0,252.4 L425.4,253.1 L427.7,253.8 L430.0,254.5 L432.3,255.3 L434.7,256.0 L437.0,256.7 L439.3,257.5 L441.6,258.2 L443.9,258.9 L446.3,259.7 L448.6,260.4 L450.9,261.2 L453.2,261.9 L455.6,262.6 L457.9,263.4 L460.2,264.1 L462.6,264.8 L464.9,265.6 L467.2,266.3 L469.5,267.0 L471.9,267.7 L474.2,268.4 L476.5,269.1 L478.8,269.8 L481.1,270.5 L483.5,271.2 L485.8,271.9 L488.1,272.5 L490.4,273.2 L492.8,273.9 L495.1,274.5 L497.4,275.1 L499.8,275.7 L502.1,276.4 L504.4,277.0 L506.7,277.5 L509.1,278.1 L511.4,278.7 L513.7,279.2 L516.0,279.8 L518.3,280.3 L520.7,280.9 L523.0,281.4 L525.3,281.9 L527.6,282.4 L530.0,282.8 L532.3,283.3 L534.6,283.8 L537.0,284.2 L539.3,284.6 L541.6,285.1 L543.9,285.5 L546.2,285.9 L548.6,286.3 L550.9,286.7 L553.2,287.0 L555.5,287.4 L557.9,287.7 L560.2,288.1 L562.5,288.4 L564.9,288.7 L567.2,289.0 L569.5,289.3 L571.8,289.6 L574.1,289.9 L576.5,290.1 L578.8,290.4 L581.1,290.6 L583.5,290.9 L585.8,291.1 L588.1,291.3 L590.4,291.5 L592.8,291.8 L595.1,292.0 L597.4,292.1 L599.7,292.3 L602.0,292.5 L604.4,292.7 L606.7,292.8 L609.0,293.0 L611.3,293.1 L613.7,293.3 L616.0,293.4" data-name="t = 4" data-v="0.0088,0.0097,0.0108,0.0119,0.0131,0.0144,0.0159,0.0174,0.0191,0.0209,0.0228,0.0248,0.0270,0.0293,0.0318,0.0344,0.0372,0.0401,0.0431,0.0464,0.0497,0.0533,0.0570,0.0608,0.0648,0.0689,0.0731,0.0775,0.0820,0.0866,0.0913,0.0961,0.1010,0.1059,0.1109,0.1159,0.1210,0.1260,0.1310,0.1360,0.1410,0.1458,0.1506,0.1552,0.1597,0.1641,0.1683,0.1723,0.1760,0.1796,0.1829,0.1859,0.1887,0.1912,0.1933,0.1952,0.1967,0.1979,0.1988,0.1993,0.1995,0.1993,0.1988,0.1979,0.1967,0.1952,0.1933,0.1912,0.1887,0.1859,0.1829,0.1796,0.1760,0.1723,0.1683,0.1641,0.1597,0.1552,0.1506,0.1458,0.1410,0.1360,0.1310,0.1260,0.1210,0.1159,0.1109,0.1059,0.1010,0.0961,0.0913,0.0866,0.0820,0.0775,0.0731,0.0689,0.0648,0.0608,0.0570,0.0533,0.0497,0.0464,0.0431,0.0401,0.0372,0.0344,0.0318,0.0293,0.0270,0.0248,0.0228,0.0209,0.0191,0.0174,0.0159,0.0144,0.0131,0.0119,0.0108,0.0097,0.0088"/>
+<text class="fg-lab" x="368.1" y="78.4" text-anchor="start">t = 0.25：又高又窄</text>
+<text class="fg-lab" x="403.6" y="207.8" text-anchor="start">t = 1</text>
+<text class="fg-lab" x="508.4" y="263.0" text-anchor="start">t = 4：又矮又宽</text>
+<line class="fg-line fg-s1" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">t = 0.25</text>
+<line class="fg-line fg-s2" x1="158" y1="12" x2="176" y2="12"/>
+<text class="fg-lab" x="182" y="16">t = 1</text>
+<line class="fg-line fg-s3" x1="237" y1="12" x2="255" y2="12"/>
+<text class="fg-lab" x="261" y="16">t = 4</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">位置 x</text>
+<text class="fg-tick" x="8" y="34">概率密度</text>
+</svg>
+<figcaption>图 4　热传导方程的基本解在三个时刻的形状，也就是布朗运动在 t = 0.25、1、4 时的概率密度。时间越长，曲线越矮越宽，曲线下的面积始终是 1。</figcaption>
+</figure>
+<p><strong>为什么这个方程描述扩散</strong>。方程右边的二阶导数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi>u</mi><mi>/</mi><mi>∂</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\partial^2 u/\partial x^2</annotation></semantics></math> 衡量的是：这一点的值，比两侧邻居的平均值低多少（向上弯则低，向下弯则高）。所以方程的意思是：</p>
+<ul>
+<li>比邻居平均值高的地方（峰顶，曲线向下弯），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 随时间下降。</li>
+<li>比邻居平均值低的地方（两侧的尾部，曲线向上弯），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 随时间上升。</li>
+</ul>
+<p>结果就是高处被削平、低处被填高，分布越来越均匀。热量从热的地方流向冷的地方是这样，粒子从密集的地方散开也是这样。</p>
+<p><strong>和布朗运动的关系</strong>。图 4 的三条曲线分别是方差为 0.25、1、4 的正态密度，标准差是 0.5、1、2。时间变成 4 倍，宽度只变成 2 倍，这正是“标准差与时间的平方根成正比”（<a href="cqf01.html">专题 1</a>）。一个随机游走的粒子，它位置的概率分布随时间这样散开；而描述这个散开过程的，是一个完全确定的偏微分方程。<strong>随机过程的统计规律可以用确定性的方程来刻画</strong>，这是量化金融能用偏微分方程给期权定价的根本原因。</p>
+<h2 id="常见误区">常见误区</h2>
+<ol type="1">
+<li><strong>解出通解就停下。</strong> 通解里有任意常数，必须用初始条件或边界条件定出来，才是问题的答案。</li>
+<li><strong>分离变量后忘了加积分常数。</strong> 常数要在积分那一步就加上，否则会漏掉一族解。</li>
+<li><strong>把回归速度和半衰期的关系记反。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>κ</mi><annotation encoding="application/x-tex">\kappa</annotation></semantics></math> 越大，回归越快，半衰期 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>2</mn><mi>/</mi><mi>κ</mi></mrow><annotation encoding="application/x-tex">\ln 2/\kappa</annotation></semantics></math> 越短。</li>
+<li><strong>特征方程出现复根就以为方程没有解。</strong> 复根对应的是振荡的实数解 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>α</mi><mi>t</mi></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mi>β</mi><mi>t</mi><mo>+</mo><mi>B</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>β</mi><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">e^{\alpha t}(A\cos\beta t + B\sin\beta t)</annotation></semantics></math>。</li>
+<li><strong>重根时只写一个解。</strong> 重根时通解是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mi>t</mi><mo stretchy="false" form="postfix">)</mo><msup><mi>e</mi><mrow><mi>m</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">(A + Bt)e^{mt}</annotation></semantics></math>，多出来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>m</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">t\,e^{mt}</annotation></semantics></math> 不能漏。</li>
+<li><strong>把欧拉型方程当成常系数方程，去猜 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>m</mi><mi>x</mi></mrow></msup><annotation encoding="application/x-tex">e^{mx}</annotation></semantics></math>。</strong> 系数里有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> 时，要猜 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>x</mi><mi>m</mi></msup><annotation encoding="application/x-tex">x^m</annotation></semantics></math>。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 函数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">y(t)</annotation></semantics></math> 满足 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></mstyle><mo>=</mo><mn>0.06</mn><mspace width="0.167em"></mspace><mi>y</mi></mrow><annotation encoding="application/x-tex">\dfrac{dy}{dt} = 0.06\,y</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">y(0) = 100</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">y(5)</annotation></semantics></math> 最接近：</p>
+<ul>
+<li>A. 130.00</li>
+<li>B. 133.82</li>
+<li>C. 134.99</li>
+<li>D. 182.21</li>
+</ul>
+<p><strong>2.</strong> 某价差服从均值回归 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></mstyle><mo>=</mo><mi>κ</mi><mo stretchy="false" form="prefix">(</mo><mi>θ</mi><mo>−</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\dfrac{dx}{dt} = \kappa(\theta - x)</annotation></semantics></math>，回归速度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>κ</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\kappa = 0.5</annotation></semantics></math>（每年）。偏离均值的距离缩小一半所需的时间最接近：</p>
+<ul>
+<li>A. 0.35 年</li>
+<li>B. 0.69 年</li>
+<li>C. 1.39 年</li>
+<li>D. 2.00 年</li>
+</ul>
+<p><strong>3.</strong> 方程 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>″</mo></msup><mo>+</mo><msup><mi>y</mi><mo>′</mo></msup><mo>−</mo><mn>6</mn><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&#39;&#39; + y&#39; - 6y = 0</annotation></semantics></math> 的特征方程的两个根是：</p>
+<ul>
+<li>A. 2 和 3</li>
+<li>B. 2 和 −3</li>
+<li>C. −2 和 3</li>
+<li>D. 1 和 −6</li>
+</ul>
+<p><strong>4.</strong> 复数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>−</mo><mn>12</mn><mi>i</mi></mrow><annotation encoding="application/x-tex">5 - 12i</annotation></semantics></math> 的模是：</p>
+<ul>
+<li>A. 7</li>
+<li>B. 13</li>
+<li>C. 17</li>
+<li>D. 169</li>
+</ul>
+<p><strong>5.</strong> 方程 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>″</mo></msup><mo>+</mo><mn>9</mn><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&#39;&#39; + 9y = 0</annotation></semantics></math> 的通解是：</p>
+<ul>
+<li>A. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msup><mi>e</mi><mrow><mn>3</mn><mi>t</mi></mrow></msup><mo>+</mo><mi>B</mi><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">A e^{3t} + B e^{-3t}</annotation></semantics></math></li>
+<li>B. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mn>3</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">(A + Bt)\,e^{3t}</annotation></semantics></math></li>
+<li>C. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mn>3</mn><mi>t</mi><mo>+</mo><mi>B</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mn>3</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">A\cos 3t + B\sin 3t</annotation></semantics></math></li>
+<li>D. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mn>9</mn><mi>t</mi><mo>+</mo><mi>B</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mn>9</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">A\cos 9t + B\sin 9t</annotation></semantics></math></li>
+</ul>
+<p><strong>6.</strong> 无风险利率为 4%，股票波动率为 40%，股票不付股息。永续美式看跌期权的价值形如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>B</mi><mspace width="0.167em"></mspace><msup><mi>S</mi><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">V = B\,S^{m}</annotation></semantics></math>，其中指数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 等于：</p>
+<ul>
+<li>A. −0.2</li>
+<li>B. −0.5</li>
+<li>C. −1.0</li>
+<li>D. −2.0</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 解为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>100</mn><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mn>0.06</mn><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">y = 100\,e^{0.06t}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>100</mn><mspace width="0.167em"></mspace><msup><mi>e</mi><mn>0.3</mn></msup><mo>=</mo><mn>134.99</mn></mrow><annotation encoding="application/x-tex">y(5) = 100\,e^{0.3} = 134.99</annotation></semantics></math>。A 是单利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">100\times(1 + 0.3)</annotation></semantics></math>；B 是按年复利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><msup><mn>1.06</mn><mn>5</mn></msup></mrow><annotation encoding="application/x-tex">100\times 1.06^5</annotation></semantics></math>；D 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mspace width="0.167em"></mspace><msup><mi>e</mi><mn>0.6</mn></msup></mrow><annotation encoding="application/x-tex">100\,e^{0.6}</annotation></semantics></math>，把时间多算了一倍。</p>
+<p><strong>2. C。</strong> 半衰期 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>2</mn><mi>/</mi><mi>κ</mi><mo>=</mo><mn>0.693</mn><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>1.39</mn></mrow><annotation encoding="application/x-tex">= \ln 2/\kappa = 0.693/0.5 = 1.39</annotation></semantics></math> 年。B 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">\ln 2</annotation></semantics></math>，漏了除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>κ</mi><annotation encoding="application/x-tex">\kappa</annotation></semantics></math>；A 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>2</mn><mo>×</mo><mi>κ</mi></mrow><annotation encoding="application/x-tex">\ln 2\times\kappa</annotation></semantics></math>，把关系弄反了；D 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>κ</mi></mrow><annotation encoding="application/x-tex">1/\kappa</annotation></semantics></math>，那是偏离缩小到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>e</mi></mrow><annotation encoding="application/x-tex">1/e</annotation></semantics></math>（约 37%）所需的时间。</p>
+<p><strong>3. B。</strong> 特征方程 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>m</mi><mn>2</mn></msup><mo>+</mo><mi>m</mi><mo>−</mo><mn>6</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m^2 + m - 6 = 0</annotation></semantics></math>，分解为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>m</mi><mo>+</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(m - 2)(m + 3) = 0</annotation></semantics></math>，根为 2 和 −3。C 把符号弄反了，对应的是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>″</mo></msup><mo>−</mo><msup><mi>y</mi><mo>′</mo></msup><mo>−</mo><mn>6</mn><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&#39;&#39; - y&#39; - 6y = 0</annotation></semantics></math>。</p>
+<p><strong>4. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>+</mo><msup><mn>12</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>169</mn></msqrt><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">\sqrt{5^2 + 12^2} = \sqrt{169} = 13</annotation></semantics></math>。D 没有开平方；A 和 C 分别是实部、虚部绝对值的差与和。</p>
+<p><strong>5. C。</strong> 特征方程 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>m</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m^2 + 9 = 0</annotation></semantics></math>，根为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>3</mn><mi>i</mi></mrow><annotation encoding="application/x-tex">\pm 3i</annotation></semantics></math>，通解是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mn>3</mn><mi>t</mi><mo>+</mo><mi>B</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mn>3</mn><mi>t</mi></mrow><annotation encoding="application/x-tex">A\cos 3t + B\sin 3t</annotation></semantics></math>。A 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mo>″</mo></msup><mo>−</mo><mn>9</mn><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y&#39;&#39; - 9y = 0</annotation></semantics></math> 的通解；D 忘了开平方。</p>
+<p><strong>6. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mi>−</mi><mstyle displaystyle="true"><mfrac><mrow><mn>2</mn><mi>r</mi></mrow><msup><mi>σ</mi><mn>2</mn></msup></mfrac></mstyle><mo>=</mo><mi>−</mi><mstyle displaystyle="true"><mfrac><mn>0.08</mn><mn>0.16</mn></mfrac></mstyle><mo>=</mo><mi>−</mi><mn>0.5</mn></mrow><annotation encoding="application/x-tex">m = -\dfrac{2r}{\sigma^2} = -\dfrac{0.08}{0.16} = -0.5</annotation></semantics></math>。A 用的是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mi>r</mi><mi>/</mi><mi>σ</mi></mrow><annotation encoding="application/x-tex">-2r/\sigma</annotation></semantics></math>；C 是把另一个根 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m = 1</annotation></semantics></math> 加了负号；D 是把分子分母颠倒的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mi>r</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">-\sigma^2/(2r)</annotation></semantics></math>。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="math02.html">上一篇：数学 2　积分与多元函数</a><a class="next" href="math04.html">下一篇：数学 4　线性代数</a></nav>
+<footer>页面生成于 2026-12-02 01:09。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

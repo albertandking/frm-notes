@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 18　抵押贷款与抵押贷款支持证券（Mortgages and Mortgage-Backed Securities）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp18.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html" class="current" aria-current="page">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-18-抵押贷款与抵押贷款支持证券mortgages-and-mortgage-backed-securities">FMP 18　抵押贷款与抵押贷款支持证券（Mortgages and Mortgage-Backed Securities）</h1>
+<p>建议用时：3.25 小时（读讲义 120 分钟，做题 75 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>了解住房抵押贷款的主要类型，计算固定利率抵押贷款的月供，拆分每期的利息和本金。</li>
+<li>理解提前还款（prepayment）的来源和影响因素，掌握 SMM、CPR 和 PSA 基准之间的换算。</li>
+<li>说明证券化的过程，以及过手证券（pass-through）的现金流、加权平均票息（WAC）和加权平均期限（WAM）。</li>
+<li>了解机构 MBS 的交易方式：TBA 市场、指定资产池和美元滚动交易（dollar roll）。</li>
+<li>理解 CMO 的分层结构（顺序偿付、PAC 与支持层），以及纯利息证券（IO）和纯本金证券（PO）对利率的不同反应。</li>
+<li>解释提前还款风险（收缩风险和延展风险）与负凸性。</li>
+<li>说明用蒙特卡洛模拟给 MBS 估值的步骤，以及期权调整利差（OAS）的含义。</li>
+</ol>
+<p>考试重点是月供和摊还的计算、SMM 与 CPR 的换算、PSA 基准、提前还款对各类证券的影响（尤其是 IO 和 PO 的方向），以及 OAS 的概念。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：住房贷款的借款人可以随时提前还钱，所以用这些贷款做成的证券，每个月能收回多少本金事先并不知道。这一章从一笔贷款的现金流讲起，再讲提前还款怎样度量、贷款怎样变成证券、风险怎样切分、证券怎样估值。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一笔房贷每月还多少，其中多少是本金</td>
+<td>住房抵押贷款（第 1 节）和月供的计算（第 2 节）</td>
+</tr>
+<tr>
+<td>借款人提前还钱有多快，用什么尺子量</td>
+<td>提前还款（第 3 节）</td>
+</tr>
+<tr>
+<td>贷款怎样变成证券，怎样交易</td>
+<td>证券化和过手证券（第 4 节）、机构 MBS 的交易（第 5 节）</td>
+</tr>
+<tr>
+<td>提前还款的风险能不能分给不同的投资者</td>
+<td>CMO 及本息分离证券（第 6 节）</td>
+</tr>
+<tr>
+<td>投资者为什么两头吃亏，这种证券怎样估值</td>
+<td>负凸性（第 7 节）和 OAS（第 8 节）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="1-住房抵押贷款">1. 住房抵押贷款</h3>
+<p><strong>抵押贷款</strong>（mortgage）：以房产作抵押的贷款，借款人违约时贷款人可以收回并处置房产。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>分类维度</th>
+<th>类型</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>利率</td>
+<td>固定利率抵押贷款（fixed-rate mortgage，FRM）</td>
+<td>整个期限利率不变，每月还款额相同；美国最常见的是 30 年期和 15 年期</td>
+</tr>
+<tr>
+<td></td>
+<td>可调利率抵押贷款（adjustable-rate mortgage，ARM）</td>
+<td>利率定期按某个指数重设，通常有每次调整的上限和整个期限的上限</td>
+</tr>
+<tr>
+<td>是否符合机构标准</td>
+<td>合规贷款（conforming loan）</td>
+<td>满足房利美、房地美的贷款额度、信用分数、贷款价值比等标准，可以被它们收购并证券化</td>
+</tr>
+<tr>
+<td></td>
+<td>非合规贷款</td>
+<td>金额超过上限的叫大额贷款（jumbo loan）；借款人信用差的叫次级贷款（subprime）</td>
+</tr>
+</tbody>
+</table></div>
+<p>美国住房抵押贷款的两个关键特征：</p>
+<ul>
+<li><strong>分期摊还</strong>（amortizing）：每月还款里既有利息也有本金，到期时本金正好还清。</li>
+<li><strong>可以随时提前还款且一般没有罚金</strong>：借款人持有一个提前还款的期权。</li>
+</ul>
+<p>第二个特征是全章的根源：后面的提前还款度量、负凸性和 OAS 都由它而来。这个期权为什么不会被“最优”地行使，见“深入理解”第 3 节。</p>
+<h3 id="2-月供的计算">2. 月供的计算</h3>
+<p>贷款本金 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>，月利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>（年利率除以 12），期数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>（月），每月还款额：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mi>L</mi><mo>⋅</mo><mfrac><mi>r</mi><mrow><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mi>n</mi></mrow></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">M = L \cdot \frac{r}{1 - (1 + r)^{-n}}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：银行今天借出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>，换来 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 笔等额的月供，公式保证这些月供按月利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 折现后正好等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>。</p>
+<p>每期的拆分：</p>
+<ul>
+<li>利息 = 期初余额 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>×</mi><mspace width="0.222em"></mspace><mi>r</mi></mrow><annotation encoding="application/x-tex">\times\ r</annotation></semantics></math></li>
+<li>本金 = <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> − 利息</li>
+<li>期末余额 = 期初余额 − 本金</li>
+</ul>
+<p>已还 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> 期后的剩余本金（等于剩余 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">n - k</annotation></semantics></math> 期还款的现值）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>B</mi><mi>k</mi></msub><mo>=</mo><mi>M</mi><mo>⋅</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><mi>r</mi></mfrac></mrow><annotation encoding="application/x-tex">B_k = M \cdot \frac{1 - (1 + r)^{-(n-k)}}{r}</annotation></semantics></math></p>
+<p>前期的还款绝大部分是利息，后期绝大部分是本金。</p>
+<p><strong>小例子</strong>：贷款 1000 元，月利率 1%，分 2 期还清，月供是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1000</mn><mo>×</mo><mn>0.01</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mn>1.01</mn><mrow><mi>−</mi><mn>2</mn></mrow></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>507.51</mn></mrow><annotation encoding="application/x-tex">1000 \times 0.01/(1 - 1.01^{-2}) = 507.51</annotation></semantics></math> 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期数</th>
+<th>期初余额</th>
+<th>利息</th>
+<th>本金</th>
+<th>期末余额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1000.00</td>
+<td>10.00</td>
+<td>497.51</td>
+<td>502.49</td>
+</tr>
+<tr>
+<td>2</td>
+<td>502.49</td>
+<td>5.02</td>
+<td>502.49</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>月供不变，余额减少使利息减少，省下的部分都用来还本金。30 年期贷款的摊还表见“深入理解”第 2 节，同类计算见例 1。</p>
+<h3 id="3-提前还款">3. 提前还款</h3>
+<p><strong>提前还款</strong>：借款人在计划还款之外多还的本金，包括全部还清和部分多还。</p>
+<p><strong>来源</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>来源</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>再融资（refinancing）</td>
+<td>市场利率下降后，借新的低利率贷款还掉旧贷款。对利率最敏感，是提前还款波动的主要来源</td>
+</tr>
+<tr>
+<td>住房周转（turnover）</td>
+<td>卖房搬家时还清贷款。与利率关系较弱，有季节性（夏季高）</td>
+</tr>
+<tr>
+<td>违约（default）</td>
+<td>对机构 MBS 的投资者来说，违约贷款由担保机构按面值买回，效果等同于提前还款</td>
+</tr>
+<tr>
+<td>部分提前还款（curtailment）</td>
+<td>借款人多还一部分本金，常见于贷款后期</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：四种来源里主要是再融资紧跟利率变动，后面各节的风险都从它来。</p>
+<p><strong>度量</strong></p>
+<p>单月提前还款率（single monthly mortality，SMM）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>M</mi><mi>M</mi><mo>=</mo><mfrac><mtext mathvariant="normal">当月提前还款额</mtext><mrow><mtext mathvariant="normal">月初余额</mtext><mo>−</mo><mtext mathvariant="normal">当月计划偿还本金</mtext></mrow></mfrac></mrow><annotation encoding="application/x-tex">SMM = \frac{\text{当月提前还款额}}{\text{月初余额} - \text{当月计划偿还本金}}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：计划内要还的本金不算提前还款，所以分母先从月初余额里减掉它。</p>
+<p><strong>小例子</strong>：月初余额 1000 万元，当月计划偿还本金 10 万元，提前还款 9.9 万元。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>M</mi><mi>M</mi><mo>=</mo><mn>9.9</mn><mi>/</mi><mn>990</mn><mo>=</mo><mn>1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">SMM = 9.9/990 = 1\%</annotation></semantics></math>。</p>
+<p>条件提前还款率（conditional prepayment rate，CPR）是年化的 SMM：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>P</mi><mi>R</mi><mo>=</mo><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>S</mi><mi>M</mi><mi>M</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>12</mn></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>S</mi><mi>M</mi><mi>M</mi><mo>=</mo><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>C</mi><mi>P</mi><mi>R</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msup></mrow><annotation encoding="application/x-tex">CPR = 1 - (1 - SMM)^{12},\qquad SMM = 1 - (1 - CPR)^{1/12}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>S</mi><mi>M</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">1 - SMM</annotation></semantics></math> 是一个月后没有被提前还掉的比例，连乘 12 次是一年后剩下的比例，用 1 去减就是一年里被提前还掉的比例。接上例，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>P</mi><mi>R</mi><mo>=</mo><mn>1</mn><mo>−</mo><msup><mn>0.99</mn><mn>12</mn></msup><mo>=</mo><mn>11.36</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">CPR = 1 - 0.99^{12} = 11.36\%</annotation></semantics></math>，比 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>%</mi><mo>×</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">1\% \times 12</annotation></semantics></math> 略小。</p>
+<p><strong>PSA 基准</strong>（Public Securities Association prepayment benchmark）：一条标准的提前还款速度曲线。100% PSA（写作 100 PSA）定义为：</p>
+<ul>
+<li>第 1 个月 CPR 为 0.2%，此后每月增加 0.2%，到第 30 个月达到 6%。</li>
+<li>第 30 个月以后 CPR 保持 6%。</li>
+</ul>
+<p>即前 30 个月 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>P</mi><mi>R</mi><mo>=</mo><mn>6</mn><mi>%</mi><mo>×</mo><mi>t</mi><mi>/</mi><mn>30</mn></mrow><annotation encoding="application/x-tex">CPR = 6\% \times t/30</annotation></semantics></math>。其他速度按倍数缩放：150 PSA 的 CPR 是 100 PSA 的 1.5 倍，50 PSA 是 0.5 倍。月份 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 指贷款的账龄（已发放的月数）。</p>
+<p><strong>怎么读 PSA</strong>：它是一把公用的尺子，“200 PSA”的意思是每个月的 CPR 都是基准曲线的 2 倍。例如账龄 15 个月时，100 PSA 对应 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>P</mi><mi>R</mi><mo>=</mo><mn>0.2</mn><mi>%</mi><mo>×</mo><mn>15</mn><mo>=</mo><mn>3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">CPR = 0.2\% \times 15 = 3\%</annotation></semantics></math>，200 PSA 对应 6%。前 30 个月为什么逐月上升见“深入理解”第 3 节，换算的算例见第 4 节和例 2。</p>
+<h3 id="4-证券化和过手证券">4. 证券化和过手证券</h3>
+<p><strong>证券化</strong>（securitization）：把大量抵押贷款打包成资产池，以池子产生的现金流为支持发行证券，即抵押贷款支持证券（mortgage-backed securities，MBS）。</p>
+<p><strong>它在回答什么</strong>：银行放出一笔长期贷款，资金就被长期占住。把贷款打包卖给投资者，银行拿回资金可以再放贷，投资者得到一种按月收本息的证券。</p>
+<p><strong>参与机构</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>机构</th>
+<th>性质</th>
+<th>担保</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>吉利美（GNMA，Ginnie Mae）</td>
+<td>政府机构</td>
+<td>美国政府的完全信用担保</td>
+</tr>
+<tr>
+<td>房利美（FNMA，Fannie Mae）、房地美（FHLMC，Freddie Mac）</td>
+<td>政府支持企业（GSE），2008 年起由政府接管</td>
+<td>机构自身担保，市场认为有政府的隐性支持</td>
+</tr>
+<tr>
+<td>私人机构</td>
+<td>银行、投行等</td>
+<td>没有政府担保，靠内部信用增级（分层、超额抵押、超额利差）</td>
+</tr>
+</tbody>
+</table></div>
+<p>前两类发行的叫机构 MBS（agency MBS），投资者基本不承担信用风险，承担的是利率风险和提前还款风险。私人机构发行的叫非机构 MBS（non-agency MBS），还有信用风险。</p>
+<p><strong>过手证券</strong>：最简单的 MBS。资产池每月收到的利息、计划本金和提前还款，扣除服务费和担保费后，按比例“穿过”中介直接付给投资者。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">过手利率（pass-through rate）</mtext><mo>=</mo><mtext mathvariant="normal">贷款利率</mtext><mo>−</mo><mtext mathvariant="normal">服务费率</mtext><mo>−</mo><mtext mathvariant="normal">担保费率</mtext></mrow><annotation encoding="application/x-tex">\text{过手利率（pass-through rate）} = \text{贷款利率} - \text{服务费率} - \text{担保费率}</annotation></semantics></math></p>
+<ul>
+<li><strong>加权平均票息</strong>（weighted-average coupon，WAC）：池内各笔贷款的利率按余额加权的平均。</li>
+<li><strong>加权平均期限</strong>（weighted-average maturity，WAM）：池内各笔贷款的剩余期限按余额加权的平均。</li>
+</ul>
+<p>资产池一个月的现金流怎样分配，以及 WAC、WAM 的算例，见“深入理解”第 4 节。</p>
+<h3 id="5-机构-mbs-的交易">5. 机构 MBS 的交易</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方式</th>
+<th>做法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TBA 交易（to-be-announced）</td>
+<td>远期交易。成交时只约定发行机构、期限、票息、面值、价格和结算日，不指定具体的资产池；卖方在结算前 48 小时才通知交付哪些池子。流动性很好</td>
+</tr>
+<tr>
+<td>指定资产池交易（specified pools）</td>
+<td>买卖双方明确约定具体的池子。提前还款特征好的池子（例如贷款余额小、不容易再融资的）要比 TBA 价格高出一个溢价（pay-up）</td>
+</tr>
+</tbody>
+</table></div>
+<p>TBA 的卖方会交付对自己最有利、也就是提前还款特征最差的池子（最便宜可交割），所以 TBA 的价格反映的是最差池子的价值。</p>
+<p><strong>美元滚动交易</strong>：卖出某个月结算的 TBA，同时买入下一个月结算的同类 TBA。相当于用 MBS 作抵押融资一个月，与回购类似，但有两点不同：</p>
+<ul>
+<li>滚动期间的票息和本金归买方（回购中仍归原持有人）。</li>
+<li>买回来的不一定是原来的池子，只需“基本相同”。</li>
+</ul>
+<p>远月价格通常低于近月价格，价差叫 drop，它补偿卖方放弃的那一个月票息。</p>
+<p><strong>这条惯例对价格的影响</strong>：TBA 不指定池子，千差万别的池子才能当作同一种东西来交易，流动性由此而来；代价是买方只能按最差的池子出价。美元滚动交易的算例见“深入理解”第 9 节。</p>
+<h3 id="6-cmo-及本息分离证券">6. CMO 及本息分离证券</h3>
+<p><strong>抵押担保债券</strong>（collateralized mortgage obligation，CMO）：把过手证券的现金流按规则重新分配给若干层级（tranche），造出提前还款风险各不相同的证券。CMO 不能消除提前还款风险，只是在各层之间重新分配。</p>
+<p><strong>它在回答什么</strong>：过手证券的期限说不准，而银行想要短期资产，保险公司和养老金想要长期资产。CMO 把同一个池子收回的本金按先后顺序分给不同的层，各取所需。</p>
+<p><strong>顺序偿付结构</strong>（sequential pay）：各层都收利息，但本金（包括提前还款）先全部付给 A 层，A 层还清后再付给 B 层，依此类推。</p>
+<ul>
+<li>短期层（A）先收本金，期限短，延展风险小。</li>
+<li>长期层在前面各层还清之前不收本金，得到一定的收缩保护。</li>
+</ul>
+<p><strong>计划摊还层</strong>（planned amortization class，PAC）与支持层（support tranche）：</p>
+<ul>
+<li>PAC 层只要实际提前还款速度落在预定区间（PAC 区间，例如 100～250 PSA）之内，就按固定的时间表收本金。</li>
+<li>支持层（也叫伴随层）吸收波动：提前还款快时多收，慢时少收。它的提前还款风险最大，收益率也最高。</li>
+<li>提前还款速度长期超出区间后，支持层被耗尽，PAC 层的保护也会失效。</li>
+</ul>
+<p><strong>这条规则保护的是谁</strong>：保护 PAC 层的投资者，提前还款忽快忽慢的后果由支持层承担。两种结构的算例见“深入理解”第 6 节和例 3。</p>
+<p><strong>本息分离证券</strong>（stripped MBS）</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>纯利息证券（interest-only，IO）</th>
+<th>纯本金证券（principal-only，PO）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>收到什么</td>
+<td>只收利息</td>
+<td>只收本金</td>
+</tr>
+<tr>
+<td>提前还款加快</td>
+<td>本金余额缩小，未来利息减少，价值<strong>下降</strong></td>
+<td>本金回来得更早，价值<strong>上升</strong></td>
+</tr>
+<tr>
+<td>利率下降时</td>
+<td>价值下降（与普通债券相反）</td>
+<td>价值大幅上升</td>
+</tr>
+<tr>
+<td>利率上升时</td>
+<td>提前还款减慢，利息收得更久，价值可能上升</td>
+<td>价值大幅下降</td>
+</tr>
+<tr>
+<td>久期</td>
+<td>可能为负</td>
+<td>很长</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：先看第二行。PO 迟早收回全部本金，回来得越早越好；IO 的利息按剩余本金计算，本金还得越快利息越少。其余各行都由这一行加上“利率下降时提前还款加快”推出来，详见“深入理解”第 7 节。</p>
+<h3 id="7-提前还款风险和负凸性">7. 提前还款风险和负凸性</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风险</th>
+<th>何时发生</th>
+<th>对投资者的影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>收缩风险（contraction risk）</td>
+<td>利率下降，提前还款加快</td>
+<td>本金提前收回，只能以更低的利率再投资；价格上涨受限</td>
+</tr>
+<tr>
+<td>延展风险（extension risk）</td>
+<td>利率上升，提前还款减慢</td>
+<td>资金被锁在低票息的证券里更久；久期变长，价格跌得更多</td>
+</tr>
+</tbody>
+</table></div>
+<p>MBS 的投资者相当于买入一只普通债券，同时向借款人<strong>卖出</strong>了一个提前还款的看涨期权。利率下降时价格上涨受到压制，在价格与收益率的图上曲线向下弯，这就是<strong>负凸性</strong>（negative convexity）。</p>
+<p><strong>怎么读这张表</strong>：两种风险来自同一个期权。借款人总在对自己有利的时候行动：利率低了就提前还，利率高了就不再提前还，投资者两头都吃亏。这与 <a href="fmp17.html">FMP 17</a> 的可赎回债券是同一个道理。带数字的说明和有效久期、有效凸性的算法见“深入理解”第 5 节。</p>
+<h3 id="8-蒙特卡洛估值和期权调整利差">8. 蒙特卡洛估值和期权调整利差</h3>
+<p>MBS 的现金流取决于利率的<strong>路径</strong>（不只是期末水平），所以要用蒙特卡洛模拟估值：</p>
+<ol type="1">
+<li>模拟大量条利率路径（每月的短期利率和再融资利率）。</li>
+<li>在每条路径上，用提前还款模型算出每月的提前还款率，进而算出每月的现金流。</li>
+<li>把每条路径的现金流按该路径上的各期利率<strong>加上一个利差</strong>折现，得到这条路径的现值。</li>
+<li>对所有路径的现值取平均，得到模型价值。</li>
+</ol>
+<p><strong>为什么要走这四步</strong>：普通债券的现金流是固定的，折现一次就够了。MBS 的现金流随利率变化，只好设想很多种利率走势，每一种各算一遍再取平均。模拟的一般做法见 <a href="qa13.html">QA 13</a>。</p>
+<p><strong>期权调整利差</strong>（option-adjusted spread，OAS）：使模型价值等于市场价格的那个利差。</p>
+<ul>
+<li>OAS 是在各条路径的基准利率之上平行加的一个常数利差。</li>
+<li>它已经剔除了提前还款期权的影响，衡量的是扣除期权成本之后投资者得到的补偿。</li>
+<li>其他条件相同，OAS 越大，证券相对越便宜。</li>
+<li>OAS 依赖于利率模型和提前还款模型，模型错了 OAS 就不可靠。</li>
+</ul>
+<p><strong>怎么读 OAS</strong>：它和到期收益率一样是反推出来的。先有市场价格，再去找一个利差，使第 3 步算出的平均现值正好等于这个价格。模型里已经考虑了借款人会提前还款，所以这个利差是扣除期权影响后剩下的补偿。它与静态利差的关系和它的弱点见“深入理解”第 8 节。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么-mbs-值得单独学一章">1. 为什么 MBS 值得单独学一章</h3>
+<p>美国住房抵押贷款的余额有十几万亿美元，MBS 是全球最大的固定收益市场之一。它和普通债券的根本区别在于：<strong>现金流的时间不确定</strong>。一只国债什么时候付多少钱是写死的；一只 MBS 每个月付多少本金，取决于几千个家庭要不要搬家、要不要再融资。而再融资的决定又取决于利率。所以 MBS 的现金流本身是利率的函数，前一章里“现金流固定”的久期和凸性公式都不能直接用。</p>
+<p>2007～2009 年的金融危机也是从这个市场开始的：次级贷款被打包成非机构 MBS，再被重新打包成更复杂的产品，评级模型低估了全国房价同时下跌时违约的相关性，最后引发了系统性危机。本章主要讨论机构 MBS，信用风险基本由担保机构承担，重点在提前还款风险。</p>
+<h3 id="2-月供公式的推导和完整算例">2. 月供公式的推导和完整算例</h3>
+<p><strong>推导</strong>：贷款本金应该等于未来所有月供的现值。月供 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> 连续 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 期，是一个年金：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mfrac><mi>M</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>k</mi></msup></mrow></mfrac><mo>=</mo><mi>M</mi><mo>⋅</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mi>n</mi></mrow></msup></mrow><mi>r</mi></mfrac></mrow><annotation encoding="application/x-tex">L = \sum_{k=1}^{n} \frac{M}{(1 + r)^k} = M \cdot \frac{1 - (1 + r)^{-n}}{r}</annotation></semantics></math></p>
+<p>解出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> 即得公式。注意这里是<strong>按月复利</strong>：年利率 6% 意味着月利率正好是 0.5%。</p>
+<p><strong>算例</strong>：贷款 30 万美元，年利率 6%，30 年（360 个月）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>300</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mfrac><mn>0.005</mn><mrow><mn>1</mn><mo>−</mo><msup><mn>1.005</mn><mrow><mi>−</mi><mn>360</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>798.65</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 美元</mtext></mrow></mrow><annotation encoding="application/x-tex">M = 300\,000 \times \frac{0.005}{1 - 1.005^{-360}} = 1\,798.65 \text{ 美元}</annotation></semantics></math></p>
+<p><strong>前三个月的摊还表</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>月份</th>
+<th>期初余额</th>
+<th>月供</th>
+<th>利息</th>
+<th>本金</th>
+<th>期末余额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>300 000.00</td>
+<td>1 798.65</td>
+<td>1 500.00</td>
+<td>298.65</td>
+<td>299 701.35</td>
+</tr>
+<tr>
+<td>2</td>
+<td>299 701.35</td>
+<td>1 798.65</td>
+<td>1 498.51</td>
+<td>300.14</td>
+<td>299 401.20</td>
+</tr>
+<tr>
+<td>3</td>
+<td>299 401.20</td>
+<td>1 798.65</td>
+<td>1 497.01</td>
+<td>301.65</td>
+<td>299 099.56</td>
+</tr>
+</tbody>
+</table></div>
+<p>第一个月 1 798.65 美元里有 1 500 美元是利息，本金只还了 298.65 美元。本金部分每月增长 0.5%（因为余额减少使利息减少，省下的利息都变成了本金）。</p>
+<p><strong>几个时点的余额</strong>（用剩余还款的现值公式）</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>已还期数</th>
+<th>剩余本金</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60（5 年）</td>
+<td>279 163</td>
+<td>5 年共还了约 10.8 万美元，本金只减少 2.1 万美元</td>
+</tr>
+<tr>
+<td>180（15 年）</td>
+<td>213 147</td>
+<td>时间过半，本金还剩 71%</td>
+</tr>
+<tr>
+<td>359</td>
+<td>1 790</td>
+<td>最后一期：利息 8.95，本金 1 789.70</td>
+</tr>
+</tbody>
+</table></div>
+<p>30 年的利息总额为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mspace width="0.167em"></mspace><mn>798.65</mn><mo>×</mo><mn>360</mn><mo>−</mo><mn>300</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>=</mo><mn>347</mn><mspace width="0.167em"></mspace><mn>515</mn></mrow><annotation encoding="application/x-tex">1\,798.65 \times 360 - 300\,000 = 347\,515</annotation></semantics></math> 美元，超过本金。如果同样的利率改成 15 年期，月供升到 2 531.57 美元，利息总额降到 155 683 美元。</p>
+<p>这张表对理解 MBS 很重要：新贷款的现金流以利息为主，本金余额下降缓慢，所以新发行的 MBS 久期较长；提前还款的金额相对于计划本金往往大得多，是本金现金流的主要部分。</p>
+<h3 id="3-借款人手里的期权">3. 借款人手里的期权</h3>
+<p>借款人可以随时按贷款余额还清贷款，这相当于持有一个以贷款余额为行权价、赎回自己这笔“债券”的美式看涨期权。市场利率下降时，这笔 6% 的贷款作为一只债券的价值高于余额，借款人行权（再融资）。</p>
+<p>和金融市场上的期权不同，借款人并不“最优”地行权：</p>
+<ul>
+<li>有人利率降了很多也不再融资：信用不够、房子贬值导致贷款价值比过高、嫌麻烦、不知道。</li>
+<li>有人利率没降也提前还款：搬家、离婚、去世。</li>
+</ul>
+<p>所以不能用一个纯粹的期权定价模型，而要用根据历史数据建立的<strong>提前还款模型</strong>。常见的影响因素：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>因素</th>
+<th>影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>再融资动机（贷款利率 − 当前市场利率）</td>
+<td>差距越大，提前还款越快；关系是非线性的，超过某个门槛（要覆盖再融资的手续费）后迅速加快</td>
+</tr>
+<tr>
+<td>贷款账龄（seasoning）</td>
+<td>新贷款的提前还款率低，随账龄逐步上升，这就是 PSA 曲线前 30 个月上升的原因</td>
+</tr>
+<tr>
+<td>燃尽效应（burnout）</td>
+<td>一个池子经历过一轮低利率后，容易再融资的人已经走了，剩下的人对利率不敏感。所以同样的利率降幅，第二次引起的提前还款比第一次少</td>
+</tr>
+<tr>
+<td>季节性</td>
+<td>夏季搬家多，提前还款率高</td>
+</tr>
+<tr>
+<td>房价</td>
+<td>房价上涨使借款人更容易再融资和换房；房价下跌则形成“锁定”</td>
+</tr>
+<tr>
+<td>锁定效应（lock-in effect）</td>
+<td>市场利率高于贷款利率时，借款人不愿意卖房换贷，周转率下降</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-smmcpr-和-psa-的算例">4. SMM、CPR 和 PSA 的算例</h3>
+<p><strong>SMM 与 CPR 的换算</strong>。CPR 为 6% 的含义是：按这个速度，一年下来有 6% 的余额会被提前还掉。每个月“存活”的比例是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>S</mi><mi>M</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">1 - SMM</annotation></semantics></math>，12 个月后存活 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>S</mi><mi>M</mi><mi>M</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>12</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mi>C</mi><mi>P</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">(1 - SMM)^{12} = 1 - CPR</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>M</mi><mi>M</mi><mo>=</mo><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.06</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>=</mo><mn>0.5143</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">SMM = 1 - (1 - 0.06)^{1/12} = 0.5143\%</annotation></semantics></math></p>
+<p>注意不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>%</mi><mi>/</mi><mn>12</mn><mo>=</mo><mn>0.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6\% / 12 = 0.5\%</annotation></semantics></math>，因为这是一个复利关系。反过来，SMM 为 1% 时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>P</mi><mi>R</mi><mo>=</mo><mn>1</mn><mo>−</mo><msup><mn>0.99</mn><mn>12</mn></msup><mo>=</mo><mn>11.36</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">CPR = 1 - 0.99^{12} = 11.36\%</annotation></semantics></math>，不是 12%。</p>
+<p><strong>PSA 的换算</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情形</th>
+<th>CPR</th>
+<th>SMM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100 PSA，第 5 个月</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.2</mn><mi>%</mi><mo>×</mo><mn>5</mn><mo>=</mo><mn>1.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.2\% \times 5 = 1.0\%</annotation></semantics></math></td>
+<td>0.0837%</td>
+</tr>
+<tr>
+<td>100 PSA，第 30 个月及以后</td>
+<td>6.0%</td>
+<td>0.5143%</td>
+</tr>
+<tr>
+<td>150 PSA，第 20 个月</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mo>×</mo><mn>0.2</mn><mi>%</mi><mo>×</mo><mn>20</mn><mo>=</mo><mn>6.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.5 \times 0.2\% \times 20 = 6.0\%</annotation></semantics></math></td>
+<td>0.5143%</td>
+</tr>
+<tr>
+<td>200 PSA，第 40 个月</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>6</mn><mi>%</mi><mo>=</mo><mn>12.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2 \times 6\% = 12.0\%</annotation></semantics></math></td>
+<td>1.0596%</td>
+</tr>
+</tbody>
+</table></div>
+<p>步骤总是：先按账龄算 100 PSA 下的 CPR，再乘 PSA 倍数，最后换算成 SMM。</p>
+<p><strong>资产池一个月的现金流</strong>。某过手证券月初余额 1 亿美元，贷款利率（WAC）6%，过手利率 5.5%，剩余期限 300 个月，本月 CPR 为 6%。</p>
+<p>第一步，计划还款：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 亿</mtext></mrow><mo>×</mo><mn>0.005</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mn>1.005</mn><mrow><mi>−</mi><mn>300</mn></mrow></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>644</mn><mspace width="0.167em"></mspace><mn>301</mn></mrow><annotation encoding="application/x-tex">M = 1 \text{ 亿} \times 0.005 / (1 - 1.005^{-300}) = 644\,301</annotation></semantics></math> 美元，其中利息 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 亿</mtext></mrow><mo>×</mo><mn>0.5</mn><mi>%</mi><mo>=</mo><mn>500</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">1 \text{ 亿} \times 0.5\% = 500\,000</annotation></semantics></math>，计划本金 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>144</mn><mspace width="0.167em"></mspace><mn>301</mn></mrow><annotation encoding="application/x-tex">144\,301</annotation></semantics></math>。</p>
+<p>第二步，提前还款：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>M</mi><mi>M</mi><mo>=</mo><mn>0.5143</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">SMM = 0.5143\%</annotation></semantics></math>，提前还款额 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.5143</mn><mi>%</mi><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>−</mo><mn>144</mn><mspace width="0.167em"></mspace><mn>301</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>513</mn><mspace width="0.167em"></mspace><mn>559</mn></mrow><annotation encoding="application/x-tex">= 0.5143\% \times (100\,000\,000 - 144\,301) = 513\,559</annotation></semantics></math> 美元。</p>
+<p>第三步，分配：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>金额（美元）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>付给投资者的利息（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 亿</mtext></mrow><mo>×</mo><mn>5.5</mn><mi>%</mi><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">1 \text{ 亿} \times 5.5\%/12</annotation></semantics></math>）</td>
+<td>458 333</td>
+</tr>
+<tr>
+<td>服务费和担保费（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 亿</mtext></mrow><mo>×</mo><mn>0.5</mn><mi>%</mi><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">1 \text{ 亿} \times 0.5\%/12</annotation></semantics></math>）</td>
+<td>41 667</td>
+</tr>
+<tr>
+<td>计划本金</td>
+<td>144 301</td>
+</tr>
+<tr>
+<td>提前还款</td>
+<td>513 559</td>
+</tr>
+<tr>
+<td>投资者当月收到的现金合计</td>
+<td>1 116 194</td>
+</tr>
+<tr>
+<td>月末余额</td>
+<td>99 342 139</td>
+</tr>
+</tbody>
+</table></div>
+<p>提前还款（51.4 万）是计划本金（14.4 万）的 3.5 倍多。提前还款速度一变，投资者的现金流就大不一样。</p>
+<p><strong>WAC 和 WAM</strong>。一个池子里有三笔贷款：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>贷款</th>
+<th>余额（万美元）</th>
+<th>利率</th>
+<th>剩余期限（月）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>200</td>
+<td>5.5%</td>
+<td>340</td>
+</tr>
+<tr>
+<td>2</td>
+<td>300</td>
+<td>6.0%</td>
+<td>350</td>
+</tr>
+<tr>
+<td>3</td>
+<td>500</td>
+<td>6.5%</td>
+<td>355</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>A</mi><mi>C</mi><mo>=</mo><mfrac><mrow><mn>200</mn><mo>×</mo><mn>5.5</mn><mi>%</mi><mo>+</mo><mn>300</mn><mo>×</mo><mn>6.0</mn><mi>%</mi><mo>+</mo><mn>500</mn><mo>×</mo><mn>6.5</mn><mi>%</mi></mrow><mrow><mn>1</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow></mfrac><mo>=</mo><mn>6.15</mn><mi>%</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>W</mi><mi>A</mi><mi>M</mi><mo>=</mo><mfrac><mrow><mn>200</mn><mo>×</mo><mn>340</mn><mo>+</mo><mn>300</mn><mo>×</mo><mn>350</mn><mo>+</mo><mn>500</mn><mo>×</mo><mn>355</mn></mrow><mrow><mn>1</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow></mfrac><mo>=</mo><mn>350.5</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 个月</mtext></mrow></mrow><annotation encoding="application/x-tex">WAC = \frac{200 \times 5.5\% + 300 \times 6.0\% + 500 \times 6.5\%}{1\,000} = 6.15\%,\quad WAM = \frac{200 \times 340 + 300 \times 350 + 500 \times 355}{1\,000} = 350.5 \text{ 个月}</annotation></semantics></math></p>
+<h3 id="5-负凸性从哪里来">5. 负凸性从哪里来</h3>
+<p>设一只过手证券的票息为 5.5%，目前按面值 100 交易。</p>
+<ul>
+<li><strong>利率下降</strong>：普通债券的价格会明显上涨。但借款人开始再融资，投资者手里的高票息证券被按面值提前还掉，剩余期限缩短。价格涨不动，往往在面值之上不远处就被“压住”。同时久期<strong>变短</strong>。</li>
+<li><strong>利率上升</strong>：借款人不再提前还款，证券的期限拉长，久期<strong>变长</strong>，价格比原先的久期预测跌得更多。</li>
+</ul>
+<p>久期在利率下降时变短、利率上升时变长，与普通债券正好相反。两头都吃亏，这就是负凸性。</p>
+<p><strong>用有效久期和有效凸性量化</strong>。含期权的证券要用“重新定价”的办法：把利率曲线上移和下移 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">\Delta y</annotation></semantics></math>，用模型（包含提前还款的变化）重新算价格 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mo>+</mo></msub><annotation encoding="application/x-tex">P_+</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mo>−</mo></msub><annotation encoding="application/x-tex">P_-</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mtext mathvariant="normal">eff</mtext></msub><mo>=</mo><mfrac><mrow><msub><mi>P</mi><mo>−</mo></msub><mo>−</mo><msub><mi>P</mi><mo>+</mo></msub></mrow><mrow><mn>2</mn><msub><mi>P</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>y</mi></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>C</mi><mtext mathvariant="normal">eff</mtext></msub><mo>=</mo><mfrac><mrow><msub><mi>P</mi><mo>−</mo></msub><mo>+</mo><msub><mi>P</mi><mo>+</mo></msub><mo>−</mo><mn>2</mn><msub><mi>P</mi><mn>0</mn></msub></mrow><mrow><msub><mi>P</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>y</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">D_{\text{eff}} = \frac{P_- - P_+}{2 P_0\, \Delta y},\qquad C_{\text{eff}} = \frac{P_- + P_+ - 2P_0}{P_0\, (\Delta y)^2}</annotation></semantics></math></p>
+<p>设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>0</mn></msub><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">P_0 = 100</annotation></semantics></math>；利率上升 50 个基点时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mo>+</mo></msub><mo>=</mo><mn>97.2</mn></mrow><annotation encoding="application/x-tex">P_+ = 97.2</annotation></semantics></math>；下降 50 个基点时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mo>−</mo></msub><mo>=</mo><mn>101.4</mn></mrow><annotation encoding="application/x-tex">P_- = 101.4</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mtext mathvariant="normal">eff</mtext></msub><mo>=</mo><mfrac><mrow><mn>101.4</mn><mo>−</mo><mn>97.2</mn></mrow><mrow><mn>2</mn><mo>×</mo><mn>100</mn><mo>×</mo><mn>0.005</mn></mrow></mfrac><mo>=</mo><mn>4.2</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>C</mi><mtext mathvariant="normal">eff</mtext></msub><mo>=</mo><mfrac><mrow><mn>101.4</mn><mo>+</mo><mn>97.2</mn><mo>−</mo><mn>200</mn></mrow><mrow><mn>100</mn><mo>×</mo><msup><mn>0.005</mn><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mi>−</mi><mn>560</mn></mrow><annotation encoding="application/x-tex">D_{\text{eff}} = \frac{101.4 - 97.2}{2 \times 100 \times 0.005} = 4.2,\qquad C_{\text{eff}} = \frac{101.4 + 97.2 - 200}{100 \times 0.005^2} = -560</annotation></semantics></math></p>
+<p>利率下降只涨 1.4，上升却跌 2.8，凸性为负。投资者承受负凸性是有补偿的：MBS 的收益率高于同久期的国债。这部分多出来的收益率里，有一块是卖出期权收到的“期权费”，剩下的才是 OAS。</p>
+<p><strong>对风险管理的含义</strong>：持有大量 MBS 的机构（如房利美、房地美和大银行）要不断调整对冲头寸。利率下降时 MBS 久期缩短，他们要买入国债或收固定的互换来补久期；利率上升时要卖出。这种“追涨杀跌”式的对冲（convexity hedging）会放大利率的波动，1994 年和 2003 年美国长期利率的急升都与此有关。</p>
+<h3 id="6-cmo-是怎样重新分配风险的">6. CMO 是怎样重新分配风险的</h3>
+<p><strong>顺序偿付的算例</strong>。资产池 1 亿美元，分成三层：A 层 6 000 万，B 层 3 000 万，C 层 1 000 万。某月池子收到本金（计划本金加提前还款）共 150 万美元。</p>
+<ul>
+<li>150 万全部付给 A 层，A 层余额降到 5 850 万。B、C 层只收利息。</li>
+<li>如果提前还款加快，A 层更早还清，B 层开始收本金的时间也提前；但 B、C 层前面有 A 层“挡着”，受到的冲击相对小。</li>
+<li>如果提前还款减慢，所有层的期限都延长，最后一层延长得最多。</li>
+</ul>
+<p>保险公司和养老金需要长期资产，买 C 层；银行需要短期资产，买 A 层。同一个池子经过切分满足了不同投资者的需要，这是 CMO 存在的理由。</p>
+<p><strong>PAC 层的直观理解</strong>。设计时取两个提前还款速度（比如 100 PSA 和 250 PSA），分别算出每个月的本金现金流，取两者中<strong>较小</strong>的那个作为 PAC 层的还款计划。只要实际速度在两者之间，池子的本金就够付这个计划，多出来的给支持层，不够的时候支持层先让路。PAC 层因此两头都受保护，代价是支持层的现金流极不稳定。稳定性是从别的层“借”来的，整体的提前还款风险一点没少。</p>
+<h3 id="7-io-和-po把利率敏感性推到极端">7. IO 和 PO：把利率敏感性推到极端</h3>
+<p>把过手证券的利息和本金拆成两只证券，两者之和等于原来的过手证券。</p>
+<p><strong>PO</strong>：投资者以折价买入，将来一定会收到全部面值，只是不知道什么时候。提前还款越快，钱回来得越早，折现越少，价值越高。利率下降时有两重好处：折现率降低，提前还款加快。所以 PO 的久期很长，凸性为正。</p>
+<p><strong>IO</strong>：利息 = 余额 × 票息率。余额一旦被提前还掉，对应的利息就永远没有了。极端情况下如果池子明天全部提前还清，IO 的价值归零。利率下降时提前还款加快，IO 价值下降；利率上升时提前还款减慢，利息收得更久，IO 价值上升（升到一定程度后，折现率上升的影响占上风，价值转而下降）。所以在利率不太高的区间，IO 的价格与利率<strong>同向</strong>变动，久期为负。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>利率变动</th>
+<th>提前还款</th>
+<th>过手证券</th>
+<th>PO</th>
+<th>IO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>下降</td>
+<td>加快</td>
+<td>小幅上涨（受压制）</td>
+<td>大幅上涨</td>
+<td>下跌</td>
+</tr>
+<tr>
+<td>上升</td>
+<td>减慢</td>
+<td>下跌较多</td>
+<td>大幅下跌</td>
+<td>上涨或小幅变动</td>
+</tr>
+</tbody>
+</table></div>
+<p>IO 的负久期使它可以用来对冲组合的利率风险，但它对提前还款模型的误差极为敏感。1994 年前后有不少机构在 IO、PO 和复杂的 CMO 层级上遭受巨额损失，原因就是低估了提前还款速度的变化。</p>
+<h3 id="8-oas-到底在衡量什么">8. OAS 到底在衡量什么</h3>
+<p>对一只普通债券，收益率与国债收益率的差就是利差。对 MBS，这个静态利差里混着两样东西：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">静态利差（零波动利差）</mtext><mo>≈</mo><mi>O</mi><mi>A</mi><mi>S</mi><mo>+</mo><mtext mathvariant="normal">期权成本</mtext></mrow><annotation encoding="application/x-tex">\text{静态利差（零波动利差）} \approx OAS + \text{期权成本}</annotation></semantics></math></p>
+<ul>
+<li>期权成本：投资者卖出提前还款期权应得的补偿。利率波动越大，期权越值钱，期权成本越高。</li>
+<li>OAS：剔除期权成本后剩下的利差，补偿流动性、模型风险和其他风险。</li>
+</ul>
+<p>比较两只 MBS 时，直接比收益率没有意义，因为收益率高的可能只是嵌入的期权更不利。比 OAS 才是把期权的影响调整之后的比较。OAS 高的相对便宜。</p>
+<p>OAS 的三个弱点：</p>
+<ul>
+<li>依赖模型。提前还款模型或利率模型不同，同一只证券算出的 OAS 不同。</li>
+<li>假设利差在所有路径、所有时点上是常数。</li>
+<li>模型假设的利率波动率越高，期权成本越大，算出的 OAS 越小。</li>
+</ul>
+<h3 id="9-美元滚动交易的算例">9. 美元滚动交易的算例</h3>
+<p>某投资者持有面值 100 万美元、票息 5.5% 的机构过手证券。他卖出本月结算的 TBA，价格 101.50；同时买入下月结算的同类 TBA，价格 101.20。为简化，忽略应计利息和本金偿还。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>金额（美元）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>价差收益（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.30</mn><mi>%</mi><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">0.30\% \times 100</annotation></semantics></math> 万）</td>
+<td>+3 000</td>
+</tr>
+<tr>
+<td>卖出所得 101.5 万美元投资一个月（年利率 4.8%）</td>
+<td>+4 060</td>
+</tr>
+<tr>
+<td>放弃的一个月票息（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><mn>5.5</mn><mi>%</mi><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">100 \text{ 万} \times 5.5\%/12</annotation></semantics></math>）</td>
+<td>−4 583</td>
+</tr>
+<tr>
+<td>净收益</td>
+<td>+2 477</td>
+</tr>
+</tbody>
+</table></div>
+<p>净收益为正，说明通过滚动融资比持有证券更划算，这时称这只券在滚动市场上“特殊”（special）。滚动交易的风险在于：买回来的池子可能比卖出去的差，以及实际的提前还款与估计不同。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　月供和第一期的拆分</strong></p>
+<p>贷款 20 万美元，年利率 4.8%，30 年，按月还款。</p>
+<p>月利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>0.4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 0.4\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>360</mn></mrow><annotation encoding="application/x-tex">n = 360</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>200</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mfrac><mn>0.004</mn><mrow><mn>1</mn><mo>−</mo><msup><mn>1.004</mn><mrow><mi>−</mi><mn>360</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>049.33</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 美元</mtext></mrow></mrow><annotation encoding="application/x-tex">M = 200\,000 \times \frac{0.004}{1 - 1.004^{-360}} = 1\,049.33 \text{ 美元}</annotation></semantics></math></p>
+<p>第一个月利息 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>0.4</mn><mi>%</mi><mo>=</mo><mn>800</mn></mrow><annotation encoding="application/x-tex">200\,000 \times 0.4\% = 800</annotation></semantics></math> 美元，本金 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mspace width="0.167em"></mspace><mn>049.33</mn><mo>−</mo><mn>800</mn><mo>=</mo><mn>249.33</mn></mrow><annotation encoding="application/x-tex">1\,049.33 - 800 = 249.33</annotation></semantics></math> 美元。</p>
+<p><strong>例 2　由 PSA 求提前还款额</strong></p>
+<p>某资产池的贷款账龄为 12 个月，提前还款速度为 150 PSA。月初余额 5 000 万美元，本月计划偿还本金 6 万美元。</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>P</mi><mi>R</mi><mo>=</mo><mn>1.5</mn><mo>×</mo><mn>0.2</mn><mi>%</mi><mo>×</mo><mn>12</mn><mo>=</mo><mn>3.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">CPR = 1.5 \times 0.2\% \times 12 = 3.6\%</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>M</mi><mi>M</mi><mo>=</mo><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.036</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>=</mo><mn>0.3051</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">SMM = 1 - (1 - 0.036)^{1/12} = 0.3051\%</annotation></semantics></math>。</p>
+<p>提前还款额 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.3051</mn><mi>%</mi><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>50</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>−</mo><mn>60</mn><mspace width="0.167em"></mspace><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>152</mn><mspace width="0.167em"></mspace><mn>350</mn></mrow><annotation encoding="application/x-tex">= 0.3051\% \times (50\,000\,000 - 60\,000) = 152\,350</annotation></semantics></math> 美元（SMM 用未取整的 0.30507% 计算）。</p>
+<p><strong>例 3　判断各层级受到的影响</strong></p>
+<p>市场利率大幅下降，提前还款速度从 150 PSA 升到 400 PSA，超出了某 CMO 的 PAC 区间上限 250 PSA。</p>
+<ul>
+<li>支持层：最先吸收多出来的本金，期限急剧缩短，收缩风险最大。</li>
+<li>PAC 层：短期内仍按计划收款；如果高速度持续，支持层被还清后，PAC 层也开始提前收到本金。</li>
+<li>同一资产池拆出的 IO：价值下降；PO：价值上升。</li>
+</ul>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>月供公式里的利率是<strong>月利率</strong>，期数是<strong>月数</strong>。年利率 6% 对应 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>0.005</mn></mrow><annotation encoding="application/x-tex">r = 0.005</annotation></semantics></math>，不是 0.06。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>M</mi><mi>M</mi><mo>≠</mo><mi>C</mi><mi>P</mi><mi>R</mi><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">SMM \neq CPR/12</annotation></semantics></math>。两者是复利关系：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>P</mi><mi>R</mi><mo>=</mo><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>S</mi><mi>M</mi><mi>M</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>12</mn></msup></mrow><annotation encoding="application/x-tex">CPR = 1 - (1 - SMM)^{12}</annotation></semantics></math>。</li>
+<li>计算提前还款额时，基数是“月初余额减去当月计划本金”，不是月初余额。</li>
+<li>PSA 曲线前 30 个月是线性上升的，第 30 个月之后才是 6%。150 PSA 第 20 个月的 CPR 是 6%，不是 9%。</li>
+<li>IO 和 PO 的方向不要记反：提前还款加快（利率下降）对 PO 有利，对 IO 不利。</li>
+<li>CMO 只是重新分配提前还款风险，不能消除它。PAC 层的稳定是以支持层更不稳定为代价的。</li>
+<li>收缩风险发生在利率<strong>下降</strong>时，延展风险发生在利率<strong>上升</strong>时。</li>
+<li>OAS 是剔除期权成本<strong>之后</strong>的利差。OAS 越大，证券越便宜（对买方越有吸引力），不是越贵。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 一笔 30 年期固定利率抵押贷款，本金 30 万美元，年利率 6%，按月还款。每月还款额最接近：</p>
+<ul>
+<li>A. 833 美元</li>
+<li>B. 1 500 美元</li>
+<li>C. 1 799 美元</li>
+<li>D. 2 333 美元</li>
+</ul>
+<p><strong>2.</strong> 接上题，第一个月的还款中，偿还本金的部分最接近：</p>
+<ul>
+<li>A. 299 美元</li>
+<li>B. 833 美元</li>
+<li>C. 1 500 美元</li>
+<li>D. 1 799 美元</li>
+</ul>
+<p><strong>3.</strong> 某资产池的 SMM 为 0.7%。对应的 CPR 最接近：</p>
+<ul>
+<li>A. 0.06%</li>
+<li>B. 7.0%</li>
+<li>C. 8.1%</li>
+<li>D. 8.4%</li>
+</ul>
+<p><strong>4.</strong> 某资产池的账龄为 20 个月，提前还款速度为 150 PSA。当月的 CPR 是：</p>
+<ul>
+<li>A. 4.0%</li>
+<li>B. 6.0%</li>
+<li>C. 9.0%</li>
+<li>D. 30.0%</li>
+</ul>
+<p><strong>5.</strong> 某过手证券月初余额为 5 000 万美元，当月计划偿还本金 6 万美元，SMM 为 0.8%。当月的提前还款额最接近：</p>
+<ul>
+<li>A. 399 520 美元</li>
+<li>B. 400 000 美元</li>
+<li>C. 400 480 美元</li>
+<li>D. 459 520 美元</li>
+</ul>
+<p><strong>6.</strong> 市场利率大幅下降时，以下哪种证券的价值最可能<strong>下降</strong>？</p>
+<ul>
+<li>A. 纯本金证券（PO）</li>
+<li>B. 纯利息证券（IO）</li>
+<li>C. 不可赎回的国债</li>
+<li>D. 零息国债</li>
+</ul>
+<p><strong>7.</strong> 关于过手证券的负凸性，以下哪项描述正确？</p>
+<ul>
+<li>A. 利率下降时提前还款减慢，久期变长，价格涨幅放大</li>
+<li>B. 利率下降时提前还款加快，久期变短，价格涨幅受限</li>
+<li>C. 利率上升时提前还款加快，久期变短，价格跌幅缩小</li>
+<li>D. 负凸性意味着利率上升时价格上涨</li>
+</ul>
+<p><strong>8.</strong> 在包含 PAC 层和支持层的 CMO 中，以下哪项正确？</p>
+<ul>
+<li>A. 支持层的提前还款风险小于 PAC 层</li>
+<li>B. 只要提前还款速度在 PAC 区间内，PAC 层按预定计划收到本金</li>
+<li>C. CMO 结构消除了资产池的提前还款风险</li>
+<li>D. PAC 层的收益率通常高于支持层</li>
+</ul>
+<p><strong>9.</strong> 关于期权调整利差（OAS），以下哪项正确？</p>
+<ul>
+<li>A. OAS 是 MBS 的到期收益率与同期限国债收益率之差</li>
+<li>B. OAS 包含了对提前还款期权的补偿，所以期权价值越高 OAS 越大</li>
+<li>C. OAS 是使蒙特卡洛模拟得到的平均现值等于市场价格的利差，已剔除期权成本</li>
+<li>D. OAS 不依赖于提前还款模型</li>
+</ul>
+<p><strong>10.</strong> 关于 TBA 交易，以下哪项正确？</p>
+<ul>
+<li>A. 成交时就确定了交付的具体资产池</li>
+<li>B. 卖方倾向于交付提前还款特征最好的资产池</li>
+<li>C. 成交时约定发行机构、票息、期限、面值和价格，具体资产池在结算前才通知</li>
+<li>D. TBA 市场的流动性通常不如指定资产池市场</li>
+</ul>
+<p><strong>11.</strong> 利率上升后，某机构发现其持有的 MBS 的久期明显变长。这体现的是：</p>
+<ul>
+<li>A. 收缩风险</li>
+<li>B. 延展风险</li>
+<li>C. 信用风险</li>
+<li>D. 再投资风险</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>300</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>0.005</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mn>1.005</mn><mrow><mi>−</mi><mn>360</mn></mrow></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>798.65</mn></mrow><annotation encoding="application/x-tex">M = 300\,000 \times 0.005 / (1 - 1.005^{-360}) = 1\,798.65</annotation></semantics></math>。A 是本金除以 360，没有算利息；B 只是第一个月的利息；D 是 A 和 B 之和，把“等额本金”第一期的还款当成了等额本息的月供。</p>
+<p><strong>2. A。</strong> 第一个月利息 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>300</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>0.5</mn><mi>%</mi><mo>=</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>500</mn></mrow><annotation encoding="application/x-tex">300\,000 \times 0.5\% = 1\,500</annotation></semantics></math>，本金 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mspace width="0.167em"></mspace><mn>798.65</mn><mo>−</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>500</mn><mo>=</mo><mn>298.65</mn></mrow><annotation encoding="application/x-tex">1\,798.65 - 1\,500 = 298.65</annotation></semantics></math>。贷款初期的还款绝大部分是利息。</p>
+<p><strong>3. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>P</mi><mi>R</mi><mo>=</mo><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.007</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>12</mn></msup><mo>=</mo><mn>8.08</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">CPR = 1 - (1 - 0.007)^{12} = 8.08\%</annotation></semantics></math>。D 是简单乘以 12 的结果，忽略了复利关系。</p>
+<p><strong>4. B。</strong> 100 PSA 第 20 个月的 CPR 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.2</mn><mi>%</mi><mo>×</mo><mn>20</mn><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.2\% \times 20 = 4\%</annotation></semantics></math>，150 PSA 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mo>×</mo><mn>4</mn><mi>%</mi><mo>=</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.5 \times 4\% = 6\%</annotation></semantics></math>。A 忘了乘 1.5；C 是直接用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mo>×</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.5 \times 6\%</annotation></semantics></math>，忽略了第 30 个月之前 CPR 还在爬坡。</p>
+<p><strong>5. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mi>%</mi><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>50</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>−</mo><mn>60</mn><mspace width="0.167em"></mspace><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>399</mn><mspace width="0.167em"></mspace><mn>520</mn></mrow><annotation encoding="application/x-tex">0.8\% \times (50\,000\,000 - 60\,000) = 399\,520</annotation></semantics></math>。B 用月初余额作基数，没有先减去计划本金。</p>
+<p><strong>6. B。</strong> 利率下降使提前还款加快，IO 对应的本金余额缩小，未来利息减少，价值下降。PO、国债和零息国债的价值都上升。</p>
+<p><strong>7. B。</strong> 利率下降时借款人再融资，本金提前归还，证券的久期缩短，价格上涨受到压制。A 把提前还款的方向说反了。C 也反了：利率上升时提前还款减慢，久期变长。D 错：负凸性不改变价格与利率反向变动的方向，只是涨少跌多。</p>
+<p><strong>8. B。</strong> PAC 层在区间内按计划收本金，波动由支持层吸收。A 错：支持层的风险最大。C 错：风险只是被重新分配。D 错：支持层风险大，收益率更高。</p>
+<p><strong>9. C。</strong> OAS 是在各条利率路径上加的、使模型价值等于市价的常数利差，它已经把期权成本剔除在外。A 描述的是名义利差。B 错：期权成本不在 OAS 里，静态利差 ≈ OAS + 期权成本。D 错：OAS 高度依赖提前还款模型和利率模型。</p>
+<p><strong>10. C。</strong> TBA 是远期交易，成交时只约定一般特征，结算前 48 小时卖方才通知具体的池子。B 错：卖方会交付对自己最有利、即特征最差的池子。D 错：TBA 市场流动性最好。</p>
+<p><strong>11. B。</strong> 利率上升使提前还款减慢，证券期限和久期拉长，是延展风险。收缩风险发生在利率下降时。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp17.html">上一章：FMP 17　公司债券</a><a class="next" href="fmp19.html">下一章：FMP 19　利率期货</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

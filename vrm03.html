@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 3　波动率的度量与监控（Measuring and Monitoring Volatility）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm03.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html" class="current" aria-current="page">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-3-波动率的度量与监控measuring-and-monitoring-volatility">VRM 3　波动率的度量与监控（Measuring and Monitoring Volatility）</h1>
+<p>建议用时：3.5 小时（读讲义 120 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>金融资产收益率偏离正态分布的表现：厚尾（fat tails）、偏斜、参数不稳定。</li>
+<li>区分无条件分布（unconditional distribution）与条件分布（conditional distribution），解释波动率时变怎样产生厚尾。</li>
+<li>状态转换（regime switching）模型的思想。</li>
+<li>用等权移动平均估计波动率，说出它的缺点。</li>
+<li>用指数加权移动平均（EWMA）更新波动率，理解衰减因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 的作用。</li>
+<li>用 GARCH(1,1) 更新波动率，计算长期方差，理解持续性（persistence）和均值回归。</li>
+<li>用 GARCH(1,1) 预测未来的波动率，理解波动率的期限结构和平方根法则的偏差。</li>
+<li>隐含波动率（implied volatility）作为预测工具的优点和缺点。</li>
+<li>用 EWMA 更新协方差和相关系数。</li>
+</ol>
+<p>考试重点是 EWMA 和 GARCH(1,1) 的一步更新、GARCH 的长期方差和多步预测。这类题的共同陷阱是混淆方差与标准差：公式两边都是<strong>方差</strong>，算完要开方。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-收益率偏离正态分布的三种表现">1. 收益率偏离正态分布的三种表现</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>表现</th>
+<th>含义</th>
+<th>后果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>厚尾</td>
+<td>极端涨跌出现的频率高于正态分布的预测，峰度大于 3</td>
+<td>正态 VaR 低估极端损失</td>
+</tr>
+<tr>
+<td>偏斜</td>
+<td>分布不对称；股票收益率常为左偏，大跌比大涨更常见</td>
+<td>只看标准差会低估下行风险</td>
+</tr>
+<tr>
+<td>参数不稳定</td>
+<td>均值、波动率、相关系数随时间变化</td>
+<td>用过去的参数估计今天的风险会失准</td>
+</tr>
+</tbody>
+</table></div>
+<p>厚尾分布与同方差的正态分布相比，中间更尖（很小的变动更多）、两端更厚（极端变动更多）、“肩部”更瘦（中等幅度的变动更少）。</p>
+<h3 id="2-无条件分布与条件分布">2. 无条件分布与条件分布</h3>
+<ul>
+<li><strong>无条件分布</strong>：不考虑当前市场状态，把很长一段时间的收益率放在一起得到的分布。</li>
+<li><strong>条件分布</strong>：给定当前的信息（比如今天处在高波动时期）之后，明天收益率的分布。</li>
+</ul>
+<p>关键结论：即使每一天的条件分布都是正态分布，只要各天的波动率不同，把所有日子混在一起得到的无条件分布就是厚尾的。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>厚尾的可能来源</th>
+<th>是否合理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>条件均值随时间变化</td>
+<td>可能性小：日均值本身很小，而且可预测的均值变化会被交易抹平</td>
+</tr>
+<tr>
+<td>条件波动率随时间变化</td>
+<td>可能性大：波动率聚集（volatility clustering）是普遍现象</td>
+</tr>
+</tbody>
+</table></div>
+<p>所以风险管理的做法是：不去假设一个固定的厚尾分布，而是每天更新波动率的估计，再在这个条件波动率下使用正态分布。本章剩下的内容都是关于怎样更新。</p>
+<h3 id="3-状态转换">3. 状态转换</h3>
+<p>状态转换模型假设市场在少数几个状态（regime）之间切换，如低波动状态和高波动状态。每个状态内收益率服从正态分布，参数固定；状态之间的切换是随机的、突然的。</p>
+<p>它能解释两件事：无条件分布的厚尾，以及波动率水平的突然跳变。对风险管理者的含义是：处在低波动状态时，按当前波动率算出的 VaR 没有考虑切换到高波动状态的可能。</p>
+<h3 id="4-等权移动平均">4. 等权移动平均</h3>
+<p>记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>i</mi></msub><annotation encoding="application/x-tex">r_i</annotation></semantics></math> 为第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 天的收益率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">\sigma_n^2</annotation></semantics></math> 为站在第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - 1</annotation></semantics></math> 天收盘时对第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 天方差的估计。日均值很小，风险管理中通常假设为零，并且除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 而不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m - 1</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mfrac><mn>1</mn><mi>m</mi></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>m</mi></munderover><msubsup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mi>i</mi></mrow><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sigma_n^2 = \frac{1}{m}\sum_{i=1}^{m} r_{n-i}^2</annotation></semantics></math></p>
+<p>最近 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 天的收益率平方各占 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">1/m</annotation></semantics></math> 的权重。方差按时间加总，年化时：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mtext mathvariant="normal">年</mtext></msub><mo>=</mo><msub><mi>σ</mi><mtext mathvariant="normal">日</mtext></msub><mo>×</mo><msqrt><mn>252</mn></msqrt></mrow><annotation encoding="application/x-tex">\sigma_{\text{年}} = \sigma_{\text{日}} \times \sqrt{252}</annotation></semantics></math></p>
+<h3 id="5-ewma">5. EWMA</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mi>λ</mi><mspace width="0.167em"></mspace><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>,</mo><mspace width="2.0em"></mspace><mn>0</mn><mo>&lt;</mo><mi>λ</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sigma_n^2 = \lambda\,\sigma_{n-1}^2 + (1 - \lambda)\,r_{n-1}^2, \qquad 0 &lt; \lambda &lt; 1</annotation></semantics></math></p>
+<ul>
+<li>新的方差是“昨天的方差估计”和“昨天收益率的平方”的加权平均。</li>
+<li>展开后，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 天前的收益率平方的权重是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><msup><mi>λ</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">(1 - \lambda)\lambda^{i-1}</annotation></semantics></math>，按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 的比例逐日衰减。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 叫衰减因子（decay factor）。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 越大，旧数据衰减越慢，估计越平滑，对新信息反应越慢；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 越小，对最近的收益率越敏感，估计波动越大。</li>
+<li>摩根大通的 RiskMetrics 对日数据取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.94</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.94</annotation></semantics></math>。</li>
+</ul>
+<h3 id="6-garch11">6. GARCH(1,1)</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mi>ω</mi><mo>+</mo><mi>α</mi><mspace width="0.167em"></mspace><msubsup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mi>β</mi><mspace width="0.167em"></mspace><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>,</mo><mspace width="2.0em"></mspace><mi>ω</mi><mo>=</mo><mi>γ</mi><mspace width="0.167em"></mspace><msub><mi>V</mi><mi>L</mi></msub><mo>,</mo><mspace width="1.0em"></mspace><mi>γ</mi><mo>+</mo><mi>α</mi><mo>+</mo><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sigma_n^2 = \omega + \alpha\,r_{n-1}^2 + \beta\,\sigma_{n-1}^2, \qquad \omega = \gamma\,V_L, \quad \gamma + \alpha + \beta = 1</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>量</th>
+<th>公式</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>长期方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>L</mi></msub><annotation encoding="application/x-tex">V_L</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mi>ω</mi><mrow><mn>1</mn><mo>−</mo><mi>α</mi><mo>−</mo><mi>β</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\omega}{1 - \alpha - \beta}</annotation></semantics></math></td>
+<td>方差长期围绕的水平，也就是无条件方差</td>
+</tr>
+<tr>
+<td>持续性</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">\alpha + \beta</annotation></semantics></math></td>
+<td>越接近 1，冲击消退得越慢，回归长期水平越慢</td>
+</tr>
+<tr>
+<td>平稳条件</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta &lt; 1</annotation></semantics></math></td>
+<td>否则长期方差不存在</td>
+</tr>
+</tbody>
+</table></div>
+<p>GARCH(1,1) 比 EWMA 多了一项 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ω</mi><annotation encoding="application/x-tex">\omega</annotation></semantics></math>，它把方差往长期水平 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>L</mi></msub><annotation encoding="application/x-tex">V_L</annotation></semantics></math> 拉，这就是均值回归（mean reversion）。EWMA 是 GARCH(1,1) 在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\omega = 0</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>1</mn><mo>−</mo><mi>λ</mi></mrow><annotation encoding="application/x-tex">\alpha = 1 - \lambda</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mi>λ</mi></mrow><annotation encoding="application/x-tex">\beta = \lambda</annotation></semantics></math> 时的特例，此时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta = 1</annotation></semantics></math>，没有均值回归。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>等权移动平均</th>
+<th>EWMA</th>
+<th>GARCH(1,1)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对近期数据的权重</td>
+<td>与旧数据相同</td>
+<td>更高，指数衰减</td>
+<td>更高，指数衰减</td>
+</tr>
+<tr>
+<td>均值回归</td>
+<td>无</td>
+<td>无</td>
+<td>有</td>
+</tr>
+<tr>
+<td>需要估计的参数</td>
+<td>窗口长度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ω</mi><annotation encoding="application/x-tex">\omega</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>对未来的预测</td>
+<td>保持不变</td>
+<td>保持不变</td>
+<td>逐步回到长期水平</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-用-garch11-预测未来的方差">7. 用 GARCH(1,1) 预测未来的方差</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>+</mo><mi>t</mi></mrow><mn>2</mn></msubsup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><msub><mi>V</mi><mi>L</mi></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>α</mi><mo>+</mo><mi>β</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>t</mi></msup><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>−</mo><msub><mi>V</mi><mi>L</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E[\sigma_{n+t}^2] = V_L + (\alpha + \beta)^t\,(\sigma_n^2 - V_L)</annotation></semantics></math></p>
+<p>当前方差与长期方差的差距，每过一天缩小到原来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">\alpha + \beta</annotation></semantics></math> 倍。当前方差高于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>L</mi></msub><annotation encoding="application/x-tex">V_L</annotation></semantics></math> 时，预测值逐日下降；低于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>L</mi></msub><annotation encoding="application/x-tex">V_L</annotation></semantics></math> 时逐日上升。</p>
+<p>平方根法则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>T</mi></msub><mo>=</mo><msub><mi>σ</mi><mn>1</mn></msub><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma_T = \sigma_1\sqrt{T}</annotation></semantics></math> 假设未来每天的方差都等于今天的方差，没有考虑均值回归：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>当前波动率</th>
+<th>平方根法则算出的多日波动率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高于长期水平</td>
+<td>偏高（高估风险）</td>
+</tr>
+<tr>
+<td>低于长期水平</td>
+<td>偏低（低估风险）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="8-隐含波动率">8. 隐含波动率</h3>
+<p>把期权的市场价格代入期权定价模型，反解出的波动率叫隐含波动率。它是市场对期权剩余期限内波动率的看法。VIX 指数由标普 500 指数期权的价格算出，反映未来 30 天的隐含波动率。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>优点</th>
+<th>缺点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前瞻性：反映市场当前的预期，对新信息反应快</td>
+<td>依赖定价模型，模型不对则结果有偏</td>
+</tr>
+<tr>
+<td>不依赖历史窗口的选择</td>
+<td>包含风险溢价，平均而言高于随后实现的波动率</td>
+</tr>
+<tr>
+<td></td>
+<td>只有存在活跃期权市场的资产才有；相关系数的隐含值更难得到</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="9-协方差与相关系数的-ewma-更新">9. 协方差与相关系数的 EWMA 更新</h3>
+<p>记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 为两种资产的日收益率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">cov</mtext><mi>n</mi></msub><mo>=</mo><mi>λ</mi><mspace width="0.167em"></mspace><msub><mtext mathvariant="normal">cov</mtext><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>x</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mspace width="0.167em"></mspace><msub><mi>y</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>ρ</mi><mi>n</mi></msub><mo>=</mo><mfrac><msub><mtext mathvariant="normal">cov</mtext><mi>n</mi></msub><mrow><msub><mi>σ</mi><mrow><mi>x</mi><mo>,</mo><mi>n</mi></mrow></msub><mspace width="0.167em"></mspace><msub><mi>σ</mi><mrow><mi>y</mi><mo>,</mo><mi>n</mi></mrow></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{cov}_n = \lambda\,\text{cov}_{n-1} + (1 - \lambda)\,x_{n-1}\,y_{n-1}, \qquad \rho_n = \frac{\text{cov}_n}{\sigma_{x,n}\,\sigma_{y,n}}</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mrow><mi>x</mi><mo>,</mo><mi>n</mi></mrow></msub><annotation encoding="application/x-tex">\sigma_{x,n}</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mrow><mi>y</mi><mo>,</mo><mi>n</mi></mrow></msub><annotation encoding="application/x-tex">\sigma_{y,n}</annotation></semantics></math> 是用同一个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 更新的两个波动率。GARCH(1,1) 也有对应的协方差形式：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">cov</mtext><mi>n</mi></msub><mo>=</mo><mi>ω</mi><mo>+</mo><mi>α</mi><mspace width="0.167em"></mspace><msub><mi>x</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><msub><mi>y</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><mi>β</mi><mspace width="0.167em"></mspace><msub><mtext mathvariant="normal">cov</mtext><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">\text{cov}_n = \omega + \alpha\,x_{n-1}y_{n-1} + \beta\,\text{cov}_{n-1}</annotation></semantics></math>。</p>
+<h3 id="10-参数方法与非参数方法">10. 参数方法与非参数方法</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>方法</th>
+<th>要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>参数方法</td>
+<td>等权移动平均、EWMA、GARCH</td>
+<td>假设条件分布的形式（通常是正态），只估计波动率</td>
+</tr>
+<tr>
+<td>非参数方法</td>
+<td>历史模拟法</td>
+<td>直接用历史收益率的经验分布，不假设分布形式</td>
+</tr>
+<tr>
+<td>非参数方法</td>
+<td>加权的历史模拟法</td>
+<td>给近期的情景更高的权重，权重按时间指数衰减，再按累计权重找分位数</td>
+</tr>
+<tr>
+<td>非参数方法</td>
+<td>多元密度估计（multivariate density estimation，MDE）</td>
+<td>按“历史上那一天的市场状态与今天有多像”来给历史数据加权，而不是按时间远近</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么波动率值得单独用一章">1. 为什么波动率值得单独用一章</h3>
+<p>VRM 2 的 delta-normal VaR 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mi>α</mi></msub><mspace width="0.167em"></mspace><mi>σ</mi><mspace width="0.167em"></mspace><mi>V</mi></mrow><annotation encoding="application/x-tex">z_\alpha\,\sigma\,V</annotation></semantics></math>。头寸 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math> 是已知的，分位数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mi>α</mi></msub><annotation encoding="application/x-tex">z_\alpha</annotation></semantics></math> 是查表得到的，唯一要估计的就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 估错 30%，VaR 就错 30%。</p>
+<p>而波动率恰恰不是常数。任何一张股指的日收益率图上都能看到：平静的日子连成一片，动荡的日子也连成一片。这叫波动率聚集，大的变动后面往往跟着大的变动（方向不定），小的变动后面往往跟着小的变动。数量分析的时间序列部分讲过收益率本身几乎没有自相关，但收益率的平方有明显的正自相关，说的就是这件事。</p>
+<p>所以问题变成：站在今天收盘时，对明天波动率的最好估计是什么？本章的三种方法是对这个问题越来越细致的回答。</p>
+<h3 id="2-算例波动率时变怎样制造厚尾">2. 算例：波动率时变怎样制造厚尾</h3>
+<p>假设某资产 90% 的日子处在平静状态，日收益率服从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0.8</mn><msup><mi>%</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(0,\ 0.8\%^2)</annotation></semantics></math>；10% 的日子处在动荡状态，服从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>2.5</mn><msup><mi>%</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(0,\ 2.5\%^2)</annotation></semantics></math>。每一天的条件分布都是正态分布。</p>
+<p><strong>无条件方差</strong>是两个状态方差的加权平均：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.9</mn><mo>×</mo><msup><mn>0.8</mn><mn>2</mn></msup><mo>+</mo><mn>0.1</mn><mo>×</mo><msup><mn>2.5</mn><mn>2</mn></msup><mo>=</mo><mn>0.576</mn><mo>+</mo><mn>0.625</mn><mo>=</mo><mn>1.201</mn><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><msup><mi>%</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><mi>σ</mi><mo>=</mo><mn>1.096</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.9 \times 0.8^2 + 0.1 \times 2.5^2 = 0.576 + 0.625 = 1.201\ (\%^2), \qquad \sigma = 1.096\%</annotation></semantics></math></p>
+<p><strong>无条件峰度</strong>。正态分布的四阶矩是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msup><mi>σ</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">3\sigma^4</annotation></semantics></math>，所以混合分布的四阶矩为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.9</mn><mo>×</mo><msup><mn>0.8</mn><mn>4</mn></msup><mo>+</mo><mn>0.1</mn><mo>×</mo><msup><mn>2.5</mn><mn>4</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>12.82</mn></mrow><annotation encoding="application/x-tex">3 \times (0.9 \times 0.8^4 + 0.1 \times 2.5^4) = 12.82</annotation></semantics></math>，峰度为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>12.82</mn><msup><mn>1.201</mn><mn>2</mn></msup></mfrac><mo>=</mo><mn>8.89</mn></mrow><annotation encoding="application/x-tex">\frac{12.82}{1.201^2} = 8.89</annotation></semantics></math></p>
+<p>远大于正态分布的 3。</p>
+<p><strong>尾部概率</strong>。看收益率的绝对值超过 3 个无条件标准差（3.29%）的概率：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>假设无条件分布是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>1.096</mn><msup><mi>%</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(0,\ 1.096\%^2)</annotation></semantics></math></td>
+<td>0.27%</td>
+</tr>
+<tr>
+<td>实际的混合分布</td>
+<td>1.89%</td>
+</tr>
+</tbody>
+</table></div>
+<p>实际概率是正态假设下的 7 倍，而且几乎全部来自动荡状态：3.29% 相对于平静状态的 0.8% 是 4.1 个标准差，几乎不可能发生；相对于动荡状态的 2.5% 只有 1.3 个标准差，很平常。</p>
+<p>这个例子说明两点。第一，厚尾不一定意味着“每天的分布都很怪”，它可以完全来自波动率在变。第二，对策随之而来：如果能知道今天处在哪个状态，在这个状态下用正态分布就够了。风险管理者不知道确切的状态，但可以用最近的数据估计当前的波动率，这就是条件波动率模型的用处。</p>
+<p>历史上最极端的例子是 1987 年 10 月 19 日，标普 500 指数一天下跌约 20%。按 1% 的日波动率和正态分布计算，这是 20 个标准差的事件，在宇宙的年龄里也不该发生一次。</p>
+<h3 id="3-状态转换与连续变化的区别">3. 状态转换与连续变化的区别</h3>
+<p>上面的例子其实就是一个最简单的状态转换模型。它与 GARCH 类模型对波动率的看法不同：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>状态转换</th>
+<th>EWMA、GARCH</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>波动率怎样变化</td>
+<td>在少数几个水平之间跳变</td>
+<td>每天根据新的收益率连续调整</td>
+</tr>
+<tr>
+<td>能否解释突然的跳升</td>
+<td>能</td>
+<td>只能在跳升发生后逐步跟上</td>
+</tr>
+<tr>
+<td>使用上的困难</td>
+<td>状态不可观测，要估计切换概率</td>
+<td>参数估计相对简单</td>
+</tr>
+</tbody>
+</table></div>
+<p>状态转换提醒我们：在平静期，EWMA 和 GARCH 给出的波动率都很低，由此算出的 VaR 也很低，而这恰恰可能是切换到动荡状态之前的平静。2007 年上半年的市场就是这样。</p>
+<h3 id="4-等权移动平均的算例和缺点">4. 等权移动平均的算例和缺点</h3>
+<p>某资产最近 5 天的日收益率为 1%、−2%、0.5%、−1.5%、2%。假设均值为零：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><msup><mn>1</mn><mn>2</mn></msup><mo>+</mo><msup><mn>2</mn><mn>2</mn></msup><mo>+</mo><msup><mn>0.5</mn><mn>2</mn></msup><mo>+</mo><msup><mn>1.5</mn><mn>2</mn></msup><mo>+</mo><msup><mn>2</mn><mn>2</mn></msup></mrow><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>11.5</mn><mn>5</mn></mfrac><mo>=</mo><mn>2.3</mn><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><msup><mi>%</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><mi>σ</mi><mo>=</mo><mn>1.52</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma^2 = \frac{1^2 + 2^2 + 0.5^2 + 1.5^2 + 2^2}{5} = \frac{11.5}{5} = 2.3\ (\%^2), \qquad \sigma = 1.52\%</annotation></semantics></math></p>
+<p>这 5 个数的样本均值恰好为零，所以与数量分析里的样本标准差相比，差别只在分母：除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>−</mo><mn>1</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">m - 1 = 4</annotation></semantics></math> 会得到 1.70%。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 很大时两者几乎没有差别；风险管理中习惯用假设零均值、除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 的形式，因为它正好是 EWMA 和 GARCH 的出发点。</p>
+<p>等权的两个缺点：</p>
+<ul>
+<li><strong>反应慢</strong>。用 250 天的窗口时，昨天的暴跌只占 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>250</mn></mrow><annotation encoding="application/x-tex">1/250</annotation></semantics></math> 的权重，估计出的波动率几乎不动。</li>
+<li><strong>幽灵效应</strong>。一次暴跌在窗口内停留 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 天，期间一直抬高估计值；第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m + 1</annotation></semantics></math> 天它移出窗口，波动率估计突然下降，而市场上什么也没发生。</li>
+</ul>
+<p>窗口长短是一对矛盾：窗口短，反应快但估计噪声大；窗口长，估计平稳但反应慢。EWMA 用逐渐衰减的权重回避了这个非此即彼的选择。</p>
+<h3 id="5-ewma权重是怎么来的">5. EWMA：权重是怎么来的</h3>
+<p>把递推式反复代入自己：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mi>λ</mi><mspace width="0.167em"></mspace><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mi>λ</mi><mrow><mo stretchy="true" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mi>λ</mi><mspace width="0.167em"></mspace><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><mn>2</mn></msubsup><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\sigma_n^2 = (1 - \lambda)\,r_{n-1}^2 + \lambda\,\sigma_{n-1}^2 = (1 - \lambda)\,r_{n-1}^2 + \lambda\left[(1 - \lambda)\,r_{n-2}^2 + \lambda\,\sigma_{n-2}^2\right]</annotation></semantics></math></p>
+<p>继续代入下去：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mi>λ</mi><mspace width="0.167em"></mspace><msubsup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><mn>2</mn></msubsup><mo>+</mo><msup><mi>λ</mi><mn>2</mn></msup><msubsup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>3</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mi>⋯</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\sigma_n^2 = (1 - \lambda)\left(r_{n-1}^2 + \lambda\,r_{n-2}^2 + \lambda^2 r_{n-3}^2 + \cdots\right)</annotation></semantics></math></p>
+<p>权重 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><msup><mi>λ</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">(1 - \lambda)\lambda^{i-1}</annotation></semantics></math> 构成等比数列，总和为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">(1 - \lambda)/(1 - \lambda) = 1</annotation></semantics></math>。取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.94</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.94</annotation></semantics></math>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>距今天数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math></th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>权重</td>
+<td>6.00%</td>
+<td>5.64%</td>
+<td>5.30%</td>
+<td>4.98%</td>
+<td>4.68%</td>
+</tr>
+</tbody>
+</table></div>
+<p>最近 20 天的权重合计 71%，最近 60 天合计 98%。权重减半大约需要 11 天。</p>
+<p><strong>完整算例</strong>。昨天收盘前对昨天波动率的估计是 1.5%，昨天的实际收益率是 −3%。取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.94</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.94</annotation></semantics></math>，求今天的波动率估计。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.94</mn><mo>×</mo><msup><mn>0.015</mn><mn>2</mn></msup><mo>+</mo><mn>0.06</mn><mo>×</mo><msup><mn>0.03</mn><mn>2</mn></msup><mo>=</mo><mn>0.0002115</mn><mo>+</mo><mn>0.000054</mn><mo>=</mo><mn>0.0002655</mn></mrow><annotation encoding="application/x-tex">\sigma_n^2 = 0.94 \times 0.015^2 + 0.06 \times 0.03^2 = 0.0002115 + 0.000054 = 0.0002655</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>n</mi></msub><mo>=</mo><msqrt><mn>0.0002655</mn></msqrt><mo>=</mo><mn>1.63</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma_n = \sqrt{0.0002655} = 1.63\%</annotation></semantics></math></p>
+<p>昨天的跌幅（3%）是原估计（1.5%）的两倍，波动率估计上调到 1.63%。如果接下来几天收益率都很小，估计值会按每天 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>0.94</mn></msqrt><annotation encoding="application/x-tex">\sqrt{0.94}</annotation></semantics></math> 的比例慢慢回落。</p>
+<p>三点说明：</p>
+<ul>
+<li>收益率是平方后进入公式的，涨 3% 和跌 3% 对波动率估计的影响相同。</li>
+<li>EWMA 只需要保存一个数（昨天的方差估计），不需要保存历史数据，这是它在实务中流行的原因之一。</li>
+<li>不能直接对波动率做加权平均。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.94</mn><mo>×</mo><mn>1.5</mn><mi>%</mi><mo>+</mo><mn>0.06</mn><mo>×</mo><mn>3</mn><mi>%</mi><mo>=</mo><mn>1.59</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.94 \times 1.5\% + 0.06 \times 3\% = 1.59\%</annotation></semantics></math> 是错的。</li>
+</ul>
+<h3 id="6-garch11多了一个锚">6. GARCH(1,1)：多了一个“锚”</h3>
+<p>EWMA 的问题是没有锚。它的估计完全跟着最近的收益率走，自己没有“正常水平”的概念；它对未来任何一天的方差的预测，都等于当前的估计值。现实中波动率在暴涨之后会回落到正常水平，在异常平静之后会回升，这个“正常水平”就是锚。GARCH(1,1) 把它加了进来。</p>
+<p><strong>完整算例</strong>。某 GARCH(1,1) 模型：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mo>=</mo><mn>0.000003</mn></mrow><annotation encoding="application/x-tex">\omega = 0.000003</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0.08</mn></mrow><annotation encoding="application/x-tex">\alpha = 0.08</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0.90</mn></mrow><annotation encoding="application/x-tex">\beta = 0.90</annotation></semantics></math>。</p>
+<p><strong>第一步，长期方差</strong>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>L</mi></msub><mo>=</mo><mfrac><mn>0.000003</mn><mrow><mn>1</mn><mo>−</mo><mn>0.08</mn><mo>−</mo><mn>0.90</mn></mrow></mfrac><mo>=</mo><mfrac><mn>0.000003</mn><mn>0.02</mn></mfrac><mo>=</mo><mn>0.00015</mn><mo>,</mo><mspace width="2.0em"></mspace><msqrt><msub><mi>V</mi><mi>L</mi></msub></msqrt><mo>=</mo><mn>1.22</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">V_L = \frac{0.000003}{1 - 0.08 - 0.90} = \frac{0.000003}{0.02} = 0.00015, \qquad \sqrt{V_L} = 1.22\%</annotation></semantics></math></p>
+<p>年化为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.22</mn><mi>%</mi><mo>×</mo><msqrt><mn>252</mn></msqrt><mo>=</mo><mn>19.4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.22\% \times \sqrt{252} = 19.4\%</annotation></semantics></math>。三个权重是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>=</mo><mn>0.02</mn></mrow><annotation encoding="application/x-tex">\gamma = 0.02</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0.08</mn></mrow><annotation encoding="application/x-tex">\alpha = 0.08</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0.90</mn></mrow><annotation encoding="application/x-tex">\beta = 0.90</annotation></semantics></math>，合计为 1。</p>
+<p><strong>第二步，一步更新</strong>。昨天的波动率估计是 1.6%，昨天的收益率是 −2.5%：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.000003</mn><mo>+</mo><mn>0.08</mn><mo>×</mo><msup><mn>0.025</mn><mn>2</mn></msup><mo>+</mo><mn>0.90</mn><mo>×</mo><msup><mn>0.016</mn><mn>2</mn></msup><mo>=</mo><mn>0.000003</mn><mo>+</mo><mn>0.00005</mn><mo>+</mo><mn>0.0002304</mn><mo>=</mo><mn>0.0002834</mn></mrow><annotation encoding="application/x-tex">\sigma_n^2 = 0.000003 + 0.08 \times 0.025^2 + 0.90 \times 0.016^2 = 0.000003 + 0.00005 + 0.0002304 = 0.0002834</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>n</mi></msub><mo>=</mo><mn>1.68</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma_n = 1.68\%</annotation></semantics></math></p>
+<p>写成加权平均的形式更容易看懂：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.02</mn><mo>×</mo><munder><munder><mn>0.00015</mn><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">长期方差</mtext></munder><mo>+</mo><mn>0.08</mn><mo>×</mo><munder><munder><mn>0.000625</mn><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">昨天收益率的平方</mtext></munder><mo>+</mo><mn>0.90</mn><mo>×</mo><munder><munder><mn>0.000256</mn><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">昨天的方差估计</mtext></munder></mrow><annotation encoding="application/x-tex">\sigma_n^2 = 0.02 \times \underbrace{0.00015}_{\text{长期方差}} + 0.08 \times \underbrace{0.000625}_{\text{昨天收益率的平方}} + 0.90 \times \underbrace{0.000256}_{\text{昨天的方差估计}}</annotation></semantics></math></p>
+<p><strong>长期方差公式的由来</strong>。对递推式两边取无条件期望。长期来看 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>r</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><msub><mi>V</mi><mi>L</mi></msub></mrow><annotation encoding="application/x-tex">E[r^2] = E[\sigma^2] = V_L</annotation></semantics></math>，于是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>L</mi></msub><mo>=</mo><mi>ω</mi><mo>+</mo><mi>α</mi><msub><mi>V</mi><mi>L</mi></msub><mo>+</mo><mi>β</mi><msub><mi>V</mi><mi>L</mi></msub></mrow><annotation encoding="application/x-tex">V_L = \omega + \alpha V_L + \beta V_L</annotation></semantics></math>，解出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>L</mi></msub><mo>=</mo><mi>ω</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo>−</mo><mi>β</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">V_L = \omega/(1 - \alpha - \beta)</annotation></semantics></math>。从这里也能看出为什么要求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta &lt; 1</annotation></semantics></math>：等于 1 时分母为零，方差没有可回归的水平；大于 1 时会算出负的方差。</p>
+<p>参数通常用最大似然法估计（数量分析讲过这个方法）。对股指日数据，典型的结果是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 较小、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 在 0.9 左右、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">\alpha + \beta</annotation></semantics></math> 在 0.97～0.99 之间。</p>
+<h3 id="7-多步预测公式的推导和算例">7. 多步预测：公式的推导和算例</h3>
+<p>把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo>−</mo><mi>β</mi><mo stretchy="false" form="postfix">)</mo><msub><mi>V</mi><mi>L</mi></msub></mrow><annotation encoding="application/x-tex">\omega = (1 - \alpha - \beta)V_L</annotation></semantics></math> 代入 GARCH 递推式，两边减去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>L</mi></msub><annotation encoding="application/x-tex">V_L</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>−</mo><msub><mi>V</mi><mi>L</mi></msub><mo>=</mo><mi>α</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>r</mi><mi>n</mi><mn>2</mn></msubsup><mo>−</mo><msub><mi>V</mi><mi>L</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>β</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>−</mo><msub><mi>V</mi><mi>L</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sigma_{n+1}^2 - V_L = \alpha\,(r_n^2 - V_L) + \beta\,(\sigma_n^2 - V_L)</annotation></semantics></math></p>
+<p>站在今天看，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>r</mi><mi>n</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">r_n^2</annotation></semantics></math> 的期望就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">\sigma_n^2</annotation></semantics></math>。所以</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo stretchy="false" form="postfix">]</mo><mo>−</mo><msub><mi>V</mi><mi>L</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>α</mi><mo>+</mo><mi>β</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>−</mo><msub><mi>V</mi><mi>L</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E[\sigma_{n+1}^2] - V_L = (\alpha + \beta)(\sigma_n^2 - V_L)</annotation></semantics></math></p>
+<p>每往前一天，差距乘以一次 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">\alpha + \beta</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 天后就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>α</mi><mo>+</mo><mi>β</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>t</mi></msup></mrow><annotation encoding="application/x-tex">(\alpha + \beta)^t</annotation></semantics></math>。</p>
+<p><strong>算例</strong>。沿用上一节：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.0002834</mn></mrow><annotation encoding="application/x-tex">\sigma_n^2 = 0.0002834</annotation></semantics></math>（1.68%），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>L</mi></msub><mo>=</mo><mn>0.00015</mn></mrow><annotation encoding="application/x-tex">V_L = 0.00015</annotation></semantics></math>（1.22%），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>=</mo><mn>0.98</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta = 0.98</annotation></semantics></math>。当前方差比长期方差高 0.0001334。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>（天）</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>0.98</mn><mi>t</mi></msup><annotation encoding="application/x-tex">0.98^t</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>+</mo><mi>t</mi></mrow><mn>2</mn></msubsup><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[\sigma_{n+t}^2]</annotation></semantics></math></th>
+<th>日波动率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>1.000</td>
+<td>0.0002834</td>
+<td>1.68%</td>
+</tr>
+<tr>
+<td>10</td>
+<td>0.817</td>
+<td>0.0002590</td>
+<td>1.61%</td>
+</tr>
+<tr>
+<td>20</td>
+<td>0.668</td>
+<td>0.0002391</td>
+<td>1.55%</td>
+</tr>
+<tr>
+<td>50</td>
+<td>0.364</td>
+<td>0.0001986</td>
+<td>1.41%</td>
+</tr>
+<tr>
+<td>100</td>
+<td>0.133</td>
+<td>0.0001677</td>
+<td>1.29%</td>
+</tr>
+</tbody>
+</table></div>
+<p>以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">t = 10</annotation></semantics></math> 为例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.00015</mn><mo>+</mo><mn>0.817</mn><mo>×</mo><mn>0.0001334</mn><mo>=</mo><mn>0.000259</mn></mrow><annotation encoding="application/x-tex">0.00015 + 0.817 \times 0.0001334 = 0.000259</annotation></semantics></math>，开方得 1.61%。</p>
+<p>差距缩小一半所需的时间（半衰期）是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.5</mn><mi>/</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.98</mn><mo>=</mo><mn>34</mn></mrow><annotation encoding="application/x-tex">\ln 0.5/\ln 0.98 = 34</annotation></semantics></math> 天。如果 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>=</mo><mn>0.99</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta = 0.99</annotation></semantics></math>，半衰期是 69 天；如果是 0.95，只有 14 天。这就是“持续性”的含义。</p>
+<h3 id="8-波动率的期限结构与平方根法则">8. 波动率的期限结构与平方根法则</h3>
+<p>期权定价和多日 VaR 需要的不是未来某一天的方差，而是未来 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 天的<strong>平均</strong>方差。把上面的预测从第 0 天到第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">T - 1</annotation></semantics></math> 天取平均（等比数列求和）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mover><mi>σ</mi><mo accent="true">‾</mo></mover><mi>T</mi><mn>2</mn></msubsup><mo>=</mo><msub><mi>V</mi><mi>L</mi></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>−</mo><msub><mi>V</mi><mi>L</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mfrac><mrow><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mi>α</mi><mo>+</mo><mi>β</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow><mrow><mi>T</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo>−</mo><mi>β</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">\bar{\sigma}_T^2 = V_L + (\sigma_n^2 - V_L)\,\frac{1 - (\alpha + \beta)^T}{T\,(1 - \alpha - \beta)}</annotation></semantics></math></p>
+<p>沿用同一个算例，把结果年化（乘以 252 再开方）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期限 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>（天）</th>
+<th>1</th>
+<th>10</th>
+<th>30</th>
+<th>100</th>
+<th>250</th>
+<th>很长</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年化波动率</td>
+<td>26.7%</td>
+<td>26.2%</td>
+<td>25.2%</td>
+<td>22.9%</td>
+<td>21.1%</td>
+<td>趋向 19.4%</td>
+</tr>
+</tbody>
+</table></div>
+<p>这就是波动率的期限结构。当前波动率高于长期水平时，它向下倾斜；低于长期水平时，向上倾斜。期权市场上不同期限的隐含波动率也呈现同样的形态。</p>
+<p><strong>对多日 VaR 的影响</strong>。求 10 天的波动率：</p>
+<ul>
+<li>平方根法则：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.68</mn><mi>%</mi><mo>×</mo><msqrt><mn>10</mn></msqrt><mo>=</mo><mn>5.32</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.68\% \times \sqrt{10} = 5.32\%</annotation></semantics></math></li>
+<li>考虑均值回归：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>10</mn><mo>×</mo><mn>0.000272</mn></mrow></msqrt><mo>=</mo><mn>5.22</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sqrt{10 \times 0.000272} = 5.22\%</annotation></semantics></math></li>
+</ul>
+<p>当前波动率偏高，平方根法则高估了 10 天的风险；期限越长，偏差越大（100 天时为 16.8% 对 14.4%）。反过来，在市场异常平静的时候，平方根法则会低估多日风险，这种情形对风险管理更危险。</p>
+<h3 id="9-隐含波动率市场的看法">9. 隐含波动率：市场的看法</h3>
+<p>历史数据估计出的波动率都是“向后看”的，隐含波动率是“向前看”的：期权的买卖双方用真金白银表达了对未来波动率的预期。重大事件（选举、央行议息、财报）之前，历史波动率不会有任何反应，隐含波动率会提前升高。</p>
+<p>作为预测工具，它有三个问题：</p>
+<ul>
+<li><strong>包含风险溢价</strong>。卖出期权的人承担了波动率上升的风险，要求补偿，所以隐含波动率平均而言高于随后实现的波动率。它是有偏的预测。</li>
+<li><strong>依赖模型</strong>。从价格反解波动率要用定价模型。同一标的、同一期限但执行价不同的期权，反解出的隐含波动率并不相同，这本身就说明模型的假设（常数波动率、对数正态分布）不成立。</li>
+<li><strong>可得性</strong>。很多资产没有活跃的期权市场，组合 VaR 需要的大量相关系数更没有对应的市场价格。</li>
+</ul>
+<p>VIX 被称为“恐慌指数”。它平时多在 10～20 之间，2008 年 11 月和 2020 年 3 月都曾升到 80 以上。</p>
+<h3 id="10-相关系数的更新">10. 相关系数的更新</h3>
+<p>相关系数和波动率一样会变，危机时尤其如此（VRM 2 的相关性失效）。协方差的 EWMA 更新与方差的形式完全一样，只是把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>r</mi><mn>2</mn></msup><annotation encoding="application/x-tex">r^2</annotation></semantics></math> 换成两个收益率的乘积。</p>
+<p><strong>完整算例</strong>。昨天的估计：资产 X 的日波动率为 1%，资产 Y 为 2%，相关系数为 0.5。昨天 X 上涨 2%，Y 上涨 1%。取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.94</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.94</annotation></semantics></math>。</p>
+<p><strong>第一步，昨天的协方差估计</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>×</mo><mn>0.01</mn><mo>×</mo><mn>0.02</mn><mo>=</mo><mn>0.0001</mn></mrow><annotation encoding="application/x-tex">0.5 \times 0.01 \times 0.02 = 0.0001</annotation></semantics></math>。</p>
+<p><strong>第二步，更新协方差</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">cov</mtext><mi>n</mi></msub><mo>=</mo><mn>0.94</mn><mo>×</mo><mn>0.0001</mn><mo>+</mo><mn>0.06</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.02</mn><mo>×</mo><mn>0.01</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.000094</mn><mo>+</mo><mn>0.000012</mn><mo>=</mo><mn>0.000106</mn></mrow><annotation encoding="application/x-tex">\text{cov}_n = 0.94 \times 0.0001 + 0.06 \times (0.02 \times 0.01) = 0.000094 + 0.000012 = 0.000106</annotation></semantics></math></p>
+<p><strong>第三步，更新两个方差</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mrow><mi>x</mi><mo>,</mo><mi>n</mi></mrow><mn>2</mn></msubsup><mo>=</mo><mn>0.94</mn><mo>×</mo><mn>0.0001</mn><mo>+</mo><mn>0.06</mn><mo>×</mo><mn>0.0004</mn><mo>=</mo><mn>0.000118</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>σ</mi><mrow><mi>x</mi><mo>,</mo><mi>n</mi></mrow></msub><mo>=</mo><mn>1.086</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma_{x,n}^2 = 0.94 \times 0.0001 + 0.06 \times 0.0004 = 0.000118, \qquad \sigma_{x,n} = 1.086\%</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mrow><mi>y</mi><mo>,</mo><mi>n</mi></mrow><mn>2</mn></msubsup><mo>=</mo><mn>0.94</mn><mo>×</mo><mn>0.0004</mn><mo>+</mo><mn>0.06</mn><mo>×</mo><mn>0.0001</mn><mo>=</mo><mn>0.000382</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>σ</mi><mrow><mi>y</mi><mo>,</mo><mi>n</mi></mrow></msub><mo>=</mo><mn>1.954</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma_{y,n}^2 = 0.94 \times 0.0004 + 0.06 \times 0.0001 = 0.000382, \qquad \sigma_{y,n} = 1.954\%</annotation></semantics></math></p>
+<p><strong>第四步，新的相关系数</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mi>n</mi></msub><mo>=</mo><mfrac><mn>0.000106</mn><mrow><mn>0.01086</mn><mo>×</mo><mn>0.01954</mn></mrow></mfrac><mo>=</mo><mn>0.499</mn></mrow><annotation encoding="application/x-tex">\rho_n = \frac{0.000106}{0.01086 \times 0.01954} = 0.499</annotation></semantics></math></p>
+<p>两种资产同向变动，协方差上升了；但 X 的波动率也上调了，两相抵消，相关系数几乎不变。如果昨天 Y 是下跌 1%，协方差会降到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.000094</mn><mo>−</mo><mn>0.000012</mn><mo>=</mo><mn>0.000082</mn></mrow><annotation encoding="application/x-tex">0.000094 - 0.000012 = 0.000082</annotation></semantics></math>，相关系数降到 0.386。</p>
+<p>两个要点：</p>
+<ul>
+<li>相关系数不能直接递推，必须先分别更新协方差和两个方差，再相除。</li>
+<li>更新一整个协方差矩阵时，所有的方差和协方差要用同一个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>。否则得到的矩阵可能不是半正定的，会算出负的组合方差。</li>
+</ul>
+<h3 id="11-与其他章节的联系">11. 与其他章节的联系</h3>
+<ul>
+<li><strong>数量分析</strong>：峰度和偏度（样本矩）、收益率平方的自相关（时间序列）、最大似然估计，都在这一章派上用场。GARCH 可以看成对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>r</mi><mn>2</mn></msup><annotation encoding="application/x-tex">r^2</annotation></semantics></math> 建立的自回归模型。</li>
+<li><strong>VRM 1、VRM 2</strong>：本章估计出的条件波动率，直接代入正态 VaR 公式和 delta-normal 法；估计出的协方差矩阵用于组合 VaR 和蒙特卡洛模拟。按当前波动率调整历史情景，是对历史模拟法的改进。</li>
+<li><strong>期权部分</strong>：隐含波动率、波动率微笑在期权定价的章节里展开。</li>
+<li><strong>风险管理实务</strong>：波动率模型都是事后跟随的，在平静期给出的风险数字偏低。压力 VaR 和压力测试正是为了弥补这一点。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　EWMA 更新</strong></p>
+<p>昨天对某资产日波动率的估计为 1%，昨天该资产上涨 3%。取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.94</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.94</annotation></semantics></math>，求今天的波动率估计。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.94</mn><mo>×</mo><msup><mn>0.01</mn><mn>2</mn></msup><mo>+</mo><mn>0.06</mn><mo>×</mo><msup><mn>0.03</mn><mn>2</mn></msup><mo>=</mo><mn>0.000094</mn><mo>+</mo><mn>0.000054</mn><mo>=</mo><mn>0.000148</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>σ</mi><mi>n</mi></msub><mo>=</mo><mn>1.22</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma_n^2 = 0.94 \times 0.01^2 + 0.06 \times 0.03^2 = 0.000094 + 0.000054 = 0.000148, \qquad \sigma_n = 1.22\%</annotation></semantics></math></p>
+<p><strong>例 2　GARCH(1,1) 的长期波动率和预测</strong></p>
+<p>某模型的参数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mo>=</mo><mn>0.000002</mn></mrow><annotation encoding="application/x-tex">\omega = 0.000002</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0.10</mn></mrow><annotation encoding="application/x-tex">\alpha = 0.10</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0.85</mn></mrow><annotation encoding="application/x-tex">\beta = 0.85</annotation></semantics></math>。当前的日波动率估计为 1%。求长期日波动率，以及 5 天后日波动率的预测值。</p>
+<p>长期方差：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>L</mi></msub><mo>=</mo><mfrac><mn>0.000002</mn><mrow><mn>1</mn><mo>−</mo><mn>0.10</mn><mo>−</mo><mn>0.85</mn></mrow></mfrac><mo>=</mo><mn>0.00004</mn><mo>,</mo><mspace width="2.0em"></mspace><msqrt><msub><mi>V</mi><mi>L</mi></msub></msqrt><mo>=</mo><mn>0.63</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">V_L = \frac{0.000002}{1 - 0.10 - 0.85} = 0.00004, \qquad \sqrt{V_L} = 0.63\%</annotation></semantics></math></p>
+<p>5 天后：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.95</mn><mn>5</mn></msup><mo>=</mo><mn>0.7738</mn></mrow><annotation encoding="application/x-tex">0.95^5 = 0.7738</annotation></semantics></math>，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>+</mo><mn>5</mn></mrow><mn>2</mn></msubsup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>0.00004</mn><mo>+</mo><mn>0.7738</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.0001</mn><mo>−</mo><mn>0.00004</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.0000864</mn><mo>,</mo><mspace width="2.0em"></mspace><msqrt><mn>0.0000864</mn></msqrt><mo>=</mo><mn>0.93</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">E[\sigma_{n+5}^2] = 0.00004 + 0.7738 \times (0.0001 - 0.00004) = 0.0000864, \qquad \sqrt{0.0000864} = 0.93\%</annotation></semantics></math></p>
+<p>当前波动率（1%）高于长期水平（0.63%），预测值向下回归。</p>
+<p><strong>例 3　年化波动率与日 VaR</strong></p>
+<p>某股指期权的隐含波动率为年化 20%。按一年 252 个交易日，日波动率为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>20</mn><mi>%</mi></mrow><msqrt><mn>252</mn></msqrt></mfrac><mo>=</mo><mn>1.26</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\frac{20\%}{\sqrt{252}} = 1.26\%</annotation></semantics></math></p>
+<p>持有该股指 1,000 万元，1 天 95% VaR（单尾，均值取零）为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.645</mn><mo>×</mo><mn>1.26</mn><mi>%</mi><mo>×</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>20.7</mn></mrow><annotation encoding="application/x-tex">1.645 \times 1.26\% \times 1{,}000 = 20.7</annotation></semantics></math> 万元。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>EWMA 和 GARCH 的公式两边都是<strong>方差</strong>。代入时波动率要先平方，算完要开方；直接对波动率做加权平均是错的。</li>
+<li>EWMA 中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 乘的是<strong>昨天的方差估计</strong>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>λ</mi></mrow><annotation encoding="application/x-tex">1 - \lambda</annotation></semantics></math> 乘的是<strong>昨天收益率的平方</strong>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.94</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.94</annotation></semantics></math> 时新信息只占 6%，不要把两个权重放反。</li>
+<li>长期方差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo>−</mo><mi>β</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\omega/(1 - \alpha - \beta)</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ω</mi><annotation encoding="application/x-tex">\omega</annotation></semantics></math> 本身，也不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>β</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\omega/(1 - \beta)</annotation></semantics></math>。算出来的是方差，题目问波动率时要开方。</li>
+<li>持续性 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">\alpha + \beta</annotation></semantics></math> 越大，均值回归越<strong>慢</strong>。EWMA 相当于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta = 1</annotation></semantics></math>，完全没有均值回归。</li>
+<li>多步预测公式里的指数是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>α</mi><mo>+</mo><mi>β</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>t</mi></msup></mrow><annotation encoding="application/x-tex">(\alpha + \beta)^t</annotation></semantics></math>，底数不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>，也不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>。</li>
+<li>条件分布是正态分布，不等于无条件分布是正态分布。波动率时变会让无条件分布变成厚尾。</li>
+<li>隐含波动率是前瞻的，但它平均而言<strong>高于</strong>实现波动率，不是无偏预测。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 昨天对某资产日波动率的估计为 1%，昨天该资产的收益率为 4%。用 EWMA 模型，取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.94</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.94</annotation></semantics></math>，今天的日波动率估计最接近：</p>
+<ul>
+<li>A. 1.00%</li>
+<li>B. 1.18%</li>
+<li>C. 1.38%</li>
+<li>D. 3.89%</li>
+</ul>
+<p><strong>2.</strong> 某 GARCH(1,1) 模型为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.000002</mn><mo>+</mo><mn>0.06</mn><mspace width="0.167em"></mspace><msubsup><mi>r</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mn>0.92</mn><mspace width="0.167em"></mspace><msubsup><mi>σ</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sigma_n^2 = 0.000002 + 0.06\,r_{n-1}^2 + 0.92\,\sigma_{n-1}^2</annotation></semantics></math>。该模型隐含的长期日波动率最接近：</p>
+<ul>
+<li>A. 0.01%</li>
+<li>B. 0.14%</li>
+<li>C. 0.50%</li>
+<li>D. 1.00%</li>
+</ul>
+<p><strong>3.</strong> 沿用第 2 题的模型。昨天的日波动率估计为 1.2%，昨天的收益率为 −3%。今天的日波动率估计最接近：</p>
+<ul>
+<li>A. 1.10%</li>
+<li>B. 1.28%</li>
+<li>C. 1.37%</li>
+<li>D. 1.89%</li>
+</ul>
+<p><strong>4.</strong> 某 GARCH(1,1) 模型的长期日方差为 0.0001，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>=</mo><mn>0.98</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta = 0.98</annotation></semantics></math>。当前的日波动率估计为 1.5%。20 天后日波动率的期望值最接近：</p>
+<ul>
+<li>A. 1.00%</li>
+<li>B. 1.35%</li>
+<li>C. 1.49%</li>
+<li>D. 1.50%</li>
+</ul>
+<p><strong>5.</strong> 两个 GARCH(1,1) 模型的长期方差相同，模型甲的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>=</mo><mn>0.99</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta = 0.99</annotation></semantics></math>，模型乙的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>=</mo><mn>0.90</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta = 0.90</annotation></semantics></math>。当前方差都高于长期方差。以下哪项正确？</p>
+<ul>
+<li>A. 模型甲的方差预测回归长期水平更慢</li>
+<li>B. 模型乙的方差预测回归长期水平更慢</li>
+<li>C. 两者回归的速度相同，因为长期方差相同</li>
+<li>D. 模型甲不存在长期方差</li>
+</ul>
+<p><strong>6.</strong> 某资产每一天的收益率在给定当天波动率的条件下都服从正态分布，但波动率随时间变化。该资产收益率的无条件分布最可能：</p>
+<ul>
+<li>A. 仍是正态分布，因为正态分布的混合还是正态分布</li>
+<li>B. 峰度小于 3</li>
+<li>C. 左偏但峰度等于 3</li>
+<li>D. 呈现厚尾，峰度大于 3</li>
+</ul>
+<p><strong>7.</strong> 关于状态转换模型，以下哪项正确？</p>
+<ul>
+<li>A. 市场在少数几个状态之间切换，每个状态内的收益率可以是正态分布，而无条件分布呈现厚尾</li>
+<li>B. 它假设波动率每天按 EWMA 公式连续调整</li>
+<li>C. 它假设波动率恒定，只有均值在变化</li>
+<li>D. 处在低波动状态时，按当前波动率计算的 VaR 已充分反映状态切换的风险</li>
+</ul>
+<p><strong>8.</strong> 与用历史数据估计的波动率相比，隐含波动率：</p>
+<ul>
+<li>A. 不依赖任何模型假设</li>
+<li>B. 是前瞻性的，但平均而言高于随后实现的波动率</li>
+<li>C. 对所有资产都可以得到</li>
+<li>D. 是对未来实现波动率的无偏预测</li>
+</ul>
+<p><strong>9.</strong> 昨天对两种资产日收益率协方差的估计为 0.00012。昨天两种资产的收益率分别为 1% 和 2%。用 EWMA 模型，取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.90</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.90</annotation></semantics></math>，今天的协方差估计最接近：</p>
+<ul>
+<li>A. 0.000020</li>
+<li>B. 0.000120</li>
+<li>C. 0.000128</li>
+<li>D. 0.000200</li>
+</ul>
+<p><strong>10.</strong> 某资产当前的日波动率明显高于它的长期水平，波动率服从有均值回归的 GARCH(1,1) 过程。用平方根法则把 1 天 VaR 换算成 20 天 VaR，结果会：</p>
+<ul>
+<li>A. 低估 20 天的风险，因为波动率会继续上升</li>
+<li>B. 准确，因为平方根法则对任何波动率过程都成立</li>
+<li>C. 低估 20 天的风险，因为没有考虑厚尾</li>
+<li>D. 高估 20 天的风险，因为未来的波动率预期会向较低的长期水平回落</li>
+</ul>
+<p><strong>11.</strong> 把 EWMA 模型的衰减因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 从 0.94 提高到 0.97，结果是：</p>
+<ul>
+<li>A. 波动率估计更平滑，对最新的市场变动反应更慢</li>
+<li>B. 波动率估计对最新的市场变动反应更快</li>
+<li>C. 最近一天的收益率平方得到的权重从 6% 升到 9%</li>
+<li>D. 模型开始具有均值回归的性质</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.94</mn><mo>×</mo><msup><mn>0.01</mn><mn>2</mn></msup><mo>+</mo><mn>0.06</mn><mo>×</mo><msup><mn>0.04</mn><mn>2</mn></msup><mo>=</mo><mn>0.000094</mn><mo>+</mo><mn>0.000096</mn><mo>=</mo><mn>0.00019</mn></mrow><annotation encoding="application/x-tex">\sigma_n^2 = 0.94 \times 0.01^2 + 0.06 \times 0.04^2 = 0.000094 + 0.000096 = 0.00019</annotation></semantics></math>，开方得 1.38%。B 直接对波动率加权平均，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.94</mn><mo>×</mo><mn>1</mn><mi>%</mi><mo>+</mo><mn>0.06</mn><mo>×</mo><mn>4</mn><mi>%</mi><mo>=</mo><mn>1.18</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.94 \times 1\% + 0.06 \times 4\% = 1.18\%</annotation></semantics></math>；D 把两个权重放反了；A 没有更新。</p>
+<p><strong>2. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>L</mi></msub><mo>=</mo><mn>0.000002</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.06</mn><mo>−</mo><mn>0.92</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.0001</mn></mrow><annotation encoding="application/x-tex">V_L = 0.000002/(1 - 0.06 - 0.92) = 0.0001</annotation></semantics></math>，开方得 1.00%。A 把方差 0.0001 当成了波动率；B 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>ω</mi></msqrt><annotation encoding="application/x-tex">\sqrt{\omega}</annotation></semantics></math>；C 用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>β</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\omega/(1 - \beta)</annotation></semantics></math> 再开方。</p>
+<p><strong>3. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>n</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.000002</mn><mo>+</mo><mn>0.06</mn><mo>×</mo><msup><mn>0.03</mn><mn>2</mn></msup><mo>+</mo><mn>0.92</mn><mo>×</mo><msup><mn>0.012</mn><mn>2</mn></msup><mo>=</mo><mn>0.000002</mn><mo>+</mo><mn>0.000054</mn><mo>+</mo><mn>0.00013248</mn><mo>=</mo><mn>0.00018848</mn></mrow><annotation encoding="application/x-tex">\sigma_n^2 = 0.000002 + 0.06 \times 0.03^2 + 0.92 \times 0.012^2 = 0.000002 + 0.000054 + 0.00013248 = 0.00018848</annotation></semantics></math>，开方得 1.37%。B 直接对波动率加权，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.06</mn><mo>×</mo><mn>3</mn><mi>%</mi><mo>+</mo><mn>0.92</mn><mo>×</mo><mn>1.2</mn><mi>%</mi><mo>=</mo><mn>1.28</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.06 \times 3\% + 0.92 \times 1.2\% = 1.28\%</annotation></semantics></math>；D 把方差的数值 0.000188 误读成了 1.88%；A 只算了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.92</mn><mo>×</mo><mn>1.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.92 \times 1.2\%</annotation></semantics></math>。</p>
+<p><strong>4. B。</strong> 当前方差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.015</mn><mn>2</mn></msup><mo>=</mo><mn>0.000225</mn></mrow><annotation encoding="application/x-tex">0.015^2 = 0.000225</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.98</mn><mn>20</mn></msup><mo>=</mo><mn>0.6676</mn></mrow><annotation encoding="application/x-tex">0.98^{20} = 0.6676</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>0.0001</mn><mo>+</mo><mn>0.6676</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.000225</mn><mo>−</mo><mn>0.0001</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.0001835</mn></mrow><annotation encoding="application/x-tex">E[\sigma^2] = 0.0001 + 0.6676 \times (0.000225 - 0.0001) = 0.0001835</annotation></semantics></math>，开方得 1.35%。C 只往前算了 1 天；D 没有考虑均值回归；A 是长期波动率，20 天还远没有回到那里。</p>
+<p><strong>5. A。</strong> 差距每天缩小到原来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">\alpha + \beta</annotation></semantics></math> 倍，这个数越接近 1，缩小得越慢。模型甲的半衰期约 69 天，模型乙约 7 天。D 错：只要 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\alpha + \beta &lt; 1</annotation></semantics></math>，长期方差就存在。</p>
+<p><strong>6. D。</strong> 把不同波动率的正态分布混在一起，高波动的日子贡献了过多的极端值，低波动的日子贡献了过多接近零的值，结果是尖峰厚尾。A 错：方差不同的正态分布按概率混合后不是正态分布（注意这与“正态变量之和仍是正态”是两回事）。</p>
+<p><strong>7. A。</strong> 这正是状态转换模型解释厚尾的方式。B 描述的是 EWMA。C 错：状态之间主要的差别正是波动率。D 错：低波动状态下的 VaR 没有考虑切换到高波动状态的可能，这是它的主要风险。</p>
+<p><strong>8. B。</strong> 隐含波动率反映市场当前的预期，但其中包含波动率风险溢价，平均而言偏高，所以 D 错。A 错：它要通过期权定价模型反解。C 错：只有存在活跃期权市场的资产才有。</p>
+<p><strong>9. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.90</mn><mo>×</mo><mn>0.00012</mn><mo>+</mo><mn>0.10</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.01</mn><mo>×</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.000108</mn><mo>+</mo><mn>0.00002</mn><mo>=</mo><mn>0.000128</mn></mrow><annotation encoding="application/x-tex">0.90 \times 0.00012 + 0.10 \times (0.01 \times 0.02) = 0.000108 + 0.00002 = 0.000128</annotation></semantics></math>。A 只算了新信息那一项；B 没有更新；D 是昨天两个收益率的乘积，没有加权。</p>
+<p><strong>10. D。</strong> 平方根法则假设未来 20 天每天的方差都等于今天的方差。有均值回归且当前波动率偏高时，未来各天的预期方差逐日下降，20 天的总方差小于今天方差的 20 倍，所以平方根法则高估。A 的方向相反；C 说的是另一个问题，与题目给的条件无关。</p>
+<p><strong>11. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 越大，旧的方差估计保留得越多，新信息的权重 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>λ</mi></mrow><annotation encoding="application/x-tex">1 - \lambda</annotation></semantics></math> 越小，估计越平滑、反应越慢。C 错：最近一天的权重从 6% <strong>降到</strong> 3%。D 错：EWMA 不论 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 取多少都没有均值回归。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm02.html">上一章：VRM 2　VaR的计算与应用</a><a class="next" href="vrm04.html">下一章：VRM 4　外部与内部信用评级</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

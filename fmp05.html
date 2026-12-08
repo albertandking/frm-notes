@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 5　交易所与场外市场（Exchanges and OTC Markets）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp05.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html" class="current" aria-current="page">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-5-交易所与场外市场exchanges-and-otc-markets">FMP 5　交易所与场外市场（Exchanges and OTC Markets）</h1>
+<p>建议用时：3.25 小时（读讲义 115 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>说明交易所怎样通过清算所降低对手方风险（counterparty risk）。</li>
+<li>解释净额结算（netting），会算双边和多边净额。</li>
+<li>掌握保证金制度：初始保证金（initial margin）、变动保证金（variation margin）、维持保证金（maintenance margin），以及决定保证金水平的因素。</li>
+<li>会算融资买入股票、卖空股票和卖出期权时的保证金。</li>
+<li>比较交易所市场和场外市场，了解场外衍生品的类别和风险。</li>
+<li>说明场外市场降低信用风险的办法：净额结算协议、抵押品、特殊目的载体等。</li>
+<li>比较场外市场的抵押品安排和交易所的保证金制度。</li>
+</ol>
+<p>考试重点是保证金账户的逐日计算（何时追加、追加多少）、净额结算对敞口的影响、初始保证金与变动保证金的作用区别、抵押品条款（起点金额、最低转移金额、折扣率）的含义。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：衍生品合约要过很久才到期，亏钱的一方到时可能不履约。这一章讲交易所和场外市场各用什么办法保证合约兑现。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交易所靠什么保证履约</td>
+<td>交易所的作用（第 1 节）和清算所（第 2 节）</td>
+</tr>
+<tr>
+<td>两件主要工具怎样运作</td>
+<td>净额结算（第 3 节）和保证金（第 4 节）</td>
+</tr>
+<tr>
+<td>股票和期权交易的保证金怎么算</td>
+<td>其他场合的保证金（第 5 节）</td>
+</tr>
+<tr>
+<td>场外市场有什么不同，用什么办法</td>
+<td>场外市场（第 6 节）和降低信用风险的办法（第 7 节）</td>
+</tr>
+<tr>
+<td>两套办法差在哪里，危机后怎么改</td>
+<td>抵押品与保证金的比较（第 8 节）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="1-交易所的作用">1. 交易所的作用</h3>
+<p>交易所最早是商人聚在一起交易的场所，后来逐步承担起三项功能：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>功能</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>制定标准合约</td>
+<td>规定合约规模、到期月份、交割方式等，使交易集中在少数合约上，提高流动性</td>
+</tr>
+<tr>
+<td>价格发现和透明</td>
+<td>集中撮合，成交价格公开</td>
+</tr>
+<tr>
+<td>降低对手方风险</td>
+<td>通过清算所和保证金制度保证合约履行</td>
+</tr>
+</tbody>
+</table></div>
+<p>第三项是本章的主题。两个互不相识的交易者约定半年后以某个价格买卖，到时亏钱的一方有不履约的动机，也可能没有钱履约。交易所的办法是让清算所站到每一笔交易的中间。</p>
+<p>对手方风险为什么是衍生品特有的问题，见“深入理解”第 1 节。</p>
+<h3 id="2-清算所和中央对手方">2. 清算所和中央对手方</h3>
+<p>清算所（clearing house）在今天称为中央对手方（central counterparty，CCP）。A 和 B 在交易所成交后，这笔交易被拆成两笔：A 与 CCP 的交易、CCP 与 B 的交易。A 和 B 不再互相承担对方的信用风险，只面对 CCP。</p>
+<ul>
+<li>CCP 的买卖头寸完全相抵，自己不承担市场风险；它承担的是成员违约的风险。</li>
+<li>只有清算会员（clearing member）才能直接与 CCP 清算。非会员的经纪商和客户要通过清算会员参与，并向会员交保证金。</li>
+</ul>
+<p>CCP 用四种办法控制成员违约的风险：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>办法</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>净额结算</td>
+<td>每个会员的多空头寸相抵，只按净头寸计算保证金和结算</td>
+</tr>
+<tr>
+<td>变动保证金和每日结算</td>
+<td>每天按结算价把亏损方的钱划给盈利方，不让亏损累积</td>
+</tr>
+<tr>
+<td>初始保证金</td>
+<td>建仓时缴纳，覆盖会员违约后到平仓完成这段时间内可能的价格变动</td>
+</tr>
+<tr>
+<td>违约基金（default fund）</td>
+<td>全体会员事先缴纳的共同基金；违约会员自己的保证金和违约基金份额不够时，动用其他会员的份额</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：四种办法是四道防线，依次起作用。净额结算先把需要担保的头寸缩小；变动保证金每天把已经发生的亏损收走；初始保证金留着应付违约后平仓那几天的亏损；这些都不够，才动用违约基金。前三种在第 3、4 节展开，违约基金和损失分摊的顺序见 <a href="fmp06.html">FMP 6</a>。</p>
+<h3 id="3-净额结算">3. 净额结算</h3>
+<p>净额结算是把方向相反的债权债务相互抵消，只收付差额。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>双边净额（bilateral netting）</td>
+<td>两方之间的多笔交易合并成一个净额</td>
+</tr>
+<tr>
+<td>多边净额（multilateral netting）</td>
+<td>多方之间的债权债务通过一个中心（CCP）全部合并，每一方只对中心有一个净额</td>
+</tr>
+</tbody>
+</table></div>
+<p>净额结算减少了需要收付的金额，更重要的是减少了一方违约时另一方的损失。</p>
+<p><strong>小例子</strong>：甲欠乙 100，乙欠甲 70。分别支付要划两笔，共 170；净额结算只要甲付给乙 30。如果乙违约：不做净额，乙欠甲的 70 可能收不回来，甲欠的 100 仍要照付；做了净额，甲只需付 30，没有损失。双边和多边净额的算例见“深入理解”第 4 节和例 2。</p>
+<h3 id="4-保证金">4. 保证金</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>初始保证金</td>
+<td>建仓时存入的金额，持仓期间一直留在账户里，平仓后退还</td>
+</tr>
+<tr>
+<td>变动保证金</td>
+<td>根据每日价格变动收付的金额：价格不利时付出，有利时收到</td>
+</tr>
+<tr>
+<td>维持保证金</td>
+<td>经纪商对客户设定的账户余额下限，低于初始保证金</td>
+</tr>
+<tr>
+<td>追加保证金通知（margin call）</td>
+<td>余额低于维持保证金时发出，要求客户补足</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：四个名称是两笔钱加一条线。初始保证金是押金，放在那里防备将来；变动保证金是每天结清的盈亏；维持保证金是经纪商给客户账户划的警戒线，追加通知是越线之后的动作。</p>
+<p>两个层面的做法不同：</p>
+<ul>
+<li>CCP 与清算会员之间：没有维持保证金。每天按盈亏全额收付变动保证金，账户余额每天都回到初始保证金的水平。</li>
+<li>经纪商与客户之间：有维持保证金。余额跌破维持保证金时才发出追加通知，客户要把余额补回到<strong>初始保证金</strong>水平，而不是维持保证金水平。余额超过初始保证金的部分，客户可以取走。客户不补足的，经纪商有权强行平仓。</li>
+</ul>
+<p><strong>小例子</strong>：初始保证金 100，维持保证金 75。客户亏了 20，余额 80，高于 75，不用补；再亏 10，余额 70，跌破 75，要补 30，回到 100。逐日的完整账户见“深入理解”第 2 节和例 1。</p>
+<p>每日盯市（marking to market）：每个交易日结束时，按当天的结算价（settlement price）计算盈亏并划转资金。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">多头当日盈亏</mtext><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">今日结算价</mtext><mo>−</mo><mtext mathvariant="normal">昨日结算价</mtext><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mtext mathvariant="normal">合约规模</mtext><mo>×</mo><mtext mathvariant="normal">合约数</mtext></mrow><annotation encoding="application/x-tex">\text{多头当日盈亏} = (\text{今日结算价} - \text{昨日结算价}) \times \text{合约规模} \times \text{合约数}</annotation></semantics></math></p>
+<p>空头的盈亏符号相反。</p>
+<p>初始保证金水平的决定因素：</p>
+<ul>
+<li>标的价格的波动率。波动越大，保证金越高。CCP 会在市场波动加剧时上调保证金。</li>
+<li>违约后平仓所需的时间。流动性差的合约需要更长的时间，保证金更高。</li>
+<li>要求的置信水平。CCP 通常要求保证金在很高的概率（如 99%）下足以覆盖平仓期内的损失。</li>
+<li>头寸的性质。对冲头寸或价差头寸（同时持有相关合约的多头和空头）风险较小，保证金较低。</li>
+</ul>
+<p>前三个因素怎样合成一个数，见“深入理解”第 3 节。</p>
+<p>保证金可以用现金缴纳，也可以用国债等有价证券，但证券要按市值打一个折扣（haircut）计算。</p>
+<h3 id="5-其他场合的保证金">5. 其他场合的保证金</h3>
+<p><strong>融资买入股票（buying on margin）</strong>　投资者向经纪商借钱买股票。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">保证金比例</mtext><mo>=</mo><mfrac><mrow><mtext mathvariant="normal">股票市值</mtext><mo>−</mo><mtext mathvariant="normal">借款</mtext></mrow><mtext mathvariant="normal">股票市值</mtext></mfrac></mrow><annotation encoding="application/x-tex">\text{保证金比例} = \frac{\text{股票市值} - \text{借款}}{\text{股票市值}}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：分子是还掉借款后属于投资者自己的部分，比例就是自己的钱占股票市值的几成。借款不变，股价下跌时比例跟着下降。</p>
+<p><strong>小例子</strong>：市值 100，借款 50，比例是 50%。市值跌到 80，比例是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>80</mn><mo>−</mo><mn>50</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>80</mn><mo>=</mo><mn>37.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(80 - 50)/80 = 37.5\%</annotation></semantics></math>。</p>
+<p>美国的常见规则是初始保证金比例 50%，维持保证金比例 25%。</p>
+<p><strong>卖空股票（short selling）</strong>　投资者借入股票卖出。卖出所得留在账户里，另外还要存入保证金。常见规则是账户余额（卖出所得加保证金）初始时不低于股票市值的 150%，持仓期间不低于 125%。</p>
+<p>卖空的规则是同一个意思反过来说：账户里的钱要始终比买回股票所需的钱多出一截。两种情形下触发追加通知的价格见“深入理解”第 5 节和例 3。</p>
+<p><strong>期权</strong></p>
+<ul>
+<li>买入期权：一般要全额支付期权费。买方的最大损失就是期权费，不存在追加保证金的问题。</li>
+<li>卖出期权：卖方有潜在的义务，必须缴纳保证金。</li>
+</ul>
+<p>美国交易所对卖出无担保股票期权（naked option，卖方没有持有用来对冲的股票）的典型要求是取以下两者中较大的一个：</p>
+<ol type="1">
+<li>期权费的 100%，加标的股票价值的 20%，减去期权的虚值额（如果有）。</li>
+<li>期权费的 100%，加标的股票价值的 10%（看跌期权为行权价的 10%）。</li>
+</ol>
+<p>虚值额：看涨期权为行权价高于股价的部分，看跌期权为股价高于行权价的部分。</p>
+<p><strong>怎么读这两条规则</strong>：第一条是主体，在期权费之外按股价的 20% 留出缓冲；期权虚值越深，被行权的可能越小，所以减去虚值额。第二条是下限，防止深度虚值时按第一条算出的保证金太低。算例见“深入理解”第 6 节。</p>
+<h3 id="6-场外市场">6. 场外市场</h3>
+<p>场外市场传统上是双边清算（bilateral clearing）：交易双方直接签约，各自承担对方的信用风险。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>交易所市场</th>
+<th>场外市场（双边）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>合约</td>
+<td>标准化</td>
+<td>定制，能精确匹配对冲需求</td>
+</tr>
+<tr>
+<td>对手方</td>
+<td>CCP</td>
+<td>交易的另一方</td>
+</tr>
+<tr>
+<td>信用风险控制</td>
+<td>保证金制度，规则统一、强制执行</td>
+<td>净额结算协议和抵押品协议，条款由双方商定</td>
+</tr>
+<tr>
+<td>结算</td>
+<td>每日盯市，现金结算</td>
+<td>视抵押品协议而定</td>
+</tr>
+<tr>
+<td>平仓</td>
+<td>做一笔反向交易即可</td>
+<td>要与原对手协商终止，或另做一笔对冲交易（但两笔合约都还在）</td>
+</tr>
+<tr>
+<td>透明度</td>
+<td>高</td>
+<td>低</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：除了第一行，场外市场的每一行都是为“可以定制”付出的代价：没有 CCP 居中，信用风险、结算和平仓都要双方自己安排。</p>
+<p>场外衍生品的类别：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>主要产品</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>利率衍生品</td>
+<td>利率互换、远期利率协议、利率期权</td>
+<td>规模最大，占名义本金的绝大部分</td>
+</tr>
+<tr>
+<td>外汇衍生品</td>
+<td>外汇远期、货币互换、外汇期权</td>
+<td>期末要交换本金，结算风险和信用敞口较大</td>
+</tr>
+<tr>
+<td>信用衍生品</td>
+<td>信用违约互换（CDS）</td>
+<td>规模较小，但收益是跳跃式的，还存在错向风险</td>
+</tr>
+<tr>
+<td>股权衍生品</td>
+<td>股票期权、股权互换</td>
+<td></td>
+</tr>
+<tr>
+<td>商品衍生品</td>
+<td>能源、金属、农产品的远期和互换</td>
+<td>价格波动大</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-场外市场降低信用风险的办法">7. 场外市场降低信用风险的办法</h3>
+<p><strong>它在回答什么</strong>：没有 CCP 时，交易双方怎样保护自己。下面的办法分三类。净额结算协议和抵押品协议由双方直接约定，作用相当于交易所的净额结算和保证金。SPV、DPC 和单一险种保险公司是找一个信用更好的实体来做对手或提供担保。CDS 是把风险转给第三方。</p>
+<p><strong>净额结算协议</strong>　国际互换与衍生工具协会（ISDA）的主协议（Master Agreement）规定：双方之间的所有交易视为一个整体；一方违约时，所有交易提前终止，按净额一次结清。</p>
+<p><strong>抵押品协议</strong>　主协议的信用支持附件（Credit Support Annex，CSA）规定抵押品的安排：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>条款</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>起点金额（threshold）</td>
+<td>敞口超过这个金额的部分才需要抵押品</td>
+</tr>
+<tr>
+<td>最低转移金额（minimum transfer amount）</td>
+<td>应追加的金额小于这个数时不必划转，避免频繁的小额操作</td>
+</tr>
+<tr>
+<td>独立金额（independent amount）</td>
+<td>不管当前敞口多大都要交的抵押品，作用相当于初始保证金</td>
+</tr>
+<tr>
+<td>合格抵押品和折扣率（haircut）</td>
+<td>哪些资产可以充当抵押品，按市值的多少折算</td>
+</tr>
+<tr>
+<td>单向或双向</td>
+<td>只有一方需要交抵押品，还是双方都要</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>小例子</strong>：敞口 100，起点金额 20，需要的抵押品是 80。对方已经交了 75，还差 5，小于最低转移金额 10，暂时不用补。带折扣率的完整算例见“深入理解”第 7 节和例 4。</p>
+<p><strong>特殊目的载体（special purpose vehicle，SPV）</strong>　为某个特定目的单独设立的法律实体，与发起它的公司破产隔离（bankruptcy remote）：母公司破产时，SPV 的资产不被母公司的债权人追索。把交易放进 SPV，对手方面对的是 SPV 里的资产，而不是母公司的信用。</p>
+<p><strong>衍生品产品公司（derivatives product company，DPC）</strong>　银行设立的、专门做衍生品交易的高评级子公司，资本充足并且与母公司隔离，目的是让对手方享受 AAA 级的信用。</p>
+<p><strong>单一险种保险公司和信用衍生品产品公司</strong>　单一险种保险公司（monoline）凭借自己的 AAA 评级为债券提供担保，后来也大量卖出信用保护，而且通常不需要提供抵押品。2007～2009 年危机中它们损失惨重，评级被下调，担保失去价值。</p>
+<p><strong>信用违约互换</strong>　买入针对交易对手的 CDS，把对手的违约风险转给第三方。风险是卖出保护的一方可能与被保护的对手同时出问题。</p>
+<p>后几种办法在危机中怎样失灵，见“深入理解”第 8 节。</p>
+<h3 id="8-抵押品与保证金的比较">8. 抵押品与保证金的比较</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>交易所的保证金</th>
+<th>场外的抵押品（传统的双边安排）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>规则</td>
+<td>CCP 统一制定，所有参与者一样</td>
+<td>双方谈判，各不相同</td>
+</tr>
+<tr>
+<td>是否强制</td>
+<td>强制</td>
+<td>危机前可以不设；评级高的一方往往不用交</td>
+</tr>
+<tr>
+<td>初始保证金</td>
+<td>一定有</td>
+<td>危机前通常没有</td>
+</tr>
+<tr>
+<td>变动保证金</td>
+<td>每天，以现金结算</td>
+<td>频率由协议决定，有起点金额和最低转移金额</td>
+</tr>
+<tr>
+<td>资产形式</td>
+<td>现金或高流动性证券</td>
+<td>范围可以更宽</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：左列每一格都是统一、强制、每天执行，右列每一格都看双方怎么谈。下面的三项改革是把右列往左列拉，起因见“深入理解”第 8 节。</p>
+<p>危机后的监管改革缩小了两者的差距：</p>
+<ul>
+<li>标准化的场外衍生品必须通过 CCP 清算。</li>
+<li>未通过 CCP 清算的交易，金融机构之间也要交换初始保证金和变动保证金。</li>
+<li>所有场外交易要向交易数据库（trade repository）报告；标准化产品要在电子平台上交易。</li>
+</ul>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么对手方风险是衍生品的核心问题">1. 为什么对手方风险是衍生品的核心问题</h3>
+<p>买股票是一手交钱一手交货，几天内交易就完成了。衍生品合约则可能存续几年甚至几十年，期间合约的价值随市场波动：今天对你有利，说明对方欠你钱；对方要是在这时违约，你就损失了这笔浮盈，还得在市场上重新建立头寸。</p>
+<p>合约越有价值，对方违约给你造成的损失越大，而对方越是亏钱，违约的动机和可能性也越大。所以对手方风险不是偶然的附带问题，它内生于衍生品合约本身。</p>
+<p>交易所在一百多年里摸索出一套办法（中央对手方、净额、保证金、违约基金），基本消除了这个问题。场外市场长期靠交易双方自己把关，2008 年雷曼兄弟破产和美国国际集团的险情暴露了这种安排的脆弱。危机后的改革思路，就是把交易所的办法搬到场外市场去。这一章和下一章讲的就是这套办法。</p>
+<h3 id="2-完整算例客户的期货保证金账户">2. 完整算例：客户的期货保证金账户</h3>
+<p>客户做多 2 份黄金期货，成交价每盎司 1800 美元，每份合约 100 盎司。经纪商要求初始保证金每份 6000 美元，维持保证金每份 4500 美元。所以初始保证金共 12000 美元，维持保证金共 9000 美元。</p>
+<p>金价每变动 1 美元，2 份合约的盈亏是 200 美元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>日期</th>
+<th>结算价</th>
+<th>当日盈亏</th>
+<th>累计盈亏</th>
+<th>余额（追加前）</th>
+<th>追加保证金</th>
+<th>余额（追加后）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>建仓</td>
+<td>1800</td>
+<td></td>
+<td></td>
+<td>12000</td>
+<td></td>
+<td>12000</td>
+</tr>
+<tr>
+<td>第 1 天</td>
+<td>1792</td>
+<td>−1600</td>
+<td>−1600</td>
+<td>10400</td>
+<td>0</td>
+<td>10400</td>
+</tr>
+<tr>
+<td>第 2 天</td>
+<td>1781</td>
+<td>−2200</td>
+<td>−3800</td>
+<td>8200</td>
+<td>3800</td>
+<td>12000</td>
+</tr>
+<tr>
+<td>第 3 天</td>
+<td>1788</td>
+<td>+1400</td>
+<td>−2400</td>
+<td>13400</td>
+<td>0</td>
+<td>13400</td>
+</tr>
+</tbody>
+</table></div>
+<p>逐日说明：</p>
+<ul>
+<li>第 1 天：余额 10400 美元，高于维持保证金 9000 美元，不用追加。</li>
+<li>第 2 天：余额 8200 美元，低于 9000 美元，收到追加通知。要补到初始保证金 12000 美元，追加 3800 美元（不是补到 9000 美元的 800 美元）。</li>
+<li>第 3 天：余额 13400 美元，超过初始保证金的 1400 美元可以取走。</li>
+</ul>
+<p>验算：客户一共存入 12000 + 3800 = 15800 美元，累计亏损 (1788 − 1800) × 200 = −2400 美元，余额 15800 − 2400 = 13400 美元，吻合。</p>
+<p>触发追加通知的价格：余额要跌破 9000 美元，累计亏损须超过 3000 美元，即金价下跌超过 3000 / 200 = 15 美元，低于 1785 美元。</p>
+<p>如果这是清算会员在 CCP 的账户，就没有维持保证金这一层：第 1 天就要付 1600 美元，第 2 天付 2200 美元，第 3 天收到 1400 美元，余额每天都是 12000 美元。</p>
+<p>每日结算的意义：亏损最多只累积一天。客户违约时，经纪商或 CCP 面对的只是从上次结算到平仓这段时间的价格变动，而初始保证金正是为覆盖这段变动准备的。</p>
+<h3 id="3-初始保证金定多高">3. 初始保证金定多高</h3>
+<p>初始保证金要回答的问题是：会员违约后，CCP 需要几天时间把它的头寸平掉，这几天里价格最多会不利变动多少？</p>
+<p>这是一个类似 VaR 的计算。假设一份合约价值 18 万美元，价格的日波动率为 1.2%，CCP 估计平仓需要 2 天，要求 99% 的把握覆盖损失（正态分布的 99% 分位数约为 2.33）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.33</mn><mo>×</mo><mn>1.2</mn><mi>%</mi><mo>×</mo><msqrt><mn>2</mn></msqrt><mo>×</mo><mn>180000</mn><mo>≈</mo><mn>7100</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 美元</mtext></mrow></mrow><annotation encoding="application/x-tex">2.33 \times 1.2\% \times \sqrt{2} \times 180000 \approx 7100 \text{ 美元}</annotation></semantics></math></p>
+<p>从这个式子可以看出各个因素的作用：</p>
+<ul>
+<li>波动率翻倍，保证金翻倍。</li>
+<li>平仓期从 2 天延长到 8 天，保证金翻倍（按时间的平方根增长）。</li>
+<li>置信水平越高，乘数越大。</li>
+</ul>
+<p>这也解释了一个现象：市场动荡时波动率上升，CCP 上调保证金，交易者被迫在最缺钱的时候拿出更多现金，或者减仓，这又加剧了市场的下跌。保证金制度的这种顺周期性（procyclicality）是监管者关注的问题。</p>
+<p>变动保证金和初始保证金的分工可以概括为：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>变动保证金</th>
+<th>初始保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>覆盖什么</td>
+<td>已经发生的价值变动</td>
+<td>违约后到平仓前可能发生的价值变动</td>
+</tr>
+<tr>
+<td>资金流向</td>
+<td>从亏损方到盈利方，是真正的转移</td>
+<td>存在 CCP（或第三方），平仓后退还</td>
+</tr>
+<tr>
+<td>对整个市场</td>
+<td>总和为零，不占用资金</td>
+<td>净占用市场的流动性</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-完整算例净额结算">4. 完整算例：净额结算</h3>
+<p><strong>双边净额</strong>　甲银行与乙银行之间有三笔衍生品交易，从甲的角度看市场价值分别为 +10、−7、+3（百万美元）。乙违约时：</p>
+<ul>
+<li>没有净额结算：甲在价值为正的两笔上损失 10 + 3 = 13；价值为负的那笔，甲仍然欠乙 7，必须照付。甲的敞口是 13。</li>
+<li>有净额结算：三笔合并为 +10 − 7 + 3 = +6，甲的敞口是 6。</li>
+</ul>
+<p>没有净额结算协议时，违约方的清算人可以“挑肥拣瘦”（cherry picking）：对自己有利的合约要求对方继续履行，对自己不利的合约拒绝履行。净额结算协议堵住了这个口子。</p>
+<p>净额结算的效果取决于交易之间的相关性。如果两笔交易的价值总是同涨同跌（都为正或都为负），净额结算就没有帮助；价值方向相反的交易越多，净额的好处越大。</p>
+<p><strong>多边净额</strong>　三家银行之间：A 欠 B 80，B 欠 C 100，C 欠 A 60。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>应收</th>
+<th>应付</th>
+<th>净额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>60</td>
+<td>80</td>
+<td>−20</td>
+</tr>
+<tr>
+<td>B</td>
+<td>80</td>
+<td>100</td>
+<td>−20</td>
+</tr>
+<tr>
+<td>C</td>
+<td>100</td>
+<td>60</td>
+<td>+40</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>双边结算：三笔支付，共 240。</li>
+<li>通过 CCP 多边净额：A 付 20，B 付 20，C 收 40，共 40。</li>
+</ul>
+<p>双边净额在这里帮不上忙，因为每一对之间只有一个方向的债务。多边净额要有一个中心把所有人的头寸归到一起，这正是 CCP 的作用。</p>
+<h3 id="5-完整算例融资买入和卖空">5. 完整算例：融资买入和卖空</h3>
+<p><strong>融资买入</strong>　投资者以每股 50 元买入 1000 股，市值 50000 元。初始保证金比例 50%，自己出 25000 元，借 25000 元。维持保证金比例 25%。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>股价</th>
+<th>市值</th>
+<th>借款</th>
+<th>权益</th>
+<th>保证金比例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>50</td>
+<td>50000</td>
+<td>25000</td>
+<td>25000</td>
+<td>50.0%</td>
+</tr>
+<tr>
+<td>40</td>
+<td>40000</td>
+<td>25000</td>
+<td>15000</td>
+<td>37.5%</td>
+</tr>
+<tr>
+<td>32</td>
+<td>32000</td>
+<td>25000</td>
+<td>7000</td>
+<td>21.9%</td>
+</tr>
+</tbody>
+</table></div>
+<p>触发追加通知的股价 P 满足：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>1000</mn><mi>P</mi><mo>−</mo><mn>25000</mn></mrow><mrow><mn>1000</mn><mi>P</mi></mrow></mfrac><mo>=</mo><mn>25</mn><mi>%</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>P</mi><mo>=</mo><mfrac><mn>25000</mn><mrow><mn>1000</mn><mo>×</mo><mn>0.75</mn></mrow></mfrac><mo>=</mo><mn>33.33</mn></mrow><annotation encoding="application/x-tex">\frac{1000P - 25000}{1000P} = 25\% \quad\Rightarrow\quad P = \frac{25000}{1000 \times 0.75} = 33.33</annotation></semantics></math></p>
+<p>股价跌破 33.33 元时收到追加通知。股价从 50 元跌到 33.33 元是 33% 的跌幅，而投资者的权益从 25000 元跌到 8333 元，损失了 67%，这是 2 倍杠杆的效果。</p>
+<p><strong>卖空</strong>　投资者以每股 60 元卖空 100 股，得到 6000 元，这笔钱留在账户里。初始要求账户余额为市值的 150%，所以另存入 3000 元，账户共 9000 元。维持要求为市值的 125%。</p>
+<p>股价上涨对卖空者不利。触发追加通知的股价 P 满足：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9000</mn><mo>=</mo><mn>125</mn><mi>%</mi><mo>×</mo><mn>100</mn><mi>P</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>P</mi><mo>=</mo><mn>72</mn></mrow><annotation encoding="application/x-tex">9000 = 125\% \times 100P \quad\Rightarrow\quad P = 72</annotation></semantics></math></p>
+<p>股价涨过 72 元时收到追加通知。例如涨到 75 元，要求的余额为 1.25 × 7500 = 9375 元，要补 375 元。</p>
+<p>卖空者还要向出借股票的人支付持仓期间股票派发的股利。</p>
+<h3 id="6-完整算例卖出无担保期权的保证金">6. 完整算例：卖出无担保期权的保证金</h3>
+<p>投资者卖出 4 张无担保看涨期权合约（共 400 股），期权费每股 5 元，行权价 40 元，当前股价 38 元。期权虚值 2 元。</p>
+<ul>
+<li>算法一：400 × (5 + 20% × 38 − 2) = 400 × 10.6 = 4240 元</li>
+<li>算法二：400 × (5 + 10% × 38) = 400 × 8.8 = 3520 元</li>
+</ul>
+<p>取较大者，保证金为 4240 元。卖出期权收到的 2000 元期权费可以充抵其中一部分，投资者另外需要存入 2240 元。</p>
+<p>为什么买期权不用保证金而卖期权要：保证金针对的是将来可能发生的义务。买方付完期权费后不再有任何义务；卖方将来可能要按行权价履约，潜在损失很大。</p>
+<p>如果卖方持有对应的股票（备兑看涨期权，covered call），最坏的情况不过是把股票交出去，就不需要为期权另交保证金。</p>
+<h3 id="7-完整算例场外交易的抵押品">7. 完整算例：场外交易的抵押品</h3>
+<p>甲银行与乙公司签有抵押品协议：乙方的起点金额为 500 万美元，最低转移金额为 100 万美元。抵押品可以用现金或国债，国债的折扣率为 4%。</p>
+<p><strong>第一步</strong>　甲对乙的净敞口（所有交易按净额计算的市场价值）为 1500 万美元。</p>
+<ul>
+<li>需要的抵押品 = 1500 − 500 = 1000 万美元。</li>
+<li>如果乙用国债缴纳，需要市值 1000 / (1 − 4%) = 1041.7 万美元的国债。</li>
+</ul>
+<p><strong>第二步</strong>　几天后净敞口升到 1560 万美元。</p>
+<ul>
+<li>需要的抵押品 = 1060 万美元，比已有的多 60 万美元。</li>
+<li>60 万美元小于最低转移金额 100 万美元，不必追加。</li>
+</ul>
+<p><strong>第三步</strong>　净敞口升到 1650 万美元。</p>
+<ul>
+<li>需要的抵押品 = 1150 万美元，比已有的多 150 万美元，超过最低转移金额，乙要追加 150 万美元。</li>
+</ul>
+<p>各条款的含义：</p>
+<ul>
+<li>起点金额相当于甲给乙的一笔无抵押信用额度。起点金额为零，表示敞口全额抵押。</li>
+<li>折扣率是为了防备抵押品自身的价格下跌：对手违约后要花时间变卖抵押品，这期间它可能贬值。波动越大、流动性越差的资产，折扣率越高；现金的折扣率为零。</li>
+<li>即使全额抵押，仍然有剩余风险：上次追加到对手违约之间敞口可能扩大，这正是初始保证金（独立金额）要覆盖的部分。</li>
+</ul>
+<p>很多协议里还有评级触发条款：一方的信用评级被下调时，起点金额降低，或者必须追加抵押品。这类条款看上去保护了对手，却有一个严重的副作用，下一小节的案例说明了这一点。</p>
+<h3 id="8-历史案例美国国际集团">8. 历史案例：美国国际集团</h3>
+<p>危机前，美国国际集团（AIG）的金融产品子公司卖出了名义金额数千亿美元的信用违约互换，为各种资产支持证券的最优先层级提供违约保护。由于 AIG 当时的评级是 AAA，交易对手没有要求它交初始抵押品。</p>
+<p>合约里有评级触发条款：AIG 的评级下调时要追加抵押品。2008 年 9 月，被保护的证券价格大跌，AIG 的评级被下调，对手方同时要求追加上百亿美元的抵押品，AIG 拿不出来。美国政府认为它倒闭会拖垮整个金融体系，出手救助。</p>
+<p>这个案例集中了场外市场的几个问题：</p>
+<ul>
+<li>双边市场不透明，没有人知道 AIG 总共卖了多少保护。</li>
+<li>高评级的机构可以不交抵押品，风险无声地累积。</li>
+<li>评级触发条款在最坏的时刻集中爆发：它对单个对手方是保护，对所有对手方一起就是一场挤兑。</li>
+<li>卖出保护的一方与被保护的资产同时出问题，这叫错向风险（wrong-way risk）：对手违约的可能性与你对它的敞口同时上升。</li>
+</ul>
+<p>单一险种保险公司的失败是同样的故事。相比之下，同一时期雷曼兄弟在 CCP 清算的利率互换头寸被有序处置，保证金足以覆盖损失。这个对比直接推动了场外衍生品强制集中清算的改革。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　追加保证金</strong></p>
+<p>客户做空 3 份原油期货，每份 1000 桶，成交价每桶 70 美元。初始保证金每份 5000 美元，维持保证金每份 3750 美元。第一天结算价为 71.5 美元。</p>
+<ul>
+<li>空头在价格上涨时亏损：1.5 × 1000 × 3 = 4500 美元</li>
+<li>余额：15000 − 4500 = 10500 美元，低于维持保证金 11250 美元</li>
+<li>追加到初始保证金：15000 − 10500 = 4500 美元</li>
+</ul>
+<p><strong>例 2　双边净额</strong></p>
+<p>甲与乙之间有四笔交易，对甲的市场价值为 +12、−9、+4、−2。</p>
+<ul>
+<li>没有净额结算时甲的敞口：12 + 4 = 16</li>
+<li>有净额结算时甲的敞口：12 − 9 + 4 − 2 = 5</li>
+<li>如果净额为负，甲没有敞口（敞口取净额与零中较大的一个）。</li>
+</ul>
+<p><strong>例 3　融资买入的追加价格</strong></p>
+<p>以每股 40 元买入 500 股，初始保证金比例 50%，维持保证金比例 30%。借款 = 10000 元。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>500</mn><mi>P</mi><mo>−</mo><mn>10000</mn></mrow><mrow><mn>500</mn><mi>P</mi></mrow></mfrac><mo>=</mo><mn>30</mn><mi>%</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>P</mi><mo>=</mo><mfrac><mn>10000</mn><mrow><mn>500</mn><mo>×</mo><mn>0.7</mn></mrow></mfrac><mo>=</mo><mn>28.57</mn></mrow><annotation encoding="application/x-tex">\frac{500P - 10000}{500P} = 30\% \quad\Rightarrow\quad P = \frac{10000}{500 \times 0.7} = 28.57</annotation></semantics></math></p>
+<p><strong>例 4　抵押品的折扣率</strong></p>
+<p>对手方需要提供 2000 万美元的抵押品，用折扣率 5% 的公司债缴纳，需要的债券市值为 2000 / 0.95 = 2105.3 万美元。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>客户收到追加通知后，要把余额补到<strong>初始保证金</strong>水平，不是维持保证金水平。</li>
+<li>触发追加通知的条件是余额<strong>低于</strong>维持保证金；正好等于时不触发。</li>
+<li>CCP 与清算会员之间没有维持保证金，每天全额结算；维持保证金是经纪商对客户的安排。</li>
+<li>变动保证金覆盖已经发生的亏损，初始保证金覆盖违约后平仓期间可能发生的亏损。两者作用不同，不能互相替代。</li>
+<li>买入期权不需要保证金（付清期权费即可），卖出期权才需要。</li>
+<li>没有净额结算时，敞口是所有正价值之和；有净额结算时，是净值与零中较大的一个。负价值的合约在对方违约时仍要履行。</li>
+<li>折扣率为 h 的抵押品，要覆盖金额 X 需要的市值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>h</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">X/(1-h)</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>h</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">X(1+h)</annotation></semantics></math>。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 客户做多 5 份原油期货，每份 1000 桶，成交价每桶 70 美元。初始保证金每份 5000 美元，维持保证金每份 3750 美元。当天结算价为 68.5 美元。客户需要追加的保证金是：</p>
+<ul>
+<li>A. 0</li>
+<li>B. 1250 美元</li>
+<li>C. 6250 美元</li>
+<li>D. 7500 美元</li>
+</ul>
+<p><strong>2.</strong> 接上题的合约条件（建仓价 70 美元）。结算价低于多少时，客户会收到追加保证金通知？</p>
+<ul>
+<li>A. 68.75 美元</li>
+<li>B. 69.25 美元</li>
+<li>C. 66.25 美元</li>
+<li>D. 65.00 美元</li>
+</ul>
+<p><strong>3.</strong> 三家银行之间的债务为：甲欠乙 50，乙欠丙 90，丙欠甲 70。通过中央对手方进行多边净额结算后，以下哪项正确？</p>
+<ul>
+<li>A. 甲净收 20，乙净付 40，丙净收 20</li>
+<li>B. 甲净付 20，乙净收 40，丙净付 20</li>
+<li>C. 甲净收 20，乙净付 20，丙不收不付</li>
+<li>D. 三方的净额都为零</li>
+</ul>
+<p><strong>4.</strong> 甲银行与乙银行之间有四笔衍生品交易，对甲的市场价值分别为 +15、−8、+6、−4（百万美元）。乙违约时，在没有净额结算协议和有净额结算协议两种情况下，甲的敞口分别是：</p>
+<ul>
+<li>A. 21 和 9</li>
+<li>B. 33 和 9</li>
+<li>C. 21 和 12</li>
+<li>D. 9 和 9</li>
+</ul>
+<p><strong>5.</strong> 投资者以每股 80 元融资买入 200 股，初始保证金比例 50%，维持保证金比例 25%。股价跌破多少时会收到追加保证金通知？</p>
+<ul>
+<li>A. 40.00 元</li>
+<li>B. 53.33 元</li>
+<li>C. 60.00 元</li>
+<li>D. 64.00 元</li>
+</ul>
+<p><strong>6.</strong> 投资者以每股 50 元卖空 200 股，卖出所得留在账户内，并按市值的 150% 存足初始余额。维持要求为市值的 125%。股价涨过多少时会收到追加保证金通知？</p>
+<ul>
+<li>A. 55.00 元</li>
+<li>B. 60.00 元</li>
+<li>C. 62.50 元</li>
+<li>D. 75.00 元</li>
+</ul>
+<p><strong>7.</strong> 投资者卖出 2 张无担保看涨期权合约（共 200 股），期权费每股 4 元，行权价 50 元，当前股价 47 元。保证金要求取以下两者中较大的一个：期权费的 100% 加股票价值的 20% 减虚值额；期权费的 100% 加股票价值的 10%。保证金要求是：</p>
+<ul>
+<li>A. 1740 元</li>
+<li>B. 2080 元</li>
+<li>C. 2680 元</li>
+<li>D. 3280 元</li>
+</ul>
+<p><strong>8.</strong> 甲银行对乙公司的净敞口为 2200 万美元。抵押品协议规定乙的起点金额为 200 万美元，乙用折扣率为 5% 的债券缴纳抵押品。乙需要提供的债券市值最接近：</p>
+<ul>
+<li>A. 1900 万美元</li>
+<li>B. 2000 万美元</li>
+<li>C. 2105 万美元</li>
+<li>D. 2316 万美元</li>
+</ul>
+<p><strong>9.</strong> 关于初始保证金和变动保证金，以下哪项正确？</p>
+<ul>
+<li>A. 变动保证金用来覆盖会员违约后平仓期间可能发生的损失</li>
+<li>B. 初始保证金随每天的盈亏在多空双方之间转移</li>
+<li>C. 市场波动率上升时，中央对手方通常会上调初始保证金</li>
+<li>D. 流动性越好的合约，初始保证金越高</li>
+</ul>
+<p><strong>10.</strong> 关于特殊目的载体（SPV）在场外衍生品市场中的作用，以下哪项正确？</p>
+<ul>
+<li>A. SPV 是交易所设立的清算机构</li>
+<li>B. SPV 在法律上与发起人破产隔离，对手方面对的是 SPV 自身的资产</li>
+<li>C. SPV 的信用等同于母公司，母公司破产时 SPV 的资产归母公司的债权人</li>
+<li>D. SPV 的作用是为所有场外交易提供多边净额结算</li>
+</ul>
+<p><strong>11.</strong> 与交易所的保证金制度相比，危机前场外市场传统的双边抵押品安排的特点是：</p>
+<ul>
+<li>A. 条款由双方协商，信用评级高的一方往往不需要提供抵押品</li>
+<li>B. 由中央对手方统一规定，对所有参与者相同</li>
+<li>C. 必须每日以现金全额结算</li>
+<li>D. 一律要求缴纳初始保证金</li>
+</ul>
+<p><strong>12.</strong> 以下哪项不是交易所的中央对手方用来控制会员违约风险的办法？</p>
+<ul>
+<li>A. 对会员的多空头寸进行净额结算</li>
+<li>B. 每日盯市并收付变动保证金</li>
+<li>C. 要求会员向违约基金缴款</li>
+<li>D. 为每笔交易购买信用违约互换</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. D。</strong> 亏损 = 1.5 × 1000 × 5 = 7500 美元，余额 = 25000 − 7500 = 17500 美元，低于维持保证金 18750 美元。要补到初始保证金 25000 美元，追加 7500 美元。B 只补到了维持保证金水平。</p>
+<p><strong>2. A。</strong> 每份合约的缓冲为 5000 − 3750 = 1250 美元，对应每桶 1.25 美元。价格低于 70 − 1.25 = 68.75 美元时触发。C 用的是 3750 / 1000 = 3.75 美元，把维持保证金本身当成了缓冲。</p>
+<p><strong>3. A。</strong> 甲：收 70、付 50，净收 20。乙：收 50、付 90，净付 40。丙：收 90、付 70，净收 20。净额之和为零。B 把方向弄反了。</p>
+<p><strong>4. A。</strong> 没有净额结算：15 + 6 = 21。有净额结算：15 − 8 + 6 − 4 = 9。B 把四笔的绝对值都加起来了。</p>
+<p><strong>5. B。</strong> 借款 = 80 × 200 × 50% = 8000 元。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>200</mn><mi>P</mi><mo>−</mo><mn>8000</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>200</mn><mi>P</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>25</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(200P - 8000)/(200P) = 25\%</annotation></semantics></math>，P = 8000 / 150 = 53.33 元。C 是直接用 80 × 75%。</p>
+<p><strong>6. B。</strong> 账户余额 = 50 × 200 × 150% = 15000 元。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15000</mn><mo>=</mo><mn>1.25</mn><mo>×</mo><mn>200</mn><mi>P</mi></mrow><annotation encoding="application/x-tex">15000 = 1.25 \times 200P</annotation></semantics></math>，P = 60 元。C 是 50 × 1.25，没有考虑账户里已有 150% 的余额。</p>
+<p><strong>7. B。</strong> 虚值额 = 50 − 47 = 3 元。算法一：200 × (4 + 9.4 − 3) = 2080 元。算法二：200 × (4 + 4.7) = 1740 元。取较大者 2080 元。C 忘了减虚值额。</p>
+<p><strong>8. C。</strong> 需要的抵押品 = 2200 − 200 = 2000 万美元，债券市值 = 2000 / 0.95 = 2105 万美元。B 没有考虑折扣率；D 忽略了起点金额（2200 / 0.95）；A 是 2000 × 0.95，折扣的方向用反了。</p>
+<p><strong>9. C。</strong> 初始保证金按波动率和平仓期确定，波动加大时上调。A、B 把两种保证金的作用说反了。D 说反了，流动性差的合约平仓期长，保证金更高。</p>
+<p><strong>10. B。</strong> 破产隔离是 SPV 的核心特征。C 与此相反；A、D 描述的是中央对手方。</p>
+<p><strong>11. A。</strong> 双边安排由双方谈判，危机前高评级机构常常不交抵押品，通常也没有初始保证金。B、C、D 描述的是交易所或中央对手方的做法。</p>
+<p><strong>12. D。</strong> 中央对手方靠净额结算、变动保证金、初始保证金和违约基金控制风险，不会为每笔交易购买信用保护。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp04.html">上一章：FMP 4　衍生品导论</a><a class="next" href="fmp06.html">下一章：FMP 6　中央清算</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

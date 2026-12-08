@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 17　公司债券（Corporate Bonds）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp17.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html" class="current" aria-current="page">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-17-公司债券corporate-bonds">FMP 17　公司债券（Corporate Bonds）</h1>
+<p>建议用时：2.75 小时（读讲义 100 分钟，做题 65 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>了解公司债的发行和交易方式，以及公司债收益率与国债收益率之间利差的表现。</li>
+<li>说明债券契约（indenture）的内容和受托人（trustee）的职责。</li>
+<li>按发行人、期限、利率形式、担保方式对公司债分类。</li>
+<li>掌握提前偿还的几种机制：赎回条款、偿债基金、维护与重置基金、要约收购。</li>
+<li>理解信用评级的等级划分，区分投资级和高收益债；了解高收益债的发行人类型和特殊付息结构。</li>
+<li>区分信用违约风险、信用利差风险和事件风险。</li>
+<li>定义违约率和回收率，区分发行人违约率和金额违约率，计算预期损失。</li>
+<li>分析公司债投资的预期收益及其组成部分。</li>
+</ol>
+<p>考试重点是各类条款的辨析（谁有权利、对谁有利）、担保方式的区别、两种违约率的区别、回收率与预期损失的计算。本章以概念为主，计算不多但都很直接。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：公司债比国债多了一件事，发行人可能还不上钱。这一章讲债权人事先用哪些条款保护自己，发行人给自己留了哪些权利，以及出事时会亏多少。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>怎么发行和交易，收益率比国债高多少</td>
+<td>发行与交易（第 1 节）</td>
+</tr>
+<tr>
+<td>谁来约束发行人</td>
+<td>债券契约和受托人（第 2 节）</td>
+</tr>
+<tr>
+<td>债券有哪些种类，破产时谁先受偿</td>
+<td>债券的分类（第 3 节）</td>
+</tr>
+<tr>
+<td>发行人能不能提前还钱，持有人吃不吃亏</td>
+<td>提前偿还的机制（第 4 节）</td>
+</tr>
+<tr>
+<td>信用好坏怎样分档</td>
+<td>信用评级（第 5 节）和高收益债（第 6 节）</td>
+</tr>
+<tr>
+<td>持有人可能怎样亏钱，平均亏多少</td>
+<td>三种风险（第 7 节）和预期损失（第 8 节）</td>
+</tr>
+</tbody>
+</table></div>
+<p>读每一条条款时都问一句：它保护的是持有人还是发行人。保护持有人的条款使收益率降低，保护发行人的条款使收益率升高。条款背后的共同逻辑见“深入理解”第 1 节。</p>
+<h3 id="1-发行与交易">1. 发行与交易</h3>
+<p><strong>发行</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方式</th>
+<th>对象</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>公开发行（public issue）</td>
+<td>所有投资者</td>
+<td>需要注册并披露，由投资银行承销</td>
+</tr>
+<tr>
+<td>私募发行（private placement）</td>
+<td>少数机构投资者</td>
+<td>披露要求低、发行快，但流动性差，收益率通常更高</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>交易</strong></p>
+<ul>
+<li>公司债主要在场外（OTC）市场通过交易商（dealer）交易。交易商报出买价和卖价，赚取买卖价差（bid-ask spread）。</li>
+<li>流动性远不如股票和国债：一家公司通常只有一种普通股，却可能有几十只条款各异的债券，每只的交易都不活跃。流动性差的债券买卖价差大。</li>
+<li>公司债的应计利息通常按 30/360 的计息日惯例计算。</li>
+</ul>
+<p><strong>收益率的表现</strong></p>
+<ul>
+<li>公司债收益率 = 同期限国债收益率 + 利差（spread）。利差补偿信用风险和流动性不足。</li>
+<li>利差随经济状况变化：经济好时收窄，危机时急剧扩大。危机时投资者抛售风险资产、涌向国债（flight to quality），国债收益率下降，公司债收益率却可能上升。</li>
+<li>评级越低，利差越大，利差的波动也越大。</li>
+</ul>
+<p><strong>小例子</strong>：国债收益率 4%，某公司债收益率 5.5%，利差是 1.5%，即 150 个基点。危机时国债收益率降到 3.5%，利差扩大到 3%，公司债收益率反而升到 6.5%。国债涨价，公司债跌价，两者方向相反。</p>
+<h3 id="2-债券契约和受托人">2. 债券契约和受托人</h3>
+<p><strong>债券契约</strong>是发行人与债券持有人之间的法律合同，规定双方的权利和义务：票息、到期日、担保、赎回条款，以及各项约定事项（covenants）。</p>
+<p><strong>它在回答什么</strong>：钱借出去之后，公司怎么用就由股东和管理层说了算。持有人怕的是公司再借一大笔债、把现金分给股东，或者把好资产抵押给别人。契约把这些事先写成规矩，受托人负责盯着。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>约定事项</th>
+<th>含义</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>肯定性条款（affirmative covenants）</td>
+<td>发行人承诺<strong>要做</strong>的事</td>
+<td>按时付息、定期提交财务报表、维护资产</td>
+</tr>
+<tr>
+<td>否定性条款（negative covenants）</td>
+<td>发行人承诺<strong>不做</strong>的事</td>
+<td>限制新增债务、限制分红、限制出售资产或用资产再作抵押</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>受托人</strong>（corporate trustee）：债券持有人人数众多且分散，无法各自监督发行人，所以由一家金融机构（通常是银行的信托部门）代表全体持有人：</p>
+<ul>
+<li>监督发行人是否遵守契约。</li>
+<li>发行人违约时代表持有人采取行动。</li>
+<li>受托人由<strong>发行人</strong>付费，但对<strong>持有人</strong>负有受托责任。它只按契约规定的职责行事。</li>
+</ul>
+<p><strong>这些规定保护的是谁</strong>：两类条款保护的都是持有人。否定性条款例子里的三项限制，分别防的是债权被新债稀释、现金流向股东、可供偿债的资产变少。</p>
+<h3 id="3-债券的分类">3. 债券的分类</h3>
+<p><strong>按发行人</strong>：公用事业、交通运输、工业、金融机构、国际机构等。</p>
+<p><strong>按期限</strong>（常见划分，各市场口径略有不同）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>原始期限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>商业票据（commercial paper）</td>
+<td>一般不超过 270 天</td>
+</tr>
+<tr>
+<td>短期票据（notes）</td>
+<td>约 5 年以内</td>
+</tr>
+<tr>
+<td>中期票据（medium-term notes）</td>
+<td>约 5～12 年</td>
+</tr>
+<tr>
+<td>长期债券（bonds）</td>
+<td>约 12 年以上</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>按利率形式</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固定利率债券（fixed-rate bond）</td>
+<td>票息固定，美国通常半年付息一次</td>
+</tr>
+<tr>
+<td>浮动利率债券（floating-rate note，FRN）</td>
+<td>票息 = 参考利率（过去是 LIBOR，现在是 SOFR 等）+ 固定利差，定期重设；价格对利率变动不敏感</td>
+</tr>
+<tr>
+<td>零息债券（zero-coupon bond）</td>
+<td>不付息，折价发行，到期还面值；没有再投资风险，久期等于期限</td>
+</tr>
+</tbody>
+</table></div>
+<p>零息债券在破产时的债权金额不是面值，而是<strong>发行价加上截至当日的累计应计利息</strong>（增值后的价值）。</p>
+<p>浮动利率债券的票息算例见“深入理解”第 9 节，零息债券破产债权的算例见第 5 节。</p>
+<p><strong>按担保方式</strong></p>
+<p><strong>怎么读这张表</strong>：对每一类问两件事。违约时有没有指定的资产可以拿走，受偿时排在第几位。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>担保</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>抵押债券（mortgage bond）</td>
+<td>不动产等特定资产</td>
+<td>违约时持有人对抵押物有留置权</td>
+</tr>
+<tr>
+<td>担保信托债券（collateral trust bond）</td>
+<td>发行人持有的股票、债券等金融资产</td>
+<td>常由控股公司发行，以子公司的证券作质押</td>
+</tr>
+<tr>
+<td>设备信托凭证（equipment trust certificate，ETC）</td>
+<td>飞机、机车等设备</td>
+<td>设备的所有权在受托人手里，发行人“租用”，债务还清后才取得所有权；破产时受托人可以较快收回设备</td>
+</tr>
+<tr>
+<td>信用债券（debenture）</td>
+<td>无特定担保</td>
+<td>凭发行人的一般信用，对未作抵押的资产有一般债权</td>
+</tr>
+<tr>
+<td>次级信用债券（subordinated debenture）</td>
+<td>无担保，且受偿顺序排在其他债权之后</td>
+<td>收益率更高</td>
+</tr>
+<tr>
+<td>保证债券（guaranteed bond）</td>
+<td>由第三方（常是母公司）保证</td>
+<td>信用取决于保证人和发行人</td>
+</tr>
+</tbody>
+</table></div>
+<p>受偿顺序大致为：有担保债权 &gt; 优先无担保债权 &gt; 次级债权 &gt; 优先股 &gt; 普通股。</p>
+<p><strong>小例子</strong>：公司清算后可分配的资产是 60。有担保债权 40，优先无担保债权 40，次级债权 20。有担保债权先拿走 40；剩下 20 归优先无担保债权，回收率 50%；次级债权和股东什么都拿不到。排得越靠后，回收率越低，要求的收益率越高。实际分配不一定严格按这个顺序，见“深入理解”第 8 节。</p>
+<h3 id="4-提前偿还的机制">4. 提前偿还的机制</h3>
+<p><strong>它在回答什么</strong>：发行人想在到期前把债还掉，持有人会不会吃亏。提前还钱多半发生在利率下降之后，这时持有人拿回本金，只能以更低的利率再投资。所以这一节的每种机制都要看两点：选择权在谁手里，按什么价格还。</p>
+<p><strong>赎回条款</strong>（call provision）：发行人有权在到期前按约定价格买回债券。</p>
+<ul>
+<li>利率下降时发行人会赎回，再以更低的利率发新债。对发行人有利，对持有人不利，所以可赎回债券的收益率高于同类不可赎回债券。</li>
+<li>赎回保护期（call protection）：发行后若干年内不得赎回。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>赎回方式</th>
+<th>赎回价格</th>
+<th>对持有人的影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固定价格赎回（fixed-price call）</td>
+<td>契约里预先写明的价格表，通常起初高于面值，逐年递减到面值</td>
+<td>利率下降时价格被赎回价“封顶”，持有人拿不到全部涨幅</td>
+</tr>
+<tr>
+<td>提前赎回补偿条款（make-whole call）</td>
+<td>剩余现金流按“同期限国债收益率 + 约定利差”折现的现值，且不低于面值</td>
+<td>利率越低，赎回价越高，持有人基本得到补偿；发行人很少为了再融资而行使</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：两种方式的差别在赎回价会不会随利率变动。固定价格赎回的价格事先写死，利率降得再多，持有人也只拿到这个价。提前赎回补偿条款的价格是现算的，利率越低算出来越高。赎回权值多少钱见“深入理解”第 2 节，两种赎回价的算例见第 3 节。</p>
+<p><strong>偿债基金</strong>（sinking fund）：契约要求发行人每年偿还一定金额的本金，而不是到期一次还清。</p>
+<ul>
+<li>做法：按面值（或约定价格）抽签赎回一部分，或者在市场上买回等额的债券交给受托人。</li>
+<li>好处：降低到期一次性还本的违约风险。</li>
+<li>对持有人的不利之处：利率下降、债券价格高于面值时，持有人的债券可能被按面值抽中赎回。</li>
+<li>发行人会选便宜的做法：市价<strong>低于</strong>面值时在市场上买回；市价<strong>高于</strong>面值时按面值抽签赎回。</li>
+<li>加速偿还条款（accelerated sinking fund provision），例如“加倍选择权”（doubling option）：允许发行人偿还比规定更多的金额。利率低时发行人会行使。</li>
+</ul>
+<p><strong>这条规定保护的是谁</strong>：分期还本保护持有人；按面值抽签和加倍选择权是发行人手里的权利，利率下降时对持有人不利。算例见“深入理解”第 4 节和例 3。</p>
+<p><strong>维护与重置基金</strong>（maintenance and replacement fund）：常见于公用事业的抵押债券，要求发行人投入资金维护抵押资产的价值；资金不足额时可用于赎回债券。</p>
+<p><strong>要约收购</strong>（tender offer）：发行人公开提出以某个价格（固定价格，或按相对国债的利差定价）向持有人买回债券。持有人可以自愿选择是否接受，这一点与赎回不同。</p>
+<h3 id="5-信用评级">5. 信用评级</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>标普、惠誉</th>
+<th>穆迪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>投资级（investment grade）</td>
+<td>AAA、AA、A、BBB</td>
+<td>Aaa、Aa、A、Baa</td>
+</tr>
+<tr>
+<td>高收益级（high yield）</td>
+<td>BB、B、CCC、CC、C、D</td>
+<td>Ba、B、Caa、Ca、C</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>分界线在 <strong>BBB−（Baa3）</strong>：这一级及以上是投资级，BB+（Ba1）及以下是高收益债，也叫投机级或垃圾债（junk bond）。</li>
+<li>标普和惠誉用“+”“−”细分，穆迪用数字 1、2、3 细分（1 最高）。</li>
+<li>评级是对违约可能性（穆迪还考虑违约后的损失）的相对排序，不是对价格的预测。评级机构还会给出展望（outlook）和观察名单（watch）。</li>
+<li>许多机构投资者受监管或内部规定限制，只能持有投资级债券。债券被下调到投资级以下时会引发被动抛售。</li>
+</ul>
+<p><strong>为什么只是一级之差却很重要</strong>：BBB− 和 BB+ 的违约可能性相差不大，但跨过这条线，一大批只能持有投资级债券的机构必须卖出，价格的下跌会超过信用恶化本身带来的幅度。被下调到这条线以下的发行人就是第 6 节的“堕落天使”。</p>
+<h3 id="6-高收益债">6. 高收益债</h3>
+<p><strong>发行人的三种来源</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原始发行人（original issuers）</td>
+<td>发行时评级就低于投资级：成长中的年轻公司，或者信用记录不足的公司</td>
+</tr>
+<tr>
+<td>堕落天使（fallen angels）</td>
+<td>发行时是投资级，后来经营恶化被下调</td>
+</tr>
+<tr>
+<td>重组和杠杆收购（restructurings and leveraged buyouts）</td>
+<td>公司主动大幅提高杠杆，例如借债回购股票或被杠杆收购，评级随之下降</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>特殊的付息结构</strong>（目的都是减轻发行人前几年的现金支付压力）</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>做法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>延期付息债券（deferred-interest bond）</td>
+<td>前几年不付息，折价发行，之后开始付息</td>
+</tr>
+<tr>
+<td>递增票息债券（step-up bond）</td>
+<td>前几年票息低，之后提高</td>
+</tr>
+<tr>
+<td>实物支付债券（payment-in-kind bond，PIK）</td>
+<td>发行人可以选择用增发的同类债券代替现金付息</td>
+</tr>
+<tr>
+<td>可展期重设债券（extendable reset bond）</td>
+<td>定期重设票息，使债券价格回到约定水平（如面值的 101%）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：前三种结构都让发行人眼前少付现金利息，把负担推到以后。发行人现在轻松，持有人要等更久才拿到钱，承担的信用风险更高。实物支付债券的算例见“深入理解”第 9 节。</p>
+<h3 id="7-三种信用相关的风险">7. 三种信用相关的风险</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风险</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>信用违约风险（credit default risk）</td>
+<td>发行人不能按时足额还本付息</td>
+</tr>
+<tr>
+<td>信用利差风险（credit spread risk）</td>
+<td>没有违约，但利差扩大导致债券价格下跌。利差扩大可能来自发行人自身评级下调，也可能来自整个市场风险偏好的变化</td>
+</tr>
+<tr>
+<td>事件风险（event risk）</td>
+<td>突发事件使发行人的偿债能力骤降：并购、杠杆收购、重组、大额回购股票、监管变化、事故等</td>
+</tr>
+</tbody>
+</table></div>
+<p>利差变动对价格的影响可以用久期估计：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>P</mi><mi>/</mi><mi>P</mi><mo>≈</mo><mi>−</mi><mi>D</mi><mo>×</mo><mi mathvariant="normal">Δ</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">\Delta P / P \approx -D \times \Delta s</annotation></semantics></math>。</p>
+<p><strong>怎么读这个公式</strong>：利差是收益率的一部分，利差扩大 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">\Delta s</annotation></semantics></math> 相当于收益率上升 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">\Delta s</annotation></semantics></math>，所以沿用 <a href="fmp16.html">FMP 16</a> 的久期公式。</p>
+<p><strong>小例子</strong>：债券的修正久期为 5，利差扩大 0.4%（40 个基点），价格大约下跌 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>×</mo><mn>0.4</mn><mi>%</mi><mo>=</mo><mn>2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">5 \times 0.4\% = 2\%</annotation></semantics></math>。同类计算见例 2，事件风险的案例见“深入理解”第 8 节。</p>
+<h3 id="8-违约率回收率和预期损失">8. 违约率、回收率和预期损失</h3>
+<p><strong>两种违约率</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">发行人违约率</mtext><mo>=</mo><mfrac><mtext mathvariant="normal">违约的发行人数量</mtext><mtext mathvariant="normal">年初发行人总数</mtext></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mtext mathvariant="normal">金额违约率</mtext><mo>=</mo><mfrac><mtext mathvariant="normal">违约债券的面值</mtext><mtext mathvariant="normal">年初未偿还债券的总面值</mtext></mfrac></mrow><annotation encoding="application/x-tex">\text{发行人违约率} = \frac{\text{违约的发行人数量}}{\text{年初发行人总数}},\qquad \text{金额违约率} = \frac{\text{违约债券的面值}}{\text{年初未偿还债券的总面值}}</annotation></semantics></math></p>
+<p>发行人违约率（issuer default rate）不考虑规模，每家发行人算一票；金额违约率（dollar default rate）按面值加权，大额违约的影响更大。</p>
+<p>两种违约率为什么会不同，见“深入理解”第 6 节。</p>
+<p><strong>回收率</strong>（recovery rate）：违约后债权人收回的金额占面值的比例，实务中常用违约后不久债券的市场价格除以面值来衡量。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">违约损失率（LGD）</mtext><mo>=</mo><mn>1</mn><mo>−</mo><mtext mathvariant="normal">回收率</mtext></mrow><annotation encoding="application/x-tex">\text{违约损失率（LGD）} = 1 - \text{回收率}</annotation></semantics></math></p>
+<ul>
+<li>担保越强、受偿顺序越靠前，回收率越高。</li>
+<li>回收率与违约率<strong>负相关</strong>：经济衰退时违约增多，同时资产难以变现，回收率也下降。</li>
+</ul>
+<p><strong>预期损失</strong>（expected loss）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">预期损失</mtext><mo>=</mo><mtext mathvariant="normal">违约概率（PD）</mtext><mo>×</mo><mtext mathvariant="normal">违约损失率（LGD）</mtext><mo>×</mo><mtext mathvariant="normal">风险敞口</mtext></mrow><annotation encoding="application/x-tex">\text{预期损失} = \text{违约概率（PD）} \times \text{违约损失率（LGD）} \times \text{风险敞口}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：三项分别回答“出事的可能有多大”“出了事每 1 元亏多少”“一共放了多少钱”。预期损失是长期平均下来每年要亏的钱。</p>
+<p><strong>小例子</strong>：持有 100 万元债券，违约概率 5%，回收率 60%。违约损失率是 40%，预期损失是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><mn>5</mn><mi>%</mi><mo>×</mo><mn>40</mn><mi>%</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">100 \text{ 万} \times 5\% \times 40\% = 2</annotation></semantics></math> 万元，预期损失率是 2%。</p>
+<p><strong>预期收益</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">预期收益率</mtext><mo>≈</mo><mtext mathvariant="normal">到期收益率</mtext><mo>−</mo><mtext mathvariant="normal">预期损失率</mtext><mo>=</mo><mtext mathvariant="normal">无风险利率</mtext><mo>+</mo><mtext mathvariant="normal">利差</mtext><mo>−</mo><mi>P</mi><mi>D</mi><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">\text{预期收益率} \approx \text{到期收益率} - \text{预期损失率} = \text{无风险利率} + \text{利差} - PD \times LGD</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：到期收益率是“不违约时”能拿到的收益率，要扣掉平均会亏掉的部分才是预期能拿到的。接上例，如果这只债券的到期收益率是 6%，预期收益率约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>%</mi><mo>−</mo><mn>2</mn><mi>%</mi><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6\% - 2\% = 4\%</annotation></semantics></math>。利差为什么通常远大于预期损失率，见“深入理解”第 7 节；回收率的算例见例 1。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-公司债和国债差在哪里">1. 公司债和国债差在哪里</h3>
+<p>国债只有利率风险。公司债在利率风险之外多了三样东西：发行人可能违约；利差会波动；流动性差，想卖时可能卖不出好价钱。投资者因此要求更高的收益率，这个差额就是利差。</p>
+<p>本章的条款看起来零碎，其实都围绕一个问题：<strong>公司借了钱之后，股东和债权人的利益并不一致</strong>。股东有动机在借到钱之后提高风险（赌赢了归股东，赌输了债权人承担）、多分红、再借更多的债。债权人无法天天盯着公司，于是事先把限制写进契约，并请受托人代为监督。担保、受偿顺序、否定性条款、偿债基金，都是债权人保护自己的工具；赎回条款则是发行人给自己保留的权利，要用更高的票息来换。</p>
+<h3 id="2-嵌入的期权赎回条款值多少钱">2. 嵌入的期权：赎回条款值多少钱</h3>
+<p>可赎回债券可以拆成两部分：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">可赎回债券的价值</mtext><mo>=</mo><mtext mathvariant="normal">不可赎回债券的价值</mtext><mo>−</mo><mtext mathvariant="normal">发行人持有的看涨期权的价值</mtext></mrow><annotation encoding="application/x-tex">\text{可赎回债券的价值} = \text{不可赎回债券的价值} - \text{发行人持有的看涨期权的价值}</annotation></semantics></math></p>
+<p>利率下降时，普通债券价格上涨；可赎回债券的价格涨到赎回价附近就涨不动了，因为发行人随时可能按赎回价买走它。这种“上涨受限”在价格与收益率的曲线上表现为低利率区域的<strong>负凸性</strong>（negative convexity）。同时，持有人被赎回后只能以更低的利率再投资，这叫再投资风险。</p>
+<p>与之相对的是可回售债券（putable bond）：<strong>持有人</strong>有权在约定日期按约定价格把债券卖回给发行人。利率上升或发行人信用恶化时持有人会行使，所以它对持有人有利，收益率低于同类普通债券。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>可赎回债券</th>
+<th>可回售债券</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>期权属于</td>
+<td>发行人</td>
+<td>持有人</td>
+</tr>
+<tr>
+<td>何时行使</td>
+<td>利率下降</td>
+<td>利率上升或信用恶化</td>
+</tr>
+<tr>
+<td>收益率相对普通债券</td>
+<td>更高</td>
+<td>更低</td>
+</tr>
+<tr>
+<td>价值</td>
+<td>普通债券 − 看涨期权</td>
+<td>普通债券 + 看跌期权</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-提前赎回补偿条款的算例">3. 提前赎回补偿条款的算例</h3>
+<p>某债券还有 5 年到期，票息率 6%，每年付息一次，面值 100。契约规定：发行人可随时赎回，赎回价为“剩余现金流按同期限国债收益率加 25 个基点折现的现值”与面值两者中的较高者。</p>
+<p><strong>情形一</strong>：5 年期国债收益率为 3.5%（按年复利），折现率为 3.75%。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">赎回价</mtext><mo>=</mo><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mn>5</mn></munderover><mfrac><mn>6</mn><msup><mn>1.0375</mn><mi>k</mi></msup></mfrac><mo>+</mo><mfrac><mn>100</mn><msup><mn>1.0375</mn><mn>5</mn></msup></mfrac><mo>=</mo><mn>110.09</mn></mrow><annotation encoding="application/x-tex">\text{赎回价} = \sum_{k=1}^{5} \frac{6}{1.0375^k} + \frac{100}{1.0375^5} = 110.09</annotation></semantics></math></p>
+<p>发行人要付 110.09 才能赎回。由于折现用的利差（25 个基点）通常远小于这只债券在市场上的实际利差，110.09 一般<strong>高于</strong>债券的市场价格，发行人这样做并不划算。所以这种条款很少因为“利率下降、想再融资”而被行使，通常只在并购、重组等需要清理债务时才用。</p>
+<p><strong>情形二</strong>：国债收益率升到 6.0%，折现率 6.25%，现值为 98.95，低于面值，赎回价取面值 100。</p>
+<p>对比固定价格赎回：如果契约写的是“可按 103 赎回”，在情形一中发行人只需付 103，持有人损失了 103 以上的那部分价值。两种条款对持有人的保护程度相差很大，这也是近年来新发行的投资级公司债大多采用提前赎回补偿条款的原因。</p>
+<h3 id="4-偿债基金是保护还是负担">4. 偿债基金：是保护还是负担</h3>
+<p>设某公司发行 2 亿元 20 年期债券，偿债基金条款要求从第 10 年末到第 19 年末每年偿还 1 000 万元面值，共 10 次，到期时只剩 1 亿元。</p>
+<ul>
+<li>利率<strong>上升</strong>，债券市价跌到 96：发行人在市场上花 960 万元买回 1 000 万元面值交给受托人。对持有人没有坏处，甚至因为发行人的买盘对价格有支撑。</li>
+<li>利率<strong>下降</strong>，债券市价涨到 104：发行人按面值抽签赎回 1 000 万元。被抽中的持有人每 100 元面值少得 4 元，并且只能以更低的利率再投资。</li>
+</ul>
+<p>所以偿债基金对持有人是双面的：降低了信用风险，但带来了类似赎回的风险。发行人实际上持有一个“按面值买回部分债券”的期权；如果还有加倍选择权，这个期权的规模再翻一倍。</p>
+<h3 id="5-零息债券在破产时的债权">5. 零息债券在破产时的债权</h3>
+<p>某公司以 60 的价格发行 10 年期零息债券（面值 100），隐含的年收益率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mi>/</mi><mn>60</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>10</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>5.24</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(100/60)^{1/10} - 1 = 5.24\%</annotation></semantics></math>（按年复利）。4 年后公司破产。</p>
+<p>持有人的债权金额不是 100，而是发行价按隐含收益率增值 4 年后的金额：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>×</mo><msup><mn>1.0524</mn><mn>4</mn></msup><mo>=</mo><mn>73.60</mn></mrow><annotation encoding="application/x-tex">60 \times 1.0524^4 = 73.60</annotation></semantics></math></p>
+<p>道理是：面值 100 里包含了尚未赚到的后 6 年利息，破产时不能主张未来的利息。这一点常作为概念题的陷阱。</p>
+<h3 id="6-两种违约率为什么会不同">6. 两种违约率为什么会不同</h3>
+<p>某年年初高收益债市场有 200 家发行人，未偿还面值合计 500 亿元。当年有 6 家违约，违约债券面值合计 10 亿元。</p>
+<ul>
+<li>发行人违约率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>/</mi><mn>200</mn><mo>=</mo><mn>3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6 / 200 = 3\%</annotation></semantics></math></li>
+<li>金额违约率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mi>/</mi><mn>500</mn><mo>=</mo><mn>2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">10 / 500 = 2\%</annotation></semantics></math></li>
+</ul>
+<p>两者不同，说明违约的多是规模较小的发行人。如果某一年有一家巨型公司违约，金额违约率会远高于发行人违约率。评估一个分散的、按金额配置的组合的损失时，金额违约率更有参考价值。</p>
+<p>多年的累计违约率要考虑“先存活才能违约”。若某评级的债券第 1、2、3 年的条件违约率（以年初尚未违约为前提）分别为 1%、2%、3%，3 年累计存活率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.99</mn><mo>×</mo><mn>0.98</mn><mo>×</mo><mn>0.97</mn><mo>=</mo><mn>94.11</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.99 \times 0.98 \times 0.97 = 94.11\%</annotation></semantics></math>，累计违约率为 5.89%，略小于简单相加的 6%。</p>
+<h3 id="7-预期损失和利差利差为什么远大于预期损失">7. 预期损失和利差：利差为什么远大于预期损失</h3>
+<p><strong>算例</strong>：某 B 级债券的到期收益率为 7.5%，同期限国债收益率为 4.0%，利差 3.5%。估计年违约概率 4%，回收率 40%。</p>
+<ul>
+<li>预期损失率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>%</mi><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>40</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2.4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">4\% \times (1 - 40\%) = 2.4\%</annotation></semantics></math></li>
+<li>预期收益率：约 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7.5</mn><mi>%</mi><mo>−</mo><mn>2.4</mn><mi>%</mi><mo>=</mo><mn>5.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">7.5\% - 2.4\% = 5.1\%</annotation></semantics></math></li>
+<li>超出国债的预期超额收益：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5.1</mn><mi>%</mi><mo>−</mo><mn>4.0</mn><mi>%</mi><mo>=</mo><mn>1.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">5.1\% - 4.0\% = 1.1\%</annotation></semantics></math></li>
+</ul>
+<p>利差 3.5% 中，2.4% 只是对预期违约损失的补偿，剩下 1.1% 才是真正多赚的。这 1.1% 补偿的是：</p>
+<ul>
+<li><strong>风险溢价</strong>：违约在经济衰退时集中发生，很难分散，属于系统性风险。</li>
+<li><strong>流动性溢价</strong>：公司债不容易变现。</li>
+<li>税收等其他因素。</li>
+</ul>
+<p>历史数据显示，对投资级债券，利差通常是预期损失率的好几倍。反过来，如果直接用利差倒推违约概率（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>D</mi><mo>≈</mo><mtext mathvariant="normal">利差</mtext><mi>/</mi><mi>L</mi><mi>G</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">PD \approx \text{利差} / LGD</annotation></semantics></math>），得到的是“风险中性”违约概率，会明显高于历史的实际违约概率。在信用风险部分还会回到这个问题。</p>
+<p><strong>预期损失的金额</strong>：持有 1 000 万元某债券，年违约概率 2%，违约损失率 60%：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mspace width="0.167em"></mspace><mn>000</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><mn>2</mn><mi>%</mi><mo>×</mo><mn>60</mn><mi>%</mi><mo>=</mo><mn>12</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">1\,000 \text{ 万} \times 2\% \times 60\% = 12 \text{ 万元}</annotation></semantics></math></p>
+<p>预期损失是平均意义上的成本，应该由利差覆盖；真正需要资本来抵御的是超出预期的损失（非预期损失）。</p>
+<h3 id="8-事件风险的案例">8. 事件风险的案例</h3>
+<p>1988 年，烟草和食品公司 RJR 纳贝斯克被私募股权机构以约 250 亿美元杠杆收购。收购资金大部分来自新增债务。消息公布后，公司原有的投资级债券利差急剧扩大，价格大跌，评级被下调到投机级。原债券持有人没有遇到违约，却在几天之内遭受重大损失，这就是事件风险。</p>
+<p>这件事之后，新发行的债券里出现了更多保护条款，例如控制权变更时持有人可以按约定价格（常为面值的 101%）把债券卖回给发行人的条款（“毒丸回售”，poison put）。</p>
+<p>另一个值得知道的背景是美国破产法的两条路径：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>第 7 章</th>
+<th>第 11 章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>性质</td>
+<td>清算（liquidation）</td>
+<td>重整（reorganization）</td>
+</tr>
+<tr>
+<td>做法</td>
+<td>变卖资产，按受偿顺序分配</td>
+<td>公司继续经营，重新安排债务</td>
+</tr>
+</tbody>
+</table></div>
+<p>理论上应按绝对优先原则（absolute priority rule）分配：优先债权人全额受偿之前，次级债权人和股东什么都拿不到。清算时基本遵守这一原则，重整时经常被打破，因为要让各方都同意重整方案，往往需要给次级债权人甚至股东一些补偿。</p>
+<h3 id="9-浮动利率债券和高收益债付息结构的算例">9. 浮动利率债券和高收益债付息结构的算例</h3>
+<p><strong>浮动利率债券</strong>：面值 1 000 元，票息为参考利率加 150 个基点，半年付息一次。本期参考利率为 4.3%，则本期票息为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>4.3</mn><mi>%</mi><mo>+</mo><mn>1.5</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mn>29</mn></mrow><annotation encoding="application/x-tex">1\,000 \times (4.3\% + 1.5\%)/2 = 29</annotation></semantics></math> 元。下一期如果参考利率升到 5.0%，票息相应提高。票息随市场利率调整，所以价格在重设日回到面值附近（假设信用利差没变），利率风险很小；但<strong>信用利差风险仍然存在</strong>，因为 150 个基点的利差是固定的，发行人信用恶化时债券价格照样下跌。</p>
+<p><strong>实物支付债券</strong>：面值 100，票息率 10%，每年付息一次，发行人连续两年选择用债券代替现金付息。两年后持有人手里的面值变成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><msup><mn>1.1</mn><mn>2</mn></msup><mo>=</mo><mn>121</mn></mrow><annotation encoding="application/x-tex">100 \times 1.1^2 = 121</annotation></semantics></math>。发行人没有支付一分钱现金，债务却滚大了，这类结构常见于杠杆收购之后现金紧张的公司，信用风险很高。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　回收率和预期损失</strong></p>
+<p>某公司的优先无担保债券违约，违约后一个月债券的市场价格为面值的 42%。某基金持有面值 500 万元。</p>
+<p>回收率为 42%，违约损失率为 58%，基金的损失为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><mn>58</mn><mi>%</mi><mo>=</mo><mn>290</mn></mrow><annotation encoding="application/x-tex">500 \text{ 万} \times 58\% = 290</annotation></semantics></math> 万元。</p>
+<p>如果在违约前估计该债券一年内的违约概率为 3%，则一年的预期损失为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><mn>3</mn><mi>%</mi><mo>×</mo><mn>58</mn><mi>%</mi><mo>=</mo><mn>8.7</mn></mrow><annotation encoding="application/x-tex">500 \text{ 万} \times 3\% \times 58\% = 8.7</annotation></semantics></math> 万元。</p>
+<p><strong>例 2　利差扩大造成的损失</strong></p>
+<p>某 BBB 级债券的修正久期为 6，市场动荡使它的利差从 150 个基点扩大到 200 个基点，国债收益率不变。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>P</mi></mrow><mi>P</mi></mfrac><mo>≈</mo><mi>−</mi><mn>6</mn><mo>×</mo><mn>0.50</mn><mi>%</mi><mo>=</mo><mi>−</mi><mn>3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\frac{\Delta P}{P} \approx -6 \times 0.50\% = -3\%</annotation></semantics></math></p>
+<p>没有违约，也没有降级，持有人仍然损失约 3%。这是信用利差风险。</p>
+<p><strong>例 3　偿债基金下发行人的选择</strong></p>
+<p>某债券的偿债基金条款要求今年偿还 2 000 万元面值，可按面值抽签赎回，也可从市场上买回。当前市价为 97。</p>
+<p>市价低于面值，发行人在市场上买回，花费 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mspace width="0.167em"></mspace><mn>000</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><mn>0.97</mn><mo>=</mo><mn>1</mn><mspace width="0.167em"></mspace><mn>940</mn></mrow><annotation encoding="application/x-tex">2\,000 \text{ 万} \times 0.97 = 1\,940</annotation></semantics></math> 万元，比按面值赎回省 60 万元。如果市价是 105，发行人会按面值抽签赎回，被抽中的持有人每 100 元面值损失 5 元的市价。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>受托人由发行人付费，但代表的是<strong>债券持有人</strong>的利益。</li>
+<li>信用债券（debenture）在美国指<strong>无担保</strong>债券。不要因为中文里有“信用”二字就以为它更安全。</li>
+<li>设备信托凭证的设备所有权在<strong>受托人</strong>手里，不在发行人手里，这正是它比普通抵押债券更安全的原因。</li>
+<li>零息债券破产时的债权是发行价加累计应计利息，不是面值。</li>
+<li>发行人违约率按家数算，金额违约率按面值算，两者可能相差很大。</li>
+<li>偿债基金并非对持有人只有好处：市价高于面值时，发行人会按面值赎回。</li>
+<li>利差不等于预期损失率。利差还包含风险溢价和流动性溢价，所以预期收益率 = 收益率 − 预期损失率，仍然高于无风险利率。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 关于公司债的受托人，以下哪项正确？</p>
+<ul>
+<li>A. 受托人由债券持有人选任并付费</li>
+<li>B. 受托人代表债券持有人监督发行人遵守契约</li>
+<li>C. 受托人为债券的本息提供担保</li>
+<li>D. 受托人负责为债券评定信用等级</li>
+</ul>
+<p><strong>2.</strong> 以下哪种债券在发行人破产时，设备的所有权本来就不属于发行人？</p>
+<ul>
+<li>A. 抵押债券</li>
+<li>B. 信用债券</li>
+<li>C. 设备信托凭证</li>
+<li>D. 次级信用债券</li>
+</ul>
+<p><strong>3.</strong> 某年年初市场上有 400 家高收益债发行人，未偿还面值合计 2 000 亿元。当年 10 家发行人违约，涉及面值 90 亿元。发行人违约率和金额违约率分别是：</p>
+<ul>
+<li>A. 2.5%，4.5%</li>
+<li>B. 4.5%，2.5%</li>
+<li>C. 2.5%，2.5%</li>
+<li>D. 4.0%，4.5%</li>
+</ul>
+<p><strong>4.</strong> 某投资者持有面值 2 000 万元的公司债，估计一年内违约概率为 1.5%，回收率为 40%。一年的预期损失是：</p>
+<ul>
+<li>A. 12 万元</li>
+<li>B. 18 万元</li>
+<li>C. 30 万元</li>
+<li>D. 1 200 万元</li>
+</ul>
+<p><strong>5.</strong> 某公司以 50 的价格发行 12 年期零息债券（面值 100，按年复利）。发行 6 年后公司破产，持有人每张债券的债权金额最接近：</p>
+<ul>
+<li>A. 50.0</li>
+<li>B. 70.7</li>
+<li>C. 75.0</li>
+<li>D. 100.0</li>
+</ul>
+<p><strong>6.</strong> 某债券带有提前赎回补偿条款：赎回价为剩余现金流按国债收益率加 20 个基点折现的现值，且不低于面值。债券还有 3 年到期，票息率 5%，每年付息一次，面值 100；3 年期国债收益率为 3.0%（按年复利）。赎回价最接近：</p>
+<ul>
+<li>A. 100.00</li>
+<li>B. 103.00</li>
+<li>C. 105.07</li>
+<li>D. 105.66</li>
+</ul>
+<p><strong>7.</strong> 以下哪一项<strong>不是</strong>高收益债常见的付息结构？</p>
+<ul>
+<li>A. 延期付息债券</li>
+<li>B. 实物支付债券</li>
+<li>C. 递增票息债券</li>
+<li>D. 设备信托凭证</li>
+</ul>
+<p><strong>8.</strong> 某债券的偿债基金条款允许发行人按面值抽签赎回，或在市场上买回。以下哪种情况下，该条款对持有人最不利？</p>
+<ul>
+<li>A. 利率上升，债券市价低于面值</li>
+<li>B. 利率下降，债券市价高于面值</li>
+<li>C. 发行人信用改善，利率不变，债券按面值交易</li>
+<li>D. 任何情况下偿债基金对持有人都有利</li>
+</ul>
+<p><strong>9.</strong> 某 BB 级债券的到期收益率为 6.8%，同期限国债收益率为 3.8%。估计年违约概率为 3%，回收率为 40%。该债券相对国债的预期超额收益率约为：</p>
+<ul>
+<li>A. 0.0%</li>
+<li>B. 1.2%</li>
+<li>C. 1.8%</li>
+<li>D. 3.0%</li>
+</ul>
+<p><strong>10.</strong> 一家投资级公司宣布将大量举债回购股票，其已发行债券的价格当天下跌 8%，但公司并未违约。这主要体现的是：</p>
+<ul>
+<li>A. 利率风险</li>
+<li>B. 事件风险</li>
+<li>C. 再投资风险</li>
+<li>D. 流动性风险</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> 受托人代表持有人监督发行人，违约时代表持有人行动。A 错：受托人由发行人聘任并付费。C 错：受托人不提供担保。D 错：评级是评级机构的工作。</p>
+<p><strong>2. C。</strong> 设备信托凭证中设备的所有权归受托人，发行人只是使用，债务还清后才取得所有权。抵押债券的抵押物属于发行人，持有人只有留置权。信用债券和次级信用债券没有担保。</p>
+<p><strong>3. A。</strong> 发行人违约率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>10</mn><mi>/</mi><mn>400</mn><mo>=</mo><mn>2.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 10/400 = 2.5\%</annotation></semantics></math>；金额违约率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>90</mn><mi>/</mi><mn>2</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>=</mo><mn>4.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 90/2\,000 = 4.5\%</annotation></semantics></math>。金额违约率更高，说明违约的发行人规模偏大。B 把两者弄反了。</p>
+<p><strong>4. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mspace width="0.167em"></mspace><mn>000</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><mn>1.5</mn><mi>%</mi><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>40</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">2\,000 \text{ 万} \times 1.5\% \times (1 - 40\%) = 18</annotation></semantics></math> 万元。A 用回收率 40% 代替了违约损失率 60%；C 没有乘违约损失率；D 没有乘违约概率。</p>
+<p><strong>5. B。</strong> 隐含收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mi>/</mi><mn>50</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>5.95</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(100/50)^{1/12} - 1 = 5.95\%</annotation></semantics></math>，6 年后的增值金额为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>×</mo><msup><mn>1.0595</mn><mn>6</mn></msup><mo>=</mo><mn>70.7</mn></mrow><annotation encoding="application/x-tex">50 \times 1.0595^6 = 70.7</annotation></semantics></math>（也可以直接算 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>×</mo><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">50 \times \sqrt{2}</annotation></semantics></math>）。D 把面值当成债权；C 是按直线法摊销的结果；A 忽略了已累计的利息。</p>
+<p><strong>6. C。</strong> 折现率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.0</mn><mi>%</mi><mo>+</mo><mn>0.2</mn><mi>%</mi><mo>=</mo><mn>3.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">3.0\% + 0.2\% = 3.2\%</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>1.032</mn><mo>+</mo><mn>5</mn><mi>/</mi><msup><mn>1.032</mn><mn>2</mn></msup><mo>+</mo><mn>105</mn><mi>/</mi><msup><mn>1.032</mn><mn>3</mn></msup><mo>=</mo><mn>105.07</mn></mrow><annotation encoding="application/x-tex">5/1.032 + 5/1.032^2 + 105/1.032^3 = 105.07</annotation></semantics></math>，高于面值，所以赎回价为 105.07。D 是忘了加 20 个基点、直接用 3.0% 折现的结果；A 是把下限当成了赎回价。</p>
+<p><strong>7. D。</strong> 设备信托凭证是一种担保方式，不是付息结构。其余三项都是为减轻发行人早期现金压力而设计的高收益债结构。</p>
+<p><strong>8. B。</strong> 市价高于面值时，发行人会按面值抽签赎回，被抽中的持有人损失溢价并面临再投资风险。A 的情况下发行人会从市场买回，对持有人没有损害。D 的说法过于绝对。</p>
+<p><strong>9. B。</strong> 预期损失率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>3</mn><mi>%</mi><mo>×</mo><mn>60</mn><mi>%</mi><mo>=</mo><mn>1.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 3\% \times 60\% = 1.8\%</annotation></semantics></math>；预期收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≈</mo><mn>6.8</mn><mi>%</mi><mo>−</mo><mn>1.8</mn><mi>%</mi><mo>=</mo><mn>5.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\approx 6.8\% - 1.8\% = 5.0\%</annotation></semantics></math>；相对国债的预期超额收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>5.0</mn><mi>%</mi><mo>−</mo><mn>3.8</mn><mi>%</mi><mo>=</mo><mn>1.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 5.0\% - 3.8\% = 1.2\%</annotation></semantics></math>。C 是预期损失率本身，D 是利差，没有扣除预期损失。</p>
+<p><strong>10. B。</strong> 突发的公司行为（加杠杆回购）使信用状况骤变，属于事件风险。国债利率没有变化，所以不是利率风险。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp16.html">上一章：FMP 16　利率的性质</a><a class="next" href="fmp18.html">下一章：FMP 18　抵押贷款与抵押贷款支持证券</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 7　操作风险（Operational Risk）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm07.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html" class="current" aria-current="page">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-7-操作风险operational-risk">VRM 7　操作风险（Operational Risk）</h1>
+<p>建议用时：3 小时（读讲义 100 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>操作风险的定义，它包括什么、不包括什么；巴塞尔委员会划分的七类损失事件。</li>
+<li>计算操作风险监管资本的三种旧方法：基本指标法、标准法、高级计量法。</li>
+<li>新标准法（SMA）的结构：业务指标、业务指标部分、损失部分、内部损失乘数。</li>
+<li>损失频率分布（泊松）与损失程度分布（对数正态），以及用蒙特卡洛模拟把两者合成年度损失分布。</li>
+<li>幂律（power law）在估计极端损失中的应用。</li>
+<li>四类数据来源：内部损失数据、外部损失数据、情景分析、业务环境与内部控制因素；外部数据的规模调整。</li>
+<li>识别和管理操作风险的工具：风险与控制自评估、关键风险指标。</li>
+<li>操作风险保险面临的道德风险和逆向选择，以及保险公司的应对办法。</li>
+</ol>
+<p>考试重点是基本指标法和标准法的计算（尤其是负的总收入怎么处理）、七类事件的归类、频率与程度分布的选择、幂律的计算、道德风险与逆向选择的辨析。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-操作风险的定义">1. 操作风险的定义</h3>
+<p>巴塞尔委员会的定义：<strong>操作风险</strong>（operational risk）是由于内部流程、人员、系统的不完善或失效，或者由于外部事件而造成损失的风险。</p>
+<ul>
+<li><strong>包括</strong>法律风险（legal risk）：诉讼、监管罚款、合同无法执行。</li>
+<li><strong>不包括</strong>战略风险（strategic risk）和声誉风险（reputational risk）。</li>
+</ul>
+<p>与市场风险、信用风险相比，操作风险有三个不同之处：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>市场风险与信用风险</th>
+<th>操作风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>是否主动承担</td>
+<td>是，为了获取收益而承担</td>
+<td>否，是做业务不可避免的副产品</td>
+</tr>
+<tr>
+<td>风险与收益</td>
+<td>承担更多风险通常有更高的预期收益</td>
+<td>没有对应的收益，只能通过投入成本来降低</td>
+</tr>
+<tr>
+<td>数据</td>
+<td>价格、违约数据丰富</td>
+<td>大额损失极少，数据稀缺</td>
+</tr>
+</tbody>
+</table></div>
+<p>近年来三类操作风险尤其受关注：网络风险（cyber risk）、合规风险（compliance risk）和违规交易员风险（rogue trader risk）。</p>
+<h3 id="2-七类损失事件">2. 七类损失事件</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>英文</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>内部欺诈</td>
+<td>internal fraud</td>
+<td>交易员隐瞒头寸、员工盗用资金、故意错报</td>
+</tr>
+<tr>
+<td>外部欺诈</td>
+<td>external fraud</td>
+<td>抢劫、伪造票据、黑客入侵盗取资金</td>
+</tr>
+<tr>
+<td>就业制度和工作场所安全</td>
+<td>employment practices and workplace safety</td>
+<td>歧视诉讼、工伤赔偿、违反劳动法</td>
+</tr>
+<tr>
+<td>客户、产品和业务活动</td>
+<td>clients, products and business practices</td>
+<td>不当销售、洗钱、违反信义义务、操纵市场</td>
+</tr>
+<tr>
+<td>实物资产的损坏</td>
+<td>damage to physical assets</td>
+<td>地震、火灾、恐怖袭击</td>
+</tr>
+<tr>
+<td>业务中断和系统故障</td>
+<td>business disruption and system failures</td>
+<td>软硬件故障、通信中断、停电</td>
+</tr>
+<tr>
+<td>执行、交割和流程管理</td>
+<td>execution, delivery and process management</td>
+<td>数据录入错误、抵押品管理失误、与对手方的纠纷</td>
+</tr>
+</tbody>
+</table></div>
+<p>归类的关键是看损失的<strong>原因</strong>：同样是交易损失，交易员故意越权造成的属于内部欺诈，录错了数量造成的属于执行、交割和流程管理。</p>
+<h3 id="3-三种旧的监管资本计算方法">3. 三种旧的监管资本计算方法</h3>
+<p>巴塞尔协议 II 提供三种方法，复杂程度递增。</p>
+<p><strong>基本指标法</strong>（basic indicator approach，BIA）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mrow><mi>B</mi><mi>I</mi><mi>A</mi></mrow></msub><mo>=</mo><mi>α</mi><mo>×</mo><mfrac><mrow><mo>∑</mo><mtext mathvariant="normal">过去三年中为正的年总收入</mtext></mrow><mtext mathvariant="normal">总收入为正的年数</mtext></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mi>α</mi><mo>=</mo><mn>15</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">K_{BIA} = \alpha \times \frac{\sum \text{过去三年中为正的年总收入}}{\text{总收入为正的年数}}, \qquad \alpha = 15\%</annotation></semantics></math></p>
+<p>总收入（gross income）等于净利息收入加非利息收入。总收入为负或为零的年份，分子和分母都不计入。</p>
+<p><strong>标准法</strong>（standardized approach，SA）：把业务分成八条业务线，每条有自己的系数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>业务线</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math></th>
+<th>业务线</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>公司金融</td>
+<td>18%</td>
+<td>商业银行</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>交易与销售</td>
+<td>18%</td>
+<td>代理服务</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>支付与结算</td>
+<td>18%</td>
+<td>零售银行</td>
+<td>12%</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>资产管理</td>
+<td>12%</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td>零售经纪</td>
+<td>12%</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mrow><mi>S</mi><mi>A</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><munderover><mo>∑</mo><mrow><mi>t</mi><mo>=</mo><mn>1</mn></mrow><mn>3</mn></munderover><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mn>8</mn></munderover><mi>G</mi><msub><mi>I</mi><mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow></msub><mo>×</mo><msub><mi>β</mi><mi>j</mi></msub><mo>,</mo><mspace width="0.278em"></mspace><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">K_{SA} = \frac{1}{3}\sum_{t=1}^{3} \max\!\left(\sum_{j=1}^{8} GI_{j,t} \times \beta_j,\; 0\right)</annotation></semantics></math></p>
+<p>同一年内，某条业务线为负的总收入可以抵消其他业务线的正数；但如果某一年各业务线加权后的合计为负，该年记为零。分母始终是 3。</p>
+<p><strong>高级计量法</strong>（advanced measurement approach，AMA）：银行用内部模型估计损失分布，资本取 1 年期、99.9% 置信水平下的非预期损失。按八条业务线和七类事件划分，共 56 个组合，每个组合估计一个损失分布，再加总。模型必须使用四类数据（见第 6 节）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>基本指标法</th>
+<th>标准法</th>
+<th>高级计量法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>风险敏感度</td>
+<td>最低</td>
+<td>较低</td>
+<td>最高</td>
+</tr>
+<tr>
+<td>输入</td>
+<td>全行总收入</td>
+<td>分业务线的总收入</td>
+<td>内部模型</td>
+</tr>
+<tr>
+<td>负收入的处理</td>
+<td>该年从分子分母中都剔除</td>
+<td>该年记为零，分母仍为 3</td>
+<td>不适用</td>
+</tr>
+<tr>
+<td>主要问题</td>
+<td>假设操作风险与收入成正比</td>
+<td>同左</td>
+<td>模型复杂，各银行结果差异大、不可比</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-新标准法">4. 新标准法</h3>
+<p>巴塞尔协议 III 的最终方案用一种统一的<strong>标准计量法</strong>（standardized measurement approach，SMA）取代上述三种方法。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">操作风险资本</mtext><mo>=</mo><mi>B</mi><mi>I</mi><mi>C</mi><mo>×</mo><mi>I</mi><mi>L</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">\text{操作风险资本} = BIC \times ILM</annotation></semantics></math></p>
+<p><strong>业务指标</strong>（business indicator，BI）：衡量银行业务规模的指标，由三部分相加，取三年平均：利息、租赁和股息部分，服务部分，金融部分。它比总收入更全面，并且对一些项目取绝对值，避免亏损反而使资本下降。</p>
+<p><strong>业务指标部分</strong>（BI component，BIC）：BI 分三档，按边际系数累进计算，类似累进税率：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>BI 的区间</th>
+<th>边际系数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 亿欧元以下</td>
+<td>12%</td>
+</tr>
+<tr>
+<td>10 亿～300 亿欧元</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>300 亿欧元以上</td>
+<td>18%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>损失部分</strong>（loss component，LC）：过去 10 年年均操作风险损失的 15 倍。</p>
+<p><strong>内部损失乘数</strong>（internal loss multiplier，ILM）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mi>L</mi><mi>M</mi><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">[</mo><mi>e</mi><mo>−</mo><mn>1</mn><mo>+</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>L</mi><mi>C</mi></mrow><mrow><mi>B</mi><mi>I</mi><mi>C</mi></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>0.8</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">ILM = \ln\!\left[e - 1 + \left(\frac{LC}{BIC}\right)^{0.8}\right]</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mi>C</mi><mo>=</mo><mi>B</mi><mi>I</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">LC = BIC</annotation></semantics></math> 时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mi>L</mi><mi>M</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">ILM = 1</annotation></semantics></math>。</li>
+<li>历史损失高于同规模银行的平均水平（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mi>C</mi><mo>&gt;</mo><mi>B</mi><mi>I</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">LC &gt; BIC</annotation></semantics></math>），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mi>L</mi><mi>M</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">ILM &gt; 1</annotation></semantics></math>，资本增加；反之减少。</li>
+<li>BI 在第一档（10 亿欧元以下）的小银行，ILM 取 1，资本只取决于 BIC。</li>
+</ul>
+<h3 id="5-损失分布法频率与程度">5. 损失分布法：频率与程度</h3>
+<p>内部模型把一年的操作风险损失拆成两个问题：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>损失频率（frequency）</th>
+<th>损失程度（severity）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>问题</td>
+<td>一年内发生多少次损失</td>
+<td>每次损失多大</td>
+</tr>
+<tr>
+<td>变量类型</td>
+<td>离散，取 0、1、2……</td>
+<td>连续，取正值</td>
+</tr>
+<tr>
+<td>常用分布</td>
+<td>泊松分布</td>
+<td>对数正态分布</td>
+</tr>
+<tr>
+<td>参数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>：年均发生次数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>：损失对数的均值和标准差</td>
+</tr>
+</tbody>
+</table></div>
+<p>泊松分布（数量分析讲过）：一年内发生 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 次损失的概率为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mo>=</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi></mrow></msup><msup><mi>λ</mi><mi>n</mi></msup></mrow><mrow><mi>n</mi><mi>!</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(N = n) = \frac{e^{-\lambda}\lambda^n}{n!}</annotation></semantics></math></p>
+<p>它的均值和方差都等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>。</p>
+<p>对数正态分布：损失 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 的对数服从正态分布 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>μ</mi><mo>,</mo><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(\mu, \sigma^2)</annotation></semantics></math>。如果已知单次损失的均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 和标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>，参数为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mi>s</mi><mi>m</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>μ</mi><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>m</mi><mo>−</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">\sigma^2 = \ln\!\left[1 + \left(\frac{s}{m}\right)^2\right], \qquad \mu = \ln m - \frac{\sigma^2}{2}</annotation></semantics></math></p>
+<p>频率分布和程度分布通常假设相互独立。两者合成的年度总损失分布没有简单的解析式，用<strong>蒙特卡洛模拟</strong>得到（过程见“深入理解”第 4 节）。把两个分布合成一个的运算在数学上叫卷积（convolution）。</p>
+<h3 id="6-四类数据来源">6. 四类数据来源</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>数据</th>
+<th>内容</th>
+<th>优点</th>
+<th>局限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>内部损失数据</td>
+<td>本行历史上的损失记录</td>
+<td>最贴合本行；适合估计频率</td>
+<td>大额损失太少；历史不长；业务变化后旧数据可能不适用</td>
+</tr>
+<tr>
+<td>外部损失数据</td>
+<td>其他银行的损失：行业数据共享联盟、数据供应商从公开渠道收集</td>
+<td>补充大额损失，适合估计程度</td>
+<td>公开数据偏向大额损失；别的银行的规模和内控与本行不同，需要调整</td>
+</tr>
+<tr>
+<td>情景分析</td>
+<td>专家设想可能发生的重大损失事件，估计频率和程度</td>
+<td>能覆盖从未发生过的事件，具有前瞻性</td>
+<td>主观，依赖参与者的判断</td>
+</tr>
+<tr>
+<td>业务环境与内部控制因素</td>
+<td>反映当前风险状况的定性和定量信息，如自评估结果、关键风险指标</td>
+<td>前瞻性，反映控制的改善或恶化</td>
+<td>难以量化</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>外部数据的规模调整</strong>。大银行的损失通常比小银行大，但不成正比。常用的调整公式：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">银行 A 的估计损失</mtext><mo>=</mo><mtext mathvariant="normal">银行 B 的实际损失</mtext><mo>×</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mtext mathvariant="normal">银行 A 的收入</mtext><mtext mathvariant="normal">银行 B 的收入</mtext></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>0.23</mn></msup></mrow><annotation encoding="application/x-tex">\text{银行 A 的估计损失} = \text{银行 B 的实际损失} \times \left(\frac{\text{银行 A 的收入}}{\text{银行 B 的收入}}\right)^{0.23}</annotation></semantics></math></p>
+<p>指数 0.23 远小于 1，说明损失随规模增长得很慢。此外还要按通胀把历史损失调整到当前价格水平。</p>
+<h3 id="7-幂律">7. 幂律</h3>
+<p>对很多变量，取值很大的那部分近似服从<strong>幂律</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo>&gt;</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>K</mi><mspace width="0.167em"></mspace><msup><mi>x</mi><mrow><mi>−</mi><mi>α</mi></mrow></msup></mrow><annotation encoding="application/x-tex">P(v &gt; x) = K\,x^{-\alpha}</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> 是变量（这里是损失），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> 是一个较大的数值，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 是常数。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 越小，尾部越厚，极端损失越可能发生。</p>
+<p>幂律的用处是外推：知道了某个大额损失水平被超过的概率，就可以推算更极端水平被超过的概率，或者反过来求某个置信水平对应的损失。</p>
+<h3 id="8-风险与控制自评估和关键风险指标">8. 风险与控制自评估和关键风险指标</h3>
+<p><strong>风险与控制自评估</strong>（risk and control self-assessment，RCSA）：由各业务部门的管理者自己识别本部门面临的操作风险，评估现有控制是否有效。方式包括问卷、访谈、研讨会。它的价值在于让一线人员参与，了解业务的人最清楚哪里会出问题。</p>
+<p><strong>关键风险指标</strong>（key risk indicators，KRI）：能够预示操作风险水平变化的可量化指标，定期跟踪，超过阈值时预警。例如：</p>
+<ul>
+<li>员工流失率、临时工占比、空缺岗位数</li>
+<li>交易失败笔数、未对账项目数</li>
+<li>系统宕机时间、未处理的审计问题数</li>
+<li>管理人员与员工的比例、加班时间</li>
+</ul>
+<p>好的 KRI 应该是<strong>领先</strong>指标：在损失发生之前就发出信号，而不是损失发生后的统计。</p>
+<p>其他做法：</p>
+<ul>
+<li><strong>计分卡</strong>（scorecard）：对各业务单元的风险和控制打分，分数用于在各单元之间分配操作风险资本。控制做得好的单元分到的资本少，形成改进的激励。</li>
+<li><strong>因果分析</strong>：找出损失与可控因素之间的关系（如员工培训时间与差错率），评估改进措施是否值得投入。</li>
+<li><strong>从别人的错误中学习</strong>：其他机构发生重大损失后，检查本行是否存在同样的漏洞。</li>
+</ul>
+<h3 id="9-保险道德风险与逆向选择">9. 保险：道德风险与逆向选择</h3>
+<p>银行可以为部分操作风险买保险（火灾、欺诈、违规交易等）。保险公司面临两个问题：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>道德风险（moral hazard）</th>
+<th>逆向选择（adverse selection）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>含义</td>
+<td>买了保险后，被保险人降低防范的努力，行为发生改变</td>
+<td>保险公司分不清好客户和坏客户，统一定价会吸引风险高的客户</td>
+</tr>
+<tr>
+<td>发生时点</td>
+<td>签约之后</td>
+<td>签约之前</td>
+</tr>
+<tr>
+<td>应对办法</td>
+<td>免赔额、共同保险、保单限额、根据索赔记录调整保费</td>
+<td>深入调查投保人的内控状况，按风险差别定价</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>免赔额</strong>（deductible）：损失中最先发生的一部分由银行自己承担。</li>
+<li><strong>共同保险</strong>（coinsurance）：超过免赔额的损失，保险公司只赔一定比例。</li>
+<li><strong>保单限额</strong>（policy limit）：保险公司赔付的上限。</li>
+</ul>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么操作风险值得单独度量">1. 为什么操作风险值得单独度量</h3>
+<p>很长时间里，银行把操作风险当作“其他风险”，不单独计提资本。改变这种看法的是一连串巨额损失：</p>
+<ul>
+<li><strong>巴林银行（1995 年）</strong>。新加坡分支的交易员尼克·里森同时负责交易和后台结算，用一个隐藏账户掩盖日经指数期货上的亏损，最终损失约 8.27 亿英镑，超过银行的全部资本，有 200 多年历史的巴林银行倒闭。归类：内部欺诈。根本原因是前后台职责没有分离。</li>
+<li><strong>法国兴业银行（2008 年）</strong>。交易员热罗姆·凯维埃尔利用自己在中后台工作过的经验，用虚假的对冲交易掩盖巨额的单边股指期货头寸，银行平仓后损失约 49 亿欧元。归类：内部欺诈。</li>
+<li><strong>骑士资本（2012 年）</strong>。上线新交易软件时，一台服务器上残留的旧代码被误触发，45 分钟内自动发出大量错误订单，损失约 4.4 亿美元，公司被迫出售。归类：归入系统故障或流程管理都有道理，说明七类事件的边界并不总是清晰的。</li>
+<li><strong>孟加拉国央行（2016 年）</strong>。黑客侵入央行系统，通过 SWIFT 发出伪造的付款指令，从其在纽约联储的账户转走 8,100 万美元。归类：外部欺诈，也是网络风险的典型案例。</li>
+<li><strong>金融危机后的监管罚款</strong>。大型银行因抵押贷款证券的不当销售、操纵基准利率、违反制裁规定等被罚的总额以千亿美元计，单笔罚款可达数十亿美元。归类：客户、产品和业务活动。就损失金额而言，这一类在危机后的十年里最大。</li>
+</ul>
+<p>这些损失有共同的特点：平时看不出来，一旦发生可以致命；与市场涨跌没有必然联系；原因在流程和人，而不在定价模型。所以巴塞尔协议 II 开始要求银行为操作风险单独持有资本。</p>
+<p>操作风险与其他风险会相互作用。里森的损失是市场风险头寸造成的，但他之所以能建立并隐藏这么大的头寸，是操作风险失控的结果。损失事件按<strong>根本原因</strong>归类，所以它算操作风险。</p>
+<h3 id="2-基本指标法和标准法的算例">2. 基本指标法和标准法的算例</h3>
+<p><strong>基本指标法</strong>。某银行过去三年的总收入分别为 1.2 亿、−0.2 亿、1.5 亿美元。</p>
+<p>第二年为负，剔除。正的年份有两年：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mrow><mi>B</mi><mi>I</mi><mi>A</mi></mrow></msub><mo>=</mo><mn>15</mn><mi>%</mi><mo>×</mo><mfrac><mrow><mn>120</mn><mo>+</mo><mn>150</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>20.25</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万美元</mtext></mrow></mrow><annotation encoding="application/x-tex">K_{BIA} = 15\% \times \frac{120 + 150}{2} = 20.25 \text{ 百万美元}</annotation></semantics></math></p>
+<p>常见错误有两种：把负数也加进去再除以 3，得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn><mi>%</mi><mo>×</mo><mn>250</mn><mi>/</mi><mn>3</mn><mo>=</mo><mn>12.5</mn></mrow><annotation encoding="application/x-tex">15\% \times 250/3 = 12.5</annotation></semantics></math>；剔除了负数但仍除以 3，得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn><mi>%</mi><mo>×</mo><mn>270</mn><mi>/</mi><mn>3</mn><mo>=</mo><mn>13.5</mn></mrow><annotation encoding="application/x-tex">15\% \times 270/3 = 13.5</annotation></semantics></math>。</p>
+<p><strong>标准法</strong>。某银行有三条业务线，过去三年的总收入（百万美元）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>公司金融（18%）</th>
+<th>零售银行（12%）</th>
+<th>商业银行（15%）</th>
+<th>加权合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 1 年</td>
+<td>40</td>
+<td>100</td>
+<td>30</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7.2</mn><mo>+</mo><mn>12.0</mn><mo>+</mo><mn>4.5</mn><mo>=</mo><mn>23.7</mn></mrow><annotation encoding="application/x-tex">7.2 + 12.0 + 4.5 = 23.7</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>第 2 年</td>
+<td>−90</td>
+<td>60</td>
+<td>20</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>16.2</mn><mo>+</mo><mn>7.2</mn><mo>+</mo><mn>3.0</mn><mo>=</mo><mi>−</mi><mn>6.0</mn></mrow><annotation encoding="application/x-tex">-16.2 + 7.2 + 3.0 = -6.0</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>第 3 年</td>
+<td>50</td>
+<td>110</td>
+<td>40</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9.0</mn><mo>+</mo><mn>13.2</mn><mo>+</mo><mn>6.0</mn><mo>=</mo><mn>28.2</mn></mrow><annotation encoding="application/x-tex">9.0 + 13.2 + 6.0 = 28.2</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>第 2 年公司金融的负数先在当年内抵消其他业务线，合计为 −6.0；合计为负，记为 0。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mrow><mi>S</mi><mi>A</mi></mrow></msub><mo>=</mo><mfrac><mrow><mn>23.7</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>28.2</mn></mrow><mn>3</mn></mfrac><mo>=</mo><mn>17.3</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万美元</mtext></mrow></mrow><annotation encoding="application/x-tex">K_{SA} = \frac{23.7 + 0 + 28.2}{3} = 17.3 \text{ 百万美元}</annotation></semantics></math></p>
+<p>注意两种方法处理负数的差别：基本指标法是把那一年整个去掉（分母减 1）；标准法是把那一年记为 0（分母仍是 3）。</p>
+<p><strong>两种方法的共同缺陷</strong>。它们都假设操作风险与收入成正比。但收入高不代表内控差，收入下降时操作风险也未必下降：2008 年危机中银行收入大幅下滑，按这两种方法算出的资本要求随之下降，而那正是操作风险损失集中爆发的时候。</p>
+<h3 id="3-新标准法的算例">3. 新标准法的算例</h3>
+<p><strong>为什么要换方法</strong>。高级计量法给了银行很大的建模自由，结果是情况相似的银行算出的资本相差很大，监管机构难以比较和验证；模型复杂却并没有更准地预测损失。简单的方法又对风险不敏感。新标准法试图折中：用统一的公式保证可比，同时用银行自己的历史损失引入风险敏感度。</p>
+<p><strong>算例一</strong>。某银行的业务指标为 350 亿欧元，过去 10 年年均操作风险损失为 3 亿欧元。</p>
+<p><strong>第一步，BIC</strong>（累进计算）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>I</mi><mi>C</mi><mo>=</mo><mn>10</mn><mo>×</mo><mn>12</mn><mi>%</mi><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>300</mn><mo>−</mo><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>15</mn><mi>%</mi><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>350</mn><mo>−</mo><mn>300</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>18</mn><mi>%</mi><mo>=</mo><mn>1.2</mn><mo>+</mo><mn>43.5</mn><mo>+</mo><mn>9.0</mn><mo>=</mo><mn>53.7</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 亿欧元</mtext></mrow></mrow><annotation encoding="application/x-tex">BIC = 10 \times 12\% + (300 - 10) \times 15\% + (350 - 300) \times 18\% = 1.2 + 43.5 + 9.0 = 53.7 \text{ 亿欧元}</annotation></semantics></math></p>
+<p><strong>第二步，LC</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">15 \times 3 = 45</annotation></semantics></math> 亿欧元。</p>
+<p><strong>第三步，ILM</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>L</mi><mi>C</mi></mrow><mrow><mi>B</mi><mi>I</mi><mi>C</mi></mrow></mfrac><mo>=</mo><mfrac><mn>45</mn><mn>53.7</mn></mfrac><mo>=</mo><mn>0.838</mn><mo>,</mo><mspace width="2.0em"></mspace><msup><mn>0.838</mn><mn>0.8</mn></msup><mo>=</mo><mn>0.868</mn></mrow><annotation encoding="application/x-tex">\frac{LC}{BIC} = \frac{45}{53.7} = 0.838, \qquad 0.838^{0.8} = 0.868</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mi>L</mi><mi>M</mi><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>2.7183</mn><mo>−</mo><mn>1</mn><mo>+</mo><mn>0.868</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>2.586</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.950</mn></mrow><annotation encoding="application/x-tex">ILM = \ln(2.7183 - 1 + 0.868) = \ln(2.586) = 0.950</annotation></semantics></math></p>
+<p><strong>第四步，资本</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>53.7</mn><mo>×</mo><mn>0.950</mn><mo>=</mo><mn>51.0</mn></mrow><annotation encoding="application/x-tex">53.7 \times 0.950 = 51.0</annotation></semantics></math> 亿欧元。</p>
+<p>这家银行的历史损失低于同规模银行的一般水平，资本比 BIC 低 5%。</p>
+<p><strong>算例二：ILM 的敏感度</strong>。某银行 BI 为 100 亿欧元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>I</mi><mi>C</mi><mo>=</mo><mn>10</mn><mo>×</mo><mn>12</mn><mi>%</mi><mo>+</mo><mn>90</mn><mo>×</mo><mn>15</mn><mi>%</mi><mo>=</mo><mn>14.7</mn></mrow><annotation encoding="application/x-tex">BIC = 10 \times 12\% + 90 \times 15\% = 14.7</annotation></semantics></math> 亿欧元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>年均损失（亿欧元）</th>
+<th>LC</th>
+<th>LC/BIC</th>
+<th>ILM</th>
+<th>资本（亿欧元）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5</td>
+<td>7.5</td>
+<td>0.51</td>
+<td>0.834</td>
+<td>12.3</td>
+</tr>
+<tr>
+<td>0.98</td>
+<td>14.7</td>
+<td>1.00</td>
+<td>1.000</td>
+<td>14.7</td>
+</tr>
+<tr>
+<td>2.0</td>
+<td>30.0</td>
+<td>2.04</td>
+<td>1.249</td>
+<td>18.4</td>
+</tr>
+</tbody>
+</table></div>
+<p>年均损失增加到原来的四倍（从 0.5 到 2.0），资本只增加了约 50%。对数函数和 0.8 次方的作用是压缩：历史损失影响资本，但不会让资本剧烈波动。即使历史损失为零，ILM 也不低于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>e</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.541</mn></mrow><annotation encoding="application/x-tex">\ln(e - 1) = 0.541</annotation></semantics></math>。</p>
+<h3 id="4-频率与程度的合成模拟的过程">4. 频率与程度的合成：模拟的过程</h3>
+<p><strong>为什么要拆成两个分布</strong>。操作风险损失的特点是：小额损失很多（录入错误、小额欺诈），大额损失极少但金额惊人。如果直接对“年度总损失”建模，十年只有十个数据点。拆开之后，每一次损失事件都是程度分布的一个数据点，数据量大得多。</p>
+<p><strong>为什么频率用泊松分布</strong>。损失事件一件一件随机发生，彼此大致独立，在很短的时间内发生的概率与时间长度成正比，这正是泊松分布描述的情形。</p>
+<p><strong>为什么程度用对数正态分布</strong>。损失金额不能为负，并且右偏、尾部长：多数损失较小，少数极大。对数正态分布具备这些特征。</p>
+<p><strong>算例</strong>。某业务线的损失频率服从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\lambda = 3</annotation></semantics></math> 的泊松分布；单次损失的均值为 5 万美元，标准差为 10 万美元，服从对数正态分布。以下金额单位为千美元。</p>
+<p><strong>第一步，频率分布</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>一年内损失次数</th>
+<th>概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn></mrow></msup><mo>=</mo><mn>4.98</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{-3} = 4.98\%</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>1</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn></mrow></msup><mo>=</mo><mn>14.94</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">3e^{-3} = 14.94\%</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>2</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.5</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn></mrow></msup><mo>=</mo><mn>22.40</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">4.5e^{-3} = 22.40\%</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>3</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.5</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn></mrow></msup><mo>=</mo><mn>22.40</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">4.5e^{-3} = 22.40\%</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>4 次及以上</td>
+<td>35.28%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>第二步，程度分布的参数</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>100</mn><mn>50</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>5</mn><mo>=</mo><mn>1.609</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>σ</mi><mo>=</mo><mn>1.269</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = \ln\!\left[1 + \left(\frac{100}{50}\right)^2\right] = \ln 5 = 1.609, \qquad \sigma = 1.269</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>50</mn><mo>−</mo><mfrac><mn>1.609</mn><mn>2</mn></mfrac><mo>=</mo><mn>3.912</mn><mo>−</mo><mn>0.805</mn><mo>=</mo><mn>3.107</mn></mrow><annotation encoding="application/x-tex">\mu = \ln 50 - \frac{1.609}{2} = 3.912 - 0.805 = 3.107</annotation></semantics></math></p>
+<p>损失的中位数是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>3.107</mn></msup><mo>=</mo><mn>22.4</mn></mrow><annotation encoding="application/x-tex">e^{3.107} = 22.4</annotation></semantics></math>，不到均值 50 的一半。分布高度右偏，少数大额损失把均值拉高了。</p>
+<p><strong>第三步，模拟</strong>。每一次试验代表“可能的一年”：</p>
+<ol type="1">
+<li>从泊松分布中抽取当年的损失次数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>。</li>
+<li>抽取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 个标准正态随机数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math>，每个算出一笔损失 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>μ</mi><mo>+</mo><mi>σ</mi><mi>z</mi></mrow></msup><annotation encoding="application/x-tex">e^{\mu + \sigma z}</annotation></semantics></math>。</li>
+<li>把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 笔损失相加，得到当年的总损失。</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>试验</th>
+<th>抽到的次数</th>
+<th>抽到的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math></th>
+<th>各笔损失</th>
+<th>年度总损失</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>0.5，−1.0</td>
+<td>42.2，6.3</td>
+<td>48.5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4</td>
+<td>1.8，0，−0.3，2.5</td>
+<td>219.4，22.4，15.3，533.1</td>
+<td>790.2</td>
+</tr>
+</tbody>
+</table></div>
+<p>试验 2 的总损失是试验 1 的 16 倍，而且主要来自一笔 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>2.5</mn></mrow><annotation encoding="application/x-tex">z = 2.5</annotation></semantics></math> 的损失。</p>
+<p><strong>第四步，读取结果</strong>。重复几万到几十万次，把年度总损失从小到大排序，第 99.9% 位置上的数就是 99.9% 分位数。所需资本等于这个分位数减去预期损失。</p>
+<p><strong>用公式检验模拟</strong>。频率与程度独立时，年度总损失的均值和方差有解析结果：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>λ</mi><mspace width="0.167em"></mspace><mi>m</mi><mo>=</mo><mn>3</mn><mo>×</mo><mn>50</mn><mo>=</mo><mn>150</mn></mrow><annotation encoding="application/x-tex">E(S) = \lambda\,m = 3 \times 50 = 150</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>λ</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msup><mi>s</mi><mn>2</mn></msup><mo>+</mo><msup><mi>m</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><msup><mn>100</mn><mn>2</mn></msup><mo>+</mo><msup><mn>50</mn><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>37</mn><mo>,</mo><mn>500</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>σ</mi><mi>S</mi></msub><mo>=</mo><mn>193.6</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(S) = \lambda\,(s^2 + m^2) = 3 \times (100^2 + 50^2) = 37{,}500, \qquad \sigma_S = 193.6</annotation></semantics></math></p>
+<p>标准差大于均值，说明年度损失的波动很大。99.9% 分位数远高于均值，只能靠模拟得到。</p>
+<h3 id="5-幂律的算例">5. 幂律的算例</h3>
+<p>某银行根据内外部数据估计，单次损失超过 1,000 万美元的概率为 5%，尾部参数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>1.2</mn></mrow><annotation encoding="application/x-tex">\alpha = 1.2</annotation></semantics></math>。金额单位为百万美元。</p>
+<p><strong>第一步，求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math></strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.05</mn><mo>=</mo><mi>K</mi><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>1.2</mn></mrow></msup><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>K</mi><mo>=</mo><mn>0.05</mn><mo>×</mo><msup><mn>10</mn><mn>1.2</mn></msup><mo>=</mo><mn>0.7924</mn></mrow><annotation encoding="application/x-tex">0.05 = K \times 10^{-1.2} \quad\Longrightarrow\quad K = 0.05 \times 10^{1.2} = 0.7924</annotation></semantics></math></p>
+<p><strong>第二步，求损失超过 5,000 万美元的概率</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo>&gt;</mo><mn>50</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.7924</mn><mo>×</mo><msup><mn>50</mn><mrow><mi>−</mi><mn>1.2</mn></mrow></msup><mo>=</mo><mn>0.72</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(v &gt; 50) = 0.7924 \times 50^{-1.2} = 0.72\%</annotation></semantics></math></p>
+<p>也可以不求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>，直接用比值：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo>&gt;</mo><mn>50</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.05</mn><mo>×</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>50</mn><mn>10</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>−</mi><mn>1.2</mn></mrow></msup><mo>=</mo><mn>0.05</mn><mo>×</mo><mn>0.145</mn><mo>=</mo><mn>0.72</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(v &gt; 50) = 0.05 \times \left(\frac{50}{10}\right)^{-1.2} = 0.05 \times 0.145 = 0.72\%</annotation></semantics></math></p>
+<p><strong>第三步，求 99.9% 分位数</strong>，即被超过的概率为 0.1% 的损失水平：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.001</mn><mo>=</mo><mn>0.05</mn><mo>×</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mi>x</mi><mn>10</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>−</mi><mn>1.2</mn></mrow></msup><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>x</mi><mo>=</mo><mn>10</mn><mo>×</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>0.05</mn><mn>0.001</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mn>1</mn><mi>/</mi><mn>1.2</mn></mrow></msup><mo>=</mo><mn>10</mn><mo>×</mo><msup><mn>50</mn><mn>0.833</mn></msup><mo>=</mo><mn>260.5</mn></mrow><annotation encoding="application/x-tex">0.001 = 0.05 \times \left(\frac{x}{10}\right)^{-1.2} \quad\Longrightarrow\quad x = 10 \times \left(\frac{0.05}{0.001}\right)^{1/1.2} = 10 \times 50^{0.833} = 260.5</annotation></semantics></math></p>
+<p>即约 2.6 亿美元。</p>
+<p><strong>尾部参数的影响</strong>。损失水平翻倍时，超过它的概率乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>2</mn><mrow><mi>−</mi><mi>α</mi></mrow></msup><annotation encoding="application/x-tex">2^{-\alpha}</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">\alpha = 0.8</annotation></semantics></math> 时变为原来的 57%，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>1.2</mn></mrow><annotation encoding="application/x-tex">\alpha = 1.2</annotation></semantics></math> 时为 44%，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\alpha = 2</annotation></semantics></math> 时为 25%。</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 越小，概率下降得越慢，尾部越厚。相比之下，正态分布的尾部概率下降得快得多。幂律提醒我们：极端的操作风险损失并不像正态分布暗示的那样罕见。</p>
+<h3 id="6-四类数据怎样配合">6. 四类数据怎样配合</h3>
+<ul>
+<li><strong>频率</strong>主要靠内部数据。本行每年发生多少次损失，取决于本行的业务量和内控水平，别人的数据帮不上多少忙。</li>
+<li><strong>程度</strong>需要内外部数据结合。本行可能从未发生过上亿美元的损失，但这不代表不会发生。外部数据提供了尾部的信息。</li>
+<li><strong>情景分析</strong>补上数据的空白。对“核心系统瘫痪三天”“被监管机构处以巨额罚款”这类事件，由业务、风控、法律等部门的专家估计它多少年发生一次、损失多大。讨论过程本身也有价值：它迫使管理层思考从未发生过的事。</li>
+<li><strong>业务环境与内部控制因素</strong>用来调整。数据都是向后看的；如果银行刚刚上线新系统、进入新市场，或者内控刚刚加强，模型结果要相应调整。</li>
+</ul>
+<p><strong>外部数据的两个偏差</strong>：</p>
+<ol type="1">
+<li>公开渠道的数据偏向大额损失。媒体只报道大案，小额损失没人知道。直接用这类数据估计程度分布，会高估平均损失。行业联盟共享的数据包含各种规模的损失，偏差较小。</li>
+<li>规模不同。算例：银行 B 的年收入为 100 亿美元，发生了一笔 800 万美元的损失。银行 A 的年收入为 50 亿美元，这笔损失对银行 A 的参考值为：</li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>×</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>5</mn><mn>10</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>0.23</mn></msup><mo>=</mo><mn>8</mn><mo>×</mo><mn>0.853</mn><mo>=</mo><mn>6.82</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万美元</mtext></mrow></mrow><annotation encoding="application/x-tex">8 \times \left(\frac{5}{10}\right)^{0.23} = 8 \times 0.853 = 6.82 \text{ 百万美元}</annotation></semantics></math></p>
+<p>规模只有一半，估计损失只减少约 15%，而不是减半。反过来，一家收入是银行 B 三倍的银行，估计损失为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>×</mo><msup><mn>3</mn><mn>0.23</mn></msup><mo>=</mo><mn>10.3</mn></mrow><annotation encoding="application/x-tex">8 \times 3^{0.23} = 10.3</annotation></semantics></math> 百万美元，只多了约 29%。</p>
+<p><strong>情景分析的偏差</strong>。专家的估计受认知偏差影响：最近发生过的事件被高估，从未见过的事件被低估；业务部门有动机把自己的风险说小，以减少分到的资本。所以情景分析要有独立的质询和书面记录。</p>
+<h3 id="7-自评估与关键风险指标把管理做在损失之前">7. 自评估与关键风险指标：把管理做在损失之前</h3>
+<p>资本是损失发生之后的缓冲。更重要的是不让损失发生，这要靠识别和监控。</p>
+<p><strong>RCSA 的逻辑</strong>。对每项业务流程问三个问题：可能出什么错（固有风险）？现有什么控制？控制之后还剩多少风险（剩余风险）？例如交易确认流程：固有风险是交易要素录错；控制是双人复核和与对手方自动对账；剩余风险取决于复核是否真的在执行。</p>
+<p><strong>KRI 的例子</strong>。某银行的结算部门跟踪“当日未完成对账的交易笔数”。平时每天 20 笔左右，阈值设为 50 笔。某个月这个数字连续上升到 80 笔。此时还没有任何损失发生，但指标提示：人手不足，或新系统有问题，出错并造成损失的概率正在上升。管理层可以在出事之前增派人手、排查系统。</p>
+<p>巴林银行的例子里，如果有人盯着“新加坡分支向总部申请的保证金金额”这个指标，早就该发现问题：一个号称做无风险套利的业务，不该需要越来越多的保证金。</p>
+<h3 id="8-保险两个问题的机制和算例">8. 保险：两个问题的机制和算例</h3>
+<p><strong>道德风险</strong>。银行买了全额的违规交易保险之后，花钱加强内控的动力下降，因为出了事有保险公司赔。更微妙的是，交易员越权后如果赚了钱，银行受益；亏了钱，保险公司承担。银行对越权行为可能睁一只眼闭一只眼。</p>
+<p>保险公司的办法是让银行自己也承担一部分损失：</p>
+<p>某保单的免赔额为 100 万美元，超过免赔额的部分保险公司赔 80%，赔付上限 600 万美元。</p>
+<ul>
+<li>发生 500 万美元的损失：保险公司赔 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>500</mn><mo>−</mo><mn>100</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>320</mn></mrow><annotation encoding="application/x-tex">0.8 \times (500 - 100) = 320</annotation></semantics></math> 万美元，银行自担 180 万美元。</li>
+<li>发生 1,000 万美元的损失：按比例应赔 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>100</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>720</mn></mrow><annotation encoding="application/x-tex">0.8 \times (1{,}000 - 100) = 720</annotation></semantics></math> 万美元，超过上限，实际赔 600 万美元，银行自担 400 万美元。</li>
+</ul>
+<p>损失越大，银行自担的越多，它就有动力维持内控。对违规交易保险，保单通常还规定银行必须保持约定的控制措施，否则不予赔付；保费也会随索赔记录调整。</p>
+<p><strong>逆向选择</strong>。保险公司如果对所有银行收同样的保费，内控差的银行觉得划算，踊跃投保；内控好的银行觉得贵，不买。结果投保的都是高风险客户，赔付超出预期，保险公司只好涨价，更多好客户退出。</p>
+<p>解决办法是减少信息不对称：承保前仔细审查银行的内控制度、交易限额、历史损失，按风险高低收取不同的保费。</p>
+<h3 id="9-与其他章节的联系">9. 与其他章节的联系</h3>
+<ul>
+<li><strong>数量分析</strong>：泊松分布、对数正态分布、蒙特卡洛模拟都在数量分析中讲过，本章是它们的直接应用。</li>
+<li><strong>VRM 1～3</strong>：操作风险资本也是损失分布的高分位数，与 VaR 的思路一致，只是置信水平更高（99.9%）、期限更长（1 年）。</li>
+<li><strong>VRM 6</strong>：信用风险和操作风险的经济资本都要分配到业务单元，都面临“尾部数据太少”的问题。</li>
+<li><strong>VRM 8</strong>：情景分析与压力测试的方法相通，都依赖专家判断来弥补数据的不足。</li>
+<li><strong>风险管理基础</strong>：巴林银行等案例在金融灾难一章中也会出现，治理和职责分离是共同的主题。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　泊松频率</strong></p>
+<p>某业务线每年平均发生 3 次操作风险损失，服从泊松分布。求一年内发生 5 次及以上损失的概率。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mo>≤</mo><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn></mrow></msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>+</mo><mfrac><mn>9</mn><mn>2</mn></mfrac><mo>+</mo><mfrac><mn>27</mn><mn>6</mn></mfrac><mo>+</mo><mfrac><mn>81</mn><mn>24</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.04979</mn><mo>×</mo><mn>16.375</mn><mo>=</mo><mn>81.53</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(N \le 4) = e^{-3}\left(1 + 3 + \frac{9}{2} + \frac{27}{6} + \frac{81}{24}\right) = 0.04979 \times 16.375 = 81.53\%</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mo>≥</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mn>81.53</mn><mi>%</mi><mo>=</mo><mn>18.47</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(N \ge 5) = 1 - 81.53\% = 18.47\%</annotation></semantics></math></p>
+<p><strong>例 2　幂律外推</strong></p>
+<p>已知单次损失超过 2,500 万美元的概率为 2%，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">\alpha = 1.5</annotation></semantics></math>。求损失超过 1 亿美元的概率。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo>&gt;</mo><mn>100</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.02</mn><mo>×</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>100</mn><mn>25</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>−</mi><mn>1.5</mn></mrow></msup><mo>=</mo><mn>0.02</mn><mo>×</mo><mfrac><mn>1</mn><mn>8</mn></mfrac><mo>=</mo><mn>0.25</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(v &gt; 100) = 0.02 \times \left(\frac{100}{25}\right)^{-1.5} = 0.02 \times \frac{1}{8} = 0.25\%</annotation></semantics></math></p>
+<p>损失水平是原来的 4 倍，概率变为原来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>4</mn><mrow><mi>−</mi><mn>1.5</mn></mrow></msup><mo>=</mo><mn>1</mn><mi>/</mi><mn>8</mn></mrow><annotation encoding="application/x-tex">4^{-1.5} = 1/8</annotation></semantics></math>。</p>
+<p><strong>例 3　事件归类</strong></p>
+<p>以下三起事件各属于哪一类？</p>
+<ul>
+<li>柜员把客户的汇款金额多输了一个零：执行、交割和流程管理。</li>
+<li>理财经理向老年客户推销不适合其风险承受能力的产品，银行被监管机构罚款：客户、产品和业务活动。</li>
+<li>数据中心因洪水停摆：实物资产的损坏（原因是自然灾害；如果是软件缺陷导致停摆，才归入业务中断和系统故障）。</li>
+</ul>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>操作风险<strong>包括</strong>法律风险，<strong>不包括</strong>战略风险和声誉风险。</li>
+<li>基本指标法：负收入的年份从分子和分母中都去掉。标准法：加权合计为负的年份记为零，分母仍是 3。</li>
+<li>标准法的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>：公司金融、交易与销售、支付与结算是 18%；商业银行、代理服务是 15%；零售银行、资产管理、零售经纪是 12%。面向零售的业务系数最低。</li>
+<li>频率是离散的，用泊松分布；程度是连续的，用对数正态分布。不要对调。</li>
+<li>对数正态分布的参数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">\ln m</annotation></semantics></math>，要减去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma^2/2</annotation></semantics></math>。</li>
+<li>幂律中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 越<strong>小</strong>，尾部越厚。</li>
+<li>道德风险是买保险<strong>之后</strong>的行为改变，逆向选择是买保险<strong>之前</strong>的信息不对称。免赔额、共同保险、保单限额对付的是道德风险。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 按照巴塞尔委员会的定义，操作风险：</p>
+<ul>
+<li>A. 包括战略风险和声誉风险，不包括法律风险</li>
+<li>B. 包括法律风险，不包括战略风险和声誉风险</li>
+<li>C. 包括法律风险和声誉风险，不包括战略风险</li>
+<li>D. 不包括法律风险、战略风险和声誉风险</li>
+</ul>
+<p><strong>2.</strong> 某交易员为掩盖亏损，在系统中录入虚构的对冲交易，最终给银行造成巨额损失。这一事件属于：</p>
+<ul>
+<li>A. 执行、交割和流程管理</li>
+<li>B. 客户、产品和业务活动</li>
+<li>C. 内部欺诈</li>
+<li>D. 外部欺诈</li>
+</ul>
+<p><strong>3.</strong> 某银行过去三年的总收入分别为 1.2 亿、−0.2 亿、1.5 亿美元。基本指标法下的操作风险资本是：</p>
+<ul>
+<li>A. 20.25 百万美元</li>
+<li>B. 12.50 百万美元</li>
+<li>C. 13.50 百万美元</li>
+<li>D. 18.00 百万美元</li>
+</ul>
+<p><strong>4.</strong> 某银行有三条业务线：公司金融（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> = 18%）、零售银行（12%）、商业银行（15%）。过去三年各业务线的总收入（百万美元）依次为：第 1 年 40、100、30；第 2 年 −90、60、20；第 3 年 50、110、40。标准法下的操作风险资本是：</p>
+<ul>
+<li>A. 15.3 百万美元</li>
+<li>B. 20.7 百万美元</li>
+<li>C. 25.95 百万美元</li>
+<li>D. 17.3 百万美元</li>
+</ul>
+<p><strong>5.</strong> 在新标准法下，某银行的业务指标为 100 亿欧元，过去 10 年年均操作风险损失为 2 亿欧元。边际系数为：10 亿欧元以下 12%，10 亿～300 亿欧元 15%。该银行的操作风险资本最接近：</p>
+<ul>
+<li>A. 14.7 亿欧元</li>
+<li>B. 15.0 亿欧元</li>
+<li>C. 18.4 亿欧元</li>
+<li>D. 30.0 亿欧元</li>
+</ul>
+<p><strong>6.</strong> 某业务线的操作风险损失次数服从泊松分布，年均 2 次。一年内恰好发生 1 次损失的概率最接近：</p>
+<ul>
+<li>A. 27.1%</li>
+<li>B. 13.5%</li>
+<li>C. 36.8%</li>
+<li>D. 50.0%</li>
+</ul>
+<p><strong>7.</strong> 某类操作风险的单次损失服从对数正态分布，均值为 20 万美元，标准差为 60 万美元。以万美元为单位，对数正态分布的参数最接近：</p>
+<ul>
+<li>A. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>3.00</mn></mrow><annotation encoding="application/x-tex">\mu = 3.00</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>2.30</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = 2.30</annotation></semantics></math></li>
+<li>B. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>1.84</mn></mrow><annotation encoding="application/x-tex">\mu = 1.84</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>2.30</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = 2.30</annotation></semantics></math></li>
+<li>C. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">\mu = 20</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>3</mn><mo>,</mo><mn>600</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = 3{,}600</annotation></semantics></math></li>
+<li>D. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>2.30</mn></mrow><annotation encoding="application/x-tex">\mu = 2.30</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>1.39</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = 1.39</annotation></semantics></math></li>
+</ul>
+<p><strong>8.</strong> 某银行估计单次操作风险损失超过 2,500 万美元的概率为 2%，损失的尾部服从幂律，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">\alpha = 1.5</annotation></semantics></math>。损失超过 1 亿美元的概率最接近：</p>
+<ul>
+<li>A. 0.50%</li>
+<li>B. 0.71%</li>
+<li>C. 1.00%</li>
+<li>D. 0.25%</li>
+</ul>
+<p><strong>9.</strong> 关于操作风险的外部损失数据，以下哪项正确？</p>
+<ul>
+<li>A. 从公开渠道收集的数据偏向大额损失，使用时还需要按银行规模进行调整</li>
+<li>B. 外部数据最适合用来估计本行的损失频率</li>
+<li>C. 按规模调整时，估计损失与银行收入成正比</li>
+<li>D. 外部数据不能用于估计损失程度分布</li>
+</ul>
+<p><strong>10.</strong> 一家保险公司对所有银行收取相同的违规交易保险费率，结果发现投保的大多是内部控制较差的银行。这一现象是：</p>
+<ul>
+<li>A. 道德风险，可以用免赔额解决</li>
+<li>B. 道德风险，可以用保单限额解决</li>
+<li>C. 逆向选择，可以通过审查投保银行的内控并差别定价来缓解</li>
+<li>D. 逆向选择，可以用共同保险解决</li>
+</ul>
+<p><strong>11.</strong> 关于关键风险指标（KRI）和风险与控制自评估（RCSA），以下哪项正确？</p>
+<ul>
+<li>A. KRI 应当是滞后指标，在损失发生后汇总统计</li>
+<li>B. RCSA 由内部审计部门独立完成，业务部门不参与</li>
+<li>C. KRI 只能是定性描述，无法量化</li>
+<li>D. RCSA 由业务部门的管理者识别本部门的风险并评估控制的有效性，KRI 应当能在损失发生前发出预警</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> 巴塞尔委员会的定义明确包括法律风险，排除战略风险和声誉风险。A 正好说反了。</p>
+<p><strong>2. C。</strong> 损失的根本原因是内部人员的故意欺骗行为，属于内部欺诈。A 适用于无意的操作失误，如录错数量；虽然损失来自交易头寸，但按原因归类不属于市场风险，也不是流程失误。D 的欺诈者应是银行外部的人。</p>
+<p><strong>3. A。</strong> 第二年为负，分子分母都剔除：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn><mi>%</mi><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>120</mn><mo>+</mo><mn>150</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mn>20.25</mn></mrow><annotation encoding="application/x-tex">15\% \times (120 + 150)/2 = 20.25</annotation></semantics></math> 百万美元。B 把负数计入并除以 3；C 剔除了负数但仍除以 3；D 只用了第一年。</p>
+<p><strong>4. D。</strong> 各年加权合计：第 1 年 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7.2</mn><mo>+</mo><mn>12.0</mn><mo>+</mo><mn>4.5</mn><mo>=</mo><mn>23.7</mn></mrow><annotation encoding="application/x-tex">7.2 + 12.0 + 4.5 = 23.7</annotation></semantics></math>；第 2 年 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>16.2</mn><mo>+</mo><mn>7.2</mn><mo>+</mo><mn>3.0</mn><mo>=</mo><mi>−</mi><mn>6.0</mn></mrow><annotation encoding="application/x-tex">-16.2 + 7.2 + 3.0 = -6.0</annotation></semantics></math>，记为 0；第 3 年 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9.0</mn><mo>+</mo><mn>13.2</mn><mo>+</mo><mn>6.0</mn><mo>=</mo><mn>28.2</mn></mrow><annotation encoding="application/x-tex">9.0 + 13.2 + 6.0 = 28.2</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>23.7</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>28.2</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>3</mn><mo>=</mo><mn>17.3</mn></mrow><annotation encoding="application/x-tex">(23.7 + 0 + 28.2)/3 = 17.3</annotation></semantics></math> 百万美元。A 没有把负的年份记为零；B 把第 2 年负的业务线单独记为零，没有先在年内抵消；C 把第 2 年去掉后除以 2，那是基本指标法的做法。</p>
+<p><strong>5. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>I</mi><mi>C</mi><mo>=</mo><mn>10</mn><mo>×</mo><mn>12</mn><mi>%</mi><mo>+</mo><mn>90</mn><mo>×</mo><mn>15</mn><mi>%</mi><mo>=</mo><mn>14.7</mn></mrow><annotation encoding="application/x-tex">BIC = 10 \times 12\% + 90 \times 15\% = 14.7</annotation></semantics></math> 亿欧元；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mi>C</mi><mo>=</mo><mn>15</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">LC = 15 \times 2 = 30</annotation></semantics></math> 亿欧元；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mi>L</mi><mi>M</mi><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">[</mo><mi>e</mi><mo>−</mo><mn>1</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>30</mn><mi>/</mi><mn>14.7</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>0.8</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1.718</mn><mo>+</mo><mn>1.770</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1.249</mn></mrow><annotation encoding="application/x-tex">ILM = \ln[e - 1 + (30/14.7)^{0.8}] = \ln(1.718 + 1.770) = 1.249</annotation></semantics></math>；资本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>14.7</mn><mo>×</mo><mn>1.249</mn><mo>=</mo><mn>18.4</mn></mrow><annotation encoding="application/x-tex">= 14.7 \times 1.249 = 18.4</annotation></semantics></math> 亿欧元。A 只算了 BIC，没有乘 ILM；B 把全部 BI 都按 15% 计算；D 是损失部分 LC 本身。</p>
+<p><strong>6. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mo>=</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn></mrow></msup><mo>=</mo><mn>27.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(N = 1) = 2e^{-2} = 27.1\%</annotation></semantics></math>。B 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn></mrow></msup><annotation encoding="application/x-tex">e^{-2}</annotation></semantics></math>，即一次都不发生的概率；C 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lambda = 1</annotation></semantics></math> 时的结果。</p>
+<p><strong>7. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">[</mo><mn>1</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>60</mn><mi>/</mi><mn>20</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>10</mn><mo>=</mo><mn>2.30</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = \ln[1 + (60/20)^2] = \ln 10 = 2.30</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>20</mn><mo>−</mo><mn>2.30</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>3.00</mn><mo>−</mo><mn>1.15</mn><mo>=</mo><mn>1.84</mn></mrow><annotation encoding="application/x-tex">\mu = \ln 20 - 2.30/2 = 3.00 - 1.15 = 1.84</annotation></semantics></math>。A 忘了减 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma^2/2</annotation></semantics></math>；C 把损失本身的均值和方差当成了参数；D 把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mi>/</mi><mi>m</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(s/m)^2</annotation></semantics></math> 算成了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>/</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">s/m</annotation></semantics></math>。</p>
+<p><strong>8. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.02</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mi>/</mi><mn>25</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1.5</mn></mrow></msup><mo>=</mo><mn>0.02</mn><mo>×</mo><mn>0.125</mn><mo>=</mo><mn>0.25</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.02 \times (100/25)^{-1.5} = 0.02 \times 0.125 = 0.25\%</annotation></semantics></math>。A 是按反比例（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\alpha = 1</annotation></semantics></math>）计算；B 是损失超过 5,000 万美元的概率。</p>
+<p><strong>9. A。</strong> 公开数据来自媒体报道和诉讼披露，小额损失很少被收录；不同规模银行的损失要用 0.23 次方的公式调整。B 错：频率主要靠内部数据。C 错：指数为 0.23，损失随规模增长远慢于正比例。D 错：外部数据的主要用途正是补充程度分布的尾部。</p>
+<p><strong>10. C。</strong> 问题出在签约之前：保险公司无法区分好坏客户，统一费率吸引了高风险客户，这是逆向选择。应对办法是审查和差别定价。免赔额、共同保险、保单限额对付的是签约后放松防范的道德风险。</p>
+<p><strong>11. D。</strong> RCSA 的要点是一线管理者自己评估，KRI 的价值在于领先。A 说反了。B 错：内部审计可以检查 RCSA 的质量，但评估本身由业务部门完成。C 错：KRI 是可量化、可定期跟踪的指标。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm06.html">上一章：VRM 6　信用风险的度量</a><a class="next" href="vrm08.html">下一章：VRM 8　压力测试</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

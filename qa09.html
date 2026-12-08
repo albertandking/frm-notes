@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 9　回归诊断（Regression Diagnostics）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa09.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html" class="current" aria-current="page">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-9-回归诊断regression-diagnostics">QA 9　回归诊断（Regression Diagnostics）</h1>
+<p>建议用时：3 小时（读讲义 100 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>异方差的后果、检验方法和处理办法。</li>
+<li>多重共线性的表现和识别。</li>
+<li>遗漏变量偏差产生的条件和方向。</li>
+<li>加入无关变量的后果，以及偏差与方差的权衡。</li>
+<li>识别异常值。</li>
+<li>模型选择方法，以及 OLS 是 BLUE 的条件。</li>
+</ol>
+<p>这一章以概念题为主，计算很少。考试喜欢问“某个问题会不会导致系数有偏”“会不会导致标准误不可靠”，建议把下面的总表背熟。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：软件总能算出系数和 t 统计量，这一章检查这些数字能不能信。每种毛病都问同样两件事：系数还准不准，标准误还准不准。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>噪声的大小不均匀</td>
+<td>异方差（第 1 节）</td>
+</tr>
+<tr>
+<td>解释变量之间太相似</td>
+<td>多重共线性（第 2 节）</td>
+</tr>
+<tr>
+<td>少放了变量，多放了变量</td>
+<td>遗漏变量（第 3 节）和无关变量（第 4 节）</td>
+</tr>
+<tr>
+<td>到底该放几个变量</td>
+<td>偏差与方差的权衡（第 5 节）</td>
+</tr>
+<tr>
+<td>个别数据点太极端</td>
+<td>异常值（第 6 节）</td>
+</tr>
+<tr>
+<td>怎样用图看出毛病</td>
+<td>残差图（第 7 节）</td>
+</tr>
+<tr>
+<td>OLS 在什么条件下是最好的</td>
+<td>BLUE（第 8 节）</td>
+</tr>
+</tbody>
+</table></div>
+<p>八个小节之后的总表把各种毛病的后果放在了一起。</p>
+<h3 id="1-异方差heteroskedasticity">1. 异方差（heteroskedasticity）</h3>
+<p>误差项的方差随解释变量变化。金融数据中很常见，例如大公司和小公司收益的波动程度不同。</p>
+<p><strong>它在回答什么</strong>：常规的标准误公式假定每个观测值的噪声一样大。实际数据常常做不到，例如开盘后半小时的价格波动比午间大得多。噪声不均匀时，直线本身不会被系统性地带偏，但用“平均噪声”算出的标准误不再可信。原因和数字例子见“深入理解”第 2 节。</p>
+<p><strong>后果</strong></p>
+<ul>
+<li>系数估计仍然<strong>无偏、一致</strong>。</li>
+<li>标准误的常规算法不再正确，t 检验和 F 检验的结论不可靠。</li>
+<li>OLS 不再是最有效的估计量。</li>
+</ul>
+<p><strong>检验：White 检验</strong></p>
+<ol type="1">
+<li>做原回归，得到残差。</li>
+<li>用残差的平方对所有解释变量、它们的平方和交叉乘积做回归。</li>
+<li>原假设是同方差。统计量为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">nR^2</annotation></semantics></math>（第二步回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>），服从卡方分布，自由度等于第二步回归中解释变量的个数。两个解释变量时自由度为 5。</li>
+<li>统计量大于临界值则拒绝同方差。</li>
+</ol>
+<p><strong>怎么读这个检验</strong>：第二步是在问“残差的大小能不能用解释变量预测”。同方差时预测不了，辅助回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 接近 0；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 越大，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">nR^2</annotation></semantics></math> 越大，越说明方差随 X 变化。</p>
+<p><strong>小例子</strong>：100 个观测值，两个解释变量，自由度为 5 的卡方分布在 5% 水平下的临界值是 11.07。辅助回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.15</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.15</annotation></semantics></math> 时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">nR^2 = 15</annotation></semantics></math>，拒绝同方差；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.05</annotation></semantics></math> 时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">nR^2 = 5</annotation></semantics></math>，不能拒绝。</p>
+<p><strong>处理</strong></p>
+<ul>
+<li>使用异方差稳健标准误（heteroskedasticity-robust standard errors，也叫 White 标准误）。系数不变，只修正标准误。这是最常用的办法。</li>
+<li>加权最小二乘法（WLS）：给方差大的观测值较小的权重。</li>
+<li>对变量做变换，例如取对数。</li>
+</ul>
+<h3 id="2-多重共线性multicollinearity">2. 多重共线性（multicollinearity）</h3>
+<p>解释变量之间高度相关，但不是完全相关。</p>
+<p><strong>它在回答什么</strong>：两个人总是一起出现、一起干活，很难分清功劳各占多少，但两人合起来干了多少是清楚的。两个解释变量总是同涨同跌时，回归遇到的是同样的困难。</p>
+<p><strong>后果</strong></p>
+<ul>
+<li>系数估计仍然无偏。</li>
+<li>系数的标准误变大，t 统计量变小，系数对样本的微小变化很敏感，符号可能反常。</li>
+</ul>
+<p><strong>典型表现</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 很高、F 检验显著，但各个系数的 t 检验都不显著。</p>
+<p><strong>识别：方差膨胀因子</strong>（variance inflation factor，VIF）</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>I</mi><msub><mi>F</mi><mi>j</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup></mrow></mfrac></mrow><annotation encoding="application/x-tex">VIF_j = \frac{1}{1 - R_j^2}</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">R_j^2</annotation></semantics></math> 是用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 对其他所有解释变量做回归得到的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>。一般认为 VIF 超过 10 说明共线性严重。</p>
+<p><strong>怎么读这个公式</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">R_j^2</annotation></semantics></math> 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 的变动中与其他变量重复的比例，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">1 - R_j^2</annotation></semantics></math> 是它独有的比例。独有的信息越少，系数估计得越不准：系数的方差放大到 VIF 倍，标准误放大到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi>V</mi><mi>I</mi><mi>F</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{VIF}</annotation></semantics></math> 倍。</p>
+<p><strong>小例子</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.75</mn></mrow><annotation encoding="application/x-tex">R_j^2 = 0.75</annotation></semantics></math> 时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>I</mi><mi>F</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>0.25</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">VIF = 1/0.25 = 4</annotation></semantics></math>，标准误是没有共线性时的 2 倍，t 统计量只剩一半。公式的来历见“深入理解”第 3 节，计算见例 1。</p>
+<p><strong>处理</strong>：去掉其中一个高度相关的变量，或者不处理（如果目的只是预测而不是解释单个系数）。</p>
+<p>完全共线性是另一回事：一个变量是其他变量的精确线性组合，OLS 无法估计。典型例子是虚拟变量陷阱。</p>
+<h3 id="3-遗漏变量偏差omitted-variable-bias">3. 遗漏变量偏差（omitted variable bias）</h3>
+<p><strong>它在回答什么</strong>：冰淇淋卖得多的日子，溺水的人也多。用溺水人数对冰淇淋销量做回归，系数显著为正，原因是漏掉了气温：天热时两者都上升。气温的影响被记到了冰淇淋头上。</p>
+<p>同时满足两个条件时，遗漏变量会使系数估计<strong>有偏且不一致</strong>：</p>
+<ol type="1">
+<li>被遗漏的变量对 Y 有影响。</li>
+<li>被遗漏的变量与模型中的解释变量相关。</li>
+</ol>
+<p>偏差的方向：设真实模型为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>α</mi><mo>+</mo><msub><mi>β</mi><mn>1</mn></msub><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><msub><mi>X</mi><mn>2</mn></msub><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">Y = \alpha + \beta_1 X_1 + \beta_2 X_2 + \varepsilon</annotation></semantics></math>，遗漏 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 后，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 的系数估计值收敛到：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><mspace width="0.167em"></mspace><mi>δ</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>δ</mi><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><msub><mi>X</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">\beta_1 + \beta_2\,\delta,\quad \delta = \frac{\mathrm{Cov}(X_1, X_2)}{\mathrm{Var}(X_1)}</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\beta_2</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math> 同号时高估，异号时低估。增大样本量不能消除这种偏差。</p>
+<p><strong>怎么读这个公式</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\beta_1</annotation></semantics></math> 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 自己的影响。多出来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mi>δ</mi></mrow><annotation encoding="application/x-tex">\beta_2\delta</annotation></semantics></math> 是借来的：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 每变动 1 个单位，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 平均跟着变动 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>，再按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\beta_2</annotation></semantics></math> 影响 Y。两个条件对应这两个因子，任何一个为 0，偏差就是 0。</p>
+<p><strong>小例子</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\beta_1 = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\beta_2 = 2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mi>−</mi><mn>0.25</mn></mrow><annotation encoding="application/x-tex">\delta = -0.25</annotation></semantics></math>。遗漏 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 后估计值收敛到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.25</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">1 + 2 \times (-0.25) = 0.5</annotation></semantics></math>，低估了一半。同号而高估的情形见例 2，公式的推导和方向对照表见“深入理解”第 5 节。</p>
+<h3 id="4-加入无关变量extraneous-variable">4. 加入无关变量（extraneous variable）</h3>
+<p>模型中加入了对 Y 没有影响的变量：</p>
+<ul>
+<li>系数估计仍然无偏、一致。</li>
+<li>标准误变大，估计精度下降；如果无关变量与其他解释变量相关，损失更明显。</li>
+</ul>
+<p>与上一节对照着记：少放变量，系数可能估偏；多放变量，系数不偏，但估得不准。加一个变量对标准误的四种影响，见“深入理解”第 4 节。</p>
+<h3 id="5-偏差与方差的权衡bias-variance-tradeoff">5. 偏差与方差的权衡（bias-variance tradeoff）</h3>
+<p><strong>它在回答什么</strong>：用打靶来比，偏差是弹着点的中心离靶心有多远，方差是弹着点散得有多开。模型放多少变量，就是在这两种误差之间取舍。</p>
+<ul>
+<li>模型太小：可能遗漏变量，偏差大，但估计的方差小。</li>
+<li>模型太大：偏差小，但估计的方差大，样本外预测差。</li>
+</ul>
+<p><strong>模型选择方法</strong></p>
+<ul>
+<li><strong>从一般到特殊</strong>（general-to-specific）：先放入所有候选变量，去掉 t 统计量绝对值最小的不显著变量，重新估计，重复到所有变量都显著。</li>
+<li><strong>m 折交叉验证</strong>（m-fold cross-validation）：把样本分成 m 份，轮流用其中 m−1 份估计、剩下 1 份检验，选择样本外残差平方和最小的模型。它直接以样本外预测效果为标准。</li>
+</ul>
+<p><strong>怎样理解交叉验证</strong>：它像考试不出做过的原题。模型在估计时没见过那一份数据，在上面预测得好，才说明学到的是规律而不是样本里的巧合。分步的做法见“深入理解”第 6 节。</p>
+<h3 id="6-异常值outliers">6. 异常值（outliers）</h3>
+<p>个别极端观测值可能对回归结果有很大影响。</p>
+<p><strong>库克距离</strong>（Cook's distance）：去掉第 j 个观测值后重新回归，比较所有拟合值的变化。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>j</mi></msub><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>i</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mi>j</mi><mo stretchy="false" form="postfix">)</mo></mrow></msubsup><mo>−</mo><msub><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mi>k</mi><mspace width="0.167em"></mspace><msup><mi>s</mi><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">D_j = \frac{\sum_{i=1}^{n} \left(\hat{Y}_i^{(-j)} - \hat{Y}_i\right)^2}{k\,s^2}</annotation></semantics></math></p>
+<p>其中 k 是系数个数，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>s</mi><mn>2</mn></msup><annotation encoding="application/x-tex">s^2</annotation></semantics></math> 是原回归的残差方差估计。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>j</mi></msub><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D_j &gt; 1</annotation></semantics></math> 说明该观测值影响过大，应当检查。</p>
+<p><strong>怎么读这个公式</strong>：分子是去掉第 j 个点之后，所有拟合值变动的平方和，也就是这一个点把整条回归线拉动了多少。分母把它换算成与数据单位无关的数，才能统一和 1 比较。手算的例子和图见“深入理解”第 7 节。</p>
+<h3 id="7-残差图">7. 残差图</h3>
+<p>把残差对解释变量或拟合值作图，是最直观的诊断方法：</p>
+<ul>
+<li>理想情况是残差在 0 上下随机分布，没有规律。</li>
+<li>残差的离散程度随 X 变化，呈喇叭形：异方差。</li>
+<li>残差呈曲线形状：函数形式设定有误，可能需要加入平方项。</li>
+<li>个别点远离其他点：异常值。</li>
+</ul>
+<p>同方差和异方差的残差图各是什么样子，见“深入理解”第 2 节的图 1。</p>
+<h3 id="8-ols-是-blue-的条件">8. OLS 是 BLUE 的条件</h3>
+<p>高斯—马尔可夫定理：在线性、误差项条件均值为 0、同方差、误差项互不相关的条件下，OLS 是最优线性无偏估计量（BLUE）。</p>
+<p><strong>怎么读 BLUE</strong>：四个字母各管一件事。Best 指方差最小，Linear 指估计量是各个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>i</mi></msub><annotation encoding="application/x-tex">Y_i</annotation></semantics></math> 的加权和，Unbiased 指无偏。合起来是：在所有“线性且无偏”的估计方法里，OLS 的估计最精确。条件中的“误差项互不相关”被违反就是自相关，见“深入理解”第 9 节。</p>
+<ul>
+<li>存在异方差时，OLS 仍无偏，但不再是“最优”，WLS 更有效。</li>
+<li>BLUE 只在<strong>线性无偏</strong>估计量中比较；如果误差项还服从正态分布，OLS 在所有无偏估计量中都是最有效的。</li>
+</ul>
+<h2 id="总表">总表</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>系数估计</th>
+<th>标准误</th>
+<th>识别</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>异方差</td>
+<td>无偏、一致</td>
+<td>不可靠</td>
+<td>White 检验、残差图</td>
+<td>稳健标准误、WLS</td>
+</tr>
+<tr>
+<td>多重共线性</td>
+<td>无偏</td>
+<td>变大</td>
+<td>VIF 大于 10；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 高而 t 小</td>
+<td>去掉变量</td>
+</tr>
+<tr>
+<td>遗漏变量</td>
+<td><strong>有偏、不一致</strong></td>
+<td>—</td>
+<td>经济理论判断</td>
+<td>加入该变量</td>
+</tr>
+<tr>
+<td>无关变量</td>
+<td>无偏、一致</td>
+<td>变大</td>
+<td>t 检验不显著</td>
+<td>去掉变量</td>
+</tr>
+<tr>
+<td>异常值</td>
+<td>可能被扭曲</td>
+<td>—</td>
+<td>库克距离大于 1</td>
+<td>检查数据，去掉或保留并说明</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么要做诊断">1. 为什么要做诊断</h3>
+<p>软件总能算出一组回归系数和 t 统计量，但这些数字是否可信，取决于模型的假设是否成立。诊断就是检查假设。做诊断时始终问两个问题：</p>
+<ol type="1">
+<li><strong>系数本身对不对</strong>（有没有偏）。偏了的话，样本再大也没用。</li>
+<li><strong>标准误对不对</strong>。标准误错了，系数可能没问题，但 t 检验和置信区间都不能信。</li>
+</ol>
+<p>本章的每一个问题都可以归到这两类里。遗漏变量属于第一类，最严重；异方差属于第二类；多重共线性和无关变量两类都不属于，它们只是让估计变得不精确。</p>
+<h3 id="2-异方差为什么让标准误出错">2. 异方差为什么让标准误出错</h3>
+<p>常规的标准误公式假设所有观测值的误差方差相同，于是用一个统一的残差方差来代表全部数据的噪声水平。如果实际上某些区域（比如 X 很大时）噪声特别大，这个统一的数字就不对了，算出的标准误可能偏大也可能偏小，金融数据中通常是偏小，导致 t 统计量虚高，把本来不显著的系数判为显著。</p>
+<p>系数估计为什么不受影响：OLS 的无偏性只要求误差的条件均值为 0，不涉及误差的方差。噪声大小不均匀，不会让直线系统性地偏向某一边。</p>
+<p><strong>用数字看标准误错在哪里</strong>：<a href="qa07.html">QA 7</a> 讲过，斜率估计值是各个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>i</mi></msub><annotation encoding="application/x-tex">Y_i</annotation></semantics></math> 的加权和，权重与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">X_i - \bar{X}</annotation></semantics></math> 成正比，离 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>X</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar{X}</annotation></semantics></math> 越远的点对斜率的影响越大。因此斜率真实的方差是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mspace width="0.167em"></mspace><msubsup><mi>σ</mi><mi>i</mi><mn>2</mn></msubsup></mrow><msup><mrow><mo stretchy="true" form="prefix">[</mo><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mn>2</mn></msup></mfrac></mrow><annotation encoding="application/x-tex">\mathrm{Var}(\hat{\beta}) = \frac{\sum (X_i - \bar{X})^2\,\sigma_i^2}{\left[\sum (X_i - \bar{X})^2\right]^2}</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>σ</mi><mi>i</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">\sigma_i^2</annotation></semantics></math> 是第 i 个观测值的误差方差。同方差时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>σ</mi><mi>i</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">\sigma_i^2</annotation></semantics></math> 都等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>，可以提到求和号外面，约分后就是常规公式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sigma^2/\sum (X_i - \bar{X})^2</annotation></semantics></math>。异方差时不能这样约分。</p>
+<p>设 5 个观测值的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">X - \bar{X}</annotation></semantics></math> 为 −2、−1、0、1、2，离差平方和为 10。比较两种异方差：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>误差方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>σ</mi><mi>i</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">\sigma_i^2</annotation></semantics></math>（按上面 5 个点的顺序）</th>
+<th>平均误差方差</th>
+<th>常规公式算的方差</th>
+<th>真实方差</th>
+<th>常规标准误</th>
+<th>真实标准误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5、2、1、2、5（离中心越远噪声越大）</td>
+<td>3</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><mn>10</mn><mo>=</mo><mn>0.30</mn></mrow><annotation encoding="application/x-tex">3/10 = 0.30</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>44</mn><mi>/</mi><mn>100</mn><mo>=</mo><mn>0.44</mn></mrow><annotation encoding="application/x-tex">44/100 = 0.44</annotation></semantics></math></td>
+<td>0.548</td>
+<td>0.663</td>
+</tr>
+<tr>
+<td>1、4、5、4、1（离中心越近噪声越大）</td>
+<td>3</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><mn>10</mn><mo>=</mo><mn>0.30</mn></mrow><annotation encoding="application/x-tex">3/10 = 0.30</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mi>/</mi><mn>100</mn><mo>=</mo><mn>0.16</mn></mrow><annotation encoding="application/x-tex">16/100 = 0.16</annotation></semantics></math></td>
+<td>0.548</td>
+<td>0.400</td>
+</tr>
+</tbody>
+</table></div>
+<p>第一行真实方差的分子是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>5</mn><mo>+</mo><mn>1</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>0</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>44</mn></mrow><annotation encoding="application/x-tex">4 \times 5 + 1 \times 2 + 0 \times 1 + 1 \times 2 + 4 \times 5 = 44</annotation></semantics></math>。两种情形的平均噪声水平相同，常规公式给出同一个标准误，但真实的标准误一个更大、一个更小。关键在于噪声大的点是不是恰好是对斜率影响大的点。第一种情形里，最有发言权的两端的点恰恰最不可靠，常规标准误低估了约 17%，t 统计量相应虚高。金融数据多属于这一种：解释变量取极端值（市场大涨大跌、成交量异常放大）时，误差往往也更大。</p>
+<p>稳健标准误的做法就是照上面的真实方差公式来算：不再用一个统一的残差方差，而是用每个观测值自己的残差平方 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mover><mi>ε</mi><mo accent="true">̂</mo></mover><mi>i</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">\hat{\varepsilon}_i^2</annotation></semantics></math> 代替 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>σ</mi><mi>i</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">\sigma_i^2</annotation></semantics></math>。单个残差平方很不准，但加权求和之后，大样本下是可靠的。</p>
+<p><strong>White 检验算例</strong>：200 个观测值，两个解释变量。把残差的平方对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>X</mi><mn>1</mn><mn>2</mn></msubsup><annotation encoding="application/x-tex">X_1^2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>X</mi><mn>2</mn><mn>2</mn></msubsup><annotation encoding="application/x-tex">X_2^2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><msub><mi>X</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">X_1X_2</annotation></semantics></math> 做辅助回归，得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.06</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.06</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>200</mn><mo>×</mo><mn>0.06</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">nR^2 = 200 \times 0.06 = 12</annotation></semantics></math></p>
+<p>自由度为 5 的卡方分布在 5% 水平下的临界值是 11.07。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>&gt;</mo><mn>11.07</mn></mrow><annotation encoding="application/x-tex">12 &gt; 11.07</annotation></semantics></math>，拒绝同方差，应改用稳健标准误。</p>
+<p>检验的思路：如果误差方差真的与解释变量无关，那么解释变量对残差平方就不该有任何解释力，辅助回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 应接近 0。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 296" class="fg" role="img" aria-label="同方差与异方差的残差散点图">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<rect class="fg-box" x="80.0" y="40" width="210" height="210" rx="4" style="fill:none"/>
+<line class="fg-grid" x1="80.0" y1="145.0" x2="290.0" y2="145.0"/>
+<circle class="fg-f1" fill-opacity=".55" cx="127.6" cy="142.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="282.1" cy="127.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="106.5" cy="200.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="228.0" cy="161.9" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="97.9" cy="179.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="132.0" cy="108.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="289.8" cy="130.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="124.0" cy="165.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="214.8" cy="182.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="176.4" cy="182.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="175.2" cy="141.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="183.9" cy="162.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="120.4" cy="137.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="254.4" cy="156.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="98.8" cy="181.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="129.2" cy="106.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="84.2" cy="134.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="136.0" cy="159.9" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="165.6" cy="152.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="269.4" cy="117.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="159.6" cy="127.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="103.9" cy="171.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="134.3" cy="113.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="288.2" cy="158.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="93.2" cy="132.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="210.2" cy="170.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="159.2" cy="159.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="218.8" cy="128.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="151.1" cy="170.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="225.2" cy="143.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="184.5" cy="136.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="216.4" cy="159.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="269.3" cy="114.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="202.1" cy="130.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="109.8" cy="147.9" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="93.5" cy="123.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="278.7" cy="115.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="182.6" cy="118.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="120.7" cy="147.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="278.7" cy="127.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="201.6" cy="136.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="233.1" cy="168.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="265.0" cy="152.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="140.0" cy="101.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="154.9" cy="161.9" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="264.4" cy="134.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="108.3" cy="108.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="240.5" cy="153.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="100.5" cy="145.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="224.9" cy="160.9" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="227.5" cy="134.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="279.5" cy="171.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="257.1" cy="135.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="185.8" cy="162.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="121.5" cy="137.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="111.5" cy="181.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="191.0" cy="168.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="187.1" cy="125.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="95.0" cy="132.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="269.7" cy="210.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="186.6" cy="112.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="227.3" cy="162.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="126.2" cy="126.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="131.2" cy="123.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="82.5" cy="148.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="152.1" cy="153.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="136.0" cy="186.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="168.9" cy="135.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="159.2" cy="105.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="255.2" cy="171.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="267.2" cy="121.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="116.8" cy="129.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="163.2" cy="124.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="114.9" cy="167.9" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="219.3" cy="147.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="284.7" cy="139.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="122.4" cy="108.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="241.0" cy="165.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="143.0" cy="156.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="82.8" cy="161.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="240.5" cy="126.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="151.8" cy="179.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="115.7" cy="149.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="171.5" cy="173.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="128.7" cy="152.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="166.1" cy="129.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="173.7" cy="156.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="167.8" cy="130.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="203.6" cy="155.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="140.6" cy="146.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="100.0" cy="148.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="97.9" cy="164.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="102.4" cy="136.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="189.4" cy="131.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="155.6" cy="162.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="249.6" cy="130.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="186.0" cy="143.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="228.7" cy="154.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="285.8" cy="142.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="93.2" cy="127.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="83.6" cy="129.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="109.5" cy="113.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="161.1" cy="139.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="200.5" cy="140.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="236.2" cy="177.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="153.8" cy="156.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="282.6" cy="132.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="80.6" cy="169.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="255.5" cy="165.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="124.1" cy="106.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="263.8" cy="147.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="87.0" cy="168.9" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="282.7" cy="190.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="239.5" cy="163.9" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="288.0" cy="96.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="201.8" cy="145.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="117.3" cy="132.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="283.7" cy="131.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="172.7" cy="155.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="97.5" cy="138.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="207.1" cy="144.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="184.4" cy="152.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="179.4" cy="123.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="112.4" cy="163.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="105.6" cy="161.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="202.0" cy="159.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="175.1" cy="119.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="106.6" cy="155.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="172.3" cy="107.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="232.4" cy="173.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="230.3" cy="166.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="179.0" cy="201.2" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="162.7" cy="165.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="155.8" cy="143.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="127.4" cy="130.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="121.5" cy="166.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="173.7" cy="156.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="102.7" cy="115.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="232.3" cy="155.9" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="228.7" cy="143.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="208.4" cy="132.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="84.7" cy="166.1" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="156.5" cy="119.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="170.8" cy="149.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="99.6" cy="129.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="283.2" cy="151.7" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="238.7" cy="139.8" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="185.5" cy="119.9" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="228.1" cy="140.9" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="122.1" cy="184.0" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="128.2" cy="151.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="190.4" cy="153.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="236.2" cy="149.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="215.9" cy="141.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="81.4" cy="179.9" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="208.8" cy="108.5" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="270.9" cy="163.6" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="236.1" cy="118.3" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="274.8" cy="153.4" r="2.4"/>
+<circle class="fg-f1" fill-opacity=".55" cx="286.2" cy="153.1" r="2.4"/>
+<text class="fg-lab" x="185.0" y="28" text-anchor="middle">同方差：残差的散布大小不变</text>
+<rect class="fg-box" x="350.0" y="40" width="210" height="210" rx="4" style="fill:none"/>
+<line class="fg-grid" x1="350.0" y1="145.0" x2="560.0" y2="145.0"/>
+<circle class="fg-f2" fill-opacity=".55" cx="397.6" cy="147.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="552.1" cy="164.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="376.5" cy="140.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="498.0" cy="98.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="367.9" cy="132.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="402.0" cy="116.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="559.8" cy="213.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="394.0" cy="136.6" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="484.8" cy="128.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="446.4" cy="147.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="445.2" cy="137.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="453.9" cy="145.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="390.4" cy="159.5" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="524.4" cy="184.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="368.8" cy="138.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="399.2" cy="146.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="354.2" cy="140.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="406.0" cy="152.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="435.6" cy="159.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="539.4" cy="140.6" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="429.6" cy="143.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="373.9" cy="137.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="404.3" cy="153.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="558.2" cy="102.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="363.2" cy="143.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="480.2" cy="176.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="429.2" cy="149.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="488.8" cy="152.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="421.1" cy="125.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="495.2" cy="98.6" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="454.5" cy="126.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="486.4" cy="164.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="539.3" cy="110.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="472.1" cy="140.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="379.8" cy="151.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="363.5" cy="140.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="548.7" cy="185.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="452.6" cy="153.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="390.7" cy="158.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="548.7" cy="216.9" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="471.6" cy="134.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="503.1" cy="209.5" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="535.0" cy="177.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="410.0" cy="151.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="424.9" cy="135.6" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="534.4" cy="178.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="378.3" cy="138.5" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="510.5" cy="180.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="370.5" cy="151.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="494.9" cy="177.5" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="497.5" cy="165.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="549.5" cy="183.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="527.1" cy="211.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="455.8" cy="167.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="391.5" cy="156.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="381.5" cy="134.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="461.0" cy="177.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="457.1" cy="136.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="365.0" cy="150.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="539.7" cy="103.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="456.6" cy="149.5" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="497.3" cy="168.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="396.2" cy="129.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="401.2" cy="122.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="352.5" cy="140.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="422.1" cy="126.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="406.0" cy="144.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="438.9" cy="162.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="429.2" cy="156.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="525.2" cy="171.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="537.2" cy="121.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="386.8" cy="150.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="433.2" cy="140.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="384.9" cy="143.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="489.3" cy="150.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="554.7" cy="180.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="392.4" cy="158.9" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="413.0" cy="147.6" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="352.8" cy="150.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="510.5" cy="198.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="421.8" cy="158.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="385.7" cy="124.5" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="441.5" cy="141.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="398.7" cy="158.5" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="436.1" cy="104.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="443.7" cy="193.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="437.8" cy="117.9" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="473.6" cy="52.9" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="410.6" cy="144.9" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="370.0" cy="137.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="367.9" cy="140.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="372.4" cy="168.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="459.4" cy="135.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="425.6" cy="157.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="456.0" cy="120.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="498.7" cy="167.9" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="555.8" cy="127.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="363.2" cy="142.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="353.6" cy="147.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="379.5" cy="168.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="431.1" cy="155.5" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="470.5" cy="170.5" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="506.2" cy="194.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="423.8" cy="162.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="552.6" cy="146.5" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="350.6" cy="141.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="525.5" cy="141.6" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="394.1" cy="142.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="533.8" cy="94.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="357.0" cy="143.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="552.7" cy="157.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="509.5" cy="173.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="558.0" cy="210.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="471.8" cy="114.9" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="387.3" cy="146.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="553.7" cy="81.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="442.7" cy="165.6" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="367.5" cy="149.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="477.1" cy="131.6" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="454.4" cy="103.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="449.4" cy="150.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="382.4" cy="151.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="375.6" cy="140.5" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="472.0" cy="189.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="445.1" cy="115.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="376.6" cy="156.6" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="442.3" cy="184.9" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="502.4" cy="142.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="500.3" cy="167.6" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="449.0" cy="109.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="432.7" cy="126.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="425.8" cy="135.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="397.4" cy="174.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="391.5" cy="146.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="443.7" cy="167.5" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="372.7" cy="161.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="502.3" cy="72.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="498.7" cy="220.9" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="478.4" cy="179.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="354.7" cy="148.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="426.5" cy="159.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="440.8" cy="141.6" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="369.6" cy="142.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="553.2" cy="214.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="508.7" cy="128.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="455.5" cy="127.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="498.1" cy="133.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="392.1" cy="124.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="398.2" cy="152.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="460.4" cy="156.4" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="506.2" cy="165.1" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="485.9" cy="187.7" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="351.4" cy="145.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="478.8" cy="108.2" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="540.9" cy="117.8" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="506.1" cy="146.0" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="544.8" cy="139.3" r="2.4"/>
+<circle class="fg-f2" fill-opacity=".55" cx="556.2" cy="73.9" r="2.4"/>
+<text class="fg-lab" x="455.0" y="28" text-anchor="middle">异方差：X 越大，残差散得越开</text>
+</svg>
+<figcaption>图 1　残差对解释变量的散点示意图（模拟数据）。左图是同方差，残差的散布宽度不随 X 变化；右图是异方差，X 越大散得越开，呈喇叭形。</figcaption>
+</figure>
+<p>诊断异方差最直接的办法就是画图 1 这样的残差图。金融数据里常见的情形是：公司规模越大、价格水平越高、市场越动荡，误差的波动越大。</p>
+<p><strong>为什么用残差的平方、自由度又为什么是 5</strong>：误差的均值为 0，所以误差的方差就是误差平方的期望，残差平方是每个观测值“方差大小”的一个粗略度量，拿它做被解释变量，就是在问“方差能不能被解释变量预测”。辅助回归里放平方项和交叉乘积，是因为方差与 X 的关系不一定是直线，比如 X 很大和很小时方差都大。自由度是辅助回归中解释变量的个数：原回归有 k 个解释变量时，有 k 个原变量、k 个平方项、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">k(k-1)/2</annotation></semantics></math> 个交叉乘积。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k = 2</annotation></semantics></math> 时是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">2 + 2 + 1 = 5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">k = 3</annotation></semantics></math> 时是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">3 + 3 + 3 = 9</annotation></semantics></math>。</p>
+<h3 id="3-多重共线性信息不够分">3. 多重共线性：信息不够分</h3>
+<p>两个解释变量高度相关时，数据里它们总是一起变动，很难分清 Y 的变动该归功于谁。结果是：</p>
+<ul>
+<li>两个系数的估计都很不稳定，换一批样本可能差别很大，甚至符号都变。</li>
+<li>标准误很大，单个系数不显著。</li>
+<li>但两个变量合起来的解释力不受影响，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 和 F 检验依然漂亮，预测也依然可用。</li>
+</ul>
+<p>方差膨胀因子的含义：系数的方差是没有共线性时的 VIF 倍，标准误是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi>V</mi><mi>I</mi><mi>F</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{VIF}</annotation></semantics></math> 倍。VIF 为 10 时，标准误放大到约 3.2 倍。</p>
+<p><strong>VIF 的公式是怎么来的</strong>：<a href="qa08.html">QA 8</a> 讲过，多元回归中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 的系数，等价于先把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 中能被其他解释变量解释的部分剔除，再用剩下的残差做一元回归。一元回归斜率的方差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math> 除以解释变量的离差平方和，这里的“解释变量”换成了剔除之后的残差。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 对其他变量回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">R_j^2</annotation></semantics></math>，所以残差平方和是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 原来的离差平方和的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">1 - R_j^2</annotation></semantics></math> 倍：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mover><mi>β</mi><mo accent="true">̂</mo></mover><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup><mo stretchy="false" form="postfix">)</mo><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mrow><mi>j</mi><mi>i</mi></mrow></msub><mo>−</mo><msub><mover><mi>X</mi><mo accent="true">‾</mo></mover><mi>j</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mrow><mi>j</mi><mi>i</mi></mrow></msub><mo>−</mo><msub><mover><mi>X</mi><mo accent="true">‾</mo></mover><mi>j</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></mfrac><mo>×</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\mathrm{Var}(\hat{\beta}_j) = \frac{\sigma^2}{(1 - R_j^2)\sum (X_{ji} - \bar{X}_j)^2} = \frac{\sigma^2}{\sum (X_{ji} - \bar{X}_j)^2} \times \frac{1}{1 - R_j^2}</annotation></semantics></math></p>
+<p>前一个因子是没有共线性时的方差，后一个因子就是 VIF。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup><mo>=</mo><mn>0.90</mn></mrow><annotation encoding="application/x-tex">R_j^2 = 0.90</annotation></semantics></math> 的意思是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 的变动里有 90% 与其他变量重复，只有 10% 是它独有的，估计它的系数时相当于只剩十分之一的信息，方差就放大到 10 倍。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">R_j^2</annotation></semantics></math></th>
+<th>0</th>
+<th>0.50</th>
+<th>0.80</th>
+<th>0.90</th>
+<th>0.95</th>
+<th>0.99</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>VIF</td>
+<td>1</td>
+<td>2</td>
+<td>5</td>
+<td>10</td>
+<td>20</td>
+<td>100</td>
+</tr>
+<tr>
+<td>标准误放大倍数</td>
+<td>1</td>
+<td>1.41</td>
+<td>2.24</td>
+<td>3.16</td>
+<td>4.47</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<p>VIF 在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">R_j^2</annotation></semantics></math> 接近 1 时急剧上升。只有两个解释变量时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">R_j^2</annotation></semantics></math> 就是两者相关系数的平方：相关系数 0.8 时 VIF 只有 2.78，要到约 0.95 时才达到 10。所以两个变量“看起来挺相关”不一定构成严重的共线性。反过来，变量多的时候，一个变量可能与其他任何单个变量的相关系数都不高，却能被它们合起来很好地预测，这时只看两两相关系数会漏掉问题，要看 VIF。</p>
+<p>例子：同时用 2 年期和 3 年期国债收益率的变动来解释债券组合的收益。两个收益率几乎同步变动，单个系数没有意义，但两者合在一起能很好地解释组合收益。</p>
+<h3 id="4-去掉变量的两难">4. 去掉变量的两难</h3>
+<p>处理共线性的常用办法是去掉其中一个变量。但如果被去掉的变量确实对 Y 有影响，这就人为制造了遗漏变量偏差，而且因为它与留下的变量高度相关，偏差会很大。</p>
+<p>所以两种问题之间需要权衡：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>保留两个高度相关的变量</th>
+<th>去掉其中一个</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>系数的偏差</td>
+<td>无偏</td>
+<td>可能有偏</td>
+</tr>
+<tr>
+<td>系数的精度</td>
+<td>低</td>
+<td>高</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果关心的是单个系数的含义，共线性是个问题；如果只关心预测，可以不处理。</p>
+<p><strong>用同一个公式看“加变量”的得失</strong>：上一节的方差公式有三个部分，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mover><mi>β</mi><mo accent="true">̂</mo></mover><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup><mo stretchy="false" form="postfix">)</mo><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mrow><mi>j</mi><mi>i</mi></mrow></msub><mo>−</mo><msub><mover><mi>X</mi><mo accent="true">‾</mo></mover><mi>j</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\mathrm{Var}(\hat{\beta}_j) = \frac{\sigma^2}{(1 - R_j^2)\sum (X_{ji} - \bar{X}_j)^2}</annotation></semantics></math></p>
+<p>往模型里加一个变量，会同时改变分子的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>（误差的方差）和分母的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">1 - R_j^2</annotation></semantics></math>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>加入的变量</th>
+<th>对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math> 的影响</th>
+<th>对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">R_j^2</annotation></semantics></math> 的影响</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 系数的标准误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对 Y 有影响，与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 不相关</td>
+<td>下降</td>
+<td>不变</td>
+<td>变小</td>
+</tr>
+<tr>
+<td>对 Y 有影响，与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 相关</td>
+<td>下降</td>
+<td>上升</td>
+<td>可能变小也可能变大，但消除了遗漏变量偏差</td>
+</tr>
+<tr>
+<td>对 Y 没有影响，与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 不相关</td>
+<td>不变</td>
+<td>不变</td>
+<td>几乎不变（只损失 1 个自由度）</td>
+</tr>
+<tr>
+<td>对 Y 没有影响，与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 相关</td>
+<td>不变</td>
+<td>上升</td>
+<td>变大</td>
+</tr>
+</tbody>
+</table></div>
+<p>核心概念第 4 节说“无关变量与其他解释变量相关时，损失更明显”，就是最后一行：它没有带来任何好处，却制造了共线性。</p>
+<h3 id="5-遗漏变量偏差的金融例子">5. 遗漏变量偏差的金融例子</h3>
+<p>回到上一章的例子：基金重仓小盘股，回归时只放了市场因子，遗漏了规模因子。</p>
+<ul>
+<li>条件一：规模因子影响基金收益（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta_2 &gt; 0</annotation></semantics></math>）。成立。</li>
+<li>条件二：规模因子与市场因子相关（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\delta \ne 0</annotation></semantics></math>）。通常成立。</li>
+</ul>
+<p>两个条件都满足，市场贝塔的估计有偏。同时，截距也会吸收一部分被遗漏因子的平均收益，表现为虚假的阿尔法。这就是为什么评价基金经理时用多因子模型而不只用 CAPM。</p>
+<p>偏差方向的判断口诀：遗漏变量对 Y 的影响方向，乘以它与模型内变量的相关方向。同号高估，异号低估。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 正相关（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\delta &gt; 0</annotation></semantics></math>）</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 负相关（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\delta &lt; 0</annotation></semantics></math>）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 对 Y 有正向影响（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta_2 &gt; 0</annotation></semantics></math>）</td>
+<td>高估 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\beta_1</annotation></semantics></math></td>
+<td>低估 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\beta_1</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 对 Y 有负向影响（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta_2 &lt; 0</annotation></semantics></math>）</td>
+<td>低估 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\beta_1</annotation></semantics></math></td>
+<td>高估 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\beta_1</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>偏差公式是怎么来的</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 相关，可以把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 写成它对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 的回归：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>2</mn></msub><mo>=</mo><mi>γ</mi><mo>+</mo><mi>δ</mi><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">X_2 = \gamma + \delta X_1 + u</annotation></semantics></math>，其中 u 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 不相关，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><msub><mi>X</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\delta = \mathrm{Cov}(X_1, X_2)/\mathrm{Var}(X_1)</annotation></semantics></math>。代入真实模型：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>α</mi><mo>+</mo><msub><mi>β</mi><mn>1</mn></msub><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><mo stretchy="false" form="prefix">(</mo><mi>γ</mi><mo>+</mo><mi>δ</mi><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>ε</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>α</mi><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><mi>γ</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>β</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><mi>δ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>β</mi><mn>2</mn></msub><mi>u</mi><mo>+</mo><mi>ε</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Y = \alpha + \beta_1 X_1 + \beta_2(\gamma + \delta X_1 + u) + \varepsilon = (\alpha + \beta_2\gamma) + (\beta_1 + \beta_2\delta)\,X_1 + (\beta_2 u + \varepsilon)</annotation></semantics></math></p>
+<p>最后一个括号与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 不相关，可以当作新的误差项。所以只用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 做回归，估计的其实是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><mi>δ</mi></mrow><annotation encoding="application/x-tex">\beta_1 + \beta_2\delta</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 自己的影响，加上“<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 每变动 1 个单位，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 平均跟着变动 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>，再通过 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\beta_2</annotation></semantics></math> 传给 Y”的间接影响。QA 8 深入理解第 2 节的算例就是这种情形：真实系数是 2，遗漏 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 后一元回归的斜率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>0.7</mn><mo>=</mo><mn>4.1</mn></mrow><annotation encoding="application/x-tex">2 + 3 \times 0.7 = 4.1</annotation></semantics></math>。</p>
+<p>从这个推导可以看清三件事：</p>
+<ul>
+<li>两个条件缺一不可：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta_2 = 0</annotation></semantics></math> 或 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\delta = 0</annotation></semantics></math> 时，多出来的那一项就是 0。</li>
+<li>增大样本量没有用。一元回归把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><mi>δ</mi></mrow><annotation encoding="application/x-tex">\beta_1 + \beta_2\delta</annotation></semantics></math> 估计得越来越准，但它估计的本来就不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\beta_1</annotation></semantics></math>。这就是“不一致”的含义。</li>
+<li>截距也变了（多了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mi>γ</mi></mrow><annotation encoding="application/x-tex">\beta_2\gamma</annotation></semantics></math>），所以遗漏因子会制造虚假的阿尔法。</li>
+</ul>
+<p>遗漏变量的另一种表现是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>ε</mi><mo>∣</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">E[\varepsilon \mid X] = 0</annotation></semantics></math> 这条假设被违反：被遗漏的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 落进了误差项，而它与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 相关，误差项的条件均值就不再是 0。</p>
+<h3 id="6-偏差方差权衡">6. 偏差—方差权衡</h3>
+<p>模型该放多少个变量，没有标准答案，只有权衡：</p>
+<ul>
+<li>变量太少：可能遗漏重要因素，系数有偏；但每个系数估计得精确。</li>
+<li>变量太多：不容易遗漏，偏差小；但每个系数都估计不准，样本外预测变差，因为模型把样本里的偶然规律也学进去了。</li>
+</ul>
+<p>QA 5 讲过均方误差等于偏差的平方加方差，这里是同一个道理。两种模型选择方法各有侧重：从一般到特殊依靠样本内的显著性检验；交叉验证直接比较样本外的预测误差，更能防止过拟合。</p>
+<p><strong>m 折交叉验证的步骤</strong>（以 5 折为例）：</p>
+<ol type="1">
+<li>把样本随机分成 5 份。</li>
+<li>留出第 1 份，用其余 4 份估计模型，再用这个模型预测第 1 份，记录预测误差。</li>
+<li>轮流留出第 2、3、4、5 份，重复上一步。</li>
+<li>把 5 次的预测误差平方加总。</li>
+<li>对每个候选模型都这样做，选总误差最小的。</li>
+</ol>
+<h3 id="7-异常值怎么处理">7. 异常值怎么处理</h3>
+<p>发现库克距离大于 1 的观测值后，先查原因：</p>
+<ul>
+<li>数据录入错误：改正或删除。</li>
+<li>真实发生的极端事件（如 2008 年 10 月的市场）：不能简单删除。对风险管理来说，极端值恰恰是最重要的信息。可以分别报告包含和不包含该观测值的结果，说明结论对它是否敏感。</li>
+</ul>
+<p>另一种做法是缩尾（winsorization）：把超过某个分位数的极端值替换成该分位数的值，既保留了观测值，又限制了它的影响。</p>
+<p><strong>用数字看库克距离</strong>：前 5 个点恰好落在直线 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>X</mi></mrow><annotation encoding="application/x-tex">Y = X</annotation></semantics></math> 上，第 6 个点偏离这条直线。比较第 6 个点放在两个不同位置时的结果：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>情形一：第 6 个点为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(10,\ 4)</annotation></semantics></math></th>
+<th>情形二：第 6 个点为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>9</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3,\ 9)</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>这个点偏离 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>X</mi></mrow><annotation encoding="application/x-tex">Y = X</annotation></semantics></math> 的幅度</td>
+<td>6</td>
+<td>6</td>
+</tr>
+<tr>
+<td>6 个点的回归线</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mo>=</mo><mn>1.87</mn><mo>+</mo><mn>0.31</mn><mi>X</mi></mrow><annotation encoding="application/x-tex">\hat{Y} = 1.87 + 0.31X</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mo>=</mo><mn>1.00</mn><mo>+</mo><mn>1.00</mn><mi>X</mi></mrow><annotation encoding="application/x-tex">\hat{Y} = 1.00 + 1.00X</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>去掉第 6 个点后的回归线</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mo>=</mo><mi>X</mi></mrow><annotation encoding="application/x-tex">\hat{Y} = X</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mo>=</mo><mi>X</mi></mrow><annotation encoding="application/x-tex">\hat{Y} = X</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>残差方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>s</mi><mn>2</mn></msup><annotation encoding="application/x-tex">s^2</annotation></semantics></math></td>
+<td>1.475</td>
+<td>7.5</td>
+</tr>
+<tr>
+<td>第 6 个点的库克距离</td>
+<td>10.2</td>
+<td>0.4</td>
+</tr>
+</tbody>
+</table></div>
+<p>情形二的计算最简单：去掉第 6 个点后，每个拟合值都下降 1，6 个拟合值变化的平方和是 6，系数个数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k = 2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>6</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>×</mo><mn>7.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">D = 6/(2 \times 7.5) = 0.4</annotation></semantics></math>。</p>
+<p>两个点偏离的幅度一样，影响却天差地别。情形一的点在 X 方向上远离其他数据（X 的均值约为 4.2，它在 10），像一根长杠杆的末端，把斜率从 1 拉到了 0.31；情形二的点的 X 值正好等于 X 的均值，它只把整条线向上抬了 1，斜率完全没变。所以判断一个点危险不危险，不能只看它的残差大不大：情形一中这个点把直线拉向了自己，它的残差（−0.98）反而不是 6 个点里最大的。库克距离同时考虑了“偏离多远”和“在 X 方向上离中心多远”，度量的是去掉它之后结果到底变了多少。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="加入一个异常值后，最小二乘拟合线的斜率由正变负" data-plot="58,616,46,296,0,7" data-x="X|2|" data-y="2|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0</text>
+<line class="fg-grid" x1="58" y1="260.3" x2="616" y2="260.3"/>
+<text class="fg-tick" x="50" y="264.3" text-anchor="end">1</text>
+<line class="fg-grid" x1="58" y1="224.6" x2="616" y2="224.6"/>
+<text class="fg-tick" x="50" y="228.6" text-anchor="end">2</text>
+<line class="fg-grid" x1="58" y1="188.9" x2="616" y2="188.9"/>
+<text class="fg-tick" x="50" y="192.9" text-anchor="end">3</text>
+<line class="fg-grid" x1="58" y1="153.1" x2="616" y2="153.1"/>
+<text class="fg-tick" x="50" y="157.1" text-anchor="end">4</text>
+<line class="fg-grid" x1="58" y1="117.4" x2="616" y2="117.4"/>
+<text class="fg-tick" x="50" y="121.4" text-anchor="end">5</text>
+<line class="fg-grid" x1="58" y1="81.7" x2="616" y2="81.7"/>
+<text class="fg-tick" x="50" y="85.7" text-anchor="end">6</text>
+<line class="fg-grid" x1="58" y1="46.0" x2="616" y2="46.0"/>
+<text class="fg-tick" x="50" y="50.0" text-anchor="end">7</text>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">0</text>
+<line class="fg-axis" x1="137.7" y1="296" x2="137.7" y2="300"/>
+<text class="fg-tick" x="137.7" y="314" text-anchor="middle">1</text>
+<line class="fg-axis" x1="217.4" y1="296" x2="217.4" y2="300"/>
+<text class="fg-tick" x="217.4" y="314" text-anchor="middle">2</text>
+<line class="fg-axis" x1="297.1" y1="296" x2="297.1" y2="300"/>
+<text class="fg-tick" x="297.1" y="314" text-anchor="middle">3</text>
+<line class="fg-axis" x1="376.9" y1="296" x2="376.9" y2="300"/>
+<text class="fg-tick" x="376.9" y="314" text-anchor="middle">4</text>
+<line class="fg-axis" x1="456.6" y1="296" x2="456.6" y2="300"/>
+<text class="fg-tick" x="456.6" y="314" text-anchor="middle">5</text>
+<line class="fg-axis" x1="536.3" y1="296" x2="536.3" y2="300"/>
+<text class="fg-tick" x="536.3" y="314" text-anchor="middle">6</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">7</text>
+<path class="fg-line fg-s1" d="M58.0,217.4 L60.3,216.8 L62.6,216.2 L65.0,215.6 L67.3,214.9 L69.6,214.3 L72.0,213.7 L74.3,213.1 L76.6,212.4 L78.9,211.8 L81.2,211.2 L83.6,210.6 L85.9,209.9 L88.2,209.3 L90.5,208.7 L92.9,208.1 L95.2,207.4 L97.5,206.8 L99.8,206.2 L102.2,205.6 L104.5,204.9 L106.8,204.3 L109.2,203.7 L111.5,203.1 L113.8,202.4 L116.1,201.8 L118.4,201.2 L120.8,200.6 L123.1,199.9 L125.4,199.3 L127.8,198.7 L130.1,198.1 L132.4,197.4 L134.7,196.8 L137.1,196.2 L139.4,195.6 L141.7,194.9 L144.0,194.3 L146.4,193.7 L148.7,193.1 L151.0,192.4 L153.3,191.8 L155.7,191.2 L158.0,190.6 L160.3,189.9 L162.6,189.3 L164.9,188.7 L167.3,188.1 L169.6,187.4 L171.9,186.8 L174.2,186.2 L176.6,185.6 L178.9,184.9 L181.2,184.3 L183.6,183.7 L185.9,183.1 L188.2,182.4 L190.5,181.8 L192.8,181.2 L195.2,180.6 L197.5,179.9 L199.8,179.3 L202.2,178.7 L204.5,178.1 L206.8,177.4 L209.1,176.8 L211.5,176.2 L213.8,175.6 L216.1,174.9 L218.4,174.3 L220.7,173.7 L223.1,173.1 L225.4,172.4 L227.7,171.8 L230.0,171.2 L232.4,170.6 L234.7,169.9 L237.0,169.3 L239.3,168.7 L241.7,168.1 L244.0,167.4 L246.3,166.8 L248.7,166.2 L251.0,165.6 L253.3,164.9 L255.6,164.3 L257.9,163.7 L260.3,163.1 L262.6,162.4 L264.9,161.8 L267.2,161.2 L269.6,160.6 L271.9,159.9 L274.2,159.3 L276.6,158.7 L278.9,158.1 L281.2,157.4 L283.5,156.8 L285.9,156.2 L288.2,155.6 L290.5,154.9 L292.8,154.3 L295.1,153.7 L297.5,153.1 L299.8,152.4 L302.1,151.8 L304.5,151.2 L306.8,150.6 L309.1,149.9 L311.4,149.3 L313.8,148.7 L316.1,148.1 L318.4,147.4 L320.7,146.8 L323.1,146.2 L325.4,145.6 L327.7,144.9 L330.0,144.3 L332.4,143.7 L334.7,143.1 L337.0,142.4 L339.3,141.8 L341.6,141.2 L344.0,140.6 L346.3,139.9 L348.6,139.3 L350.9,138.7 L353.3,138.1 L355.6,137.4 L357.9,136.8 L360.2,136.2 L362.6,135.6 L364.9,134.9 L367.2,134.3 L369.6,133.7 L371.9,133.1 L374.2,132.4 L376.5,131.8 L378.9,131.2 L381.2,130.6 L383.5,129.9 L385.8,129.3 L388.1,128.7 L390.5,128.1 L392.8,127.4 L395.1,126.8 L397.5,126.2 L399.8,125.6 L402.1,124.9 L404.4,124.3 L406.8,123.7 L409.1,123.1 L411.4,122.4 L413.7,121.8 L416.0,121.2 L418.4,120.6 L420.7,119.9 L423.0,119.3 L425.4,118.7 L427.7,118.1 L430.0,117.4 L432.3,116.8 L434.6,116.2 L437.0,115.6 L439.3,114.9 L441.6,114.3 L443.9,113.7 L446.3,113.1 L448.6,112.4 L450.9,111.8 L453.2,111.2 L455.6,110.6 L457.9,109.9 L460.2,109.3 L462.6,108.7 L464.9,108.1 L467.2,107.4 L469.5,106.8 L471.8,106.2 L474.2,105.6 L476.5,104.9 L478.8,104.3 L481.2,103.7 L483.5,103.1 L485.8,102.4 L488.1,101.8 L490.4,101.2 L492.8,100.6 L495.1,99.9 L497.4,99.3 L499.8,98.7 L502.1,98.1 L504.4,97.4 L506.7,96.8 L509.1,96.2 L511.4,95.6 L513.7,94.9 L516.0,94.3 L518.4,93.7 L520.7,93.1 L523.0,92.4 L525.3,91.8 L527.6,91.2 L530.0,90.6 L532.3,89.9 L534.6,89.3 L537.0,88.7 L539.3,88.1 L541.6,87.4 L543.9,86.8 L546.2,86.2 L548.6,85.6 L550.9,84.9 L553.2,84.3 L555.5,83.7 L557.9,83.1 L560.2,82.4 L562.5,81.8 L564.9,81.2 L567.2,80.6 L569.5,79.9 L571.8,79.3 L574.1,78.7 L576.5,78.1 L578.8,77.4 L581.1,76.8 L583.5,76.2 L585.8,75.6 L588.1,74.9 L590.4,74.3 L592.8,73.7 L595.1,73.1 L597.4,72.4 L599.7,71.8 L602.0,71.2 L604.4,70.6 L606.7,69.9 L609.0,69.3 L611.3,68.7 L613.7,68.1 L616.0,67.4" data-name="不含异常值：斜率 0.60" data-v="2.20,2.24,2.27,2.31,2.34,2.38,2.41,2.45,2.48,2.52,2.55,2.58,2.62,2.66,2.69,2.73,2.76,2.79,2.83,2.87,2.90,2.94,2.97,3.00,3.04,3.08,3.11,3.15,3.18,3.21,3.25,3.29,3.32,3.36,3.39,3.42,3.46,3.50,3.53,3.57,3.60,3.63,3.67,3.71,3.74,3.78,3.81,3.85,3.88,3.92,3.95,3.99,4.02,4.05,4.09,4.12,4.16,4.20,4.23,4.27,4.30,4.33,4.37,4.40,4.44,4.47,4.51,4.54,4.58,4.62,4.65,4.69,4.72,4.76,4.79,4.83,4.86,4.89,4.93,4.96,5.00,5.04,5.07,5.11,5.14,5.17,5.21,5.25,5.28,5.31,5.35,5.38,5.42,5.46,5.49,5.53,5.56,5.60,5.63,5.67,5.70,5.73,5.77,5.80,5.84,5.88,5.91,5.95,5.98,6.02,6.05,6.08,6.12,6.16,6.19,6.22,6.26,6.29,6.33,6.37,6.40"/>
+<path class="fg-line fg-s2" d="M58.0,160.3 L60.3,160.4 L62.6,160.5 L65.0,160.6 L67.3,160.6 L69.6,160.7 L72.0,160.8 L74.3,160.9 L76.6,161.0 L78.9,161.1 L81.2,161.2 L83.6,161.3 L85.9,161.4 L88.2,161.4 L90.5,161.5 L92.9,161.6 L95.2,161.7 L97.5,161.8 L99.8,161.9 L102.2,162.0 L104.5,162.1 L106.8,162.2 L109.2,162.3 L111.5,162.3 L113.8,162.4 L116.1,162.5 L118.4,162.6 L120.8,162.7 L123.1,162.8 L125.4,162.9 L127.8,163.0 L130.1,163.1 L132.4,163.1 L134.7,163.2 L137.1,163.3 L139.4,163.4 L141.7,163.5 L144.0,163.6 L146.4,163.7 L148.7,163.8 L151.0,163.9 L153.3,163.9 L155.7,164.0 L158.0,164.1 L160.3,164.2 L162.6,164.3 L164.9,164.4 L167.3,164.5 L169.6,164.6 L171.9,164.7 L174.2,164.8 L176.6,164.8 L178.9,164.9 L181.2,165.0 L183.6,165.1 L185.9,165.2 L188.2,165.3 L190.5,165.4 L192.8,165.5 L195.2,165.6 L197.5,165.6 L199.8,165.7 L202.2,165.8 L204.5,165.9 L206.8,166.0 L209.1,166.1 L211.5,166.2 L213.8,166.3 L216.1,166.4 L218.4,166.4 L220.7,166.5 L223.1,166.6 L225.4,166.7 L227.7,166.8 L230.0,166.9 L232.4,167.0 L234.7,167.1 L237.0,167.2 L239.3,167.2 L241.7,167.3 L244.0,167.4 L246.3,167.5 L248.7,167.6 L251.0,167.7 L253.3,167.8 L255.6,167.9 L257.9,168.0 L260.3,168.1 L262.6,168.1 L264.9,168.2 L267.2,168.3 L269.6,168.4 L271.9,168.5 L274.2,168.6 L276.6,168.7 L278.9,168.8 L281.2,168.9 L283.5,168.9 L285.9,169.0 L288.2,169.1 L290.5,169.2 L292.8,169.3 L295.1,169.4 L297.5,169.5 L299.8,169.6 L302.1,169.7 L304.5,169.8 L306.8,169.8 L309.1,169.9 L311.4,170.0 L313.8,170.1 L316.1,170.2 L318.4,170.3 L320.7,170.4 L323.1,170.5 L325.4,170.6 L327.7,170.6 L330.0,170.7 L332.4,170.8 L334.7,170.9 L337.0,171.0 L339.3,171.1 L341.6,171.2 L344.0,171.3 L346.3,171.4 L348.6,171.4 L350.9,171.5 L353.3,171.6 L355.6,171.7 L357.9,171.8 L360.2,171.9 L362.6,172.0 L364.9,172.1 L367.2,172.2 L369.6,172.2 L371.9,172.3 L374.2,172.4 L376.5,172.5 L378.9,172.6 L381.2,172.7 L383.5,172.8 L385.8,172.9 L388.1,173.0 L390.5,173.1 L392.8,173.1 L395.1,173.2 L397.5,173.3 L399.8,173.4 L402.1,173.5 L404.4,173.6 L406.8,173.7 L409.1,173.8 L411.4,173.9 L413.7,173.9 L416.0,174.0 L418.4,174.1 L420.7,174.2 L423.0,174.3 L425.4,174.4 L427.7,174.5 L430.0,174.6 L432.3,174.7 L434.6,174.8 L437.0,174.8 L439.3,174.9 L441.6,175.0 L443.9,175.1 L446.3,175.2 L448.6,175.3 L450.9,175.4 L453.2,175.5 L455.6,175.6 L457.9,175.6 L460.2,175.7 L462.6,175.8 L464.9,175.9 L467.2,176.0 L469.5,176.1 L471.8,176.2 L474.2,176.3 L476.5,176.4 L478.8,176.4 L481.2,176.5 L483.5,176.6 L485.8,176.7 L488.1,176.8 L490.4,176.9 L492.8,177.0 L495.1,177.1 L497.4,177.2 L499.8,177.2 L502.1,177.3 L504.4,177.4 L506.7,177.5 L509.1,177.6 L511.4,177.7 L513.7,177.8 L516.0,177.9 L518.4,178.0 L520.7,178.1 L523.0,178.1 L525.3,178.2 L527.6,178.3 L530.0,178.4 L532.3,178.5 L534.6,178.6 L537.0,178.7 L539.3,178.8 L541.6,178.9 L543.9,178.9 L546.2,179.0 L548.6,179.1 L550.9,179.2 L553.2,179.3 L555.5,179.4 L557.9,179.5 L560.2,179.6 L562.5,179.7 L564.9,179.8 L567.2,179.8 L569.5,179.9 L571.8,180.0 L574.1,180.1 L576.5,180.2 L578.8,180.3 L581.1,180.4 L583.5,180.5 L585.8,180.6 L588.1,180.6 L590.4,180.7 L592.8,180.8 L595.1,180.9 L597.4,181.0 L599.7,181.1 L602.0,181.2 L604.4,181.3 L606.7,181.4 L609.0,181.4 L611.3,181.5 L613.7,181.6 L616.0,181.7" data-name="含异常值：斜率 −0.09" data-v="3.80,3.79,3.79,3.78,3.78,3.77,3.77,3.76,3.76,3.75,3.75,3.74,3.74,3.73,3.73,3.72,3.72,3.71,3.71,3.70,3.70,3.69,3.69,3.68,3.68,3.67,3.67,3.67,3.66,3.65,3.65,3.65,3.64,3.63,3.63,3.62,3.62,3.61,3.61,3.60,3.60,3.59,3.59,3.58,3.58,3.57,3.57,3.56,3.56,3.55,3.55,3.54,3.54,3.53,3.53,3.52,3.52,3.51,3.51,3.50,3.50,3.49,3.49,3.48,3.48,3.47,3.47,3.46,3.46,3.45,3.45,3.44,3.44,3.43,3.43,3.42,3.42,3.42,3.41,3.40,3.40,3.40,3.39,3.38,3.38,3.38,3.37,3.36,3.36,3.35,3.35,3.34,3.34,3.33,3.33,3.32,3.32,3.31,3.31,3.30,3.30,3.29,3.29,3.28,3.28,3.27,3.27,3.26,3.26,3.25,3.25,3.25,3.24,3.23,3.23,3.22,3.22,3.21,3.21,3.21,3.20"/>
+<circle class="fg-dot fg-f1" cx="137.7" cy="224.6" r="5"/>
+<circle class="fg-dot fg-f1" cx="217.4" cy="153.1" r="5"/>
+<circle class="fg-dot fg-f1" cx="297.1" cy="117.4" r="5"/>
+<circle class="fg-dot fg-f1" cx="376.9" cy="153.1" r="5"/>
+<circle class="fg-dot fg-f1" cx="456.6" cy="117.4" r="5"/>
+<circle class="fg-dot fg-f2" cx="536.3" cy="260.3" r="5"><title>异常值 (6, 1)</title></circle>
+<text class="fg-lab" x="526.3" y="278.3" text-anchor="end">异常值 (6, 1)</text>
+<line class="fg-line fg-s1" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">不含异常值：斜率 0.60</text>
+<line class="fg-line fg-s2" x1="234" y1="12" x2="252" y2="12"/>
+<text class="fg-lab" x="258" y="16">含异常值：斜率 −0.09</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">X</text>
+<text class="fg-tick" x="8" y="34">Y</text>
+</svg>
+<figcaption>图 2　QA 7 算例的 5 个点加上一个异常值 (6, 1)。蓝线是不含异常值的拟合线（斜率 0.60），橙线是含异常值的拟合线（斜率 −0.09）。</figcaption>
+</figure>
+<p>图 2 说明一个点可以有多大的影响：只加了一个点，斜率就从 0.60 变成 −0.09，符号都反了。这个点之所以影响大，是因为它同时具备两个条件：X 取值在最边上（杠杆大），Y 又远离其余各点的趋势。最小二乘法惩罚的是残差的平方，离得远的点拉力特别大。</p>
+<h3 id="8-诊断的顺序">8. 诊断的顺序</h3>
+<p>拿到一个回归结果，可以按下面的顺序检查：</p>
+<ol type="1">
+<li>从经济逻辑出发，有没有遗漏重要变量？</li>
+<li>画残差图，有没有曲线形状（函数形式不对）、喇叭形（异方差）、离群点？</li>
+<li>做 White 检验。有异方差就改用稳健标准误。</li>
+<li>看 VIF。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 高而 t 都不显著时尤其要看。</li>
+<li>算库克距离，检查有影响的观测值。</li>
+<li>用交叉验证比较候选模型的样本外表现。</li>
+</ol>
+<h3 id="9-异方差与自相关不要混淆">9. 异方差与自相关不要混淆</h3>
+<p>高斯—马尔可夫定理对误差项有两条要求：同方差、互不相关。违反前一条是异方差，违反后一条是自相关（autocorrelation，也叫序列相关）。两者的后果相似，但说的是两件不同的事：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>异方差</th>
+<th>自相关</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>违反的条件</td>
+<td>各个观测值的误差方差相同</td>
+<td>不同观测值的误差互不相关</td>
+</tr>
+<tr>
+<td>直观含义</td>
+<td>噪声的大小不均匀</td>
+<td>噪声前后有牵连，这一期偏高，下一期往往也偏高</td>
+</tr>
+<tr>
+<td>常见于</td>
+<td>横截面数据（大公司与小公司），也见于时间序列（平静期与动荡期）</td>
+<td>时间序列数据</td>
+</tr>
+<tr>
+<td>系数估计</td>
+<td>无偏、一致</td>
+<td>无偏、一致（解释变量里没有被解释变量的滞后项时）</td>
+</tr>
+<tr>
+<td>常规标准误</td>
+<td>不可靠</td>
+<td>不可靠；正自相关时通常偏小</td>
+</tr>
+<tr>
+<td>识别</td>
+<td>White 检验、残差图呈喇叭形</td>
+<td>残差的自相关系数、Ljung-Box 检验（见 <a href="qa10.html">QA 10</a>）</td>
+</tr>
+<tr>
+<td>处理</td>
+<td>稳健标准误（White 标准误）</td>
+<td>同时对异方差和自相关稳健的标准误（Newey-West 标准误），或者改进模型</td>
+</tr>
+</tbody>
+</table></div>
+<p>本章的考点以异方差为主，自相关的检验方法在下一章。</p>
+<p><strong>为什么正自相关让标准误偏小</strong>：常规公式把 n 个观测值当成 n 条独立的信息。误差前后正相关时，相邻的观测值在重复同一条信息，真正独立的信息没有 n 条那么多，标准误应该更大。</p>
+<p>行情数据里有一个典型的来源，就是重叠窗口。每隔 3 秒取一次“过去 1 分钟的收益”，相邻两个窗口各含 20 个快照间隔，其中 19 个是共用的。即使 3 秒收益本身完全不相关，相邻两个 1 分钟收益的相关系数也有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>19</mn><mi>/</mi><mn>20</mn><mo>=</mo><mn>0.95</mn></mrow><annotation encoding="application/x-tex">19/20 = 0.95</annotation></semantics></math>。一个交易日 4 小时有 4800 个这样的观测值，但互不重叠的 1 分钟只有 240 个。拿这 4800 个观测值做回归并使用常规标准误，t 统计量会被严重夸大。处理办法是改用不重叠的窗口，或者使用对自相关稳健的标准误。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　VIF</strong></p>
+<p>用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 对其他解释变量回归得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.90</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.90</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>I</mi><mi>F</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>−</mo><mn>0.90</mn></mrow></mfrac><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">VIF = \frac{1}{1 - 0.90} = 10</annotation></semantics></math></p>
+<p>达到了共线性严重的门槛。如果 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.80</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.80</annotation></semantics></math>，则 VIF 为 5。</p>
+<p><strong>例 2　遗漏变量偏差的方向</strong></p>
+<p>真实模型中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\beta_1 = 2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\beta_2 = 3</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 回归的斜率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\delta = 0.5</annotation></semantics></math>。遗漏 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 后，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 的系数估计值收敛到：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>3.5</mn></mrow><annotation encoding="application/x-tex">2 + 3 \times 0.5 = 3.5</annotation></semantics></math></p>
+<p>高估了 1.5。直观解释：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 上升时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 往往也上升，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 对 Y 的正向影响被错误地记到了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 头上。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>异方差和多重共线性都<strong>不会</strong>使系数有偏；只有遗漏变量才会。</li>
+<li>异方差影响的是标准误，稳健标准误不改变系数估计值。</li>
+<li>遗漏变量要同时满足两个条件才造成偏差；遗漏的变量如果与模型内变量不相关，系数仍然无偏。</li>
+<li>White 检验的原假设是同方差，拒绝才说明有异方差。</li>
+<li>多重共线性是“高度相关”，完全共线性是“精确线性关系”，后者根本无法估计。</li>
+<li>加入无关变量不造成偏差，代价是精度下降。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 回归的误差项存在异方差，但分析师使用了常规的 OLS 标准误。以下哪项正确？</p>
+<ul>
+<li>A. 系数估计有偏，t 检验不可靠</li>
+<li>B. 系数估计无偏，t 检验可靠</li>
+<li>C. 系数估计无偏，t 检验不可靠</li>
+<li>D. 系数估计有偏，t 检验可靠</li>
+</ul>
+<p><strong>2.</strong> 用解释变量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 对模型中其他解释变量做回归，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 为 0.95。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 的方差膨胀因子是：</p>
+<ul>
+<li>A. 1.05</li>
+<li>B. 5</li>
+<li>C. 10</li>
+<li>D. 20</li>
+</ul>
+<p><strong>3.</strong> 以下哪种情况会导致遗漏变量偏差？</p>
+<ul>
+<li>A. 被遗漏的变量对 Y 有影响，但与模型中的解释变量不相关</li>
+<li>B. 被遗漏的变量与模型中的解释变量相关，但对 Y 没有影响</li>
+<li>C. 被遗漏的变量对 Y 有影响，且与模型中的解释变量相关</li>
+<li>D. 模型中加入了一个对 Y 没有影响的变量</li>
+</ul>
+<p><strong>4.</strong> 真实模型为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>α</mi><mo>+</mo><msub><mi>β</mi><mn>1</mn></msub><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><msub><mi>X</mi><mn>2</mn></msub><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">Y = \alpha + \beta_1 X_1 + \beta_2 X_2 + \varepsilon</annotation></semantics></math>，其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta_2 &lt; 0</annotation></semantics></math>，且 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 正相关。如果回归中遗漏了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\beta_1</annotation></semantics></math> 的估计会：</p>
+<ul>
+<li>A. 被高估</li>
+<li>B. 被低估</li>
+<li>C. 无偏</li>
+<li>D. 无法判断，取决于样本量</li>
+</ul>
+<p><strong>5.</strong> 某个观测值的库克距离为 2.3。最合理的做法是：</p>
+<ul>
+<li>A. 认为模型存在异方差，改用稳健标准误</li>
+<li>B. 认为该观测值对回归结果影响过大，检查该数据点</li>
+<li>C. 认为模型存在多重共线性，去掉一个解释变量</li>
+<li>D. 不需要处理，库克距离大于 1 是正常的</li>
+</ul>
+<p><strong>6.</strong> 关于 m 折交叉验证，以下哪项正确？</p>
+<ul>
+<li>A. 它选择样本内 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 最高的模型</li>
+<li>B. 它根据样本外预测误差选择模型</li>
+<li>C. 它用来检验误差项是否同方差</li>
+<li>D. 它要求从最大的模型开始逐个去掉不显著的变量</li>
+</ul>
+<p><strong>7.</strong> 回归有 150 个观测值和 2 个解释变量。White 检验的辅助回归得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.05</annotation></semantics></math>，自由度为 5 的卡方分布在 5% 水平下的临界值为 11.07。结论是：</p>
+<ul>
+<li>A. 统计量为 7.5，拒绝同方差</li>
+<li>B. 统计量为 7.5，不能拒绝同方差</li>
+<li>C. 统计量为 0.05，不能拒绝同方差</li>
+<li>D. 统计量为 15.0，拒绝同方差</li>
+</ul>
+<p><strong>8.</strong> 某解释变量的方差膨胀因子为 4。与不存在共线性的情形相比，该变量系数的标准误是原来的：</p>
+<ul>
+<li>A. 0.25 倍</li>
+<li>B. 2 倍</li>
+<li>C. 4 倍</li>
+<li>D. 16 倍</li>
+</ul>
+<p><strong>9.</strong> 在回归中加入一个对被解释变量没有影响的变量，最可能的后果是：</p>
+<ul>
+<li>A. 其他系数的估计有偏</li>
+<li>B. 其他系数的估计仍然无偏，但标准误可能变大</li>
+<li>C. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 下降</li>
+<li>D. 误差项出现异方差</li>
+</ul>
+<p><strong>10.</strong> 把残差对拟合值作图，发现残差的离散程度随拟合值增大而明显增大，呈喇叭形。最可能的问题和合适的处理是：</p>
+<ul>
+<li>A. 多重共线性，去掉一个解释变量</li>
+<li>B. 遗漏变量，加入新的解释变量</li>
+<li>C. 异方差，使用稳健标准误</li>
+<li>D. 异常值，删除残差最大的观测值</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 异方差不影响系数的无偏性，但使常规标准误失效。</p>
+<p><strong>2. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.95</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">1 / (1 - 0.95) = 20</annotation></semantics></math>。</p>
+<p><strong>3. C。</strong> 两个条件必须同时满足。D 是无关变量，不造成偏差。</p>
+<p><strong>4. B。</strong> 偏差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mspace width="0.167em"></mspace><mi>δ</mi></mrow><annotation encoding="application/x-tex">\beta_2\,\delta</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta_2 &lt; 0</annotation></semantics></math> 而 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\delta &gt; 0</annotation></semantics></math>，乘积为负，所以低估。样本量不影响偏差。</p>
+<p><strong>5. B。</strong> 库克距离大于 1 说明该观测值影响过大。</p>
+<p><strong>6. B。</strong> 交叉验证以样本外残差平方和为标准。D 描述的是从一般到特殊的方法。</p>
+<p><strong>7. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>150</mn><mo>×</mo><mn>0.05</mn><mo>=</mo><mn>7.5</mn><mo>&lt;</mo><mn>11.07</mn></mrow><annotation encoding="application/x-tex">nR^2 = 150 \times 0.05 = 7.5 &lt; 11.07</annotation></semantics></math>，不能拒绝同方差。</p>
+<p><strong>8. B。</strong> 方差是 4 倍，标准误是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{4} = 2</annotation></semantics></math> 倍。</p>
+<p><strong>9. B。</strong> 无关变量不造成偏差，代价是精度下降。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 不会因为加入变量而下降。</p>
+<p><strong>10. C。</strong> 残差的离散程度随拟合值变化是异方差的典型表现。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa08.html">上一章：QA 8　多元回归</a><a class="next" href="qa10.html">下一章：QA 10　平稳时间序列</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

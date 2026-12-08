@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 6　假设检验（Hypothesis Testing）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa06.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html" class="current" aria-current="page">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-6-假设检验hypothesis-testing">QA 6　假设检验（Hypothesis Testing）</h1>
+<p>建议用时：3.5 小时（读讲义 100 分钟，做题 110 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>写出原假设和备择假设，区分单尾检验和双尾检验。</li>
+<li>计算检验统计量，用临界值或 p 值做判断。</li>
+<li>区分第一类错误和第二类错误，理解检验的显著性水平（size）和功效（power）。</li>
+<li>构造置信区间，理解它与双尾检验的对应关系。</li>
+<li>检验两个均值之差。</li>
+<li>理解多重检验问题。</li>
+</ol>
+<p>考试重点是 t 统计量的计算和判断、两类错误的辨析、p 值的含义。这一章是后面回归分析的基础，回归系数的显著性检验用的就是这里的方法。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：样本算出的结果和某个设想的值有差距，这一章判断这个差距是真实存在的，还是抽样的偶然造成的。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>怎样把问题写成可以检验的形式</td>
+<td>原假设和备择假设（第 1 节）</td>
+</tr>
+<tr>
+<td>差距算大还是算小</td>
+<td>检验统计量（第 2 节）；比较两组数据见第 6 节</td>
+</tr>
+<tr>
+<td>判断可能错在哪里</td>
+<td>两类错误（第 3 节）</td>
+</tr>
+<tr>
+<td>证据有多强，真实值大概在什么范围</td>
+<td>p 值（第 4 节）和置信区间（第 5 节）</td>
+</tr>
+<tr>
+<td>检验做得太多会怎样</td>
+<td>多重检验（第 7 节）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="1-检验的六个要素">1. 检验的六个要素</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>要素</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原假设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>（null hypothesis）</td>
+<td>待检验的命题，一定包含等号</td>
+</tr>
+<tr>
+<td>备择假设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>（alternative hypothesis）</td>
+<td>拒绝原假设后接受的命题</td>
+</tr>
+<tr>
+<td>检验统计量（test statistic）</td>
+<td>由样本算出的数</td>
+</tr>
+<tr>
+<td>显著性水平 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>（size）</td>
+<td>事先设定的犯第一类错误的概率，常用 10%、5%、1%</td>
+</tr>
+<tr>
+<td>临界值（critical value）</td>
+<td>由 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 和分布决定的拒绝边界</td>
+</tr>
+<tr>
+<td>判断规则</td>
+<td>统计量落入拒绝域就拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>双尾检验</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><mi>μ</mi><mo>=</mo><msub><mi>μ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">H_0: \mu = \mu_0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>1</mn></msub><mo>:</mo><mi>μ</mi><mo>≠</mo><msub><mi>μ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">H_1: \mu \ne \mu_0</annotation></semantics></math>，拒绝域在两侧，每侧 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\alpha/2</annotation></semantics></math>。</li>
+<li><strong>单尾检验</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><mi>μ</mi><mo>≤</mo><msub><mi>μ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">H_0: \mu \le \mu_0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>1</mn></msub><mo>:</mo><mi>μ</mi><mo>&gt;</mo><msub><mi>μ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">H_1: \mu &gt; \mu_0</annotation></semantics></math>（或方向相反），拒绝域只在一侧。</li>
+</ul>
+<p>结论的说法是“拒绝原假设”或“不能拒绝原假设”，没有“接受原假设”这种说法。</p>
+<p><strong>怎么选单尾还是双尾</strong>：只关心“是否不等于”用双尾，关心“是否大于”或“是否小于”用单尾。整套逻辑的法庭类比见“深入理解”第 1 节，操作步骤见第 2 节。</p>
+<h3 id="2-均值的检验统计量">2. 均值的检验统计量</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>−</mo><msub><mi>μ</mi><mn>0</mn></msub></mrow><mrow><mi>s</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow></mfrac></mrow><annotation encoding="application/x-tex">t = \frac{\bar{x} - \mu_0}{s / \sqrt{n}}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：分子是样本均值与原假设的差距。分母是标准误（<a href="qa05.html">QA 5</a>），即样本均值自身因抽样而波动的幅度。t 就是“差距相当于几个标准误”，绝对值越大，越难用偶然来解释。</p>
+<p><strong>小例子</strong>：100 个交易日的平均日收益为 0.2%，标准差为 1%，检验均值是否为 0。标准误是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>%</mi><mi>/</mi><msqrt><mn>100</mn></msqrt><mo>=</mo><mn>0.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1\%/\sqrt{100} = 0.1\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0.2</mn><mi>/</mi><mn>0.1</mn><mo>=</mo><mn>2.0</mn></mrow><annotation encoding="application/x-tex">t = 0.2/0.1 = 2.0</annotation></semantics></math>，超过 1.96，在 5% 水平下拒绝。如果只有 25 天的数据，标准误是 0.2%，t 只有 1.0，同样的 0.2% 就不显著了。为什么要除以标准误见“深入理解”第 2 节，小样本的处理见第 4 节，完整算例见例 1。</p>
+<ul>
+<li>样本量小且总体正态时，统计量服从自由度为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math> 的 t 分布。</li>
+<li>样本量大时，根据中心极限定理近似服从标准正态分布，直接用正态临界值。</li>
+</ul>
+<p>常用临界值（大样本）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>显著性水平</th>
+<th>双尾</th>
+<th>单尾</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10%</td>
+<td>1.645</td>
+<td>1.28</td>
+</tr>
+<tr>
+<td>5%</td>
+<td>1.96</td>
+<td>1.645</td>
+</tr>
+<tr>
+<td>1%</td>
+<td>2.576</td>
+<td>2.326</td>
+</tr>
+</tbody>
+</table></div>
+<p>小样本的 t 临界值更大，例如自由度 24、双尾 5% 的临界值是 2.064。</p>
+<h3 id="3-两类错误">3. 两类错误</h3>
+<p><strong>它在回答什么</strong>：根据样本下判断总有可能出错，错法有两种。拿烟雾报警器来比：没着火却响了是第一类错误（误报），着火了却没响是第二类错误（漏报），功效是着火时能响的概率。把报警器调灵敏，漏报减少，误报增多。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math> 为真</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math> 为假</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math></td>
+<td><strong>第一类错误</strong>（Type I），概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math></td>
+<td>正确，概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">1-\beta</annotation></semantics></math>，称为功效</td>
+</tr>
+<tr>
+<td>不拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math></td>
+<td>正确，概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">1-\alpha</annotation></semantics></math></td>
+<td><strong>第二类错误</strong>（Type II），概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>第一类错误是“弃真”，第二类错误是“取伪”。</li>
+<li><strong>功效（power）</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1</mn><mo>−</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">= 1 - \beta</annotation></semantics></math>，即原假设为假时正确拒绝它的概率。</li>
+<li>样本量固定时，降低 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 会提高 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>，两者此消彼长。</li>
+<li>提高功效的办法：增大样本量、提高 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>。另外，真实值离原假设越远、数据波动越小，功效越高。</li>
+</ul>
+<p>带数字的功效算例和图见“深入理解”第 5 节，两类错误在 VaR 回测中的含义见第 6 节。</p>
+<h3 id="4-p-值">4. p 值</h3>
+<p>p 值是在原假设为真的前提下，得到至少与当前统计量一样极端的结果的概率。它也是能够拒绝原假设的最小显著性水平。</p>
+<ul>
+<li>判断规则：p 值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&lt;</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">&lt; \alpha</annotation></semantics></math> 则拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>。</li>
+<li>双尾检验的 p 值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>2</mn><mo>×</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mo stretchy="false" form="prefix">|</mo><mi>z</mi><mo stretchy="false" form="postfix">|</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">= 2 \times P(Z &gt; \lvert z \rvert)</annotation></semantics></math>。</li>
+<li>p 值<strong>不是</strong>“原假设为真的概率”。</li>
+</ul>
+<p><strong>小例子</strong>：第 2 节的例子中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>2.0</mn></mrow><annotation encoding="application/x-tex">t = 2.0</annotation></semantics></math>，标准正态分布右尾超过 2.0 的概率是 2.28%，双尾 p 值是 4.55%。它小于 5%、大于 1%，所以在 5% 水平下拒绝，在 1% 水平下不能拒绝，一个数就给出了各个显著性水平下的结论。p 值的读法和常见误读见“深入理解”第 3 节。</p>
+<h3 id="5-置信区间">5. 置信区间</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>±</mo><msub><mi>c</mi><mrow><mi>α</mi><mi>/</mi><mn>2</mn></mrow></msub><mo>×</mo><mfrac><mi>s</mi><msqrt><mi>n</mi></msqrt></mfrac></mrow><annotation encoding="application/x-tex">\bar{x} \pm c_{\alpha/2} \times \frac{s}{\sqrt{n}}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：检验问“真实值是不是某个数”，置信区间问“真实值大概在什么范围”。区间以样本均值为中心，向两边各伸出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mrow><mi>α</mi><mi>/</mi><mn>2</mn></mrow></msub><annotation encoding="application/x-tex">c_{\alpha/2}</annotation></semantics></math> 个标准误；置信水平越高区间越宽，样本量越大区间越窄。</p>
+<p><strong>小例子</strong>：仍用第 2 节的数据，95% 置信区间是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.2</mn><mi>%</mi><mo>±</mo><mn>1.96</mn><mo>×</mo><mn>0.1</mn><mi>%</mi><mo>=</mo><mo stretchy="false" form="prefix">[</mo><mn>0.004</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.396</mn><mi>%</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">0.2\% \pm 1.96 \times 0.1\% = [0.004\%,\ 0.396\%]</annotation></semantics></math>，不包含 0，与“在 5% 水平下拒绝”一致。两者为什么等价见“深入理解”第 3 节。</p>
+<ul>
+<li>95% 置信区间用 1.96，90% 用 1.645，99% 用 2.576。</li>
+<li>与双尾检验等价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>μ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\mu_0</annotation></semantics></math> 落在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">1-\alpha</annotation></semantics></math> 置信区间之外，就在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 水平下拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><mi>μ</mi><mo>=</mo><msub><mi>μ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">H_0: \mu = \mu_0</annotation></semantics></math>。</li>
+<li>含义：重复抽样时，这样构造的区间有 95% 会覆盖真实参数。不能说“真实参数有 95% 的概率落在这个具体区间里”。</li>
+</ul>
+<h3 id="6-两个均值之差的检验">6. 两个均值之差的检验</h3>
+<p>检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><msub><mi>μ</mi><mi>X</mi></msub><mo>=</mo><msub><mi>μ</mi><mi>Y</mi></msub></mrow><annotation encoding="application/x-tex">H_0: \mu_X = \mu_Y</annotation></semantics></math>。两组数据配对（同一时期的两只基金收益）时：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>−</mo><mover><mi>y</mi><mo accent="true">‾</mo></mover></mrow><msqrt><mstyle displaystyle="true"><mfrac><mrow><msubsup><mi>s</mi><mi>X</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>s</mi><mi>Y</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><msub><mi>s</mi><mrow><mi>X</mi><mi>Y</mi></mrow></msub></mrow><mi>n</mi></mfrac></mstyle></msqrt></mfrac></mrow><annotation encoding="application/x-tex">t = \frac{\bar{x} - \bar{y}}{\sqrt{\dfrac{s_X^2 + s_Y^2 - 2 s_{XY}}{n}}}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：它相当于先逐期相减得到一列差值，再对差值做第 2 节的均值检验。分子是差值的均值，根号里的分子是差值的方差。</p>
+<p><strong>小例子</strong>：100 期数据，均值之差为 0.5，两组的方差都是 4，协方差为 2。差值的方差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>+</mo><mn>4</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">4 + 4 - 2 \times 2 = 4</annotation></semantics></math>，标准误是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>4</mn><mi>/</mi><mn>100</mn></mrow></msqrt><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">\sqrt{4/100} = 0.2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0.5</mn><mi>/</mi><mn>0.2</mn><mo>=</mo><mn>2.5</mn></mrow><annotation encoding="application/x-tex">t = 0.5/0.2 = 2.5</annotation></semantics></math>。为什么要减去协方差、忽略它会怎样，见“深入理解”第 9 节和例 2。</p>
+<ul>
+<li>分母是差值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>−</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">X - Y</annotation></semantics></math> 的均值的标准误。</li>
+<li>两组数据正相关时，协方差项使标准误变小，检验更容易拒绝原假设。</li>
+<li>两组数据独立时，协方差项为 0。</li>
+</ul>
+<h3 id="7-多重检验">7. 多重检验</h3>
+<p>同时做很多个检验时，即使所有原假设都为真，也会有一部分因为偶然而“显著”。</p>
+<ul>
+<li>做 20 个独立检验，每个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\alpha = 5\%</annotation></semantics></math>，至少出现一次错误拒绝的概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>0.95</mn><mn>20</mn></msup><mo>=</mo><mn>64.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - 0.95^{20} = 64.2\%</annotation></semantics></math>。</li>
+<li>这是数据挖掘（data mining）和策略回测中“假发现”的来源。</li>
+<li>一种修正办法是邦费罗尼修正（Bonferroni correction）：把每个检验的显著性水平降到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mi>/</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">\alpha / m</annotation></semantics></math>，20 个检验时为 0.25%。它偏保守，会降低功效。</li>
+</ul>
+<p>它在策略回测中的表现见“深入理解”第 8 节。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-假设检验的逻辑带概率的反证法">1. 假设检验的逻辑：带概率的反证法</h3>
+<p>样本均值不等于 0，并不能说明真实均值不等于 0，因为抽样总有偶然误差。假设检验要回答的是：这个差距大到偶然误差解释不了了吗？</p>
+<p>做法是先假定原假设成立，然后算一算：在这个前提下，出现眼前这种数据（或更极端的数据）的概率有多大。如果概率很小，就认为前提有问题，拒绝原假设；如果概率不小，就说证据不足。</p>
+<p>可以用法庭来类比：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>假设检验</th>
+<th>法庭</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原假设</td>
+<td>被告无罪（默认立场）</td>
+</tr>
+<tr>
+<td>拒绝原假设</td>
+<td>判有罪，需要充分证据</td>
+</tr>
+<tr>
+<td>不能拒绝原假设</td>
+<td>证据不足，不等于证明了无罪</td>
+</tr>
+<tr>
+<td>第一类错误</td>
+<td>冤枉了无辜的人</td>
+</tr>
+<tr>
+<td>第二类错误</td>
+<td>放走了有罪的人</td>
+</tr>
+<tr>
+<td>显著性水平</td>
+<td>能容忍的冤枉无辜的概率</td>
+</tr>
+</tbody>
+</table></div>
+<p>这个类比也解释了为什么想证明的结论要放在备择假设里：想说明策略有超额收益，原假设就设为“超额收益为 0”，只有数据足够强才能推翻它。</p>
+<h3 id="2-检验的五个步骤">2. 检验的五个步骤</h3>
+<ol type="1">
+<li>写出原假设和备择假设，确定是单尾还是双尾。</li>
+<li>选定显著性水平，查出临界值。</li>
+<li>计算检验统计量：（估计值 − 原假设下的值）÷ 标准误。</li>
+<li>比较统计量和临界值，做出判断。</li>
+<li>用问题本身的语言陈述结论。</li>
+</ol>
+<p>检验统计量的含义是：估计值离原假设的值有几个标准误那么远。t 等于 2.4，意思就是“差了 2.4 个标准误”。</p>
+<p><strong>为什么统计量是“差距除以标准误”</strong>：<a href="qa05.html">QA 5</a> 讲过，样本均值本身是个随机变量，均值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>，标准差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma/\sqrt{n}</annotation></semantics></math>（即标准误），样本量大时近似服从正态分布。如果原假设成立，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><msub><mi>μ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\mu = \mu_0</annotation></semantics></math>，那么</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>∼</mo><mi>N</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>μ</mi><mn>0</mn></msub><mo>,</mo><mspace width="0.222em"></mspace><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>n</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mfrac><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>−</mo><msub><mi>μ</mi><mn>0</mn></msub></mrow><mrow><mi>σ</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow></mfrac><mo>∼</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\bar{x} \sim N\!\left(\mu_0,\ \frac{\sigma^2}{n}\right) \quad\Rightarrow\quad \frac{\bar{x} - \mu_0}{\sigma/\sqrt{n}} \sim N(0, 1)</annotation></semantics></math></p>
+<p>这一步就是正态分布的标准化：减去均值、除以标准差。标准化之后，不管原来的数据是收益率还是价差、单位是百分数还是元，统计量都落在同一把尺子（标准正态分布）上，可以用同一张临界值表。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 未知，用样本标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> 代替，就得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>−</mo><msub><mi>μ</mi><mn>0</mn></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mi>/</mi><msqrt><mi>n</mi></msqrt><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">t = (\bar{x} - \mu_0)/(s/\sqrt{n})</annotation></semantics></math>。</p>
+<p>单看差距的大小没有意义，要看它相对于抽样误差有多大。例 1 中平均超额收益 0.4% 不算小，但标准误有 0.2828%，差距只有 1.414 个标准误，在原假设下很常见；如果同样的 0.4% 来自 200 个月的数据，标准误降到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>%</mi><mi>/</mi><msqrt><mn>200</mn></msqrt><mo>=</mo><mn>0.1414</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2\%/\sqrt{200} = 0.1414\%</annotation></semantics></math>，t 值就是 2.83，偶然误差很难解释了。</p>
+<h3 id="3-三种判断方法是等价的">3. 三种判断方法是等价的</h3>
+<p>以本章例 1 为例（t = 1.414，双尾，5% 显著性水平）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>做法</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>临界值法</td>
+<td>比较 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>t</mi><mo stretchy="false" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">\lvert t \rvert</annotation></semantics></math> 和 1.96</td>
+<td>1.414 &lt; 1.96，不能拒绝</td>
+</tr>
+<tr>
+<td>p 值法</td>
+<td>比较 p 值和 5%</td>
+<td>15.7% &gt; 5%，不能拒绝</td>
+</tr>
+<tr>
+<td>置信区间法</td>
+<td>看 0 是否落在 95% 置信区间内</td>
+<td>区间包含 0，不能拒绝</td>
+</tr>
+</tbody>
+</table></div>
+<p>三种方法的结论一定相同。p 值的信息量最大：它不仅告诉你能否拒绝，还告诉你证据有多强。p 值 4.9% 和 0.01% 都是“在 5% 水平下显著”，但后者的证据强得多。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="双尾检验的拒绝域和检验统计量的位置" data-plot="58,616,46,296,-4,4" data-x="统计量|2|" data-y="4|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0.0</text>
+<line class="fg-grid" x1="58" y1="240.4" x2="616" y2="240.4"/>
+<text class="fg-tick" x="50" y="244.4" text-anchor="end">0.1</text>
+<line class="fg-grid" x1="58" y1="184.9" x2="616" y2="184.9"/>
+<text class="fg-tick" x="50" y="188.9" text-anchor="end">0.2</text>
+<line class="fg-grid" x1="58" y1="129.3" x2="616" y2="129.3"/>
+<text class="fg-tick" x="50" y="133.3" text-anchor="end">0.3</text>
+<line class="fg-grid" x1="58" y1="73.8" x2="616" y2="73.8"/>
+<text class="fg-tick" x="50" y="77.8" text-anchor="end">0.4</text>
+<path class="fg-tail fg-f2" d="M58.0,296.0 L58.0,295.9 L59.2,295.9 L60.4,295.9 L61.6,295.9 L62.7,295.9 L63.9,295.9 L65.1,295.9 L66.3,295.9 L67.5,295.9 L68.7,295.9 L69.9,295.9 L71.0,295.8 L72.2,295.8 L73.4,295.8 L74.6,295.8 L75.8,295.8 L77.0,295.8 L78.2,295.8 L79.3,295.8 L80.5,295.7 L81.7,295.7 L82.9,295.7 L84.1,295.7 L85.3,295.7 L86.5,295.7 L87.6,295.6 L88.8,295.6 L90.0,295.6 L91.2,295.6 L92.4,295.5 L93.6,295.5 L94.8,295.5 L95.9,295.4 L97.1,295.4 L98.3,295.4 L99.5,295.3 L100.7,295.3 L101.9,295.2 L103.1,295.2 L104.2,295.2 L105.4,295.1 L106.6,295.1 L107.8,295.0 L109.0,294.9 L110.2,294.9 L111.4,294.8 L112.5,294.7 L113.7,294.7 L114.9,294.6 L116.1,294.5 L117.3,294.4 L118.5,294.4 L119.7,294.3 L120.8,294.2 L122.0,294.1 L123.2,294.0 L124.4,293.9 L125.6,293.8 L126.8,293.6 L128.0,293.5 L129.1,293.4 L130.3,293.3 L131.5,293.1 L132.7,293.0 L133.9,292.8 L135.1,292.6 L136.3,292.5 L137.4,292.3 L138.6,292.1 L139.8,291.9 L141.0,291.7 L142.2,291.5 L143.4,291.3 L144.6,291.1 L145.7,290.8 L146.9,290.6 L148.1,290.3 L149.3,290.1 L150.5,289.8 L151.7,289.5 L152.9,289.2 L154.0,288.9 L155.2,288.6 L156.4,288.2 L157.6,287.9 L158.8,287.5 L160.0,287.2 L161.2,286.8 L162.3,286.4 L163.5,285.9 L164.7,285.5 L165.9,285.1 L167.1,284.6 L168.3,284.1 L169.5,283.6 L170.6,283.1 L171.8,282.6 L173.0,282.0 L174.2,281.5 L175.4,280.9 L176.6,280.3 L177.8,279.6 L178.9,279.0 L180.1,278.3 L181.3,277.6 L182.5,276.9 L183.7,276.2 L184.9,275.5 L186.1,274.7 L187.2,273.9 L188.4,273.1 L189.6,272.2 L190.8,271.4 L192.0,270.5 L193.2,269.6 L194.4,268.6 L195.5,267.6 L196.7,266.7 L197.9,265.6 L199.1,264.6 L200.3,263.5 L200.3,296.0 Z"/>
+<path class="fg-tail fg-f2" d="M473.7,296.0 L473.7,263.5 L474.9,264.6 L476.1,265.6 L477.3,266.7 L478.5,267.6 L479.6,268.6 L480.8,269.6 L482.0,270.5 L483.2,271.4 L484.4,272.2 L485.6,273.1 L486.8,273.9 L487.9,274.7 L489.1,275.5 L490.3,276.2 L491.5,276.9 L492.7,277.6 L493.9,278.3 L495.1,279.0 L496.2,279.6 L497.4,280.3 L498.6,280.9 L499.8,281.5 L501.0,282.0 L502.2,282.6 L503.4,283.1 L504.5,283.6 L505.7,284.1 L506.9,284.6 L508.1,285.1 L509.3,285.5 L510.5,285.9 L511.7,286.4 L512.8,286.8 L514.0,287.2 L515.2,287.5 L516.4,287.9 L517.6,288.2 L518.8,288.6 L520.0,288.9 L521.1,289.2 L522.3,289.5 L523.5,289.8 L524.7,290.1 L525.9,290.3 L527.1,290.6 L528.3,290.8 L529.4,291.1 L530.6,291.3 L531.8,291.5 L533.0,291.7 L534.2,291.9 L535.4,292.1 L536.6,292.3 L537.7,292.5 L538.9,292.6 L540.1,292.8 L541.3,293.0 L542.5,293.1 L543.7,293.3 L544.9,293.4 L546.0,293.5 L547.2,293.6 L548.4,293.8 L549.6,293.9 L550.8,294.0 L552.0,294.1 L553.2,294.2 L554.3,294.3 L555.5,294.4 L556.7,294.4 L557.9,294.5 L559.1,294.6 L560.3,294.7 L561.5,294.7 L562.6,294.8 L563.8,294.9 L565.0,294.9 L566.2,295.0 L567.4,295.1 L568.6,295.1 L569.8,295.2 L570.9,295.2 L572.1,295.2 L573.3,295.3 L574.5,295.3 L575.7,295.4 L576.9,295.4 L578.1,295.4 L579.2,295.5 L580.4,295.5 L581.6,295.5 L582.8,295.6 L584.0,295.6 L585.2,295.6 L586.4,295.6 L587.5,295.7 L588.7,295.7 L589.9,295.7 L591.1,295.7 L592.3,295.7 L593.5,295.7 L594.7,295.8 L595.8,295.8 L597.0,295.8 L598.2,295.8 L599.4,295.8 L600.6,295.8 L601.8,295.8 L603.0,295.8 L604.1,295.9 L605.3,295.9 L606.5,295.9 L607.7,295.9 L608.9,295.9 L610.1,295.9 L611.3,295.9 L612.4,295.9 L613.6,295.9 L614.8,295.9 L616.0,295.9 L616.0,296.0 Z"/>
+<line class="fg-ref" x1="435.6" y1="176.6" x2="435.6" y2="296"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">-4.00</text>
+<line class="fg-axis" x1="127.8" y1="296" x2="127.8" y2="300"/>
+<text class="fg-tick" x="127.8" y="314" text-anchor="middle">-3.00</text>
+<line class="fg-axis" x1="200.3" y1="296" x2="200.3" y2="300"/>
+<text class="fg-tick" x="200.3" y="314" text-anchor="middle">-1.96</text>
+<line class="fg-axis" x1="267.2" y1="296" x2="267.2" y2="300"/>
+<text class="fg-tick" x="267.2" y="314" text-anchor="middle">-1.00</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">0.00</text>
+<line class="fg-axis" x1="406.8" y1="296" x2="406.8" y2="300"/>
+<text class="fg-tick" x="406.8" y="314" text-anchor="middle">1.00</text>
+<line class="fg-axis" x1="473.7" y1="296" x2="473.7" y2="300"/>
+<text class="fg-tick" x="473.7" y="314" text-anchor="middle">1.96</text>
+<line class="fg-axis" x1="546.2" y1="296" x2="546.2" y2="300"/>
+<text class="fg-tick" x="546.2" y="314" text-anchor="middle">3.00</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">4.00</text>
+<path class="fg-line fg-s1" d="M58.0,295.9 L60.3,295.9 L62.7,295.9 L65.0,295.9 L67.3,295.9 L69.6,295.9 L72.0,295.8 L74.3,295.8 L76.6,295.8 L78.9,295.8 L81.3,295.7 L83.6,295.7 L85.9,295.7 L88.2,295.6 L90.6,295.6 L92.9,295.5 L95.2,295.5 L97.5,295.4 L99.9,295.3 L102.2,295.2 L104.5,295.1 L106.8,295.0 L109.2,294.9 L111.5,294.8 L113.8,294.7 L116.1,294.5 L118.5,294.4 L120.8,294.2 L123.1,294.0 L125.4,293.8 L127.8,293.5 L130.1,293.3 L132.4,293.0 L134.7,292.7 L137.1,292.4 L139.4,292.0 L141.7,291.6 L144.0,291.2 L146.3,290.7 L148.7,290.2 L151.0,289.7 L153.3,289.1 L155.6,288.5 L158.0,287.8 L160.3,287.0 L162.6,286.3 L164.9,285.4 L167.3,284.5 L169.6,283.6 L171.9,282.5 L174.2,281.4 L176.6,280.3 L178.9,279.0 L181.2,277.7 L183.5,276.3 L185.9,274.8 L188.2,273.2 L190.5,271.6 L192.9,269.8 L195.2,268.0 L197.5,266.0 L199.8,264.0 L202.2,261.8 L204.5,259.5 L206.8,257.2 L209.1,254.7 L211.5,252.1 L213.8,249.5 L216.1,246.7 L218.4,243.8 L220.8,240.7 L223.1,237.6 L225.4,234.4 L227.7,231.0 L230.1,227.6 L232.4,224.0 L234.7,220.4 L237.0,216.7 L239.3,212.8 L241.7,208.9 L244.0,204.9 L246.3,200.8 L248.7,196.6 L251.0,192.4 L253.3,188.1 L255.6,183.8 L257.9,179.4 L260.3,175.0 L262.6,170.5 L264.9,166.1 L267.2,161.6 L269.6,157.1 L271.9,152.6 L274.2,148.2 L276.6,143.8 L278.9,139.4 L281.2,135.1 L283.5,130.8 L285.9,126.6 L288.2,122.5 L290.5,118.5 L292.8,114.6 L295.1,110.9 L297.5,107.2 L299.8,103.7 L302.1,100.4 L304.4,97.2 L306.8,94.2 L309.1,91.4 L311.4,88.8 L313.8,86.3 L316.1,84.1 L318.4,82.1 L320.7,80.3 L323.1,78.8 L325.4,77.4 L327.7,76.3 L330.0,75.5 L332.3,74.9 L334.7,74.5 L337.0,74.4 L339.3,74.5 L341.6,74.9 L344.0,75.5 L346.3,76.3 L348.6,77.4 L350.9,78.8 L353.3,80.3 L355.6,82.1 L357.9,84.1 L360.2,86.3 L362.6,88.8 L364.9,91.4 L367.2,94.2 L369.6,97.2 L371.9,100.4 L374.2,103.7 L376.5,107.2 L378.8,110.9 L381.2,114.6 L383.5,118.5 L385.8,122.5 L388.1,126.6 L390.5,130.8 L392.8,135.1 L395.1,139.4 L397.4,143.8 L399.8,148.2 L402.1,152.6 L404.4,157.1 L406.8,161.6 L409.1,166.1 L411.4,170.5 L413.7,175.0 L416.1,179.4 L418.4,183.8 L420.7,188.1 L423.0,192.4 L425.4,196.6 L427.7,200.8 L430.0,204.9 L432.3,208.9 L434.7,212.8 L437.0,216.7 L439.3,220.4 L441.6,224.0 L443.9,227.6 L446.3,231.0 L448.6,234.4 L450.9,237.6 L453.2,240.7 L455.6,243.8 L457.9,246.7 L460.2,249.5 L462.6,252.1 L464.9,254.7 L467.2,257.2 L469.5,259.5 L471.9,261.8 L474.2,264.0 L476.5,266.0 L478.8,268.0 L481.1,269.8 L483.5,271.6 L485.8,273.2 L488.1,274.8 L490.4,276.3 L492.8,277.7 L495.1,279.0 L497.4,280.3 L499.8,281.4 L502.1,282.5 L504.4,283.6 L506.7,284.5 L509.1,285.4 L511.4,286.3 L513.7,287.0 L516.0,287.8 L518.3,288.5 L520.7,289.1 L523.0,289.7 L525.3,290.2 L527.6,290.7 L530.0,291.2 L532.3,291.6 L534.6,292.0 L537.0,292.4 L539.3,292.7 L541.6,293.0 L543.9,293.3 L546.2,293.5 L548.6,293.8 L550.9,294.0 L553.2,294.2 L555.5,294.4 L557.9,294.5 L560.2,294.7 L562.5,294.8 L564.9,294.9 L567.2,295.0 L569.5,295.1 L571.8,295.2 L574.1,295.3 L576.5,295.4 L578.8,295.5 L581.1,295.5 L583.5,295.6 L585.8,295.6 L588.1,295.7 L590.4,295.7 L592.8,295.7 L595.1,295.8 L597.4,295.8 L599.7,295.8 L602.0,295.8 L604.4,295.9 L606.7,295.9 L609.0,295.9 L611.4,295.9 L613.7,295.9 L616.0,295.9" data-name="原假设下的分布" data-v="0.0001,0.0002,0.0002,0.0003,0.0004,0.0005,0.0006,0.0008,0.0010,0.0012,0.0015,0.0019,0.0024,0.0029,0.0036,0.0044,0.0054,0.0066,0.0079,0.0095,0.0114,0.0136,0.0161,0.0190,0.0224,0.0262,0.0306,0.0355,0.0410,0.0471,0.0540,0.0616,0.0699,0.0790,0.0888,0.0995,0.1109,0.1231,0.1361,0.1497,0.1640,0.1789,0.1942,0.2099,0.2259,0.2420,0.2581,0.2740,0.2897,0.3049,0.3194,0.3332,0.3461,0.3578,0.3683,0.3774,0.3850,0.3910,0.3954,0.3981,0.3989,0.3981,0.3954,0.3910,0.3850,0.3774,0.3683,0.3578,0.3461,0.3332,0.3194,0.3049,0.2897,0.2740,0.2581,0.2420,0.2259,0.2099,0.1942,0.1789,0.1640,0.1497,0.1361,0.1231,0.1109,0.0995,0.0888,0.0790,0.0699,0.0616,0.0540,0.0471,0.0410,0.0355,0.0306,0.0262,0.0224,0.0190,0.0161,0.0136,0.0114,0.0095,0.0079,0.0066,0.0054,0.0044,0.0036,0.0029,0.0024,0.0019,0.0015,0.0012,0.0010,0.0008,0.0006,0.0005,0.0004,0.0003,0.0002,0.0002,0.0001"/>
+<text class="fg-lab" x="441.6" y="184.9" text-anchor="start">t = 1.414</text>
+<text class="fg-lab" x="65.0" y="257.1" text-anchor="start">拒绝域 2.5%</text>
+<text class="fg-lab" x="609.0" y="257.1" text-anchor="end">拒绝域 2.5%</text>
+<text class="fg-lab" x="337.0" y="57.1" text-anchor="middle">接受域 95%</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">检验统计量</text>
+<text class="fg-tick" x="8" y="34">原假设成立时的概率密度</text>
+</svg>
+<figcaption>图 1　例 1 的双尾检验。曲线是原假设成立时检验统计量的分布，两侧阴影是 5% 显著性水平下的拒绝域，竖线是算出的统计量 1.414。</figcaption>
+</figure>
+<p>图 1 把三种方法画在了一张图上：统计量 1.414 落在两个阴影之间，所以不能拒绝（临界值法）；p 值是 ±1.414 以外两侧的面积，合计 15.7%，比两块阴影的 5% 大（p 值法）。</p>
+<p><strong>怎样理解 p 值</strong>：例 1 的 p 值是 15.7%，它的意思是：假如这个策略真的没有超额收益，把“抽 50 个月数据、算 t 值”这件事重复很多次，大约每 100 次里有 16 次，t 的绝对值会达到或超过 1.414。这样的结果在原假设下一点也不稀奇，所以不能拒绝。标准正态分布右尾超过 1.414 的概率是 7.87%，双尾检验把左尾也算上，乘以 2 得 15.7%。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>p 值是什么</th>
+<th>p 值不是什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>假定原假设为真时，出现这么极端的数据的概率</td>
+<td>原假设为真的概率</td>
+</tr>
+<tr>
+<td>能拒绝原假设的最小显著性水平</td>
+<td>结论出错的概率</td>
+</tr>
+<tr>
+<td>衡量证据强弱的指标</td>
+<td>衡量效应大小的指标</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>为什么 p 值不是“原假设为真的概率”</strong>：p 值回答的是“原假设为真时，数据长成这样的概率”，而不是“数据长成这样时，原假设为真的概率”，两者是方向相反的条件概率。后者还取决于原假设本来有多大可能为真。用数字看：1000 个候选策略里只有 100 个真有效，检验的显著性水平 5%、功效 80%。</p>
+<ul>
+<li>900 个无效策略里，碰巧显著的有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>900</mn><mo>×</mo><mn>5</mn><mi>%</mi><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">900 \times 5\% = 45</annotation></semantics></math> 个。</li>
+<li>100 个有效策略里，被检验出来的有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>80</mn><mi>%</mi><mo>=</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">100 \times 80\% = 80</annotation></semantics></math> 个。</li>
+<li>显著的一共 125 个，其中无效的占 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>45</mn><mi>/</mi><mn>125</mn><mo>=</mo><mn>36</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">45/125 = 36\%</annotation></semantics></math>。</li>
+</ul>
+<p>每个显著的策略 p 值都小于 5%，但“显著的策略其实无效”的比例是 36%，远不是 5%。真正有效的策略越稀少，这个比例越高。</p>
+<p><strong>为什么置信区间法与临界值法等价</strong>：“不能拒绝”的条件是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>−</mo><msub><mi>μ</mi><mn>0</mn></msub><mo stretchy="false" form="postfix">|</mo><mo>&lt;</mo><mn>1.96</mn><mo>×</mo><mi>S</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">\lvert \bar{x} - \mu_0 \rvert &lt; 1.96 \times SE</annotation></semantics></math>，也就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>μ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\mu_0</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>x</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar{x}</annotation></semantics></math> 的距离不到 1.96 个标准误；而 95% 置信区间正是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>x</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar{x}</annotation></semantics></math> 左右各 1.96 个标准误的范围。两句话说的是同一个不等式。所以置信区间可以理解为“所有不会被这份数据拒绝的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>μ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\mu_0</annotation></semantics></math> 的集合”：例 1 的区间是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi>−</mi><mn>0.154</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.954</mn><mi>%</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[-0.154\%,\ 0.954\%]</annotation></semantics></math>，原假设取 0 或 0.9% 都不会被拒绝，取 1% 就会被拒绝。</p>
+<h3 id="4-小样本的算例">4. 小样本的算例</h3>
+<p>25 个月的数据，平均超额收益 1.5%，样本标准差 3%。检验平均超额收益是否不等于 0。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mfrac><mrow><mn>3</mn><mi>%</mi></mrow><msqrt><mn>25</mn></msqrt></mfrac><mo>=</mo><mn>0.6</mn><mi>%</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>t</mi><mo>=</mo><mfrac><mn>1.5</mn><mn>0.6</mn></mfrac><mo>=</mo><mn>2.5</mn></mrow><annotation encoding="application/x-tex">SE = \frac{3\%}{\sqrt{25}} = 0.6\%,\quad t = \frac{1.5}{0.6} = 2.5</annotation></semantics></math></p>
+<p>样本量小，要用自由度为 24 的 t 分布，双尾 5% 的临界值是 2.064，不是 1.96。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.5</mn><mo>&gt;</mo><mn>2.064</mn></mrow><annotation encoding="application/x-tex">2.5 &gt; 2.064</annotation></semantics></math>，拒绝原假设。</p>
+<p>样本越小，t 的临界值越大，也就是需要更强的证据才能拒绝。自由度超过 30 之后，t 的临界值和正态的很接近，考试中通常题目会给出临界值或说明用正态近似。</p>
+<p><strong>为什么小样本要换成 t 分布</strong>：统计量的分母里用的是样本标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>，它本身也是估计出来的，有抽样误差。样本只有 25 个时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> 有时会明显低于真实的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>，分母偏小，t 值就偏大。也就是说，即使原假设为真，t 统计量出现大值的机会也比标准正态分布多，它的分布尾部更厚，这就是 t 分布（见 <a href="qa03.html">QA 3</a>）。尾部更厚，圈出同样 5% 的拒绝域就要把边界往外推，所以临界值从 1.96 变成 2.064。样本量增大后 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> 越来越接近 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>，这层额外的不确定性消失，t 分布就趋近正态分布。</p>
+<p>用 p 值看两者的差别：同样是 2.5，按标准正态分布算双尾 p 值是 1.24%，按自由度 24 的 t 分布算是 1.97%。本例两种算法都拒绝，但 t 值落在 1.96 和 2.064 之间时，误用正态临界值会得出相反的结论。</p>
+<h3 id="5-功效的算例">5. 功效的算例</h3>
+<p>检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><mi>μ</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_0: \mu \le 0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>1</mn></msub><mo>:</mo><mi>μ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_1: \mu &gt; 0</annotation></semantics></math>，显著性水平 5%。已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma = 2</annotation></semantics></math>，样本量 64，所以标准误为 0.25。</p>
+<ul>
+<li>拒绝的条件：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>1.645</mn><mo>×</mo><mn>0.25</mn><mo>=</mo><mn>0.411</mn></mrow><annotation encoding="application/x-tex">\bar{x} &gt; 1.645 \times 0.25 = 0.411</annotation></semantics></math></li>
+<li>假设真实均值是 0.5。这时样本均值服从均值 0.5、标准误 0.25 的正态分布</li>
+<li>功效 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>0.411</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mstyle displaystyle="true"><mfrac><mrow><mn>0.411</mn><mo>−</mo><mn>0.5</mn></mrow><mn>0.25</mn></mfrac></mstyle><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mi>−</mi><mn>0.355</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>63.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= P(\bar{x} &gt; 0.411) = P\!\left(Z &gt; \dfrac{0.411 - 0.5}{0.25}\right) = P(Z &gt; -0.355) = 63.9\%</annotation></semantics></math></li>
+<li>第二类错误的概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>36.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 36.1\%</annotation></semantics></math></li>
+</ul>
+<p>也就是说，即使真实均值确实大于 0，这个检验也有三分之一以上的可能发现不了。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="原假设和备择假设下样本均值的分布，以及临界值、功效和两类错误" data-plot="58,616,46,296,-0.9,1.5" data-x="样本均值|3|" data-y="3|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0.0</text>
+<line class="fg-grid" x1="58" y1="230.2" x2="616" y2="230.2"/>
+<text class="fg-tick" x="50" y="234.2" text-anchor="end">0.5</text>
+<line class="fg-grid" x1="58" y1="164.4" x2="616" y2="164.4"/>
+<text class="fg-tick" x="50" y="168.4" text-anchor="end">1.0</text>
+<line class="fg-grid" x1="58" y1="98.6" x2="616" y2="98.6"/>
+<text class="fg-tick" x="50" y="102.6" text-anchor="end">1.5</text>
+<path class="fg-wash fg-f2" d="M362.8,296.0 L362.8,98.9 L364.9,96.5 L367.0,94.3 L369.1,92.3 L371.2,90.6 L373.4,89.2 L375.5,88.0 L377.6,87.1 L379.7,86.5 L381.8,86.1 L383.9,86.0 L386.0,86.2 L388.1,86.7 L390.2,87.4 L392.3,88.4 L394.5,89.7 L396.6,91.3 L398.7,93.1 L400.8,95.1 L402.9,97.4 L405.0,99.9 L407.1,102.7 L409.2,105.6 L411.3,108.8 L413.4,112.1 L415.6,115.7 L417.7,119.3 L419.8,123.2 L421.9,127.2 L424.0,131.3 L426.1,135.5 L428.2,139.8 L430.3,144.2 L432.4,148.7 L434.5,153.2 L436.7,157.8 L438.8,162.4 L440.9,167.0 L443.0,171.6 L445.1,176.2 L447.2,180.8 L449.3,185.4 L451.4,189.9 L453.5,194.4 L455.6,198.8 L457.8,203.2 L459.9,207.4 L462.0,211.6 L464.1,215.7 L466.2,219.7 L468.3,223.6 L470.4,227.4 L472.5,231.0 L474.6,234.6 L476.7,238.0 L478.9,241.3 L481.0,244.5 L483.1,247.6 L485.2,250.5 L487.3,253.4 L489.4,256.1 L491.5,258.7 L493.6,261.1 L495.7,263.5 L497.8,265.7 L500.0,267.8 L502.1,269.8 L504.2,271.7 L506.3,273.4 L508.4,275.1 L510.5,276.7 L512.6,278.2 L514.7,279.6 L516.8,280.9 L518.9,282.1 L521.1,283.2 L523.2,284.3 L525.3,285.3 L527.4,286.2 L529.5,287.0 L531.6,287.8 L533.7,288.6 L535.8,289.2 L537.9,289.8 L540.0,290.4 L542.2,290.9 L544.3,291.4 L546.4,291.9 L548.5,292.3 L550.6,292.6 L552.7,293.0 L554.8,293.3 L556.9,293.6 L559.0,293.8 L561.1,294.0 L563.3,294.2 L565.4,294.4 L567.5,294.6 L569.6,294.8 L571.7,294.9 L573.8,295.0 L575.9,295.1 L578.0,295.2 L580.1,295.3 L582.2,295.4 L584.4,295.5 L586.5,295.5 L588.6,295.6 L590.7,295.6 L592.8,295.7 L594.9,295.7 L597.0,295.8 L599.1,295.8 L601.2,295.8 L603.3,295.8 L605.5,295.9 L607.6,295.9 L609.7,295.9 L611.8,295.9 L613.9,295.9 L616.0,295.9 L616.0,296.0 Z"/>
+<path class="fg-tail fg-f1" d="M362.8,296.0 L362.8,241.6 L364.9,244.8 L367.0,247.9 L369.1,250.8 L371.2,253.6 L373.4,256.3 L375.5,258.9 L377.6,261.3 L379.7,263.7 L381.8,265.9 L383.9,268.0 L386.0,270.0 L388.1,271.8 L390.2,273.6 L392.3,275.3 L394.5,276.9 L396.6,278.3 L398.7,279.7 L400.8,281.0 L402.9,282.2 L405.0,283.3 L407.1,284.4 L409.2,285.4 L411.3,286.3 L413.4,287.1 L415.6,287.9 L417.7,288.6 L419.8,289.3 L421.9,289.9 L424.0,290.5 L426.1,291.0 L428.2,291.5 L430.3,291.9 L432.4,292.3 L434.5,292.7 L436.7,293.0 L438.8,293.3 L440.9,293.6 L443.0,293.8 L445.1,294.1 L447.2,294.3 L449.3,294.4 L451.4,294.6 L453.5,294.8 L455.6,294.9 L457.8,295.0 L459.9,295.1 L462.0,295.2 L464.1,295.3 L466.2,295.4 L468.3,295.5 L470.4,295.5 L472.5,295.6 L474.6,295.6 L476.7,295.7 L478.9,295.7 L481.0,295.8 L483.1,295.8 L485.2,295.8 L487.3,295.8 L489.4,295.9 L491.5,295.9 L493.6,295.9 L495.7,295.9 L497.8,295.9 L500.0,295.9 L502.1,295.9 L504.2,295.9 L506.3,296.0 L508.4,296.0 L510.5,296.0 L512.6,296.0 L514.7,296.0 L516.8,296.0 L518.9,296.0 L521.1,296.0 L523.2,296.0 L525.3,296.0 L527.4,296.0 L529.5,296.0 L531.6,296.0 L533.7,296.0 L535.8,296.0 L537.9,296.0 L540.0,296.0 L542.2,296.0 L544.3,296.0 L546.4,296.0 L548.5,296.0 L550.6,296.0 L552.7,296.0 L554.8,296.0 L556.9,296.0 L559.0,296.0 L561.1,296.0 L563.3,296.0 L565.4,296.0 L567.5,296.0 L569.6,296.0 L571.7,296.0 L573.8,296.0 L575.9,296.0 L578.0,296.0 L580.1,296.0 L582.2,296.0 L584.4,296.0 L586.5,296.0 L588.6,296.0 L590.7,296.0 L592.8,296.0 L594.9,296.0 L597.0,296.0 L599.1,296.0 L601.2,296.0 L603.3,296.0 L605.5,296.0 L607.6,296.0 L609.7,296.0 L611.8,296.0 L613.9,296.0 L616.0,296.0 L616.0,296.0 Z"/>
+<line class="fg-ref" x1="362.8" y1="52.6" x2="362.8" y2="296"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="151.0" y1="296" x2="151.0" y2="300"/>
+<text class="fg-tick" x="151.0" y="314" text-anchor="middle">-0.5</text>
+<line class="fg-axis" x1="267.2" y1="296" x2="267.2" y2="300"/>
+<text class="fg-tick" x="267.2" y="314" text-anchor="middle">0.0</text>
+<line class="fg-axis" x1="383.5" y1="296" x2="383.5" y2="300"/>
+<text class="fg-tick" x="383.5" y="314" text-anchor="middle">0.5</text>
+<line class="fg-axis" x1="499.8" y1="296" x2="499.8" y2="300"/>
+<text class="fg-tick" x="499.8" y="314" text-anchor="middle">1.0</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">1.5</text>
+<path class="fg-line fg-s1" d="M58.0,295.7 L60.3,295.6 L62.7,295.6 L65.0,295.5 L67.3,295.4 L69.6,295.4 L71.9,295.3 L74.3,295.2 L76.6,295.0 L78.9,294.9 L81.2,294.7 L83.6,294.6 L85.9,294.4 L88.2,294.2 L90.6,293.9 L92.9,293.7 L95.2,293.4 L97.5,293.0 L99.9,292.7 L102.2,292.3 L104.5,291.8 L106.8,291.3 L109.2,290.8 L111.5,290.2 L113.8,289.6 L116.1,288.9 L118.5,288.1 L120.8,287.2 L123.1,286.3 L125.4,285.3 L127.7,284.2 L130.1,283.0 L132.4,281.8 L134.7,280.4 L137.1,278.9 L139.4,277.3 L141.7,275.6 L144.0,273.8 L146.4,271.9 L148.7,269.8 L151.0,267.6 L153.3,265.2 L155.6,262.8 L158.0,260.1 L160.3,257.4 L162.6,254.4 L164.9,251.4 L167.3,248.2 L169.6,244.8 L171.9,241.3 L174.2,237.6 L176.6,233.8 L178.9,229.9 L181.2,225.8 L183.5,221.5 L185.9,217.2 L188.2,212.7 L190.5,208.1 L192.8,203.4 L195.2,198.7 L197.5,193.8 L199.8,188.9 L202.1,183.9 L204.5,178.8 L206.8,173.7 L209.1,168.6 L211.5,163.6 L213.8,158.5 L216.1,153.4 L218.4,148.5 L220.8,143.5 L223.1,138.7 L225.4,134.0 L227.7,129.4 L230.1,124.9 L232.4,120.6 L234.7,116.5 L237.0,112.6 L239.3,108.9 L241.7,105.4 L244.0,102.2 L246.3,99.2 L248.7,96.5 L251.0,94.1 L253.3,92.0 L255.6,90.2 L257.9,88.7 L260.3,87.5 L262.6,86.7 L264.9,86.2 L267.2,86.0 L269.6,86.2 L271.9,86.7 L274.2,87.5 L276.6,88.7 L278.9,90.2 L281.2,92.0 L283.5,94.1 L285.9,96.5 L288.2,99.2 L290.5,102.2 L292.8,105.4 L295.2,108.9 L297.5,112.6 L299.8,116.5 L302.1,120.6 L304.4,124.9 L306.8,129.4 L309.1,134.0 L311.4,138.7 L313.8,143.5 L316.1,148.5 L318.4,153.4 L320.7,158.5 L323.1,163.6 L325.4,168.6 L327.7,173.7 L330.0,178.8 L332.3,183.9 L334.7,188.9 L337.0,193.8 L339.3,198.7 L341.6,203.4 L344.0,208.1 L346.3,212.7 L348.6,217.2 L350.9,221.5 L353.3,225.8 L355.6,229.9 L357.9,233.8 L360.3,237.6 L362.6,241.3 L364.9,244.8 L367.2,248.2 L369.6,251.4 L371.9,254.4 L374.2,257.4 L376.5,260.1 L378.8,262.8 L381.2,265.2 L383.5,267.6 L385.8,269.8 L388.2,271.9 L390.5,273.8 L392.8,275.6 L395.1,277.3 L397.5,278.9 L399.8,280.4 L402.1,281.8 L404.4,283.0 L406.8,284.2 L409.1,285.3 L411.4,286.3 L413.7,287.2 L416.0,288.1 L418.4,288.9 L420.7,289.6 L423.0,290.2 L425.4,290.8 L427.7,291.3 L430.0,291.8 L432.3,292.3 L434.7,292.7 L437.0,293.0 L439.3,293.4 L441.6,293.7 L443.9,293.9 L446.3,294.2 L448.6,294.4 L450.9,294.6 L453.2,294.7 L455.6,294.9 L457.9,295.0 L460.2,295.2 L462.6,295.3 L464.9,295.4 L467.2,295.4 L469.5,295.5 L471.9,295.6 L474.2,295.6 L476.5,295.7 L478.8,295.7 L481.2,295.8 L483.5,295.8 L485.8,295.8 L488.1,295.8 L490.4,295.9 L492.8,295.9 L495.1,295.9 L497.4,295.9 L499.8,295.9 L502.1,295.9 L504.4,295.9 L506.7,296.0 L509.1,296.0 L511.4,296.0 L513.7,296.0 L516.0,296.0 L518.4,296.0 L520.7,296.0 L523.0,296.0 L525.3,296.0 L527.6,296.0 L530.0,296.0 L532.3,296.0 L534.6,296.0 L537.0,296.0 L539.3,296.0 L541.6,296.0 L543.9,296.0 L546.2,296.0 L548.6,296.0 L550.9,296.0 L553.2,296.0 L555.5,296.0 L557.9,296.0 L560.2,296.0 L562.5,296.0 L564.8,296.0 L567.2,296.0 L569.5,296.0 L571.8,296.0 L574.1,296.0 L576.5,296.0 L578.8,296.0 L581.1,296.0 L583.5,296.0 L585.8,296.0 L588.1,296.0 L590.4,296.0 L592.8,296.0 L595.1,296.0 L597.4,296.0 L599.7,296.0 L602.1,296.0 L604.4,296.0 L606.7,296.0 L609.0,296.0 L611.4,296.0 L613.7,296.0 L616.0,296.0" data-name="原假设成立（真实均值 0）" data-v="0.002,0.003,0.004,0.006,0.007,0.010,0.012,0.016,0.020,0.025,0.032,0.039,0.049,0.060,0.074,0.090,0.108,0.130,0.155,0.183,0.216,0.253,0.294,0.339,0.389,0.444,0.503,0.566,0.633,0.703,0.777,0.852,0.929,1.007,1.083,1.159,1.231,1.300,1.364,1.422,1.473,1.516,1.550,1.575,1.591,1.596,1.591,1.575,1.550,1.516,1.473,1.422,1.364,1.300,1.231,1.159,1.083,1.007,0.929,0.852,0.777,0.703,0.633,0.566,0.503,0.444,0.389,0.339,0.294,0.253,0.216,0.183,0.155,0.130,0.108,0.090,0.074,0.060,0.049,0.039,0.032,0.025,0.020,0.016,0.012,0.010,0.007,0.006,0.004,0.003,0.002,0.002,0.001,0.001,0.001,0.001,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000"/>
+<path class="fg-line fg-s2" d="M58.0,296.0 L60.3,296.0 L62.7,296.0 L65.0,296.0 L67.3,296.0 L69.6,296.0 L71.9,296.0 L74.3,296.0 L76.6,296.0 L78.9,296.0 L81.2,296.0 L83.6,296.0 L85.9,296.0 L88.2,296.0 L90.6,296.0 L92.9,296.0 L95.2,296.0 L97.5,296.0 L99.9,296.0 L102.2,296.0 L104.5,296.0 L106.8,296.0 L109.2,296.0 L111.5,296.0 L113.8,296.0 L116.1,296.0 L118.5,296.0 L120.8,296.0 L123.1,296.0 L125.4,296.0 L127.7,296.0 L130.1,296.0 L132.4,296.0 L134.7,296.0 L137.1,296.0 L139.4,296.0 L141.7,296.0 L144.0,296.0 L146.4,295.9 L148.7,295.9 L151.0,295.9 L153.3,295.9 L155.6,295.9 L158.0,295.9 L160.3,295.9 L162.6,295.8 L164.9,295.8 L167.3,295.8 L169.6,295.8 L171.9,295.7 L174.2,295.7 L176.6,295.6 L178.9,295.6 L181.2,295.5 L183.5,295.4 L185.9,295.4 L188.2,295.3 L190.5,295.2 L192.8,295.0 L195.2,294.9 L197.5,294.7 L199.8,294.6 L202.1,294.4 L204.5,294.2 L206.8,293.9 L209.1,293.7 L211.5,293.4 L213.8,293.0 L216.1,292.7 L218.4,292.3 L220.8,291.8 L223.1,291.3 L225.4,290.8 L227.7,290.2 L230.1,289.6 L232.4,288.9 L234.7,288.1 L237.0,287.2 L239.3,286.3 L241.7,285.3 L244.0,284.2 L246.3,283.0 L248.7,281.8 L251.0,280.4 L253.3,278.9 L255.6,277.3 L257.9,275.6 L260.3,273.8 L262.6,271.9 L264.9,269.8 L267.2,267.6 L269.6,265.2 L271.9,262.8 L274.2,260.1 L276.6,257.4 L278.9,254.4 L281.2,251.4 L283.5,248.2 L285.9,244.8 L288.2,241.3 L290.5,237.6 L292.8,233.8 L295.2,229.9 L297.5,225.8 L299.8,221.5 L302.1,217.2 L304.4,212.7 L306.8,208.1 L309.1,203.4 L311.4,198.7 L313.8,193.8 L316.1,188.9 L318.4,183.9 L320.7,178.8 L323.1,173.7 L325.4,168.6 L327.7,163.6 L330.0,158.5 L332.3,153.4 L334.7,148.5 L337.0,143.5 L339.3,138.7 L341.6,134.0 L344.0,129.4 L346.3,124.9 L348.6,120.6 L350.9,116.5 L353.3,112.6 L355.6,108.9 L357.9,105.4 L360.3,102.2 L362.6,99.2 L364.9,96.5 L367.2,94.1 L369.6,92.0 L371.9,90.2 L374.2,88.7 L376.5,87.5 L378.8,86.7 L381.2,86.2 L383.5,86.0 L385.8,86.2 L388.2,86.7 L390.5,87.5 L392.8,88.7 L395.1,90.2 L397.5,92.0 L399.8,94.1 L402.1,96.5 L404.4,99.2 L406.8,102.2 L409.1,105.4 L411.4,108.9 L413.7,112.6 L416.0,116.5 L418.4,120.6 L420.7,124.9 L423.0,129.4 L425.4,134.0 L427.7,138.7 L430.0,143.5 L432.3,148.5 L434.7,153.4 L437.0,158.5 L439.3,163.6 L441.6,168.6 L443.9,173.7 L446.3,178.8 L448.6,183.9 L450.9,188.9 L453.2,193.8 L455.6,198.7 L457.9,203.4 L460.2,208.1 L462.6,212.7 L464.9,217.2 L467.2,221.5 L469.5,225.8 L471.9,229.9 L474.2,233.8 L476.5,237.6 L478.8,241.3 L481.2,244.8 L483.5,248.2 L485.8,251.4 L488.1,254.4 L490.4,257.4 L492.8,260.1 L495.1,262.8 L497.4,265.2 L499.8,267.6 L502.1,269.8 L504.4,271.9 L506.7,273.8 L509.1,275.6 L511.4,277.3 L513.7,278.9 L516.0,280.4 L518.4,281.8 L520.7,283.0 L523.0,284.2 L525.3,285.3 L527.6,286.3 L530.0,287.2 L532.3,288.1 L534.6,288.9 L537.0,289.6 L539.3,290.2 L541.6,290.8 L543.9,291.3 L546.2,291.8 L548.6,292.3 L550.9,292.7 L553.2,293.0 L555.5,293.4 L557.9,293.7 L560.2,293.9 L562.5,294.2 L564.8,294.4 L567.2,294.6 L569.5,294.7 L571.8,294.9 L574.1,295.0 L576.5,295.2 L578.8,295.3 L581.1,295.4 L583.5,295.4 L585.8,295.5 L588.1,295.6 L590.4,295.6 L592.8,295.7 L595.1,295.7 L597.4,295.8 L599.7,295.8 L602.1,295.8 L604.4,295.8 L606.7,295.9 L609.0,295.9 L611.4,295.9 L613.7,295.9 L616.0,295.9" data-name="真实均值 0.5" data-v="0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.001,0.001,0.001,0.001,0.002,0.002,0.003,0.004,0.006,0.007,0.010,0.012,0.016,0.020,0.025,0.032,0.039,0.049,0.060,0.074,0.090,0.108,0.130,0.155,0.183,0.216,0.253,0.294,0.339,0.389,0.444,0.503,0.566,0.633,0.703,0.777,0.852,0.929,1.007,1.083,1.159,1.231,1.300,1.364,1.422,1.473,1.516,1.550,1.575,1.591,1.596,1.591,1.575,1.550,1.516,1.473,1.422,1.364,1.300,1.231,1.159,1.083,1.007,0.929,0.852,0.777,0.703,0.633,0.566,0.503,0.444,0.389,0.339,0.294,0.253,0.216,0.183,0.155,0.130,0.108,0.090,0.074,0.060,0.049,0.039,0.032,0.025,0.020,0.016,0.012,0.010,0.007,0.006,0.004,0.003,0.002,0.002,0.001,0.001,0.001,0.001"/>
+<text class="fg-lab" x="368.8" y="61.8" text-anchor="start">临界值 0.411</text>
+<text class="fg-lab" x="488.1" y="197.3" text-anchor="start">功效 63.9%</text>
+<text class="fg-lab" x="69.6" y="197.3" text-anchor="start">界左的橙线下：</text>
+<text class="fg-lab" x="69.6" y="213.3" text-anchor="start">第二类错误 36.1%</text>
+<line class="fg-line fg-s1" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">原假设成立（真实均值 0）</text>
+<line class="fg-line fg-s2" x1="249" y1="12" x2="267" y2="12"/>
+<text class="fg-lab" x="273" y="16">真实均值 0.5</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">样本均值</text>
+<text class="fg-tick" x="8" y="34">概率密度</text>
+</svg>
+<figcaption>图 2　功效算例中样本均值的两个分布：蓝线是原假设成立时（真实均值 0），橙线是真实均值为 0.5 时。竖线是临界值 0.411。</figcaption>
+</figure>
+<p>图 2 是理解两类错误最好用的一张图。竖线右边、蓝线下面的一小块是第一类错误（5%）；竖线右边、橙线下面的大片阴影是功效（63.9%）；竖线左边、橙线下面的部分是第二类错误（36.1%）。把竖线向右移，第一类错误变小，第二类错误变大，两者此消彼长。样本量增大时两条曲线都变窄，重叠减少，两类错误才能同时下降。</p>
+<p>把样本量增加到 256，标准误降为 0.125，拒绝条件变为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>0.206</mn></mrow><annotation encoding="application/x-tex">\bar{x} &gt; 0.206</annotation></semantics></math>，功效上升到 99.1%。</p>
+<p>从这个算例可以看出影响功效的四个因素：样本量越大、显著性水平越高、真实值离原假设越远、数据波动越小，功效越高。</p>
+<p><strong>用数字看两类错误的此消彼长</strong>：样本量仍为 64，真实均值仍为 0.5，只改显著性水平：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>显著性水平 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math></th>
+<th>单尾临界值</th>
+<th>拒绝条件</th>
+<th>功效</th>
+<th>第二类错误概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10%</td>
+<td>1.28</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>0.320</mn></mrow><annotation encoding="application/x-tex">\bar{x} &gt; 0.320</annotation></semantics></math></td>
+<td>76.4%</td>
+<td>23.6%</td>
+</tr>
+<tr>
+<td>5%</td>
+<td>1.645</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>0.411</mn></mrow><annotation encoding="application/x-tex">\bar{x} &gt; 0.411</annotation></semantics></math></td>
+<td>63.9%</td>
+<td>36.1%</td>
+</tr>
+<tr>
+<td>1%</td>
+<td>2.326</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mn>0.582</mn></mrow><annotation encoding="application/x-tex">\bar{x} &gt; 0.582</annotation></semantics></math></td>
+<td>37.2%</td>
+<td>62.8%</td>
+</tr>
+</tbody>
+</table></div>
+<p>可以把它想成两个钟形分布：一个以 0 为中心（原假设为真时样本均值的分布），一个以 0.5 为中心（真实情形），两者的标准误都是 0.25，有一大片重叠。拒绝条件是在横轴上画的一条竖线。竖线右边、属于第一个分布的面积是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>；竖线左边、属于第二个分布的面积是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>。把竖线往右移，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 变小，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 必然变大。要让两者同时变小，只能让两个分布都变窄，也就是增大样本量。</p>
+<p>注意 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 是事先选定的一个数，而 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 不是一个固定的数：它取决于真实均值到底是多少。真实均值是 0.5 时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>36.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\beta = 36.1\%</annotation></semantics></math>；真实均值离 0 更近，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 会更大。所以谈功效时总要说明“对哪个备择值而言”。</p>
+<h3 id="6-风险管理中的例子var-模型回测">6. 风险管理中的例子：VaR 模型回测</h3>
+<p>银行每天报告 99% 的日 VaR。如果模型正确，实际损失超过 VaR 的日子（称为例外）应占 1%，250 个交易日里平均 2.5 天。</p>
+<p>回测就是一个假设检验：</p>
+<ul>
+<li>原假设：模型正确，例外的概率是 1%。</li>
+<li>例外天数服从二项分布，均值 2.5，标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>250</mn><mo>×</mo><mn>0.01</mn><mo>×</mo><mn>0.99</mn></mrow></msqrt><mo>=</mo><mn>1.57</mn></mrow><annotation encoding="application/x-tex">\sqrt{250 \times 0.01 \times 0.99} = 1.57</annotation></semantics></math>。</li>
+<li>如果一年里出现了 8 次例外：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>8</mn><mo>−</mo><mn>2.5</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>1.57</mn><mo>=</mo><mn>3.5</mn></mrow><annotation encoding="application/x-tex">z = (8 - 2.5)/1.57 = 3.5</annotation></semantics></math>，远超临界值，拒绝原假设，模型低估了风险。</li>
+</ul>
+<p>两类错误在这里的含义：</p>
+<ul>
+<li>第一类错误：模型其实正确，只是这一年运气不好例外偏多，却被判为不合格。</li>
+<li>第二类错误：模型确实低估了风险，但这一年例外不多，没被发现。</li>
+</ul>
+<p>监管者更担心第二类错误，银行更担心第一类错误。回测的规则（出现几次例外算不合格）就是在两者之间权衡。这部分内容在二级的市场风险里会详细展开。</p>
+<p><strong>用数字看回测规则的权衡</strong>：上面的 z 值用的是正态近似。平均只有 2.5 次例外时，二项分布明显右偏，正态近似比较粗糙，下面直接用二项分布算。假设规则是“250 天里例外达到某个次数就判不合格”，比较两个门槛：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>判不合格的门槛</th>
+<th>模型正确（例外概率 1%）时被错判的概率</th>
+<th>模型低估风险（真实例外概率 2%）时被查出的概率</th>
+<th>真实例外概率 3% 时被查出的概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5 次及以上</td>
+<td>10.8%</td>
+<td>56.1%</td>
+<td>87.2%</td>
+</tr>
+<tr>
+<td>10 次及以上</td>
+<td>0.03%</td>
+<td>3.0%</td>
+<td>22.1%</td>
+</tr>
+</tbody>
+</table></div>
+<p>第二列是第一类错误的概率，后两列是功效。门槛定在 5 次，每 10 家模型正确的银行就有 1 家被冤枉；门槛定在 10 次，几乎不会冤枉，但一个把风险低估了一半的模型（真实例外概率 2%）有 97% 的可能蒙混过关。一年只有 250 个观测值，1% 的事件又很稀少，检验的功效天然不高，这是 VaR 回测的根本难处。巴塞尔的回测框架把 0～4 次例外划为绿区、5～9 次划为黄区、10 次及以上划为红区，分级处理，就是对这个两难的折中。</p>
+<p>正文中 8 次例外的情形，按二项分布算，模型正确时出现 8 次及以上例外的概率约为 0.4%，仍然远小于 5%，结论不变。</p>
+<h3 id="7-统计显著不等于经济显著">7. 统计显著不等于经济显著</h3>
+<p>样本量足够大时，标准误会非常小，任何微小的差异都能在统计上显著。一个策略的日均超额收益是 0.001%，用几十年的数据可能检验出“显著不为 0”，但扣除交易成本后毫无价值。</p>
+<p>反过来，样本量小时，一个确实存在的、有经济意义的效应也可能不显著。所以看到“不显著”时，要问功效够不够；看到“显著”时，要问效应的大小有没有实际意义。</p>
+<h3 id="8-数据挖掘为什么危险">8. 数据挖掘为什么危险</h3>
+<p>研究者试了 100 种交易规则，报告其中表现最好的一种，并说它在 5% 水平下显著。这个结论没有意义：即使 100 种规则全都无效，平均也会有 5 种碰巧显著。</p>
+<p>识别办法是看结论是否在样本外数据上成立，以及研究者一共试了多少种设定。QA 9 的交叉验证和 QA 14 的训练集、验证集、测试集划分，都是为了防止这个问题。</p>
+<h3 id="9-配对数据为什么要减去协方差">9. 配对数据为什么要减去协方差</h3>
+<p>核心概念第 6 节的统计量，其实就是对差值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>i</mi></msub><mo>=</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><msub><mi>Y</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">D_i = X_i - Y_i</annotation></semantics></math> 做一次普通的单样本均值检验。差值的均值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>−</mo><mover><mi>y</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\bar{x} - \bar{y}</annotation></semantics></math>，差值的方差按 <a href="qa04.html">QA 4</a> 的公式展开：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msubsup><mi>σ</mi><mi>X</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mi>Y</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X - Y) = \sigma_X^2 + \sigma_Y^2 - 2\,\mathrm{Cov}(X, Y)</annotation></semantics></math></p>
+<p>再除以 n、开方，就是分母里的标准误。所以这个公式不用单独记：先逐期相减，再套均值检验即可。</p>
+<p><strong>为什么正相关让检验更灵敏</strong>：两组数据如果受同一个因素影响而同涨同跌，相减时这部分共同波动被抵消，剩下的差值很稳定，一点点系统性差距也能看出来。</p>
+<p><strong>用数字看</strong>：比较两路行情源的延迟。在同样的 100 个快照上分别记录延迟，A 路平均比 B 路慢 0.5 毫秒；两路延迟的方差分别为 16 和 9，协方差为 10（单位为毫秒的平方）。协方差大，是因为网络拥堵时两路会一起变慢。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>做法</th>
+<th>差值的方差</th>
+<th>标准误</th>
+<th>t 统计量</th>
+<th>5% 水平下的结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>按配对处理（正确）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mo>+</mo><mn>9</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">16 + 9 - 2 \times 10 = 5</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>5</mn><mi>/</mi><mn>100</mn></mrow></msqrt><mo>=</mo><mn>0.224</mn></mrow><annotation encoding="application/x-tex">\sqrt{5/100} = 0.224</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mi>/</mi><mn>0.224</mn><mo>=</mo><mn>2.24</mn></mrow><annotation encoding="application/x-tex">0.5/0.224 = 2.24</annotation></semantics></math></td>
+<td>拒绝，A 路确实更慢</td>
+</tr>
+<tr>
+<td>当成两组独立数据（错误）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">16 + 9 = 25</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>25</mn><mi>/</mi><mn>100</mn></mrow></msqrt><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\sqrt{25/100} = 0.5</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>1.0</mn></mrow><annotation encoding="application/x-tex">0.5/0.5 = 1.0</annotation></semantics></math></td>
+<td>不能拒绝</td>
+</tr>
+</tbody>
+</table></div>
+<p>同一份数据，忽略配对关系就把一个真实的差别漏掉了。比较两只基金、两个模型、两种算法时，只要它们是在相同的时期或相同的样本上测的，就应当按配对处理。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　均值检验和 p 值</strong></p>
+<p>某策略 50 个月的平均月超额收益为 0.4%，样本标准差为 2%。检验平均超额收益是否不等于 0。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>%</mi></mrow><msqrt><mn>50</mn></msqrt></mfrac><mo>=</mo><mn>0.2828</mn><mi>%</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>t</mi><mo>=</mo><mfrac><mn>0.4</mn><mn>0.2828</mn></mfrac><mo>=</mo><mn>1.414</mn></mrow><annotation encoding="application/x-tex">SE = \frac{2\%}{\sqrt{50}} = 0.2828\%,\quad t = \frac{0.4}{0.2828} = 1.414</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.414</mn><mo>&lt;</mo><mn>1.96</mn></mrow><annotation encoding="application/x-tex">1.414 &lt; 1.96</annotation></semantics></math>，在 5% 水平下不能拒绝原假设。</li>
+<li>双尾 p 值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>2</mn><mo>×</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mn>1.414</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>15.7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 2 \times P(Z &gt; 1.414) = 15.7\%</annotation></semantics></math>。</li>
+<li>95% 置信区间：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.4</mn><mi>%</mi><mo>±</mo><mn>1.96</mn><mo>×</mo><mn>0.2828</mn><mi>%</mi><mo>=</mo><mo stretchy="false" form="prefix">[</mo><mi>−</mi><mn>0.154</mn><mi>%</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0.954</mn><mi>%</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">0.4\% \pm 1.96 \times 0.2828\% = [-0.154\%,\ 0.954\%]</annotation></semantics></math>，包含 0，结论一致。</li>
+</ul>
+<p><strong>例 2　配对的均值之差</strong></p>
+<p>两只基金 36 个月的数据：平均收益之差为 0.5%，月收益方差分别为 16 和 9，协方差为 6.5（单位均为百分数的平方）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>16</mn><mo>+</mo><mn>9</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>6.5</mn><mo>=</mo><mn>12</mn><mo>,</mo><mspace width="1.0em"></mspace><mi>S</mi><mi>E</mi><mo>=</mo><msqrt><mrow><mn>12</mn><mi>/</mi><mn>36</mn></mrow></msqrt><mo>=</mo><mn>0.577</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X - Y) = 16 + 9 - 2 \times 6.5 = 12,\quad SE = \sqrt{12/36} = 0.577\%</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mn>0.5</mn><mn>0.577</mn></mfrac><mo>=</mo><mn>0.866</mn></mrow><annotation encoding="application/x-tex">t = \frac{0.5}{0.577} = 0.866</annotation></semantics></math></p>
+<p>不能拒绝两只基金平均收益相同的原假设。如果错误地忽略协方差，标准误会是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>25</mn><mi>/</mi><mn>36</mn></mrow></msqrt><mo>=</mo><mn>0.833</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sqrt{25/36} = 0.833\%</annotation></semantics></math>，t 值更小。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>单尾和双尾的临界值不同：5% 双尾用 1.96，5% 单尾用 1.645。先看备择假设的方向。</li>
+<li>分母是标准误 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">s/\sqrt{n}</annotation></semantics></math>，不是标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>。</li>
+<li>第一类错误是拒绝了<strong>真</strong>的原假设，第二类错误是没拒绝<strong>假</strong>的原假设，不要记反。</li>
+<li>功效是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">1 - \beta</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">1 - \alpha</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">1 - \alpha</annotation></semantics></math> 是置信水平。</li>
+<li>p 值小说明证据强，不代表效应大。样本量很大时，很小的差异也会显著。</li>
+<li>“不能拒绝”不等于“证明原假设成立”。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 第一类错误是指：</p>
+<ul>
+<li>A. 原假设为假时没有拒绝它</li>
+<li>B. 原假设为真时拒绝了它</li>
+<li>C. 备择假设为真时拒绝了原假设</li>
+<li>D. 检验统计量小于临界值</li>
+</ul>
+<p><strong>2.</strong> 基于 100 个观测值，样本均值为 1.2%，样本标准差为 5%。检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><mi>μ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_0: \mu = 0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>1</mn></msub><mo>:</mo><mi>μ</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_1: \mu \ne 0</annotation></semantics></math>。以下哪项正确？</p>
+<ul>
+<li>A. t 统计量为 0.24，在 5% 水平下不能拒绝</li>
+<li>B. t 统计量为 2.4，在 5% 和 1% 水平下都拒绝</li>
+<li>C. t 统计量为 2.4，在 5% 水平下拒绝，在 1% 水平下不能拒绝</li>
+<li>D. t 统计量为 2.4，在 5% 和 1% 水平下都不能拒绝</li>
+</ul>
+<p><strong>3.</strong> 检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><mi>μ</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_0: \mu \le 0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>1</mn></msub><mo>:</mo><mi>μ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_1: \mu &gt; 0</annotation></semantics></math>，大样本下 t 统计量为 1.80。在 5% 显著性水平下：</p>
+<ul>
+<li>A. 拒绝原假设，因为 1.80 &gt; 1.645</li>
+<li>B. 不能拒绝原假设，因为 1.80 &lt; 1.96</li>
+<li>C. 拒绝原假设，因为 1.80 &gt; 1.28</li>
+<li>D. 不能拒绝原假设，因为 1.80 &lt; 2.326</li>
+</ul>
+<p><strong>4.</strong> 样本量不变，把显著性水平从 1% 提高到 5%，会导致：</p>
+<ul>
+<li>A. 第一类错误概率下降，功效下降</li>
+<li>B. 第一类错误概率上升，第二类错误概率上升</li>
+<li>C. 第一类错误概率上升，功效上升</li>
+<li>D. 两类错误的概率都不变</li>
+</ul>
+<p><strong>5.</strong> 64 个观测值的样本均值为 6%，样本标准差为 8%。总体均值的 95% 置信区间最接近：</p>
+<ul>
+<li>A. [4.04%，7.96%]</li>
+<li>B. [4.36%，7.65%]</li>
+<li>C. [−9.68%，21.68%]</li>
+<li>D. [5.76%，6.25%]</li>
+</ul>
+<p><strong>6.</strong> 一位分析师回测了 20 个互不相关的交易策略，每个都在 5% 的显著性水平下检验。假设这些策略实际上都没有超额收益，至少有一个策略显示“显著”的概率最接近：</p>
+<ul>
+<li>A. 5%</li>
+<li>B. 36%</li>
+<li>C. 64%</li>
+<li>D. 100%</li>
+</ul>
+<p><strong>7.</strong> 16 个观测值的样本均值为 2%，样本标准差为 4%，总体服从正态分布。检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><mi>μ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_0: \mu = 0</annotation></semantics></math>，双尾，5% 显著性水平。自由度为 15 的 t 分布对应的临界值为 2.131。以下哪项正确？</p>
+<ul>
+<li>A. t 统计量为 2.0，拒绝原假设，因为 2.0 &gt; 1.96</li>
+<li>B. t 统计量为 2.0，不能拒绝原假设，因为 2.0 &lt; 2.131</li>
+<li>C. t 统计量为 0.5，不能拒绝原假设</li>
+<li>D. t 统计量为 8.0，拒绝原假设</li>
+</ul>
+<p><strong>8.</strong> 某双尾检验的 p 值为 0.03。以下哪项正确？</p>
+<ul>
+<li>A. 在 5% 和 1% 水平下都拒绝原假设</li>
+<li>B. 在 5% 水平下拒绝，在 1% 水平下不能拒绝</li>
+<li>C. 在 5% 水平下不能拒绝，在 1% 水平下拒绝</li>
+<li>D. 原假设为真的概率是 3%</li>
+</ul>
+<p><strong>9.</strong> 监管机构对银行的 VaR 模型做回测，原假设是“模型正确”。银行的模型实际上是正确的，但因为当年例外次数偏多而被判定为不合格。这属于：</p>
+<ul>
+<li>A. 第一类错误</li>
+<li>B. 第二类错误</li>
+<li>C. 检验的功效</li>
+<li>D. p 值</li>
+</ul>
+<p><strong>10.</strong> 总体均值的 95% 置信区间为 [−0.2%，1.8%]。以下哪项正确？</p>
+<ul>
+<li>A. 样本均值为 1.0%，在 5% 水平下拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\mu = 0</annotation></semantics></math></li>
+<li>B. 样本均值为 0.8%，在 5% 水平下不能拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\mu = 0</annotation></semantics></math></li>
+<li>C. 样本均值为 0.8%，在 5% 水平下拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\mu = 0</annotation></semantics></math></li>
+<li>D. 样本均值为 1.0%，在 5% 水平下不能拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\mu = 0</annotation></semantics></math></li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> 第一类错误是“弃真”。A 是第二类错误。</p>
+<p><strong>2. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>5</mn><mi>%</mi><mi>/</mi><msqrt><mn>100</mn></msqrt><mo>=</mo><mn>0.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">SE = 5\% / \sqrt{100} = 0.5\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>1.2</mn><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>2.4</mn></mrow><annotation encoding="application/x-tex">t = 1.2 / 0.5 = 2.4</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.4</mn><mo>&gt;</mo><mn>1.96</mn></mrow><annotation encoding="application/x-tex">2.4 &gt; 1.96</annotation></semantics></math> 但 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.4</mn><mo>&lt;</mo><mn>2.576</mn></mrow><annotation encoding="application/x-tex">2.4 &lt; 2.576</annotation></semantics></math>。双尾 p 值约为 1.64%，介于 1% 和 5% 之间。</p>
+<p><strong>3. A。</strong> 单尾 5% 的临界值是 1.645。B 误用了双尾临界值。</p>
+<p><strong>4. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 上升，拒绝域变大，更容易拒绝，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 下降，功效 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">1-\beta</annotation></semantics></math> 上升。</p>
+<p><strong>5. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>8</mn><mi>%</mi><mi>/</mi><msqrt><mn>64</mn></msqrt><mo>=</mo><mn>1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">SE = 8\% / \sqrt{64} = 1\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>%</mi><mo>±</mo><mn>1.96</mn><mo>×</mo><mn>1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6\% \pm 1.96 \times 1\%</annotation></semantics></math>。B 用的是 1.645，C 忘了除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>n</mi></msqrt><annotation encoding="application/x-tex">\sqrt{n}</annotation></semantics></math>。</p>
+<p><strong>6. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>0.95</mn><mn>20</mn></msup><mo>=</mo><mn>64.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - 0.95^{20} = 64.2\%</annotation></semantics></math>。</p>
+<p><strong>7. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mn>4</mn><mi>%</mi><mi>/</mi><msqrt><mn>16</mn></msqrt><mo>=</mo><mn>1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">SE = 4\%/\sqrt{16} = 1\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>2.0</mn></mrow><annotation encoding="application/x-tex">t = 2.0</annotation></semantics></math>。小样本要用 t 分布的临界值 2.131，不能用 1.96。</p>
+<p><strong>8. B。</strong> p 值小于 5%、大于 1%。D 是对 p 值的常见误解。</p>
+<p><strong>9. A。</strong> 拒绝了一个为真的原假设，是第一类错误。</p>
+<p><strong>10. B。</strong> 置信区间关于样本均值对称，中点是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.2</mn><mi>%</mi><mo>+</mo><mn>1.8</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mn>0.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(-0.2\% + 1.8\%)/2 = 0.8\%</annotation></semantics></math>；区间包含 0，所以不能拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\mu = 0</annotation></semantics></math>。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa05.html">上一章：QA 5　样本矩</a><a class="next" href="qa07.html">下一章：QA 7　线性回归</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

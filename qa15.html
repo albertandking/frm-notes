@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 15　机器学习与预测（Machine Learning and Prediction）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa15.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html" class="current" aria-current="page">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-15-机器学习与预测machine-learning-and-prediction">QA 15　机器学习与预测（Machine Learning and Prediction）</h1>
+<p>建议用时：4.5 小时（读讲义 170 分钟，做题 100 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>正则化：岭回归、LASSO、弹性网络。</li>
+<li>逻辑回归（logistic regression）。</li>
+<li>决策树，以及熵、基尼系数、信息增益的计算。</li>
+<li>集成学习：装袋法、随机森林、提升法。</li>
+<li>K 近邻、支持向量机、神经网络的基本原理。</li>
+<li>模型评估：混淆矩阵及其指标、ROC 曲线。</li>
+</ol>
+<p>考试重点是岭回归和 LASSO 的区别、逻辑回归的概率计算、混淆矩阵各指标的计算，以及信息增益的计算。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：上一章讲机器学习的一般框架，这一章讲有监督学习的具体方法：用一批带标签的数据建一个模型，给新的观测预测标签，再评价它预测得好不好。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>特征太多，线性回归过拟合，怎么办</td>
+<td>正则化（第 1 节）</td>
+</tr>
+<tr>
+<td>标签只有“是”和“否”，怎么建模</td>
+<td>逻辑回归（第 2 节）</td>
+</tr>
+<tr>
+<td>不想假设线性关系，还有哪些方法</td>
+<td>决策树（第 3 节）和把很多棵树组合起来的集成学习（第 4 节）；K 近邻（第 5 节）；支持向量机（第 6 节）；神经网络（第 7 节）</td>
+</tr>
+<tr>
+<td>模型预测得好不好，怎么衡量</td>
+<td>模型评估（第 8 节）</td>
+</tr>
+</tbody>
+</table></div>
+<p>读每一种方法时抓住三件事：拿什么当输入，输出什么，靠什么原则做决定。</p>
+<h3 id="1-正则化regularization">1. 正则化（regularization）</h3>
+<p>特征很多时，OLS 容易过拟合。正则化在 OLS 的目标函数（残差平方和）上加一个惩罚项，把系数往 0 的方向压缩。</p>
+<p><strong>它在回答什么</strong>：OLS 为了把训练数据拟合得尽量好，会给一些特征很大的系数去迎合噪声。正则化给系数“定价”：系数每大一点都要付出代价，只有确实能改善拟合的特征才值得给大的系数。</p>
+<p><strong>输入、输出和原则</strong></p>
+<ul>
+<li>输入：与线性回归相同，特征要先标准化。</li>
+<li>输出：一组回归系数，比 OLS 的小。</li>
+<li>原则：让“残差平方和 + 惩罚项”最小。前一项要求拟合得好，后一项要求系数小，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 是两者之间的兑换比率。</li>
+</ul>
+<p><strong>小例子</strong>：两个系数是 3 和 −4，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.1</annotation></semantics></math>。岭回归的惩罚是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.1</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>9</mn><mo>+</mo><mn>16</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2.5</mn></mrow><annotation encoding="application/x-tex">0.1 \times (9 + 16) = 2.5</annotation></semantics></math>，LASSO 的惩罚是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.1</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.7</mn></mrow><annotation encoding="application/x-tex">0.1 \times (3 + 4) = 0.7</annotation></semantics></math>。两者都在度量“系数总共有多大”，一个用平方，一个用绝对值。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>惩罚项</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>岭回归（ridge）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>∑</mo><msubsup><mi>β</mi><mi>j</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\lambda \sum \beta_j^2</annotation></semantics></math>（L2）</td>
+<td>系数整体变小，但<strong>不会</strong>正好等于 0</td>
+</tr>
+<tr>
+<td>LASSO</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>∑</mo><mo stretchy="false" form="prefix">|</mo><msub><mi>β</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">\lambda \sum \lvert \beta_j \rvert</annotation></semantics></math>（L1）</td>
+<td>一部分系数<strong>正好等于 0</strong>，起到特征选择的作用</td>
+</tr>
+<tr>
+<td>弹性网络（elastic net）</td>
+<td>两种惩罚的组合</td>
+<td>兼有两者的特点</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 是超参数，越大惩罚越重、模型越简单；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\lambda = 0</annotation></semantics></math> 时就是 OLS。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 用验证集或交叉验证来选。</li>
+<li>正则化之前必须先把特征标准化，否则惩罚对量纲不同的特征不公平。</li>
+<li>岭回归适合特征之间高度相关的情形；LASSO 适合只有少数特征真正有用的情形，结果更容易解释。</li>
+<li>正则化是用少量的偏差换取方差的明显下降。</li>
+</ul>
+<p>最后一条的意思：系数压小之后，对训练数据拟合得差一点，但换一批数据时结果稳定得多，偏差和方差的含义见 <a href="qa14.html">QA 14</a> 第 6 节。为什么 LASSO 能把系数压到 0 而岭回归不能，见“深入理解”第 3 节。</p>
+<h3 id="2-逻辑回归">2. 逻辑回归</h3>
+<p>用于<strong>分类</strong>问题，目标变量是 0 或 1（如是否违约）。先算线性组合 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>α</mi><mo>+</mo><msub><mi>β</mi><mn>1</mn></msub><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><mi>…</mi><mo>+</mo><msub><mi>β</mi><mi>k</mi></msub><msub><mi>x</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">y = \alpha + \beta_1 x_1 + \dots + \beta_k x_k</annotation></semantics></math>，再用 sigmoid 函数把它变成概率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">目标</mtext><mo>=</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>y</mi></mrow></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(\text{目标} = 1) = \frac{1}{1 + e^{-y}}</annotation></semantics></math></p>
+<p><strong>它在回答什么</strong>：标签只有“是”和“否”时，一个观测属于“是”的概率有多大。思路像信用评分卡：先按各项特征打一个总分，再把总分换算成概率。</p>
+<p><strong>输入、输出和原则</strong></p>
+<ul>
+<li>输入：一组特征，以及取值为 0 或 1 的标签。</li>
+<li>输出：一个 0 到 1 之间的概率；再配上一个阈值，就变成“是”或“否”的判断。</li>
+<li>原则：系数取“让手头这批数据的实际结果出现的可能性最大”的那一组，这就是下面说的最大似然法。</li>
+</ul>
+<p><strong>怎么读这个公式</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 是总分，可以是任何实数。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 越大，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>y</mi></mrow></msup><annotation encoding="application/x-tex">e^{-y}</annotation></semantics></math> 越接近 0，概率越接近 1；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 越负，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>y</mi></mrow></msup><annotation encoding="application/x-tex">e^{-y}</annotation></semantics></math> 越大，概率越接近 0。</p>
+<p><strong>小例子</strong>：三个借款人的总分 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 分别是 −3、0、3。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>总分 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math></th>
+<th>−3</th>
+<th>0</th>
+<th>3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>概率</td>
+<td>4.7%</td>
+<td>50%</td>
+<td>95.3%</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>输出在 0 和 1 之间；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y = 0</annotation></semantics></math> 时概率为 50%。</li>
+<li>用最大似然法（maximum likelihood）估计，不用 OLS。</li>
+<li>设定一个阈值（如 0.5），概率高于阈值就预测为 1。阈值不一定取 0.5，要权衡两类错误的代价。</li>
+<li>为什么不直接用线性回归：线性回归的预测值可能小于 0 或大于 1，不能解释为概率。</li>
+</ul>
+<p>公式的来历、系数怎样解释、最大似然法的算例，见“深入理解”第 4 节；阈值的影响见“深入理解”第 5 节；计算见例 1。</p>
+<h3 id="3-决策树decision-tree">3. 决策树（decision tree）</h3>
+<p>通过一系列“是/否”问题把数据逐层划分，最后在叶节点给出预测。优点是直观、容易解释；缺点是容易过拟合。</p>
+<p><strong>它在回答什么</strong>：像信贷员照着清单审批。先问“负债率高于 50% 吗”，高的走一边、低的走另一边；每一边再问下一个问题，问到头给结论。决策树要解决的是先问哪个问题、后问哪个问题。</p>
+<p><strong>输入、输出和原则</strong></p>
+<ul>
+<li>输入：一组特征和标签（标签是类别或数值都可以）。</li>
+<li>输出：一棵由问题组成的树。新的观测顺着答案往下走，落到哪个叶节点，就按那里训练数据的多数类别来预测（标签是数值时取平均）。</li>
+<li>原则：每一步都挑“问完之后两边各自最纯”的那个问题。</li>
+</ul>
+<p>每一步选择哪个特征来划分，标准是让划分后的节点尽量“纯”。两种不纯度的度量（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>i</mi></msub><annotation encoding="application/x-tex">p_i</annotation></semantics></math> 是节点中第 i 类的比例）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">熵（entropy）</mtext><mo>=</mo><mi>−</mi><mo>∑</mo><msub><mi>p</mi><mi>i</mi></msub><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><msub><mi>p</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\text{熵（entropy）} = -\sum p_i \log_2 p_i</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">基尼系数（Gini）</mtext><mo>=</mo><mn>1</mn><mo>−</mo><mo>∑</mo><msubsup><mi>p</mi><mi>i</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\text{基尼系数（Gini）} = 1 - \sum p_i^2</annotation></semantics></math></p>
+<ul>
+<li>节点完全纯（只有一类）时两者都是 0。</li>
+<li>两类各占一半时最不纯：熵为 1，基尼系数为 0.5。</li>
+</ul>
+<p><strong>怎么读这两个公式</strong>：两个公式都给“一个节点里各类混杂的程度”打分，分数越高越混杂。</p>
+<p><strong>小例子</strong>：一个节点里有 4 笔贷款，1 笔违约、3 笔未违约，占比是 0.25 和 0.75。</p>
+<ul>
+<li>基尼系数：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>0.25</mn><mn>2</mn></msup><mo>−</mo><msup><mn>0.75</mn><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.0625</mn><mo>−</mo><mn>0.5625</mn><mo>=</mo><mn>0.375</mn></mrow><annotation encoding="application/x-tex">1 - 0.25^2 - 0.75^2 = 1 - 0.0625 - 0.5625 = 0.375</annotation></semantics></math></li>
+<li>熵：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo stretchy="false" form="prefix">(</mo><mn>0.25</mn><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mn>0.25</mn><mo>+</mo><mn>0.75</mn><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mn>0.75</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.811</mn></mrow><annotation encoding="application/x-tex">-(0.25 \log_2 0.25 + 0.75 \log_2 0.75) = 0.811</annotation></semantics></math></li>
+</ul>
+<p>两种度量的含义见“深入理解”第 6 节。</p>
+<p><strong>信息增益</strong>（information gain）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">信息增益</mtext><mo>=</mo><mtext mathvariant="normal">划分前的熵</mtext><mo>−</mo><mtext mathvariant="normal">划分后各子节点熵的加权平均</mtext></mrow><annotation encoding="application/x-tex">\text{信息增益} = \text{划分前的熵} - \text{划分后各子节点熵的加权平均}</annotation></semantics></math></p>
+<p>权重是各子节点的样本占比。每一步选信息增益最大的特征。</p>
+<p><strong>怎么读这个公式</strong>：信息增益是“问了这个问题之后，混杂程度下降了多少”。下降得越多，说明这个问题越有用。</p>
+<p><strong>小例子</strong>：一个节点里有 8 笔贷款，4 笔违约、4 笔未违约，熵是 1。</p>
+<ul>
+<li>问题甲把它分成两组，一组 4 笔全部违约，另一组 4 笔全部未违约。子节点的熵都是 0，信息增益是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>0</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1 - 0 = 1</annotation></semantics></math>。</li>
+<li>问题乙分出的两组仍然各是 2 笔违约、2 笔未违约。子节点的熵都是 1，信息增益是 0，等于白问。</li>
+</ul>
+<p>算法选问题甲。需要算加权平均的情形见例 2，树怎样一层层长出来见“深入理解”第 6 节。</p>
+<p>防止过拟合的办法：限制树的深度、限制叶节点的最少样本数、剪枝（pruning）。</p>
+<h3 id="4-集成学习ensemble-learning">4. 集成学习（ensemble learning）</h3>
+<p>把很多个模型组合起来，效果通常比单个模型好。</p>
+<p><strong>它在回答什么</strong>：单棵决策树很不稳定，训练数据稍有变化，长出来的树就可能大不一样。办法是多建一些模型，把它们的意见合起来，合的办法有两种。</p>
+<ul>
+<li>装袋法和随机森林像请很多位评委各自独立打分再取平均，前提是评委们的看法不能如出一辙，随机森林多做的那一步就是让各棵树彼此不同。</li>
+<li>提升法像一轮一轮地订正错题：后一个模型专门对付前面的模型做错的部分。</li>
+</ul>
+<p><strong>输入、输出和原则</strong></p>
+<ul>
+<li>输入：与决策树相同。</li>
+<li>输出：很多棵树合起来的预测，分类时投票，预测数值时取平均；提升法是把各个模型的结果依次相加。</li>
+<li>原则：各个模型的误差在组合时相互抵消，或者被后面的模型逐步修正。</li>
+</ul>
+<p><strong>小例子</strong>：5 棵树里 3 棵判违约、2 棵判未违约，集成的预测是违约。预测损失率时 3 棵树给出 10%、20%、30%，集成的预测是 20%。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>做法</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>装袋法（bagging）</td>
+<td>用自助法从训练集抽出很多个样本，各训练一棵树，结果取平均或投票</td>
+<td>并行训练，主要降低方差</td>
+</tr>
+<tr>
+<td>随机森林（random forest）</td>
+<td>在装袋法的基础上，每次划分只从随机抽取的一部分特征中选择</td>
+<td>降低各棵树之间的相关性，效果比装袋法更好</td>
+</tr>
+<tr>
+<td>提升法（boosting）</td>
+<td>按顺序训练，每个新模型重点修正前面模型的错误</td>
+<td>串行训练，主要降低偏差；例子有 AdaBoost 和梯度提升</td>
+</tr>
+</tbody>
+</table></div>
+<p>代价是失去了单棵决策树的可解释性。</p>
+<p>表中的自助法就是 <a href="qa13.html">QA 13</a> 讲的有放回抽样。平均为什么能降低方差、提升法的小例子，见“深入理解”第 7 节。</p>
+<h3 id="5-k-近邻k-nearest-neighborsknn">5. K 近邻（K-nearest neighbors，KNN）</h3>
+<p>对一个新的观测，找到训练集中离它最近的 K 个点：分类问题取多数类别，回归问题取平均值。</p>
+<p><strong>它在回答什么</strong>：不建方程，直接参照最像的先例。要判断一个新借款人会不会违约，就在历史借款人里找出与他最相似的几个，看他们后来怎么样。</p>
+<p><strong>输入、输出和原则</strong></p>
+<ul>
+<li>输入：带标签的训练数据、一个新的观测，以及人事先定好的邻居个数 K。</li>
+<li>输出：新观测的类别，或者一个数值。</li>
+<li>原则：相似的观测结果也相似。“相似”用距离来衡量，距离的算法见 <a href="qa14.html">QA 14</a> 第 5 节。</li>
+</ul>
+<p>其他特点：</p>
+<ul>
+<li>没有显式的训练过程，称为惰性学习（lazy learner）。</li>
+<li>K 太小容易过拟合，K 太大容易欠拟合。</li>
+<li>依赖距离，特征必须先缩放。</li>
+<li>注意与 K 均值的区别：KNN 是有监督学习，K 均值是无监督学习。</li>
+</ul>
+<p><strong>怎样理解“惰性学习”</strong>：逻辑回归要先估计系数，决策树要先长出一棵树。KNN 没有这一步，它的“模型”就是训练数据本身，新观测来了才去算距离、找邻居。算例见“深入理解”第 8 节。</p>
+<h3 id="6-支持向量机support-vector-machinesvm">6. 支持向量机（support vector machine，SVM）</h3>
+<p>寻找一条把两类数据分开的边界，并使边界到两类中最近的点的间隔（margin）最大。</p>
+<p><strong>它在回答什么</strong>：能把两类数据分开的线往往有很多条，选哪一条。可以想成在两片房子之间修路，路修得越宽越好：路的中线是边界，中线到路边的距离是间隔，紧贴路边的房子是支持向量。</p>
+<p><strong>输入、输出和原则</strong></p>
+<ul>
+<li>输入：一组特征，以及分成两类的标签。</li>
+<li>输出：一条边界（两个特征时是一条直线）。新的观测落在边界的哪一侧，就判为哪一类。</li>
+<li>原则：在所有能把两类分开的边界里，选间隔最大的那条。</li>
+</ul>
+<p>两个常考的术语：</p>
+<ul>
+<li>离边界最近、决定边界位置的那些点称为支持向量。</li>
+<li>数据线性不可分时，可以用核函数（kernel）把数据映射到高维空间再划分。</li>
+</ul>
+<p>“线性不可分”指画不出一条直线把两类完全分开。数字例子见“深入理解”第 11 节。</p>
+<h3 id="7-神经网络neural-network">7. 神经网络（neural network）</h3>
+<p><strong>它在回答什么</strong>：特征和标签之间的关系复杂到写不出函数形式时，用很多个简单的计算单元（神经元）一层接一层地连起来，让模型自己把关系拟合出来。</p>
+<p><strong>输入、输出和原则</strong></p>
+<ul>
+<li>输入：一组特征，从输入层进入。</li>
+<li>输出：输出层给出一个数值，或者属于某一类的概率。</li>
+<li>原则：先随便给一组权重，看预测与实际差多少（损失），再一点点调整权重让损失变小，反复很多轮。</li>
+</ul>
+<p><strong>下面几条里的术语</strong>：权重相当于回归系数，偏置相当于截距；损失函数衡量预测与实际差多少；梯度是损失随某个权重变化的斜率，指出这个权重该往大调还是往小调。</p>
+<ul>
+<li>结构：输入层、一个或多个隐藏层、输出层。每个节点把上一层的输出加权求和，加上偏置，再经过激活函数（activation function，如 sigmoid、ReLU）得到输出。</li>
+<li>激活函数引入非线性，使网络能拟合复杂的关系；隐藏层很多的网络称为深度学习。</li>
+<li>训练：用梯度下降法（gradient descent）最小化损失函数，用反向传播（backpropagation）计算梯度。</li>
+<li>学习率（learning rate）控制每一步调整的幅度：太小收敛慢，太大可能在最优点附近来回振荡甚至发散。</li>
+<li>参数很多，容易过拟合。常用办法是提前停止（early stopping）：验证集误差开始上升时就停止训练。</li>
+<li>缺点：可解释性差，需要大量数据。</li>
+</ul>
+<p><strong>小例子</strong>（参数为什么多）：3 个输入、一个有 4 个节点的隐藏层、1 个输出的小网络，有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">3 \times 4 + 4 = 16</annotation></semantics></math> 个权重和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">4 + 1 = 5</annotation></semantics></math> 个偏置，共 21 个参数；同样 3 个特征的线性回归只有 4 个。</p>
+<p>一个神经元的算例、梯度下降和学习率的算例，见“深入理解”第 9 节。</p>
+<h3 id="8-模型评估">8. 模型评估</h3>
+<p><strong>它在回答什么</strong>：模型预测得好不好。预测数值时，看预测值偏离实际值多远；预测类别时，还要看错的是哪一种，因为漏掉一个违约者和错拒一个好客户的代价不一样。</p>
+<p><strong>数值预测</strong>：均方根误差</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>M</mi><mi>S</mi><mi>E</mi><mo>=</mo><msqrt><mrow><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mover><mi>y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo>−</mo><msub><mi>y</mi><mi>i</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">RMSE = \sqrt{\frac{1}{n}\sum (\hat{y}_i - y_i)^2}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：从里往外读。误差先平方，正负不会相互抵消；再取平均；最后开方，单位还原成与标签相同。例如两个误差是 3 和 −4，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>M</mi><mi>S</mi><mi>E</mi><mo>=</mo><msqrt><mrow><mo stretchy="false" form="prefix">(</mo><mn>9</mn><mo>+</mo><mn>16</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow></msqrt><mo>=</mo><mn>3.54</mn></mrow><annotation encoding="application/x-tex">RMSE = \sqrt{(9 + 16)/2} = 3.54</annotation></semantics></math>。</p>
+<p><strong>分类预测</strong>：混淆矩阵（confusion matrix）</p>
+<p><strong>怎么读这张表</strong>：四个名字里，后一个字“正”或“负”是模型<strong>预测</strong>成了什么，前一个字“真”或“假”是这个预测对不对。假正例是预测为正但错了，即误报；假负例是预测为负但错了，即漏报。“正”指要找出来的那一类，如违约。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>预测为正</th>
+<th>预测为负</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>实际为正</td>
+<td>真正例 TP</td>
+<td>假负例 FN</td>
+</tr>
+<tr>
+<td>实际为负</td>
+<td>假正例 FP</td>
+<td>真负例 TN</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>公式</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>准确率（accuracy）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>T</mi><mi>P</mi><mo>+</mo><mi>T</mi><mi>N</mi></mrow><mtext mathvariant="normal">总数</mtext></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{TP + TN}{\text{总数}}</annotation></semantics></math></td>
+<td>预测正确的比例</td>
+</tr>
+<tr>
+<td>精确率（precision）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>T</mi><mi>P</mi></mrow><mrow><mi>T</mi><mi>P</mi><mo>+</mo><mi>F</mi><mi>P</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{TP}{TP + FP}</annotation></semantics></math></td>
+<td>预测为正的里面，真正为正的比例</td>
+</tr>
+<tr>
+<td>召回率（recall）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>T</mi><mi>P</mi></mrow><mrow><mi>T</mi><mi>P</mi><mo>+</mo><mi>F</mi><mi>N</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{TP}{TP + FN}</annotation></semantics></math></td>
+<td>实际为正的里面，被找出来的比例，也叫真正例率</td>
+</tr>
+<tr>
+<td>假正例率（FPR）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>F</mi><mi>P</mi></mrow><mrow><mi>F</mi><mi>P</mi><mo>+</mo><mi>T</mi><mi>N</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{FP}{FP + TN}</annotation></semantics></math></td>
+<td>实际为负的里面，被误判为正的比例</td>
+</tr>
+<tr>
+<td>错误率（error rate）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mtext mathvariant="normal">准确率</mtext></mrow><annotation encoding="application/x-tex">1 - \text{准确率}</annotation></semantics></math></td>
+<td>预测错误的比例</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>小例子</strong>：100 笔贷款，实际违约 10 笔。模型报了 16 笔违约，其中 8 笔确实违约。于是 TP = 8，FP = 8（报了违约但没违约），FN = 2（违约了但没报出来），TN = 82。</p>
+<ul>
+<li>准确率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>8</mn><mo>+</mo><mn>82</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>100</mn><mo>=</mo><mn>90</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(8 + 82)/100 = 90\%</annotation></semantics></math></li>
+<li>精确率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>/</mi><mn>16</mn><mo>=</mo><mn>50</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">8/16 = 50\%</annotation></semantics></math></li>
+<li>召回率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>/</mi><mn>10</mn><mo>=</mo><mn>80</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">8/10 = 80\%</annotation></semantics></math></li>
+<li>假正例率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>/</mi><mn>90</mn><mo>=</mo><mn>8.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">8/90 = 8.9\%</annotation></semantics></math></li>
+</ul>
+<p>另一组数字见例 3。</p>
+<ul>
+<li>两类样本数量悬殊时准确率有误导性：违约率只有 2% 时，全部预测为“不违约”也有 98% 的准确率。</li>
+<li>精确率和召回率此消彼长：降低阈值会找出更多正例（召回率上升），但误报也增加（精确率下降）。</li>
+</ul>
+<p><strong>ROC 曲线</strong>：让阈值从高到低变化，以假正例率为横轴、真正例率为纵轴画出的曲线。</p>
+<p><strong>怎么读这条曲线</strong>：上面的指标换一个阈值就全变了，ROC 曲线把所有阈值下的结果画在一张图上。纵轴是抓到了多少正例，是好处；横轴是误报了多少负例，是代价。曲线越往左上角鼓，模型越好。</p>
+<ul>
+<li>曲线下面积（AUC）衡量模型的区分能力：1 是完美，0.5 相当于随机猜测。</li>
+<li>AUC 不依赖于某个具体的阈值。</li>
+</ul>
+<p>阈值怎样改变各项指标，见“深入理解”第 5 节；ROC 曲线怎么画、AUC 的含义、各指标适用的场合，见“深入理解”第 10 节。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-这一章的方法怎么分类">1. 这一章的方法怎么分类</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>任务</th>
+<th>目标变量</th>
+<th>本章的方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>回归（预测数值）</td>
+<td>连续的数，如损失金额</td>
+<td>线性回归、岭回归、LASSO、决策树、KNN、神经网络</td>
+</tr>
+<tr>
+<td>分类（预测类别）</td>
+<td>类别，如违约或不违约</td>
+<td>逻辑回归、决策树、随机森林、KNN、支持向量机、神经网络</td>
+</tr>
+</tbody>
+</table></div>
+<p>很多方法两种任务都能做。风险管理里最常见的是分类：会不会违约、是不是欺诈、评级会不会下调。</p>
+<p>选方法时的基本权衡是预测能力与可解释性。逻辑回归和单棵决策树容易解释，监管和业务部门容易接受；随机森林、梯度提升、神经网络通常预测更准，但很难说清为什么给出某个结果。信用审批这类需要向客户和监管解释理由的场景，可解释性往往是硬要求。</p>
+<h3 id="2-分类变量怎么放进模型">2. 分类变量怎么放进模型</h3>
+<p>模型只能处理数字。行业、地区、评级这类分类变量（categorical variable）要先编码。</p>
+<ul>
+<li><strong>有顺序的类别</strong>（如评级 AAA、AA、A）：可以直接映射成 1、2、3 这样的数字。</li>
+<li><strong>没有顺序的类别</strong>（如行业）：不能映射成 1、2、3，否则模型会误以为行业 3 “大于”行业 1。要用独热编码（one-hot encoding）：每个类别生成一个 0/1 变量。</li>
+</ul>
+<p>例：地区有华东、华南、华北三类。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>观测</th>
+<th>地区</th>
+<th>华东</th>
+<th>华南</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>华东</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2</td>
+<td>华南</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>华北</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>模型里有截距时，m 个类别只放 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m - 1</annotation></semantics></math> 个虚拟变量，被省略的那个类别（这里是华北）作为基准。放满 m 个会造成完全共线性，这就是 QA 11 讲过的虚拟变量陷阱。</p>
+<h3 id="3-正则化的直观理解">3. 正则化的直观理解</h3>
+<p>OLS 只有一个目标：让残差平方和最小。特征一多，它会用很大的正负系数相互抵消来迎合训练数据里的噪声。正则化在目标里加了一项“系数不要太大”的约束：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">岭回归：</mtext><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover><mi>y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mi>λ</mi><mo>∑</mo><msubsup><mi>β</mi><mi>j</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\text{岭回归：}\min \sum (y_i - \hat{y}_i)^2 + \lambda\sum \beta_j^2</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">LASSO：</mtext><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover><mi>y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mi>λ</mi><mo>∑</mo><mo stretchy="false" form="prefix">|</mo><msub><mi>β</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">\text{LASSO：}\min \sum (y_i - \hat{y}_i)^2 + \lambda\sum \lvert \beta_j \rvert</annotation></semantics></math></p>
+<p>模型要在“拟合得好”和“系数小”之间折中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 决定折中的位置。</p>
+<p><strong>为什么 LASSO 能把系数压到 0，岭回归不能</strong>：岭回归的惩罚是平方，系数越小，再缩小一点能省下的惩罚就越少，接近 0 时几乎没有继续缩小的动力，所以只会趋近于 0。LASSO 的惩罚是绝对值，不管系数多小，每缩小一个单位省下的惩罚都一样多，于是对那些贡献不大的特征，干脆缩到 0 更划算。</p>
+<p>示意（数值仅用于说明规律）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>特征</th>
+<th>OLS 系数</th>
+<th>岭回归</th>
+<th>LASSO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math></td>
+<td>0.80</td>
+<td>0.60</td>
+<td>0.55</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mn>2</mn></msub><annotation encoding="application/x-tex">x_2</annotation></semantics></math></td>
+<td>0.05</td>
+<td>0.04</td>
+<td>0</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mn>3</mn></msub><annotation encoding="application/x-tex">x_3</annotation></semantics></math></td>
+<td>−0.40</td>
+<td>−0.30</td>
+<td>−0.15</td>
+</tr>
+</tbody>
+</table></div>
+<p>岭回归把所有系数按比例缩小，LASSO 直接剔除了不重要的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mn>2</mn></msub><annotation encoding="application/x-tex">x_2</annotation></semantics></math>。</p>
+<p><strong>用最简单的情形算一遍</strong>：假设各特征已经标准化、互不相关，并且每个特征的平方和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sum x^2 = 1</annotation></semantics></math>。这时每个系数可以单独求解：把系数从 OLS 的估计值 b 改成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>，残差平方和恰好增加 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>β</mi><mo>−</mo><mi>b</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(\beta - b)^2</annotation></semantics></math>。于是对每个系数，要最小化的是“拟合的损失 + 惩罚”：</p>
+<ul>
+<li>岭回归：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>β</mi><mo>−</mo><mi>b</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mi>λ</mi><msup><mi>β</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(\beta - b)^2 + \lambda\beta^2</annotation></semantics></math>。对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 求导并令其为 0，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><mi>β</mi><mo>−</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>2</mn><mi>λ</mi><mi>β</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2(\beta - b) + 2\lambda\beta = 0</annotation></semantics></math>，解得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mi>b</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\beta = b/(1 + \lambda)</annotation></semantics></math>。每个系数都除以同一个数，按比例缩小，只要 b 不是 0，结果就不是 0。</li>
+<li>LASSO：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>β</mi><mo>−</mo><mi>b</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mi>λ</mi><mo stretchy="false" form="prefix">|</mo><mi>β</mi><mo stretchy="false" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">(\beta - b)^2 + \lambda\lvert\beta\rvert</annotation></semantics></math>。b 为正时求导得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><mi>β</mi><mo>−</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>λ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2(\beta - b) + \lambda = 0</annotation></semantics></math>，解得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mi>b</mi><mo>−</mo><mi>λ</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\beta = b - \lambda/2</annotation></semantics></math>；如果 b 本来就不到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\lambda/2</annotation></semantics></math>，减完会变号，这时最优解就是 0。每个系数的绝对值都减去同一个数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\lambda/2</annotation></semantics></math>，不够减的归零。</li>
+</ul>
+<p>上表的数字就符合这两个公式：LASSO 一列对应 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.5</annotation></semantics></math>，每个系数的绝对值减去 0.25（0.80 变成 0.55，−0.40 变成 −0.15，0.05 不够减，归零）；岭回归一列对应 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">\lambda = 1/3</annotation></semantics></math>，每个系数除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">4/3</annotation></semantics></math>（0.80 变成 0.60，−0.40 变成 −0.30，0.05 变成 0.0375，表中取整为 0.04）。</p>
+<p>再看 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mn>2</mn></msub><annotation encoding="application/x-tex">x_2</annotation></semantics></math> 的系数从 0.05 压到 0 划不划算：拟合的损失是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.05</mn><mn>2</mn></msup><mo>=</mo><mn>0.0025</mn></mrow><annotation encoding="application/x-tex">0.05^2 = 0.0025</annotation></semantics></math>。LASSO 省下的惩罚是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>×</mo><mn>0.05</mn><mo>=</mo><mn>0.025</mn></mrow><annotation encoding="application/x-tex">0.5 \times 0.05 = 0.025</annotation></semantics></math>，是损失的 10 倍，当然压到 0。岭回归省下的惩罚只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="false"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle><mo>×</mo><msup><mn>0.05</mn><mn>2</mn></msup><mo>=</mo><mn>0.0008</mn></mrow><annotation encoding="application/x-tex">\tfrac{1}{3} \times 0.05^2 = 0.0008</annotation></semantics></math>，比损失小，不值得压到 0。一除一减的区别，就是“只缩小”和“能归零”的区别。特征之间相关时没有这么简单的公式，但规律相同。</p>
+<p><strong>怎么选 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></strong>：取一系列候选值，分别在训练集上估计，在验证集上（或用交叉验证）比较预测误差，选误差最小的。</p>
+<h3 id="4-逻辑回归的系数怎么解释">4. 逻辑回归的系数怎么解释</h3>
+<p>逻辑回归里线性的不是概率，而是对数几率（log-odds）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mfrac><mi>p</mi><mrow><mn>1</mn><mo>−</mo><mi>p</mi></mrow></mfrac><mo>=</mo><mi>α</mi><mo>+</mo><msub><mi>β</mi><mn>1</mn></msub><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><mi>…</mi><mo>+</mo><msub><mi>β</mi><mi>k</mi></msub><msub><mi>x</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">\ln\frac{p}{1 - p} = \alpha + \beta_1 x_1 + \dots + \beta_k x_k</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p/(1 - p)</annotation></semantics></math> 叫几率（odds）。概率 20% 对应的几率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.2</mn><mi>/</mi><mn>0.8</mn><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">0.2/0.8 = 0.25</annotation></semantics></math>。</p>
+<p><strong>逻辑函数为什么长那个样子</strong>：线性组合 y 可以取任何实数，概率 p 只能在 0 和 1 之间，要找一个办法把两者对应起来。分两步把 p 的取值范围“拉开”：</p>
+<ol type="1">
+<li>从概率到几率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p/(1 - p)</annotation></semantics></math>。p 从 0 走到 1，几率从 0 走到正无穷。上限的约束去掉了。</li>
+<li>从几率到对数几率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">[</mo><mi>p</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\ln[p/(1 - p)]</annotation></semantics></math>。几率从 0 走到正无穷，它的对数从负无穷走到正无穷。下限的约束也去掉了。</li>
+</ol>
+<p>对数几率可以取任何实数，就可以放心地让它等于线性组合 y。再把 p 反解出来：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mfrac><mi>p</mi><mrow><mn>1</mn><mo>−</mo><mi>p</mi></mrow></mfrac><mo>=</mo><mi>y</mi><mspace width="0.278em"></mspace><mo>⇒</mo><mspace width="0.278em"></mspace><mfrac><mi>p</mi><mrow><mn>1</mn><mo>−</mo><mi>p</mi></mrow></mfrac><mo>=</mo><msup><mi>e</mi><mi>y</mi></msup><mspace width="0.278em"></mspace><mo>⇒</mo><mspace width="0.278em"></mspace><mi>p</mi><mo>=</mo><mfrac><msup><mi>e</mi><mi>y</mi></msup><mrow><mn>1</mn><mo>+</mo><msup><mi>e</mi><mi>y</mi></msup></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>y</mi></mrow></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\ln\frac{p}{1 - p} = y \;\Rightarrow\; \frac{p}{1 - p} = e^{y} \;\Rightarrow\; p = \frac{e^{y}}{1 + e^{y}} = \frac{1}{1 + e^{-y}}</annotation></semantics></math></p>
+<p>最后一步是分子分母同除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mi>y</mi></msup><annotation encoding="application/x-tex">e^y</annotation></semantics></math>。所以 sigmoid 函数不是凭空选的，它就是“对数几率是线性的”这个假设的另一种写法。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>y（对数几率）</th>
+<th>−4</th>
+<th>−2</th>
+<th>0</th>
+<th>2</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>几率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mi>y</mi></msup><annotation encoding="application/x-tex">e^y</annotation></semantics></math></td>
+<td>0.018</td>
+<td>0.135</td>
+<td>1</td>
+<td>7.39</td>
+<td>54.6</td>
+</tr>
+<tr>
+<td>概率 p</td>
+<td>1.8%</td>
+<td>11.9%</td>
+<td>50%</td>
+<td>88.1%</td>
+<td>98.2%</td>
+</tr>
+</tbody>
+</table></div>
+<p>y 每增加 2，几率都乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>2</mn></msup><mo>=</mo><mn>7.39</mn></mrow><annotation encoding="application/x-tex">e^2 = 7.39</annotation></semantics></math>；概率在中间变化快、两头变化慢，并且关于 50% 对称（y 取 −2 和 2 时，概率 11.9% 和 88.1% 相加为 1）。</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mi>j</mi></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta_j &gt; 0</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>j</mi></msub><annotation encoding="application/x-tex">x_j</annotation></semantics></math> 增大，目标为 1 的概率上升。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>j</mi></msub><annotation encoding="application/x-tex">x_j</annotation></semantics></math> 增加 1 个单位，几率变为原来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><msub><mi>β</mi><mi>j</mi></msub></msup><annotation encoding="application/x-tex">e^{\beta_j}</annotation></semantics></math> 倍。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">\beta = 0.8</annotation></semantics></math> 时，几率变为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>0.8</mn></msup><mo>=</mo><mn>2.23</mn></mrow><annotation encoding="application/x-tex">e^{0.8} = 2.23</annotation></semantics></math> 倍。</li>
+<li>概率的变化不是固定的：同样增加 1 个单位，概率在 50% 附近变化最大，接近 0 或 1 时变化很小。这就是 S 形曲线的含义。</li>
+</ul>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="逻辑函数的 S 形曲线：对数几率增加同样的量，概率的变化在中间大、两端小" data-plot="58,616,46,296,-6,6" data-x="对数几率|2|" data-y="1|%">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0%</text>
+<line class="fg-grid" x1="58" y1="233.5" x2="616" y2="233.5"/>
+<text class="fg-tick" x="50" y="237.5" text-anchor="end">25%</text>
+<line class="fg-grid" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<text class="fg-tick" x="50" y="175.0" text-anchor="end">50%</text>
+<line class="fg-grid" x1="58" y1="108.5" x2="616" y2="108.5"/>
+<text class="fg-tick" x="50" y="112.5" text-anchor="end">75%</text>
+<line class="fg-grid" x1="58" y1="46.0" x2="616" y2="46.0"/>
+<text class="fg-tick" x="50" y="50.0" text-anchor="end">100%</text>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">-6</text>
+<line class="fg-axis" x1="151.0" y1="296" x2="151.0" y2="300"/>
+<text class="fg-tick" x="151.0" y="314" text-anchor="middle">-4</text>
+<line class="fg-axis" x1="244.0" y1="296" x2="244.0" y2="300"/>
+<text class="fg-tick" x="244.0" y="314" text-anchor="middle">-2</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">0</text>
+<line class="fg-axis" x1="430.0" y1="296" x2="430.0" y2="300"/>
+<text class="fg-tick" x="430.0" y="314" text-anchor="middle">2</text>
+<line class="fg-axis" x1="523.0" y1="296" x2="523.0" y2="300"/>
+<text class="fg-tick" x="523.0" y="314" text-anchor="middle">4</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">6</text>
+<path class="fg-line fg-s1" d="M58.0,295.4 L60.3,295.4 L62.6,295.3 L65.0,295.3 L67.3,295.2 L69.6,295.2 L71.9,295.2 L74.3,295.1 L76.6,295.1 L78.9,295.0 L81.2,295.0 L83.6,294.9 L85.9,294.9 L88.2,294.8 L90.6,294.8 L92.9,294.7 L95.2,294.6 L97.5,294.6 L99.9,294.5 L102.2,294.4 L104.5,294.3 L106.8,294.2 L109.1,294.2 L111.5,294.1 L113.8,294.0 L116.1,293.9 L118.4,293.7 L120.8,293.6 L123.1,293.5 L125.4,293.4 L127.8,293.3 L130.1,293.1 L132.4,293.0 L134.7,292.8 L137.1,292.7 L139.4,292.5 L141.7,292.3 L144.0,292.1 L146.4,291.9 L148.7,291.7 L151.0,291.5 L153.3,291.3 L155.7,291.0 L158.0,290.8 L160.3,290.5 L162.6,290.3 L164.9,290.0 L167.3,289.7 L169.6,289.4 L171.9,289.0 L174.2,288.7 L176.6,288.3 L178.9,287.9 L181.2,287.5 L183.6,287.1 L185.9,286.7 L188.2,286.2 L190.5,285.7 L192.8,285.2 L195.2,284.7 L197.5,284.1 L199.8,283.6 L202.2,283.0 L204.5,282.3 L206.8,281.7 L209.1,281.0 L211.4,280.3 L213.8,279.5 L216.1,278.7 L218.4,277.9 L220.8,277.0 L223.1,276.1 L225.4,275.2 L227.7,274.2 L230.1,273.2 L232.4,272.2 L234.7,271.1 L237.0,269.9 L239.3,268.7 L241.7,267.5 L244.0,266.2 L246.3,264.9 L248.6,263.5 L251.0,262.0 L253.3,260.5 L255.6,259.0 L257.9,257.4 L260.3,255.7 L262.6,254.0 L264.9,252.2 L267.2,250.4 L269.6,248.5 L271.9,246.5 L274.2,244.5 L276.6,242.5 L278.9,240.3 L281.2,238.1 L283.5,235.9 L285.9,233.6 L288.2,231.2 L290.5,228.8 L292.8,226.3 L295.1,223.7 L297.5,221.1 L299.8,218.5 L302.1,215.8 L304.4,213.0 L306.8,210.3 L309.1,207.4 L311.4,204.5 L313.8,201.6 L316.1,198.7 L318.4,195.7 L320.7,192.7 L323.1,189.6 L325.4,186.5 L327.7,183.5 L330.0,180.4 L332.4,177.2 L334.7,174.1 L337.0,171.0 L339.3,167.9 L341.6,164.8 L344.0,161.6 L346.3,158.5 L348.6,155.5 L350.9,152.4 L353.3,149.3 L355.6,146.3 L357.9,143.3 L360.2,140.4 L362.6,137.5 L364.9,134.6 L367.2,131.7 L369.6,129.0 L371.9,126.2 L374.2,123.5 L376.5,120.9 L378.9,118.3 L381.2,115.7 L383.5,113.2 L385.8,110.8 L388.1,108.4 L390.5,106.1 L392.8,103.9 L395.1,101.7 L397.4,99.5 L399.8,97.5 L402.1,95.5 L404.4,93.5 L406.8,91.6 L409.1,89.8 L411.4,88.0 L413.7,86.3 L416.1,84.6 L418.4,83.0 L420.7,81.5 L423.0,80.0 L425.4,78.5 L427.7,77.1 L430.0,75.8 L432.3,74.5 L434.6,73.3 L437.0,72.1 L439.3,70.9 L441.6,69.8 L444.0,68.8 L446.3,67.8 L448.6,66.8 L450.9,65.9 L453.2,65.0 L455.6,64.1 L457.9,63.3 L460.2,62.5 L462.6,61.7 L464.9,61.0 L467.2,60.3 L469.5,59.7 L471.9,59.0 L474.2,58.4 L476.5,57.9 L478.8,57.3 L481.1,56.8 L483.5,56.3 L485.8,55.8 L488.1,55.3 L490.4,54.9 L492.8,54.5 L495.1,54.1 L497.4,53.7 L499.8,53.3 L502.1,53.0 L504.4,52.6 L506.7,52.3 L509.0,52.0 L511.4,51.7 L513.7,51.5 L516.0,51.2 L518.4,51.0 L520.7,50.7 L523.0,50.5 L525.3,50.3 L527.6,50.1 L530.0,49.9 L532.3,49.7 L534.6,49.5 L537.0,49.3 L539.3,49.2 L541.6,49.0 L543.9,48.9 L546.2,48.7 L548.6,48.6 L550.9,48.5 L553.2,48.4 L555.5,48.3 L557.9,48.1 L560.2,48.0 L562.5,47.9 L564.9,47.8 L567.2,47.8 L569.5,47.7 L571.8,47.6 L574.1,47.5 L576.5,47.4 L578.8,47.4 L581.1,47.3 L583.5,47.2 L585.8,47.2 L588.1,47.1 L590.4,47.1 L592.8,47.0 L595.1,47.0 L597.4,46.9 L599.7,46.9 L602.0,46.8 L604.4,46.8 L606.7,46.8 L609.0,46.7 L611.4,46.7 L613.7,46.6 L616.0,46.6" data-name="逻辑函数 p = 1/(1 + e^(−z))" data-v="0.2,0.3,0.3,0.3,0.4,0.4,0.4,0.5,0.5,0.6,0.7,0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.5,1.6,1.8,2.0,2.2,2.4,2.7,2.9,3.2,3.6,3.9,4.3,4.7,5.2,5.7,6.3,6.9,7.6,8.3,9.1,10.0,10.9,11.9,13.0,14.2,15.4,16.8,18.2,19.8,21.4,23.1,25.0,26.9,28.9,31.0,33.2,35.4,37.8,40.1,42.6,45.0,47.5,50.0,52.5,55.0,57.4,59.9,62.2,64.6,66.8,69.0,71.1,73.1,75.0,76.9,78.6,80.2,81.8,83.2,84.6,85.8,87.0,88.1,89.1,90.0,90.9,91.7,92.4,93.1,93.7,94.3,94.8,95.3,95.7,96.1,96.4,96.8,97.1,97.3,97.6,97.8,98.0,98.2,98.4,98.5,98.7,98.8,98.9,99.0,99.1,99.2,99.3,99.3,99.4,99.5,99.5,99.6,99.6,99.6,99.7,99.7,99.7,99.8"/>
+<circle class="fg-dot fg-f1" cx="337.0" cy="171.0" r="5"><title></title></circle>
+<circle class="fg-dot fg-f1" cx="374.2" cy="123.5" r="5"><title></title></circle>
+<circle class="fg-dot fg-f1" cx="439.3" cy="70.9" r="5"><title></title></circle>
+<circle class="fg-dot fg-f1" cx="476.5" cy="57.9" r="5"><title></title></circle>
+<text class="fg-lab" x="388.2" y="129.5" text-anchor="start">z 从 0 到 0.8：概率从 50% 到 69%</text>
+<text class="fg-lab" x="427.3" y="56.9" text-anchor="end">z 从 2.2 到 3.0：概率只从 90% 到 95%</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">对数几率 z = α + β₁x₁ + ……</text>
+<text class="fg-tick" x="8" y="34">概率 p</text>
+</svg>
+<figcaption>图 1　逻辑函数的 S 形曲线：横轴是对数几率，纵轴是概率。把鼠标移到图上可以读数。</figcaption>
+</figure>
+<p>图 1 标出了两段长度相同的变化（对数几率都增加 0.8，即 β = 0.8 的变量增加 1 个单位）：在中间，概率从 50% 升到 69%；在右侧，只从 90% 升到 95%。几率在两处都乘以 2.23，概率的变化却相差好几倍。所以解释逻辑回归的系数时，只能说“几率变为多少倍”，不能说“概率增加多少个百分点”。</p>
+<p><strong>为什么用最大似然法</strong>：目标变量只有 0 和 1，谈不上“残差平方和”。最大似然法找的是这样一组系数：在这组系数下，观察到手头这批数据（谁违约了、谁没违约）的概率最大。</p>
+<p><strong>用本章例 1 看“几率成倍变化，概率不成倍变化”</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>−</mi><mn>2</mn><mo>+</mo><mn>0.8</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">y = -2 + 0.8x</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>x</th>
+<th>y</th>
+<th>几率</th>
+<th>概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td>0.4</td>
+<td>1.49</td>
+<td>59.9%</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1.2</td>
+<td>3.32</td>
+<td>76.9%</td>
+</tr>
+<tr>
+<td>8</td>
+<td>4.4</td>
+<td>81.5</td>
+<td>98.79%</td>
+</tr>
+<tr>
+<td>9</td>
+<td>5.2</td>
+<td>181.3</td>
+<td>99.45%</td>
+</tr>
+</tbody>
+</table></div>
+<p>x 从 3 到 4 和从 8 到 9，几率都变为原来的 2.23 倍（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mn>0.8</mn></msup><annotation encoding="application/x-tex">e^{0.8}</annotation></semantics></math>）；概率却一个上升了 17 个百分点，一个只上升了 0.66 个百分点。所以不能说“x 每增加 1，违约概率上升多少”，只能说几率变为多少倍。</p>
+<p><strong>最大似然法的算例</strong>：4 笔贷款的实际结果是违约、未违约、未违约、违约。某一组系数给这 4 笔贷款算出的违约概率是 0.8、0.3、0.1、0.6。在这组系数下，出现“违约、未违约、未违约、违约”这个结果的概率（似然）是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.3</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.1</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.6</mn><mo>=</mo><mn>0.3024</mn></mrow><annotation encoding="application/x-tex">0.8 \times (1 - 0.3) \times (1 - 0.1) \times 0.6 = 0.3024</annotation></semantics></math></p>
+<p>违约的贷款乘上预测的违约概率，没违约的乘上“1 − 违约概率”。另一组系数如果给 4 笔贷款的预测都是 0.5，似然只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.5</mn><mn>4</mn></msup><mo>=</mo><mn>0.0625</mn></mrow><annotation encoding="application/x-tex">0.5^4 = 0.0625</annotation></semantics></math>。第一组系数下，实际发生的事情显得“更在意料之中”，所以更好。最大似然法就是让计算机找出似然最大的那组系数。</p>
+<h3 id="5-阈值怎么定">5. 阈值怎么定</h3>
+<p>逻辑回归输出的是概率，要设一个阈值才能变成“是”或“否”。阈值不必是 0.5，应根据两类错误的代价来定。</p>
+<p>信用审批的例子：</p>
+<ul>
+<li>假负例（把会违约的人判为不违约）：放了贷，损失本金。代价大。</li>
+<li>假正例（把不会违约的人判为违约）：拒了贷，损失一笔利息收入。代价小。</li>
+</ul>
+<p>所以银行通常把阈值定得低于 0.5，宁可多拒一些好客户，也要少放过坏客户。阈值降低，召回率上升（更多的违约者被找出来），精确率下降（被拒的人里好客户变多）。</p>
+<p><strong>用数字看阈值的影响</strong>：10 笔贷款，模型给出的违约概率如下。</p>
+<ul>
+<li>实际违约的 4 笔：0.9、0.7、0.6、0.35</li>
+<li>实际未违约的 6 笔：0.8、0.45、0.4、0.25、0.2、0.1</li>
+</ul>
+<p>概率高于阈值就预测为违约。三个阈值下的结果：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>阈值</th>
+<th>TP</th>
+<th>FP</th>
+<th>FN</th>
+<th>TN</th>
+<th>精确率</th>
+<th>召回率</th>
+<th>假正例率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.85</td>
+<td>1</td>
+<td>0</td>
+<td>3</td>
+<td>6</td>
+<td>100%</td>
+<td>25%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>0.5</td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>5</td>
+<td>75%</td>
+<td>75%</td>
+<td>16.7%</td>
+</tr>
+<tr>
+<td>0.3</td>
+<td>4</td>
+<td>3</td>
+<td>0</td>
+<td>3</td>
+<td>57.1%</td>
+<td>100%</td>
+<td>50%</td>
+</tr>
+</tbody>
+</table></div>
+<p>模型没有变，变的只是那条线画在哪里。阈值 0.85 时只有最有把握的一笔被判为违约，判一个准一个，但 4 个违约者漏掉了 3 个；阈值 0.3 时违约者一个不漏，代价是 6 个好客户里错拒了 3 个。</p>
+<h3 id="6-决策树是怎么长出来的">6. 决策树是怎么长出来的</h3>
+<p>用本章例 2 的数据（10 笔贷款，4 笔违约），算法在每一步会：</p>
+<ol type="1">
+<li>对每个候选特征、每种可能的切分方式，计算切分后的信息增益（或基尼系数的下降）。</li>
+<li>选信息增益最大的那种切分。</li>
+<li>对切出来的每个子节点重复这个过程。</li>
+<li>直到节点已经纯了，或者达到了预设的停止条件（最大深度、叶节点最少样本数）。</li>
+</ol>
+<p>用基尼系数重算例 2：</p>
+<ul>
+<li>划分前：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>0.4</mn><mn>2</mn></msup><mo>−</mo><msup><mn>0.6</mn><mn>2</mn></msup><mo>=</mo><mn>0.48</mn></mrow><annotation encoding="application/x-tex">1 - 0.4^2 - 0.6^2 = 0.48</annotation></semantics></math></li>
+<li>第一组（4 笔违约、1 笔未违约）：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>0.8</mn><mn>2</mn></msup><mo>−</mo><msup><mn>0.2</mn><mn>2</mn></msup><mo>=</mo><mn>0.32</mn></mrow><annotation encoding="application/x-tex">1 - 0.8^2 - 0.2^2 = 0.32</annotation></semantics></math></li>
+<li>第二组（全部未违约）：0</li>
+<li>划分后的加权平均：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>×</mo><mn>0.32</mn><mo>+</mo><mn>0.5</mn><mo>×</mo><mn>0</mn><mo>=</mo><mn>0.16</mn></mrow><annotation encoding="application/x-tex">0.5 \times 0.32 + 0.5 \times 0 = 0.16</annotation></semantics></math></li>
+<li>基尼系数下降：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.48</mn><mo>−</mo><mn>0.16</mn><mo>=</mo><mn>0.32</mn></mrow><annotation encoding="application/x-tex">0.48 - 0.16 = 0.32</annotation></semantics></math></li>
+</ul>
+<p>熵和基尼系数选出的切分通常相同，用哪个差别不大。</p>
+<p><strong>基尼系数在度量什么</strong>：从节点里随机抽一笔贷款，记下类别后放回，再抽一笔，两次抽到<strong>不同</strong>类别的概率就是基尼系数。两次抽到同一类的概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msubsup><mi>p</mi><mi>i</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sum p_i^2</annotation></semantics></math>（都抽到第 i 类的概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>p</mi><mi>i</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">p_i^2</annotation></semantics></math>，各类相加），所以不同类的概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mo>∑</mo><msubsup><mi>p</mi><mi>i</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">1 - \sum p_i^2</annotation></semantics></math>。违约占 40% 的节点：两次都是违约的概率 0.16，都是未违约的概率 0.36，一次违约一次未违约的概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>0.16</mn><mo>−</mo><mn>0.36</mn><mo>=</mo><mn>0.48</mn></mrow><annotation encoding="application/x-tex">1 - 0.16 - 0.36 = 0.48</annotation></semantics></math>。节点越纯，抽到不同类别的机会越小；只有一类时为 0。</p>
+<p><strong>熵在度量什么</strong>：熵是“平均的意外程度”。一件概率为 p 的事发生了，意外程度记为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mi>p</mi></mrow><annotation encoding="application/x-tex">-\log_2 p</annotation></semantics></math>：概率 50% 的事发生，意外程度是 1；概率 90% 的事发生，只有 0.152；概率 10% 的事发生，高达 3.32。熵就是把各类的意外程度按各自的概率加权平均。一个 90% 未违约、10% 违约的节点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.9</mn><mo>×</mo><mn>0.152</mn><mo>+</mo><mn>0.1</mn><mo>×</mo><mn>3.32</mn><mo>=</mo><mn>0.469</mn></mrow><annotation encoding="application/x-tex">0.9 \times 0.152 + 0.1 \times 3.32 = 0.469</annotation></semantics></math>。节点越纯，抽出一笔贷款看到的结果越不意外，熵越低；两类各半时，结果最难猜，熵最高。</p>
+<p>两种度量随违约比例 p 的变化（只有两类时）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>违约比例 p</th>
+<th>0</th>
+<th>0.1</th>
+<th>0.2</th>
+<th>0.4</th>
+<th>0.5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>熵</td>
+<td>0</td>
+<td>0.469</td>
+<td>0.722</td>
+<td>0.971</td>
+<td>1</td>
+</tr>
+<tr>
+<td>基尼系数</td>
+<td>0</td>
+<td>0.18</td>
+<td>0.32</td>
+<td>0.48</td>
+<td>0.5</td>
+</tr>
+</tbody>
+</table></div>
+<p>两者都在 p = 0 时为 0、p = 0.5 时最大，并且关于 0.5 对称（p = 0.6 与 p = 0.4 的值相同），形状相似，所以选出的切分通常一样。</p>
+<p><strong>用数字比较两种切分</strong>：还是这 10 笔贷款，假设另一个特征把它们分成：第一组 6 笔，3 笔违约；第二组 4 笔，1 笔违约。</p>
+<ul>
+<li>第一组的熵：1（正好各半）；第二组的熵：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo stretchy="false" form="prefix">(</mo><mn>0.25</mn><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mn>0.25</mn><mo>+</mo><mn>0.75</mn><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mn>0.75</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.811</mn></mrow><annotation encoding="application/x-tex">-(0.25\log_2 0.25 + 0.75\log_2 0.75) = 0.811</annotation></semantics></math></li>
+<li>划分后的加权平均：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.6</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>0.4</mn><mo>×</mo><mn>0.811</mn><mo>=</mo><mn>0.925</mn></mrow><annotation encoding="application/x-tex">0.6 \times 1 + 0.4 \times 0.811 = 0.925</annotation></semantics></math></li>
+<li>信息增益：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.971</mn><mo>−</mo><mn>0.925</mn><mo>=</mo><mn>0.046</mn></mrow><annotation encoding="application/x-tex">0.971 - 0.925 = 0.046</annotation></semantics></math></li>
+</ul>
+<p>例 2 的切分信息增益是 0.610，这个切分只有 0.046：分完之后两组仍然是违约和未违约混在一起，几乎没有帮助。算法会选例 2 的那个特征。树长成之后，落进某个叶节点的新贷款按该节点里的多数类别来预测：例 2 的第一组里 5 笔有 4 笔违约，落进这一组的新贷款预测为违约，违约概率估计为 80%。</p>
+<p><strong>为什么容易过拟合</strong>：如果不加限制，树可以一直长到每个叶节点只有一笔贷款，训练集上的准确率是 100%，但这棵树只是把训练数据背了下来。</p>
+<h3 id="7-集成学习为什么有效">7. 集成学习为什么有效</h3>
+<p>单棵决策树很不稳定：训练数据稍微变一点，长出来的树可能完全不同（方差大）。把很多棵树的预测平均起来，随机的误差会相互抵消。</p>
+<p>这和 QA 4 的分散化是同一个公式。B 棵树的预测，每棵方差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>，两两相关系数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>，平均后的方差是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>+</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow><mi>B</mi></mfrac><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\rho\sigma^2 + \frac{1 - \rho}{B}\sigma^2</annotation></semantics></math></p>
+<p>树再多，方差也降不到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\rho\sigma^2</annotation></semantics></math> 以下。所以关键是降低树与树之间的相关性：</p>
+<ul>
+<li>装袋法：每棵树用不同的自助样本训练。但如果有一个特别强的特征，每棵树的第一刀都会切在它上面，树之间仍然很像。</li>
+<li>随机森林：每次切分只允许从随机抽出的一部分特征里选，强迫各棵树长得不一样，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 更低，效果更好。</li>
+</ul>
+<p>提升法的思路不同：它不是把很多独立的模型平均，而是让模型一个接一个地训练，后一个专门去学前面的模型没学好的部分。所以它主要降低的是偏差。</p>
+<p><strong>用数字看相关性的作用</strong>：取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = 1</annotation></semantics></math>，代入上面的公式。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>树的棵数 B</th>
+<th>1</th>
+<th>10</th>
+<th>100</th>
+<th>下限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">\rho = 0.6</annotation></semantics></math> 时平均后的方差</td>
+<td>1</td>
+<td>0.64</td>
+<td>0.604</td>
+<td>0.6</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">\rho = 0.2</annotation></semantics></math> 时平均后的方差</td>
+<td>1</td>
+<td>0.28</td>
+<td>0.208</td>
+<td>0.2</td>
+</tr>
+</tbody>
+</table></div>
+<p>树之间相关系数为 0.6 时，10 棵树就已经接近下限，再加到 100 棵几乎没有用；把相关系数降到 0.2，方差能降到原来的五分之一。随机森林多做的那一步，买到的就是这个。</p>
+<p>装袋法里“自助样本”的做法和 <a href="qa13.html">QA 13</a> 完全一样：从 n 笔训练数据里有放回地抽 n 笔。每个自助样本大约只包含 63% 的原始数据，所以各棵树看到的数据不同，长出来的树也不同。</p>
+<p><strong>提升法的一个小例子</strong>（数值仅用于说明过程）：三笔贷款的实际损失率是 10%、20%、30%。</p>
+<ol type="1">
+<li>第一个模型很粗糙，对谁都预测 20%。残差（实际值 − 预测值）是 −10、0、+10。</li>
+<li>第二个模型不再去拟合损失率，而是去拟合这些<strong>残差</strong>，假设它给出 −8、0、+8。</li>
+<li>两个模型相加，预测变成 12%、20%、28%，残差缩小到 −2、0、+2。第三个模型再去拟合新的残差，依此类推。</li>
+</ol>
+<p>每个模型都很简单（偏差大），但一个接一个地修补，偏差越来越小。</p>
+<p><strong>装袋法与提升法的区别</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>装袋法（含随机森林）</th>
+<th>提升法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>各个模型之间的关系</td>
+<td>相互独立，可以同时训练</td>
+<td>后一个依赖前一个，只能依次训练</td>
+</tr>
+<tr>
+<td>每个模型学什么</td>
+<td>都学原始目标，只是用的自助样本不同</td>
+<td>学前面的模型留下的错误</td>
+</tr>
+<tr>
+<td>单个模型的特点</td>
+<td>较深的树：偏差小、方差大</td>
+<td>很浅的树：偏差大、方差小</td>
+</tr>
+<tr>
+<td>组合方式</td>
+<td>平均或投票</td>
+<td>逐个相加</td>
+</tr>
+<tr>
+<td>主要降低</td>
+<td>方差</td>
+<td>偏差</td>
+</tr>
+<tr>
+<td>模型个数太多时</td>
+<td>一般不会明显过拟合</td>
+<td>会过拟合，要用验证集决定何时停止</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="8-k-近邻的算例">8. K 近邻的算例</h3>
+<p>要判断一个新借款人是否会违约。在训练集里找到与他最相似的 3 个借款人（K = 3），他们的结果是：违约、未违约、违约。</p>
+<ul>
+<li>分类：多数是违约，预测为违约。</li>
+<li>如果是预测数值（比如这三人的损失率分别是 40%、0%、50%）：取平均，预测为 30%。</li>
+</ul>
+<p>K 的选择：K = 1 时完全跟着最近的一个邻居走，容易受噪声影响（过拟合）；K 很大时把很远的、不相似的点也算进来（欠拟合）。用验证集选 K。</p>
+<h3 id="9-神经网络里一个神经元在做什么">9. 神经网络里一个神经元在做什么</h3>
+<p>一个神经元的计算分两步：</p>
+<ol type="1">
+<li>加权求和：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><msub><mi>w</mi><mn>1</mn></msub><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>w</mi><mn>2</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">z = w_1x_1 + w_2x_2 + b</annotation></semantics></math></li>
+<li>套上激活函数：输出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">= f(z)</annotation></semantics></math></li>
+</ol>
+<p>算例：输入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x_1 = 1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x_2 = 2</annotation></semantics></math>，权重 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mn>1</mn></msub><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">w_1 = 0.5</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mn>2</mn></msub><mo>=</mo><mi>−</mi><mn>0.25</mn></mrow><annotation encoding="application/x-tex">w_2 = -0.25</annotation></semantics></math>，偏置 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">b = 0.1</annotation></semantics></math>。</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>0.5</mn><mo>×</mo><mn>1</mn><mo>−</mo><mn>0.25</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>0.1</mn><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">z = 0.5 \times 1 - 0.25 \times 2 + 0.1 = 0.1</annotation></semantics></math></li>
+<li>用 sigmoid 激活：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.1</mn></mrow></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.525</mn></mrow><annotation encoding="application/x-tex">1/(1 + e^{-0.1}) = 0.525</annotation></semantics></math></li>
+<li>用 ReLU 激活（负数变成 0，正数不变）：0.1</li>
+</ul>
+<p>如果只有一个神经元并且用 sigmoid 激活，这就是逻辑回归。神经网络是把很多个这样的单元分层连接起来，前一层的输出作为后一层的输入。</p>
+<p><strong>为什么需要激活函数</strong>：没有激活函数，每一层都只是线性组合，多少层叠起来还是线性的，和线性回归没有区别。非线性的激活函数使网络能够表示弯曲的、有交互作用的复杂关系。</p>
+<p><strong>训练</strong>：梯度下降法每一步把每个权重朝着使损失减小的方向调整一点：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mtext mathvariant="normal">新</mtext></msub><mo>=</mo><msub><mi>w</mi><mtext mathvariant="normal">旧</mtext></msub><mo>−</mo><mtext mathvariant="normal">学习率</mtext><mo>×</mo><mtext mathvariant="normal">梯度</mtext></mrow><annotation encoding="application/x-tex">w_{\text{新}} = w_{\text{旧}} - \text{学习率} \times \text{梯度}</annotation></semantics></math></p>
+<p>算例：当前权重 2，损失函数对它的梯度是 4，学习率 0.1，更新后为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>−</mo><mn>0.1</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>1.6</mn></mrow><annotation encoding="application/x-tex">2 - 0.1 \times 4 = 1.6</annotation></semantics></math>。梯度为正表示权重增大会使损失增大，所以往小调。</p>
+<p><strong>用数字看学习率的影响</strong>：假设损失函数是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>w</mi><mo>−</mo><mn>3</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">L = (w - 3)^2</annotation></semantics></math>，最低点在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">w = 3</annotation></semantics></math>，梯度是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><mi>w</mi><mo>−</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">2(w - 3)</annotation></semantics></math>。从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w = 0</annotation></semantics></math> 出发，按上面的公式连走 4 步：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>学习率</th>
+<th>起点</th>
+<th>第 1 步</th>
+<th>第 2 步</th>
+<th>第 3 步</th>
+<th>第 4 步</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.1</td>
+<td>0</td>
+<td>0.6</td>
+<td>1.08</td>
+<td>1.46</td>
+<td>1.77</td>
+<td>稳步靠近 3，但比较慢</td>
+</tr>
+<tr>
+<td>0.5</td>
+<td>0</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>一步到位（只在这种最简单的损失函数上才这么巧）</td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>0</td>
+<td>6.6</td>
+<td>−1.32</td>
+<td>8.18</td>
+<td>−3.22</td>
+<td>每一步都冲过头，而且越冲越远，发散</td>
+</tr>
+</tbody>
+</table></div>
+<p>离最低点越远，梯度越大，步子也越大；学习率太大时，一步跨到了对面更远的地方，那里的梯度更大，下一步跨得更远。可以把梯度下降想成在雾里下山：看不到谷底，只能感觉脚下哪边低就往哪边走一步，学习率是步长。</p>
+<h3 id="10-评估指标的选择">10. 评估指标的选择</h3>
+<p><strong>准确率为什么会骗人</strong>：1000 笔贷款里只有 20 笔违约。一个什么都不做、把所有人都判为“不违约”的模型，准确率是 98%，但它一个违约者都没找出来，召回率是 0。类别不平衡时必须看精确率和召回率。</p>
+<p><strong>F1 分数</strong>：精确率和召回率的调和平均，把两者合成一个数：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mo>×</mo><mtext mathvariant="normal">精确率</mtext><mo>×</mo><mtext mathvariant="normal">召回率</mtext></mrow><mrow><mtext mathvariant="normal">精确率</mtext><mo>+</mo><mtext mathvariant="normal">召回率</mtext></mrow></mfrac></mrow><annotation encoding="application/x-tex">F_1 = \frac{2 \times \text{精确率} \times \text{召回率}}{\text{精确率} + \text{召回率}}</annotation></semantics></math></p>
+<p>本章例 3 中精确率 66.7%、召回率 80%，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>=</mo><mn>72.7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">F_1 = 72.7\%</annotation></semantics></math>。调和平均更靠近两者中较小的那个，所以只有两个指标都高，F1 才高。</p>
+<p><strong>ROC 曲线是怎么画出来的</strong>：把阈值从 1 逐步降到 0。阈值为 1 时没有任何观测被判为正，真正例率和假正例率都是 0（左下角）；阈值为 0 时所有观测都被判为正，两者都是 1（右上角）。中间每个阈值对应一个点，连起来就是 ROC 曲线。好的模型在假正例率还很低的时候，真正例率就已经很高，曲线向左上角凸出。</p>
+<p><strong>用第 5 节的 10 笔贷款画几个点</strong>：那张表里每个阈值的（假正例率，召回率）就是 ROC 曲线上的一个点：阈值 0.85 对应 (0%, 25%)，阈值 0.5 对应 (16.7%, 75%)，阈值 0.3 对应 (50%, 100%)。阈值越低，点越靠右上方。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="用 10 笔贷款画出的阶梯形 ROC 曲线，标出三个阈值对应的点" data-plot="58,616,46,296,0,100" data-x="假正例率|2|" data-y="2|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0%</text>
+<line class="fg-grid" x1="58" y1="238.1" x2="616" y2="238.1"/>
+<text class="fg-tick" x="50" y="242.1" text-anchor="end">25%</text>
+<line class="fg-grid" x1="58" y1="180.3" x2="616" y2="180.3"/>
+<text class="fg-tick" x="50" y="184.3" text-anchor="end">50%</text>
+<line class="fg-grid" x1="58" y1="122.4" x2="616" y2="122.4"/>
+<text class="fg-tick" x="50" y="126.4" text-anchor="end">75%</text>
+<line class="fg-grid" x1="58" y1="64.5" x2="616" y2="64.5"/>
+<text class="fg-tick" x="50" y="68.5" text-anchor="end">100%</text>
+<line class="fg-ref" x1="58.0" y1="296.0" x2="616.0" y2="64.5"/>
+<path class="fg-wash fg-f1" d="M58.0,296.0 L58.0,238.1 L151.0,238.1 L151.0,180.3 L151.0,122.4 L244.0,122.4 L337.0,122.4 L337.0,64.5 L430.0,64.5 L523.0,64.5 L616.0,64.5 L616.0,296.0 Z"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">0%</text>
+<line class="fg-axis" x1="169.6" y1="296" x2="169.6" y2="300"/>
+<text class="fg-tick" x="169.6" y="314" text-anchor="middle">20%</text>
+<line class="fg-axis" x1="281.2" y1="296" x2="281.2" y2="300"/>
+<text class="fg-tick" x="281.2" y="314" text-anchor="middle">40%</text>
+<line class="fg-axis" x1="392.8" y1="296" x2="392.8" y2="300"/>
+<text class="fg-tick" x="392.8" y="314" text-anchor="middle">60%</text>
+<line class="fg-axis" x1="504.4" y1="296" x2="504.4" y2="300"/>
+<text class="fg-tick" x="504.4" y="314" text-anchor="middle">80%</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">100%</text>
+<path class="fg-line fg-s1" d="M58.0,296.0 L58.0,238.1 L151.0,238.1 L151.0,180.3 L151.0,122.4 L244.0,122.4 L337.0,122.4 L337.0,64.5 L430.0,64.5 L523.0,64.5 L616.0,64.5"/>
+<circle class="fg-dot fg-f1" cx="58.0" cy="238.1" r="5"><title>阈值 0.85：(0%, 25%)</title></circle>
+<text class="fg-lab" x="70.0" y="260.1" text-anchor="start">阈值 0.85：(0%, 25%)</text>
+<circle class="fg-dot fg-f1" cx="151.0" cy="122.4" r="5"><title>阈值 0.5：(16.7%, 75%)</title></circle>
+<text class="fg-lab" x="163.0" y="138.4" text-anchor="start">阈值 0.5：(16.7%, 75%)</text>
+<circle class="fg-dot fg-f1" cx="337.0" cy="64.5" r="5"><title>阈值 0.3：(50%, 100%)</title></circle>
+<text class="fg-lab" x="337.0" y="52.5" text-anchor="middle">阈值 0.3：(50%, 100%)</text>
+<text class="fg-lab" x="404.0" y="226.6" text-anchor="start">阴影面积 AUC = 19/24 ≈ 0.79</text>
+<text class="fg-lab" x="404.0" y="244.6" text-anchor="start">对角线：随机猜测，AUC = 0.5</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">假正例率（好客户被误判为违约的比例）</text>
+<text class="fg-tick" x="8" y="34">真正例率（召回率）</text>
+</svg>
+<figcaption>图 2　用第 5 节的 10 笔贷款画出的 ROC 曲线。阈值每降过一笔贷款的分数，曲线就向上（这笔是违约的）或向右（这笔没有违约）走一步。</figcaption>
+</figure>
+<p>图 2 的阶梯线就是把阈值从高到低扫一遍的结果，三个圆点是上面表里的三个阈值。曲线越贴近左上角，模型的区分能力越强；阴影面积就是 AUC。真实数据有成千上万笔，台阶很密，看起来就是一条光滑的曲线。</p>
+<p><strong>AUC 的含义</strong>：AUC 等于“随机取一个正例和一个负例，模型给正例的分数更高”的概率。这 10 笔贷款里，违约的 4 笔和未违约的 6 笔可以配成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">4 \times 6 = 24</annotation></semantics></math> 对。逐个数：违约概率 0.9 的那笔高于全部 6 笔未违约贷款，0.7 和 0.6 的各高于 5 笔（都输给了 0.8 的那笔），0.35 的高于 3 笔。排对了的共 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">6 + 5 + 5 + 3 = 19</annotation></semantics></math> 对，AUC <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>19</mn><mi>/</mi><mn>24</mn><mo>=</mo><mn>0.79</mn></mrow><annotation encoding="application/x-tex">= 19/24 = 0.79</annotation></semantics></math>。如果模型的分数是乱给的，排对和排错各占一半，AUC 就是 0.5；所有违约贷款的分数都高于所有未违约贷款时，AUC 是 1。这也说明 AUC 只看排序，不看分数的绝对大小，所以与阈值无关。</p>
+<p><strong>精确率和召回率回答的是两个不同的问题</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>精确率</th>
+<th>召回率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>回答的问题</td>
+<td>模型报了警，有多大可能是真的</td>
+<td>真出了事，有多大可能被模型报出来</td>
+</tr>
+<tr>
+<td>分母</td>
+<td>预测为正的总数（混淆矩阵的第一列）</td>
+<td>实际为正的总数（混淆矩阵的第一行）</td>
+</tr>
+<tr>
+<td>低了意味着</td>
+<td>误报多，“狼来了”喊得太多</td>
+<td>漏报多</td>
+</tr>
+<tr>
+<td>把阈值调低</td>
+<td>通常下降</td>
+<td>上升</td>
+</tr>
+</tbody>
+</table></div>
+<p>行情数据的异常检测是同一个问题：把可疑的快照标出来交给人工复核。阈值定得松，真正的错价基本都能抓到（召回率高），但报出来的大部分是正常波动（精确率低），复核的人很快就不再认真看了；阈值定得严则相反。异常记录本来就极少，属于类别不平衡，这时看准确率没有意义。</p>
+<p>不同指标适用的场合：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>适用场合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>准确率</td>
+<td>两类样本数量差不多，两种错误代价相近</td>
+</tr>
+<tr>
+<td>召回率</td>
+<td>漏掉正例的代价很大，如欺诈检测、违约预测</td>
+</tr>
+<tr>
+<td>精确率</td>
+<td>误报的代价很大，如触发人工调查的预警</td>
+</tr>
+<tr>
+<td>AUC</td>
+<td>比较模型的整体区分能力，不想先定阈值</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="11-支持向量机的间隔是什么">11. 支持向量机的间隔是什么</h3>
+<p><strong>用一维的例子看“间隔最大”</strong>：只有一个特征。A 类的两个点在 1 和 2，B 类的两个点在 6 和 8。在 2 和 6 之间任意位置切一刀，都能把两类完全分开，切在 2.1、4 或 5.9 在训练数据上没有区别。支持向量机选的是正中间的 4：它到 A 类最近的点（2）和到 B 类最近的点（6）的距离都是 2，这个距离就是间隔，再没有别的切法能让间隔更大。</p>
+<ul>
+<li>为什么要间隔最大：新数据不会和训练数据一模一样。如果切在 2.1，一个取值 2.3 的新观测（多半属于 A 类）就被判成了 B 类；切在正中间，给两边留的余地最大，对新数据最稳健。</li>
+<li>支持向量是 2 和 6 这两个点，边界完全由它们决定。把 8 挪到 100，或者把 1 挪到 −50，边界还是 4。逻辑回归则不同，每个观测都参与系数的估计。</li>
+<li>特征有两个时，边界是一条直线；更多时是一个超平面（hyperplane）。道理不变。</li>
+</ul>
+<p><strong>核函数在做什么</strong>：换一组数据，A 类在 −1、0、1，B 类在 −3 和 3。A 类被 B 类夹在中间，在数轴上切一刀无论如何分不开。加一个新特征 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>x</mi><mn>2</mn></msup><annotation encoding="application/x-tex">x^2</annotation></semantics></math>：A 类变成 1、0、1，B 类变成 9、9，这时在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">x^2 = 5</annotation></semantics></math> 处切一刀就分开了（5 是 1 和 9 的正中间）。原来的空间里分不开的数据，映射到新的空间里变得可分，核函数就是高效地完成这种映射的工具。</p>
+<p>实际数据常常有噪声，两类无法完全分开，这时允许少数点落在间隔之内或被分错，并对它们施加惩罚；惩罚的轻重是一个超参数，用验证集来选。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　逻辑回归</strong></p>
+<p>估计结果为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>−</mi><mn>2</mn><mo>+</mo><mn>0.8</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">y = -2 + 0.8x</annotation></semantics></math>。当 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x = 3</annotation></semantics></math> 时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">y = 0.4</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.4</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>59.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P = \frac{1}{1 + e^{-0.4}} = 59.9\%</annotation></semantics></math></p>
+<p>阈值为 0.5 时预测为 1。</p>
+<p><strong>例 2　信息增益</strong></p>
+<p>10 笔贷款中 4 笔违约、6 笔未违约。按某特征分成两组：第一组 5 笔，4 笔违约、1 笔未违约；第二组 5 笔，全部未违约。</p>
+<ul>
+<li>划分前的熵：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo stretchy="false" form="prefix">(</mo><mn>0.4</mn><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mn>0.4</mn><mo>+</mo><mn>0.6</mn><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mn>0.6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.971</mn></mrow><annotation encoding="application/x-tex">-(0.4 \log_2 0.4 + 0.6 \log_2 0.6) = 0.971</annotation></semantics></math></li>
+<li>第一组的熵：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo stretchy="false" form="prefix">(</mo><mn>0.8</mn><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mn>0.8</mn><mo>+</mo><mn>0.2</mn><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mn>0.2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.722</mn></mrow><annotation encoding="application/x-tex">-(0.8 \log_2 0.8 + 0.2 \log_2 0.2) = 0.722</annotation></semantics></math></li>
+<li>第二组的熵：0</li>
+<li>划分后的加权平均：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>×</mo><mn>0.722</mn><mo>+</mo><mn>0.5</mn><mo>×</mo><mn>0</mn><mo>=</mo><mn>0.361</mn></mrow><annotation encoding="application/x-tex">0.5 \times 0.722 + 0.5 \times 0 = 0.361</annotation></semantics></math></li>
+<li>信息增益：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.971</mn><mo>−</mo><mn>0.361</mn><mo>=</mo><mn>0.610</mn></mrow><annotation encoding="application/x-tex">0.971 - 0.361 = 0.610</annotation></semantics></math></li>
+</ul>
+<p><strong>例 3　混淆矩阵</strong></p>
+<p>200 笔贷款，实际违约 50 笔。模型预测 60 笔违约，其中 40 笔确实违约。</p>
+<p>所以 TP = 40，FP = 20，FN = 10，TN = 130。</p>
+<ul>
+<li>准确率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>40</mn><mo>+</mo><mn>130</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>200</mn><mo>=</mo><mn>85</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(40 + 130) / 200 = 85\%</annotation></semantics></math></li>
+<li>精确率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mi>/</mi><mn>60</mn><mo>=</mo><mn>66.7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">40 / 60 = 66.7\%</annotation></semantics></math></li>
+<li>召回率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mi>/</mi><mn>50</mn><mo>=</mo><mn>80</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">40 / 50 = 80\%</annotation></semantics></math></li>
+<li>假正例率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mi>/</mi><mn>150</mn><mo>=</mo><mn>13.3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">20 / 150 = 13.3\%</annotation></semantics></math></li>
+</ul>
+<p><strong>例 4　RMSE</strong></p>
+<p>4 个预测误差为 1、−2、1、2：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>M</mi><mi>S</mi><mi>E</mi><mo>=</mo><msqrt><mfrac><mrow><mn>1</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>4</mn></mrow><mn>4</mn></mfrac></msqrt><mo>=</mo><mn>1.58</mn></mrow><annotation encoding="application/x-tex">RMSE = \sqrt{\frac{1 + 4 + 1 + 4}{4}} = 1.58</annotation></semantics></math></p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>LASSO 能把系数压到正好为 0，岭回归不能。</li>
+<li>逻辑回归名字里有“回归”，做的是分类；估计方法是最大似然法。</li>
+<li>精确率的分母是<strong>预测</strong>为正的总数，召回率的分母是<strong>实际</strong>为正的总数。</li>
+<li>熵用以 2 为底的对数；计算器上用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>x</mi><mi>/</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">\ln x / \ln 2</annotation></semantics></math> 换算。</li>
+<li>装袋法并行、降方差；提升法串行、降偏差。</li>
+<li>KNN 是有监督学习，K 均值是无监督学习。</li>
+<li>AUC 为 0.5 说明模型没有区分能力，不是“一半正确”的意思。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 关于岭回归和 LASSO，以下哪项正确？</p>
+<ul>
+<li>A. 岭回归会把一部分系数压缩到正好为 0</li>
+<li>B. LASSO 可以把一部分系数压缩到正好为 0，起到特征选择的作用</li>
+<li>C. 两者都不需要事先对特征做标准化</li>
+<li>D. 惩罚参数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 越大，模型越复杂</li>
+</ul>
+<p><strong>2.</strong> 逻辑回归的估计结果为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>−</mi><mn>2</mn><mo>+</mo><mn>0.5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">y = -2 + 0.5x</annotation></semantics></math>。当 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x = 2</annotation></semantics></math> 时，目标为 1 的概率最接近：</p>
+<ul>
+<li>A. 26.9%</li>
+<li>B. 36.8%</li>
+<li>C. 50.0%</li>
+<li>D. 73.1%</li>
+</ul>
+<p><strong>3.</strong> 决策树的某个节点中有 40% 的违约贷款和 60% 的未违约贷款。该节点的基尼系数是：</p>
+<ul>
+<li>A. 0.24</li>
+<li>B. 0.40</li>
+<li>C. 0.48</li>
+<li>D. 0.97</li>
+</ul>
+<p><strong>4.</strong> 模型对 200 笔贷款做了预测：真正例 30，假正例 10，假负例 20，真负例 140。精确率和召回率分别是：</p>
+<ul>
+<li>A. 75%，60%</li>
+<li>B. 60%，75%</li>
+<li>C. 85%，60%</li>
+<li>D. 75%，85%</li>
+</ul>
+<p><strong>5.</strong> 随机森林相对于装袋法的改进在于：</p>
+<ul>
+<li>A. 按顺序训练各棵树，每棵树修正前一棵的错误</li>
+<li>B. 每次划分时只考虑随机抽取的一部分特征，降低各棵树之间的相关性</li>
+<li>C. 只使用一棵很深的决策树</li>
+<li>D. 不再使用自助法抽样</li>
+</ul>
+<p><strong>6.</strong> 某分类模型的 ROC 曲线下面积为 0.5。这说明：</p>
+<ul>
+<li>A. 模型的准确率为 50%</li>
+<li>B. 模型能完美区分两类</li>
+<li>C. 模型的区分能力相当于随机猜测</li>
+<li>D. 模型的精确率和召回率都是 50%</li>
+</ul>
+<p><strong>7.</strong> 某分类模型的精确率为 75%，召回率为 60%。F1 分数最接近：</p>
+<ul>
+<li>A. 0.600</li>
+<li>B. 0.667</li>
+<li>C. 0.675</li>
+<li>D. 0.750</li>
+</ul>
+<p><strong>8.</strong> 一个神经元有两个输入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x_1 = 2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x_2 = 1</annotation></semantics></math>，权重分别为 0.3 和 −0.4，偏置为 0.3，激活函数为 sigmoid。该神经元的输出最接近：</p>
+<ul>
+<li>A. 0.38</li>
+<li>B. 0.50</li>
+<li>C. 0.62</li>
+<li>D. 0.73</li>
+</ul>
+<p><strong>9.</strong> 梯度下降法中，某权重的当前值为 1.0，损失函数对它的梯度为 −2，学习率为 0.05。更新后的权重是：</p>
+<ul>
+<li>A. 0.9</li>
+<li>B. 1.0</li>
+<li>C. 1.1</li>
+<li>D. 3.0</li>
+</ul>
+<p><strong>10.</strong> “行业”是一个有 4 个类别的无序分类变量。在含截距的回归模型中，用独热编码应加入几个虚拟变量？</p>
+<ul>
+<li>A. 1</li>
+<li>B. 3</li>
+<li>C. 4</li>
+<li>D. 5</li>
+</ul>
+<p><strong>11.</strong> 预测违约（违约记为 1）的逻辑回归中，“负债率”的系数为 0.7。负债率上升 1 个单位，意味着：</p>
+<ul>
+<li>A. 违约概率上升 0.7</li>
+<li>B. 违约概率变为原来的 0.7 倍</li>
+<li>C. 违约的几率（odds）变为原来的约 2.0 倍</li>
+<li>D. 违约的几率（odds）上升 70%</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> 岭回归只压缩不归零；两者都要先标准化；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 越大模型越简单。</p>
+<p><strong>2. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>−</mi><mn>2</mn><mo>+</mo><mn>0.5</mn><mo>×</mo><mn>2</mn><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">y = -2 + 0.5 \times 2 = -1</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>e</mi><mn>1</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>26.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 / (1 + e^{1}) = 26.9\%</annotation></semantics></math>。D 是把符号弄反的结果。</p>
+<p><strong>3. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>0.4</mn><mn>2</mn></msup><mo>−</mo><msup><mn>0.6</mn><mn>2</mn></msup><mo>=</mo><mn>0.48</mn></mrow><annotation encoding="application/x-tex">1 - 0.4^2 - 0.6^2 = 0.48</annotation></semantics></math>。D 是熵。</p>
+<p><strong>4. A。</strong> 精确率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>30</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>30</mn><mo>+</mo><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>75</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 30 / (30 + 10) = 75\%</annotation></semantics></math>；召回率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>30</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>30</mn><mo>+</mo><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>60</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 30 / (30 + 20) = 60\%</annotation></semantics></math>。准确率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>170</mn><mi>/</mi><mn>200</mn><mo>=</mo><mn>85</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">170 / 200 = 85\%</annotation></semantics></math>。</p>
+<p><strong>5. B。</strong> A 描述的是提升法。</p>
+<p><strong>6. C。</strong> AUC 为 0.5 对应 ROC 曲线是对角线，相当于随机猜测。</p>
+<p><strong>7. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mn>2</mn><mo>×</mo><mn>0.75</mn><mo>×</mo><mn>0.60</mn></mrow><mrow><mn>0.75</mn><mo>+</mo><mn>0.60</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>0.9</mn><mn>1.35</mn></mfrac></mstyle><mo>=</mo><mn>0.667</mn></mrow><annotation encoding="application/x-tex">\dfrac{2 \times 0.75 \times 0.60}{0.75 + 0.60} = \dfrac{0.9}{1.35} = 0.667</annotation></semantics></math>。C 是算术平均，F1 用的是调和平均。</p>
+<p><strong>8. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>0.3</mn><mo>×</mo><mn>2</mn><mo>−</mo><mn>0.4</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>0.3</mn><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">z = 0.3 \times 2 - 0.4 \times 1 + 0.3 = 0.5</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.5</mn></mrow></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.62</mn></mrow><annotation encoding="application/x-tex">1/(1 + e^{-0.5}) = 0.62</annotation></semantics></math>。</p>
+<p><strong>9. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.0</mn><mo>−</mo><mn>0.05</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1.1</mn></mrow><annotation encoding="application/x-tex">1.0 - 0.05 \times (-2) = 1.1</annotation></semantics></math>。梯度为负，说明增大权重会使损失减小，所以往大调。</p>
+<p><strong>10. B。</strong> 有截距时放 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">4 - 1 = 3</annotation></semantics></math> 个，放满 4 个会造成完全共线性。</p>
+<p><strong>11. C。</strong> 几率变为原来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>0.7</mn></msup><mo>=</mo><mn>2.01</mn></mrow><annotation encoding="application/x-tex">e^{0.7} = 2.01</annotation></semantics></math> 倍。逻辑回归的系数作用在对数几率上，不是直接作用在概率上。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa14.html">上一章：QA 14　机器学习方法</a><a class="next" href="fmp01.html">下一章：FMP 1　银行</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 7　期货市场（Futures Markets）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp07.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html" class="current" aria-current="page">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-7-期货市场futures-markets">FMP 7　期货市场（Futures Markets）</h1>
+<p>建议用时：2.75 小时（读讲义 105 分钟，做题 60 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>期货合约（futures contract）与远期合约（forward contract）的区别。</li>
+<li>期货合约的规格：标的资产、合约规模、交割安排、报价、涨跌停板和持仓限额。</li>
+<li>交割与现金结算，期货价格在到期时向现货价格收敛的原因。</li>
+<li>保证金（margin）与逐日盯市（marking to market）的运作，能逐日推算保证金账户余额、追加保证金金额和触发追保的价格。</li>
+<li>清算所（clearing house）和清算会员的作用。</li>
+<li>行情表里的结算价、成交量和持仓量（open interest）。</li>
+<li>各种交易指令的区别。</li>
+<li>期货的监管、会计和税务处理的基本原则。</li>
+</ol>
+<p>考试重点是保证金账户的计算（余额跌破维持保证金后要补回到<strong>初始保证金</strong>）、持仓量的变化规则、期货与远期的对比，以及指令类型的辨析。保证金的计算几乎每次考试都会出现。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：期货是搬进交易所、条款统一的远期合约。这一章讲交易所靠哪些制度让互不相识的人放心交易，以及怎样读懂这个市场的行情和指令。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>期货和远期差在哪里</td>
+<td>第 1 节</td>
+</tr>
+<tr>
+<td>合约里规定了什么，到期怎样了结</td>
+<td>合约规格（第 2 节），交割与收敛（第 3 节）</td>
+</tr>
+<tr>
+<td>凭什么不怕对方违约</td>
+<td>保证金与逐日盯市（第 4 节），清算所（第 5 节）</td>
+</tr>
+<tr>
+<td>行情和指令怎么读</td>
+<td>持仓量（第 6 节），期限结构（第 7 节），交易指令（第 8 节）</td>
+</tr>
+</tbody>
+</table></div>
+<p>第 9 节是监管、会计和税务的要点。</p>
+<h3 id="1-期货与远期">1. 期货与远期</h3>
+<p>两者都是“现在约定价格、将来交割”的合约，区别在交易方式上。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>远期</th>
+<th>期货</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交易场所</td>
+<td>场外（OTC），双方直接协商</td>
+<td>交易所</td>
+</tr>
+<tr>
+<td>合约条款</td>
+<td>量身定制</td>
+<td>标准化</td>
+</tr>
+<tr>
+<td>交割日</td>
+<td>通常是一个确定的日期</td>
+<td>通常是一段交割期</td>
+</tr>
+<tr>
+<td>结算方式</td>
+<td>到期时一次结算</td>
+<td>逐日盯市，每天结算盈亏</td>
+</tr>
+<tr>
+<td>了结方式</td>
+<td>多数持有到期并交割或现金结算</td>
+<td>多数在到期前平仓</td>
+</tr>
+<tr>
+<td>信用风险</td>
+<td>取决于对手方（可通过抵押品缓解）</td>
+<td>由清算所担保，几乎没有</td>
+</tr>
+<tr>
+<td>流动性</td>
+<td>较低，提前退出需与对手协商</td>
+<td>较高，随时可反向平仓</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：前两行是因，后五行是果。在交易所交易、条款标准化，所有人买卖的是同一种合约，所以随时能找到对手平仓，清算所也才能每天统一结算并担保履约。交易所解决了远期的哪几个难处，见“深入理解”第 1 节。</p>
+<p>平仓（closing out）指建立一个与原头寸方向相反的头寸：买入 1 份 12 月合约的人，再卖出 1 份 12 月合约，头寸就归零。</p>
+<h3 id="2-合约规格">2. 合约规格</h3>
+<p>交易所设计合约时要规定以下内容：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>条款</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标的资产（underlying asset）</td>
+<td>商品要规定等级；允许用替代等级交割时，价格按规定升贴水</td>
+</tr>
+<tr>
+<td>合约规模（contract size）</td>
+<td>每份合约对应的数量，如原油 1,000 桶、黄金 100 盎司</td>
+</tr>
+<tr>
+<td>交割地点</td>
+<td>对运输成本高的商品尤其重要；在其他地点交割时价格要调整</td>
+</tr>
+<tr>
+<td>交割月份</td>
+<td>合约以交割月命名，交易所规定具体的交割期、最后交易日</td>
+</tr>
+<tr>
+<td>报价方式</td>
+<td>报价单位和最小变动价位（tick）</td>
+</tr>
+<tr>
+<td>涨跌停板（price limits）</td>
+<td>单日价格变动的上限和下限，触及后可能暂停交易，目的是抑制过度投机造成的剧烈波动</td>
+</tr>
+<tr>
+<td>持仓限额（position limits）</td>
+<td>投机者可以持有的最大合约数，目的是防止操纵市场；真正的套期保值者通常不受限</td>
+</tr>
+</tbody>
+</table></div>
+<p>合约规模太大，小的套保者和投机者用不上；太小则每单位的交易成本偏高。</p>
+<p><strong>怎么读这张表</strong>：标准化的意思是把可能引起争议的事项事先全部写定，买卖双方只需要谈价格。前五行规定交易的是什么、怎样报价，后两行是交易所控制风险的手段。</p>
+<p><strong>小例子</strong>：原油合约每份 1,000 桶，报价每变动 1 美元，一份合约的价值变动 1,000 美元。持仓限额防的是哪种行为，见“深入理解”第 10 节的案例。</p>
+<h3 id="3-交割与收敛">3. 交割与收敛</h3>
+<p><strong>它在回答什么</strong>：绝大多数期货头寸在到期前平仓，真正交割的很少。交割制度的作用是把期货价格拴在现货价格上：只要到期可以交割，两个价格就不会差得太远。</p>
+<ul>
+<li>交割由<strong>空头</strong>发起：空头向清算所发出交割意向通知（notice of intention to deliver），并在合约允许的范围内选择交割的等级、地点和时间。清算所再按规则指派一个多头接收。</li>
+<li>有些合约采用<strong>现金结算</strong>（cash settlement），如股指期货：最后交易日按标的资产的现货价格做最后一次盯市，头寸了结，没有实物交割。</li>
+<li><strong>收敛</strong>（convergence）：临近交割期时，期货价格向现货价格靠拢，到期时两者相等或非常接近。原因是套利，见“深入理解”第 5 节。</li>
+</ul>
+<h3 id="4-保证金与逐日盯市">4. 保证金与逐日盯市</h3>
+<p><strong>它在回答什么</strong>：期货的买卖双方互不相识，亏损的一方可能赖账。保证金制度让每个人先存一笔钱，每天把当天的亏损从里面扣走，欠款最多只累积一天。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>术语</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>初始保证金（initial margin）</td>
+<td>开仓时每份合约必须存入的金额</td>
+</tr>
+<tr>
+<td>逐日盯市（daily settlement）</td>
+<td>每个交易日收盘后，按结算价计算当日盈亏，盈利记入、亏损扣出保证金账户</td>
+</tr>
+<tr>
+<td>维持保证金（maintenance margin）</td>
+<td>账户余额的下限，低于初始保证金</td>
+</tr>
+<tr>
+<td>追加保证金通知（margin call）</td>
+<td>余额低于维持保证金时发出</td>
+</tr>
+<tr>
+<td>变动保证金（variation margin）</td>
+<td>接到通知后需要补入的资金，金额是把余额补回<strong>初始保证金</strong>所需的数额</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：有两条线。初始保证金是开仓时的水位，维持保证金是警戒线。余额在两条线之间不用管；跌破警戒线，要一次补回到原来的水位。</p>
+<p><strong>小例子</strong>：初始保证金 1,000 美元，维持保证金 700 美元。余额跌到 800 美元，不用补；跌到 600 美元，要补 400 美元，不是 100 美元。逐日变化的完整算例见“深入理解”第 2 节，价格到多少会被追保见第 3 节和例 1，保证金带来的杠杆见第 4 节。</p>
+<p>要点：</p>
+<ul>
+<li>多头的当日盈亏 =（当日结算价 − 前一日结算价）× 合约规模 × 合约数；空头反号。开仓当天用成交价代替前一日结算价。</li>
+<li>余额跌破维持保证金后，要补到初始保证金，而不是只补到维持保证金。</li>
+<li>余额高于初始保证金的部分可以取走。</li>
+<li>不按时补足，经纪商会强行平仓。</li>
+<li>保证金是履约担保，不是合约的价款或首付。保证金水平由交易所根据标的价格的波动性确定，波动越大保证金越高。套保者的保证金要求通常低于投机者；当日交易（day trade）和价差交易（spread）的保证金也较低。</li>
+</ul>
+<h3 id="5-清算所与清算会员">5. 清算所与清算会员</h3>
+<p><strong>它在回答什么</strong>：保证金管的是每个账户平时的亏损，清算所管的是保证金不够时由谁兜底。</p>
+<ul>
+<li>交易达成后，清算所介入成为每个买方的卖方、每个卖方的买方。买卖双方不再承担彼此的信用风险。</li>
+<li>只有清算会员（clearing member）能直接与清算所结算，其他经纪商和客户要通过清算会员。</li>
+<li>清算会员向清算所缴纳的保证金（clearing margin）没有“维持保证金”的概念：每天都要把余额补到规定水平。</li>
+<li>清算会员还要向违约基金（default fund，也叫 guaranty fund）出资。会员违约且其保证金不够弥补损失时，先用该会员的违约基金份额，再用清算所自己的一部分资本，然后才用其他会员的份额（完整的顺序见“深入理解”第 8 节）。</li>
+</ul>
+<p>清算所的各道防线按什么顺序动用，见“深入理解”第 8 节；<a href="fmp06.html">FMP 6</a> 专门讲这套机制。</p>
+<p>场外衍生品市场在 2008 年金融危机后也引入了类似的机制：标准化的场外衍生品必须通过中央对手方（CCP）清算，未集中清算的交易也要交换初始保证金和变动保证金。</p>
+<h3 id="6-行情与持仓量">6. 行情与持仓量</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开盘价、最高价、最低价</td>
+<td>当日交易的价格范围</td>
+</tr>
+<tr>
+<td>结算价（settlement price）</td>
+<td>收盘前一段时间内的成交价格水平，用于逐日盯市</td>
+</tr>
+<tr>
+<td>成交量（trading volume）</td>
+<td>当日成交的合约份数</td>
+</tr>
+<tr>
+<td>持仓量（open interest）</td>
+<td>尚未了结的合约份数，等于全部多头头寸之和，也等于全部空头头寸之和</td>
+</tr>
+</tbody>
+</table></div>
+<p>一笔成交对持仓量的影响取决于双方是开仓还是平仓：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>买方</th>
+<th>卖方</th>
+<th>持仓量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开新仓</td>
+<td>开新仓</td>
+<td>增加 1</td>
+</tr>
+<tr>
+<td>开新仓</td>
+<td>平掉原有多头</td>
+<td>不变</td>
+</tr>
+<tr>
+<td>平掉原有空头</td>
+<td>开新仓</td>
+<td>不变</td>
+</tr>
+<tr>
+<td>平掉原有空头</td>
+<td>平掉原有多头</td>
+<td>减少 1</td>
+</tr>
+</tbody>
+</table></div>
+<p>成交量可以大于持仓量（当日大量开仓又平仓）。</p>
+<p><strong>怎么读这两张表</strong>：成交量是当天的流量，持仓量是收盘时的存量，行情数据里是两个不同的字段。持仓量只数还开着的合约：双方都开新仓，场上多出一份合约；一方开仓、一方平仓，相当于一份合约换了主人，数量不变；双方都平仓，场上少一份。三笔交易的例子见“深入理解”第 7 节。</p>
+<h3 id="7-期货价格的期限结构">7. 期货价格的期限结构</h3>
+<ul>
+<li><strong>正向市场</strong>（normal market）：到期日越远，期货价格越高。</li>
+<li><strong>反向市场</strong>（inverted market）：到期日越远，期货价格越低。</li>
+</ul>
+<p><strong>小例子</strong>：同一天，3 月、6 月、9 月合约的价格是 70、72、74，是正向市场；如果是 70、68、66，是反向市场。比较的是同一时刻不同到期月的价格，不是同一份合约的价格随时间的涨跌。</p>
+<p>也可能出现先升后降的混合形态。这两个词描述的是不同到期月合约之间的价格关系，原因在 FMP 10 和 FMP 11 的定价公式里解释。</p>
+<h3 id="8-交易指令">8. 交易指令</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指令</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>市价指令（market order）</td>
+<td>以当前市场上能得到的最好价格立即成交</td>
+</tr>
+<tr>
+<td>限价指令（limit order）</td>
+<td>规定一个价格，只在该价格或更优的价格成交；可能一直不成交</td>
+</tr>
+<tr>
+<td>止损指令（stop-loss order）</td>
+<td>规定一个价格，市场价格达到该价格或更不利时，变为市价指令；用于限制亏损</td>
+</tr>
+<tr>
+<td>限价止损指令（stop-limit order）</td>
+<td>止损与限价的组合：价格触及止损价后变为限价指令，要规定止损价和限价两个价格</td>
+</tr>
+<tr>
+<td>触价指令（market-if-touched，MIT）</td>
+<td>市场价格达到规定价格或更有利时，变为市价指令；用于锁定盈利</td>
+</tr>
+<tr>
+<td>自主决定指令（discretionary order）</td>
+<td>也叫市价不保证指令（market-not-held）：按市价成交，但经纪人可以自行决定延迟执行以争取更好的价格</td>
+</tr>
+</tbody>
+</table></div>
+<p>按有效期分：当日指令（day order，未指明时的默认类型）、限时指令（time-of-day order）、撤销前有效指令（open order，也叫 good-till-canceled）、成交或取消指令（fill-or-kill，必须立即全部成交，否则作废）。</p>
+<p><strong>怎么读这张表</strong>：各种指令的区别在两点。一是什么时候生效：市价和限价指令下单后立即生效，止损和触价指令要等价格触及指定价位才生效。二是生效后按什么价格成交：按市价，保证成交但不保证价格；按限价，保证价格但不保证成交。</p>
+<p>止损指令和触价指令的方向相反：持有多头时，止损卖出指令的触发价<strong>低于</strong>现价（价格下跌时离场），触价卖出指令的触发价<strong>高于</strong>现价（价格上涨时了结获利）。</p>
+<p>带数字的例子，以及把限价指令错当成止损指令的后果，见“深入理解”第 9 节。</p>
+<h3 id="9-监管会计与税务">9. 监管、会计与税务</h3>
+<ul>
+<li><strong>监管</strong>：美国的期货市场由商品期货交易委员会（CFTC）监管，目标是保护公众利益、防止操纵市场、保证交易所和清算所稳健运行。</li>
+<li><strong>会计</strong>：一般原则是衍生品按公允价值计量，价值变动在发生的当期计入损益。如果期货被认定为有效的套期保值工具，可以采用<strong>套期会计</strong>（hedge accounting）：期货的损益与被套保项目的损益在同一期间确认，避免利润出现人为的波动。采用套期会计要有书面的套保文件，并且定期检验套保的有效性。</li>
+<li><strong>税务</strong>：要区分两个问题，一是损益属于资本利得还是经常性收入，二是损益在哪个期间确认。套保交易的损益通常按经常性收入处理，并与被套保项目在同一期间确认。</li>
+</ul>
+<p><strong>套期会计在解决什么</strong>：期货的盈亏每天结算、当期入账，被套保的现货买卖要到将来才入账。两边的损益本来是相抵的，不做处理就会落在不同的会计期间，账面利润忽高忽低。套期会计把两边放回同一期间。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么会有期货交易所">1. 为什么会有期货交易所</h3>
+<p>设想一个农场主想在收获前锁定小麦的售价，他需要找到一个刚好想在同一时间、买同样数量和等级小麦的面粉厂，还要担心对方到时候不认账。远期合约就有这三个问题：找对手难、退出难、违约风险。</p>
+<p>期货交易所用三件事解决它们：</p>
+<ul>
+<li><strong>标准化</strong>：所有人交易同样的合约，买卖集中，流动性好。</li>
+<li><strong>清算所居中</strong>：对手永远是清算所，不用审查交易对手的信用。</li>
+<li><strong>保证金加逐日盯市</strong>：亏损每天结清，任何人欠清算所的钱最多只是一天的价格变动，而这一天的变动已有保证金垫着。</li>
+</ul>
+<p>代价是标准化合约未必与套保者的需求完全吻合（资产等级、数量、日期都可能对不上），由此产生的基差风险是 FMP 8 的主题。</p>
+<h3 id="2-完整算例保证金账户的逐日变化">2. 完整算例：保证金账户的逐日变化</h3>
+<p>某投资者以每盎司 1,850 美元买入 2 份黄金期货，每份 100 盎司。初始保证金每份 6,000 美元，维持保证金每份 4,500 美元。</p>
+<ul>
+<li>初始保证金合计：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>6</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>12</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">2 \times 6{,}000 = 12{,}000</annotation></semantics></math> 美元</li>
+<li>维持保证金合计：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>4</mn><mo>,</mo><mn>500</mn><mo>=</mo><mn>9</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">2 \times 4{,}500 = 9{,}000</annotation></semantics></math> 美元</li>
+<li>价格每变动 1 美元，账户变动 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>200</mn></mrow><annotation encoding="application/x-tex">2 \times 100 = 200</annotation></semantics></math> 美元</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>日期</th>
+<th>结算价</th>
+<th>当日盈亏</th>
+<th>盯市后余额</th>
+<th>追加保证金</th>
+<th>日终余额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开仓</td>
+<td>1,850.0</td>
+<td></td>
+<td></td>
+<td></td>
+<td>12,000</td>
+</tr>
+<tr>
+<td>第 1 天</td>
+<td>1,841.0</td>
+<td>−1,800</td>
+<td>10,200</td>
+<td></td>
+<td>10,200</td>
+</tr>
+<tr>
+<td>第 2 天</td>
+<td>1,838.5</td>
+<td>−500</td>
+<td>9,700</td>
+<td></td>
+<td>9,700</td>
+</tr>
+<tr>
+<td>第 3 天</td>
+<td>1,832.0</td>
+<td>−1,300</td>
+<td>8,400</td>
+<td>3,600</td>
+<td>12,000</td>
+</tr>
+<tr>
+<td>第 4 天</td>
+<td>1,836.0</td>
+<td>+800</td>
+<td>12,800</td>
+<td></td>
+<td>12,800</td>
+</tr>
+<tr>
+<td>第 5 天</td>
+<td>1,829.0</td>
+<td>−1,400</td>
+<td>11,400</td>
+<td></td>
+<td>11,400</td>
+</tr>
+<tr>
+<td>第 6 天（平仓）</td>
+<td>1,834.0</td>
+<td>+1,000</td>
+<td>12,400</td>
+<td></td>
+<td>12,400</td>
+</tr>
+</tbody>
+</table></div>
+<p>逐步解释：</p>
+<ul>
+<li>第 1 天：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>841</mn><mo>−</mo><mn>1</mn><mo>,</mo><mn>850</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>200</mn><mo>=</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>800</mn></mrow><annotation encoding="application/x-tex">(1{,}841 - 1{,}850) \times 200 = -1{,}800</annotation></semantics></math>，余额 10,200，高于 9,000，不用补。</li>
+<li>第 3 天：余额跌到 8,400，低于维持保证金 9,000，收到追保通知。要补的金额是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>8</mn><mo>,</mo><mn>400</mn><mo>=</mo><mn>3</mn><mo>,</mo><mn>600</mn></mrow><annotation encoding="application/x-tex">12{,}000 - 8{,}400 = 3{,}600</annotation></semantics></math> 美元，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>8</mn><mo>,</mo><mn>400</mn><mo>=</mo><mn>600</mn></mrow><annotation encoding="application/x-tex">9{,}000 - 8{,}400 = 600</annotation></semantics></math> 美元。</li>
+<li>第 4 天：余额 12,800，超出初始保证金的 800 美元可以取走（本例假设没有取）。</li>
+<li>第 5 天：余额 11,400，虽然低于初始保证金，但高于维持保证金，不触发追保。</li>
+</ul>
+<p>核对：全程的总盈亏是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>834</mn><mo>−</mo><mn>1</mn><mo>,</mo><mn>850</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>200</mn><mo>=</mo><mi>−</mi><mn>3</mn><mo>,</mo><mn>200</mn></mrow><annotation encoding="application/x-tex">(1{,}834 - 1{,}850) \times 200 = -3{,}200</annotation></semantics></math> 美元。投入的资金合计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>3</mn><mo>,</mo><mn>600</mn><mo>=</mo><mn>15</mn><mo>,</mo><mn>600</mn></mrow><annotation encoding="application/x-tex">12{,}000 + 3{,}600 = 15{,}600</annotation></semantics></math> 美元，最后取回 12,400 美元，差额正好是 3,200 美元。</p>
+<p>这个核对说明了逐日盯市的本质：总盈亏只取决于开仓价和平仓价，但盈亏是每天分期实现的，不是到期一次结清。</p>
+<h3 id="3-触发追保的价格">3. 触发追保的价格</h3>
+<p>考试常问“价格跌（涨）到多少会收到追保通知”。每份合约能承受的亏损是初始保证金与维持保证金之差，除以合约规模就是每单位的价格变动：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">可承受的价格变动</mtext><mo>=</mo><mfrac><mrow><mtext mathvariant="normal">初始保证金</mtext><mo>−</mo><mtext mathvariant="normal">维持保证金</mtext></mrow><mtext mathvariant="normal">合约规模</mtext></mfrac></mrow><annotation encoding="application/x-tex">\text{可承受的价格变动} = \frac{\text{初始保证金} - \text{维持保证金}}{\text{合约规模}}</annotation></semantics></math></p>
+<p>上例中是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>6</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>4</mn><mo>,</mo><mn>500</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>100</mn><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">(6{,}000 - 4{,}500)/100 = 15</annotation></semantics></math> 美元。多头在价格<strong>跌破</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>850</mn><mo>−</mo><mn>15</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>835</mn></mrow><annotation encoding="application/x-tex">1{,}850 - 15 = 1{,}835</annotation></semantics></math> 美元时被追保；如果是空头，则在价格<strong>涨过</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>850</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>865</mn></mrow><annotation encoding="application/x-tex">1{,}850 + 15 = 1{,}865</annotation></semantics></math> 美元时被追保。</p>
+<p>注意这个结果与合约份数无关，因为保证金和盈亏都与份数成正比。</p>
+<h3 id="4-保证金带来的杠杆">4. 保证金带来的杠杆</h3>
+<p>上例每份合约的名义价值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>850</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>185</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">1{,}850 \times 100 = 185{,}000</annotation></semantics></math> 美元，初始保证金 6,000 美元只占 3.2%。金价变动 1%（18.5 美元），每份合约盈亏 1,850 美元，相当于保证金的 31%。</p>
+<p>杠杆使期货成为低成本的套保和投机工具，也意味着小幅的不利变动就能耗尽保证金。对套保者来说，这还带来一个现金流问题：期货一侧的亏损要每天掏现金补，而被套保的现货一侧的盈利要到将来才实现。FMP 8 里的德国金属公司案例就是这个问题的极端情形。</p>
+<h3 id="5-期货价格为什么会收敛到现货价格">5. 期货价格为什么会收敛到现货价格</h3>
+<p>用套利来论证。假设进入交割期后期货价格<strong>高于</strong>现货价格：</p>
+<ol type="1">
+<li>卖出期货；</li>
+<li>买入现货；</li>
+<li>用现货交割。</li>
+</ol>
+<p>利润等于期货价格减现货价格，没有风险。套利者不断卖期货、买现货，期货价格下跌、现货价格上涨，直到差价消失。</p>
+<p>反过来，如果期货价格<strong>低于</strong>现货价格，本来就想买入这种资产的公司会改为买期货并等待交割，期货的买盘推高期货价格。</p>
+<p>现金结算的合约不需要这个论证：最后结算价直接取现货价格，收敛由规则保证。</p>
+<p>收敛是套期保值有效的基础：基差（现货价格减期货价格）在到期时趋于零，所以持有到交割期的套保几乎可以锁定价格。</p>
+<h3 id="6-逐日盯市与远期的现金流差别">6. 逐日盯市与远期的现金流差别</h3>
+<p>同样是 1,850 美元买入、1,834 美元了结，远期合约在到期日一次性亏损，期货合约的亏损分散在每一天。总额相同，时间不同。</p>
+<p>这个差别有两层含义：</p>
+<ul>
+<li><strong>信用风险</strong>：远期合约的盈亏累积到到期才结算，累积得越多，亏损一方违约的动机越强。逐日盯市把累积的风险敞口每天清零。</li>
+<li><strong>定价</strong>：盈利提前拿到可以再投资，亏损提前支付需要融资。如果利率与标的价格相关，期货价格与远期价格会有细微差别，见 FMP 10。</li>
+</ul>
+<h3 id="7-持仓量怎么读">7. 持仓量怎么读</h3>
+<p>持仓量衡量的是“还有多少合约在场上”。看一个三步的例子，假设最初没有任何持仓：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>交易</th>
+<th>买方</th>
+<th>卖方</th>
+<th>持仓量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>甲买入 10 份，乙卖出 10 份</td>
+<td>甲开仓</td>
+<td>乙开仓</td>
+<td>10</td>
+</tr>
+<tr>
+<td>丙买入 4 份，甲卖出 4 份</td>
+<td>丙开仓</td>
+<td>甲平仓</td>
+<td>10</td>
+</tr>
+<tr>
+<td>乙买入 6 份，甲卖出 6 份</td>
+<td>乙平仓</td>
+<td>甲平仓</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<p>第三步之后：甲没有头寸，乙是 4 份空头，丙是 4 份多头，持仓量 4。三天的成交量合计是 20 份，远大于持仓量。</p>
+<p>合约刚上市时持仓量小，随后增加，临近到期时大部分人平仓，持仓量下降。持仓量大的合约流动性好，套保者一般选择这样的合约。</p>
+<h3 id="8-清算所怎样保证自己不倒">8. 清算所怎样保证自己不倒</h3>
+<p>清算所是所有人的对手方，它自己不持有净头寸（每个多头对应一个空头），所以不承担市场风险，只承担会员违约的风险。防线依次是：</p>
+<ol type="1">
+<li>违约会员的保证金；</li>
+<li>违约会员缴纳的违约基金份额；</li>
+<li>清算所自己的一部分资本；</li>
+<li>其他会员的违约基金份额；</li>
+<li>向未违约会员追加摊派，以及清算所的剩余资本。</li>
+</ol>
+<p>这个顺序叫违约瀑布，<a href="fmp06.html">FMP 6</a> 有完整的说明和算例。</p>
+<p>逐日盯市加上初始保证金，意味着只有在一天之内价格变动超过保证金、并且会员无力补足时，后面几道防线才会用到。交易所在市场剧烈波动时会提高保证金，甚至在日内追加。</p>
+<p>清算会员给清算所的保证金，可以按净头寸计算（客户的多头和空头相抵后再算，net margining），也可以按总头寸计算（多头和空头分别算，gross margining），取决于交易所的规定。</p>
+<h3 id="9-止损限价和触价指令的例子">9. 止损、限价和触价指令的例子</h3>
+<p>某交易者持有一份原油期货多头，当前价格 70 美元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>目的</th>
+<th>指令</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>价格跌到 65 美元就认赔</td>
+<td>65 美元的止损卖出指令</td>
+<td>价格触及 65 美元后变成市价指令，成交价可能低于 65 美元（如跳空到 63 美元）</td>
+</tr>
+<tr>
+<td>跌到 65 美元认赔，但不接受低于 64 美元的成交价</td>
+<td>止损价 65 美元、限价 64 美元的限价止损指令</td>
+<td>价格触及 65 美元后变成 64 美元的限价卖出指令；如果价格直接跳到 63 美元，不会成交</td>
+</tr>
+<tr>
+<td>价格涨到 75 美元就获利了结</td>
+<td>75 美元的触价卖出指令或限价卖出指令</td>
+<td>触价指令在触及 75 美元后按市价成交；限价指令只在 75 美元或更高成交</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果他挂的是 65 美元的限价卖出指令，会怎样？限价卖出的意思是“不低于 65 美元就卖”，现价 70 美元满足条件，指令会立即成交。这是混淆限价和止损的典型后果。</p>
+<h3 id="10-历史案例亨特兄弟与白银">10. 历史案例：亨特兄弟与白银</h3>
+<p>1979～1980 年，亨特兄弟大量买入白银现货和期货，试图控制可交割的白银供应。银价从每盎司不到 10 美元涨到 1980 年 1 月的 50 美元左右。交易所随后大幅提高保证金，并规定白银期货只能平仓、不能开新仓。银价掉头暴跌，亨特兄弟无法应付追加保证金通知，1980 年 3 月 27 日银价单日暴跌，这一天被称为“白银星期四”。</p>
+<p>这个案例对应本章的三个制度：持仓限额是为了防止囤积和逼仓；保证金水平由交易所决定，可以随时调整；杠杆头寸在价格反转时会被追保通知迅速击穿。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　空头的保证金账户</strong></p>
+<p>某交易者以每蒲式耳 4.50 美元卖出 5 份玉米期货，每份 5,000 蒲式耳。初始保证金每份 2,000 美元，维持保证金每份 1,500 美元。价格到多少时会收到追保通知？届时要补多少？</p>
+<p>每份合约可承受亏损 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>1</mn><mo>,</mo><mn>500</mn><mo>=</mo><mn>500</mn></mrow><annotation encoding="application/x-tex">2{,}000 - 1{,}500 = 500</annotation></semantics></math> 美元，折合每蒲式耳 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mi>/</mi><mn>5</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>0.10</mn></mrow><annotation encoding="application/x-tex">500/5{,}000 = 0.10</annotation></semantics></math> 美元。空头在价格上涨时亏损，所以价格<strong>涨过</strong> 4.60 美元时被追保。</p>
+<p>假设结算价是 4.62 美元：亏损 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.12</mn><mo>×</mo><mn>5</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>3</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">0.12 \times 5{,}000 \times 5 = 3{,}000</annotation></semantics></math> 美元，余额 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>3</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>7</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">10{,}000 - 3{,}000 = 7{,}000</annotation></semantics></math> 美元，低于维持保证金 7,500 美元。要补 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>7</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>3</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">10{,}000 - 7{,}000 = 3{,}000</annotation></semantics></math> 美元。</p>
+<p><strong>例 2　追加保证金的金额</strong></p>
+<p>某投资者以每桶 70 美元买入 1 份原油期货（1,000 桶），初始保证金 5,000 美元，维持保证金 4,000 美元。第 1 天结算价 69.50 美元，第 2 天 68.60 美元。</p>
+<ul>
+<li>第 1 天：亏损 500 美元，余额 4,500 美元，高于 4,000 美元，不追保。</li>
+<li>第 2 天：亏损 900 美元，余额 3,600 美元，低于 4,000 美元，追保。</li>
+<li>追加金额：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>3</mn><mo>,</mo><mn>600</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>400</mn></mrow><annotation encoding="application/x-tex">5{,}000 - 3{,}600 = 1{,}400</annotation></semantics></math> 美元。</li>
+</ul>
+<p><strong>例 3　期货头寸的总盈亏</strong></p>
+<p>某基金以 4,000 点卖出 10 份股指期货，合约乘数为每点 250 美元，后来在 3,970 点平仓。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">盈利</mtext><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>3</mn><mo>,</mo><mn>970</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>250</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>75</mn><mo>,</mo><mn>000</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 美元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{盈利} = (4{,}000 - 3{,}970) \times 250 \times 10 = 75{,}000 \text{ 美元}</annotation></semantics></math></p>
+<p>空头在价格下跌时盈利。无论中间的结算价怎样波动，总盈亏只由开仓价和平仓价决定。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>余额跌破维持保证金后，要补到<strong>初始保证金</strong>水平，不是补到维持保证金。</li>
+<li>余额低于初始保证金但高于维持保证金时，不会收到追保通知。</li>
+<li>空头在价格<strong>上涨</strong>时亏损，算空头的追保价格时要在开仓价上<strong>加</strong>可承受的价格变动。</li>
+<li>持仓量不等于成交量。只有买卖双方都是开新仓时持仓量才增加；一方开仓、一方平仓时持仓量不变。</li>
+<li>交割由空头发起，交割的等级、地点和具体时间的选择权也在空头手里。</li>
+<li>止损卖出指令的触发价低于现价，触发后是市价指令，不保证成交价格；限价卖出指令的价格高于现价才有意义。</li>
+<li>保证金是履约担保，不是购买合约的价款；期货合约开仓时本身的价值为零。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某交易者以每蒲式耳 6.00 美元卖出 4 份大豆期货，每份 5,000 蒲式耳。初始保证金每份 3,000 美元，维持保证金每份 2,250 美元。期货价格达到多少时，该交易者会收到追加保证金通知？</p>
+<ul>
+<li>A. 5.40 美元</li>
+<li>B. 5.85 美元</li>
+<li>C. 6.15 美元</li>
+<li>D. 6.60 美元</li>
+</ul>
+<p><strong>2.</strong> 某投资者以每盎司 25.00 美元买入 1 份白银期货（5,000 盎司），初始保证金 8,000 美元，维持保证金 6,000 美元。随后两天的结算价分别为 24.80 美元和 24.50 美元。第 2 天收盘后，他需要追加的保证金是：</p>
+<ul>
+<li>A. 0 美元</li>
+<li>B. 500 美元</li>
+<li>C. 1,500 美元</li>
+<li>D. 2,500 美元</li>
+</ul>
+<p><strong>3.</strong> 交易者甲买入 1 份 12 月原油期货建立新的多头头寸，卖给他的是交易者乙，乙通过这笔交易平掉了原有的多头头寸。这笔交易使 12 月合约的持仓量：</p>
+<ul>
+<li>A. 增加 1 份</li>
+<li>B. 减少 1 份</li>
+<li>C. 不变</li>
+<li>D. 增加 2 份</li>
+</ul>
+<p><strong>4.</strong> 关于期货合约与远期合约，以下哪项说法正确？</p>
+<ul>
+<li>A. 期货合约的盈亏在到期时一次结算，远期合约逐日结算</li>
+<li>B. 期货合约通常在到期前平仓，远期合约通常持有到期</li>
+<li>C. 期货合约的条款可以由买卖双方协商确定</li>
+<li>D. 期货合约的信用风险通常高于远期合约</li>
+</ul>
+<p><strong>5.</strong> 某交易者持有一份铜期货多头，当前价格为每磅 4.00 美元。他希望价格跌到 3.80 美元时自动卖出离场，以限制亏损。他应该下达：</p>
+<ul>
+<li>A. 3.80 美元的限价卖出指令</li>
+<li>B. 3.80 美元的止损卖出指令</li>
+<li>C. 3.80 美元的触价（MIT）卖出指令</li>
+<li>D. 3.80 美元的限价买入指令</li>
+</ul>
+<p><strong>6.</strong> 在交割期内，某商品的期货价格明显高于现货价格。忽略交易成本，套利者应该：</p>
+<ul>
+<li>A. 买入期货，卖出现货，接受交割</li>
+<li>B. 卖出期货，买入现货，进行交割</li>
+<li>C. 买入期货，买入现货</li>
+<li>D. 卖出期货，卖出现货</li>
+</ul>
+<p><strong>7.</strong> 某投资者以每盎司 1,800 美元买入 1 份黄金期货（100 盎司），存入初始保证金 9,000 美元。如果金价上涨 2%，他相对于初始保证金的收益率是：</p>
+<ul>
+<li>A. 2%</li>
+<li>B. 4%</li>
+<li>C. 20%</li>
+<li>D. 40%</li>
+</ul>
+<p><strong>8.</strong> 关于期货的实物交割，以下哪项说法正确？</p>
+<ul>
+<li>A. 交割由多头发起，多头选择交割的时间和地点</li>
+<li>B. 交割由空头发起，空头向清算所发出交割意向通知</li>
+<li>C. 大多数期货合约最终都进行了实物交割</li>
+<li>D. 股指期货到期时交割一篮子成分股</li>
+</ul>
+<p><strong>9.</strong> 关于清算所，以下哪项说法<strong>不正确</strong>？</p>
+<ul>
+<li>A. 清算所成为每笔交易中买方的卖方和卖方的买方</li>
+<li>B. 清算会员要向违约基金出资</li>
+<li>C. 清算会员在清算所的保证金账户也设有维持保证金，余额低于它时才需要补足</li>
+<li>D. 清算所的多头头寸总数与空头头寸总数相等，不承担市场价格风险</li>
+</ul>
+<p><strong>10.</strong> 某日原油期货的报价为：3 月合约 78.40 美元，6 月合约 77.10 美元，9 月合约 76.20 美元，12 月合约 75.60 美元。这种价格形态称为：</p>
+<ul>
+<li>A. 正向市场</li>
+<li>B. 反向市场</li>
+<li>C. 收敛</li>
+<li>D. 涨跌停板</li>
+</ul>
+<p><strong>11.</strong> 某公司用期货对预计在下一会计年度发生的原材料采购做套期保值，并符合套期会计的条件。本年度期货头寸盈利 50 万美元。关于这笔盈利，以下哪项正确？</p>
+<ul>
+<li>A. 必须在本年度全部计入损益</li>
+<li>B. 可以与被套保的采购在同一期间确认</li>
+<li>C. 永远不计入损益</li>
+<li>D. 只有在期货实物交割时才确认</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 每份合约可承受亏损 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>2</mn><mo>,</mo><mn>250</mn><mo>=</mo><mn>750</mn></mrow><annotation encoding="application/x-tex">3{,}000 - 2{,}250 = 750</annotation></semantics></math> 美元，折合每蒲式耳 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>750</mn><mi>/</mi><mn>5</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>0.15</mn></mrow><annotation encoding="application/x-tex">750/5{,}000 = 0.15</annotation></semantics></math> 美元。空头在价格上涨时亏损，追保价格是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.00</mn><mo>+</mo><mn>0.15</mn><mo>=</mo><mn>6.15</mn></mrow><annotation encoding="application/x-tex">6.00 + 0.15 = 6.15</annotation></semantics></math> 美元。B 把方向弄反了（那是多头的追保价格）；D 用了全部初始保证金 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>5</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>0.60</mn></mrow><annotation encoding="application/x-tex">3{,}000/5{,}000 = 0.60</annotation></semantics></math> 美元，那是保证金亏光的价格。</p>
+<p><strong>2. D。</strong> 第 1 天亏损 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.20</mn><mo>×</mo><mn>5</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">0.20 \times 5{,}000 = 1{,}000</annotation></semantics></math> 美元，余额 7,000 美元，不追保。第 2 天亏损 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.30</mn><mo>×</mo><mn>5</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>500</mn></mrow><annotation encoding="application/x-tex">0.30 \times 5{,}000 = 1{,}500</annotation></semantics></math> 美元，余额 5,500 美元，低于 6,000 美元。要补回初始保证金：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>5</mn><mo>,</mo><mn>500</mn><mo>=</mo><mn>2</mn><mo>,</mo><mn>500</mn></mrow><annotation encoding="application/x-tex">8{,}000 - 5{,}500 = 2{,}500</annotation></semantics></math> 美元。B 只补到了维持保证金；C 是第 2 天的当日亏损。</p>
+<p><strong>3. C。</strong> 甲新开一个多头，乙平掉一个多头，市场上的多头总数不变，持仓量不变。只有双方都开新仓时持仓量才增加 1 份。</p>
+<p><strong>4. B。</strong> 多数期货头寸在到期前通过反向交易平仓。A 说反了：逐日结算的是期货。C 描述的是远期。D 说反了：期货由清算所担保，信用风险很低。</p>
+<p><strong>5. B。</strong> 止损卖出指令在价格跌到 3.80 美元或更低时变为市价指令。A 的限价卖出指令意思是“不低于 3.80 美元就卖”，现价 4.00 美元已满足，会立即成交。C 的触价卖出指令用于价格<strong>上涨</strong>到目标价位时获利了结，触发价应高于现价。</p>
+<p><strong>6. B。</strong> 卖出价格高的期货，买入价格低的现货，用现货交割，赚取差价。这种套利使期货价格在交割期向现货价格收敛。</p>
+<p><strong>7. D。</strong> 盈利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>800</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>×</mo><mn>100</mn><mo>=</mo><mn>3</mn><mo>,</mo><mn>600</mn></mrow><annotation encoding="application/x-tex">1{,}800 \times 2\% \times 100 = 3{,}600</annotation></semantics></math> 美元，相对保证金的收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>,</mo><mn>600</mn><mi>/</mi><mn>9</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>40</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">3{,}600/9{,}000 = 40\%</annotation></semantics></math>。合约名义价值 180,000 美元是保证金的 20 倍，所以 2% 的价格变动放大成 40%。C 是杠杆倍数，不是收益率。</p>
+<p><strong>8. B。</strong> 交割由空头发起，空头选择交割的等级、地点和时间。C 错：多数合约在到期前平仓。D 错：股指期货采用现金结算。</p>
+<p><strong>9. C。</strong> 清算会员在清算所的保证金没有维持保证金的概念，每天都要把余额补到规定水平。其余三项都正确。</p>
+<p><strong>10. B。</strong> 到期日越远价格越低，是反向市场。正向市场是到期日越远价格越高。</p>
+<p><strong>11. B。</strong> 套期会计允许期货的损益与被套保项目的损益在同一期间确认。不符合套期会计条件时才按 A 处理，即价值变动在发生的当期计入损益。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp06.html">上一章：FMP 6　中央清算</a><a class="next" href="fmp08.html">下一章：FMP 8　期货套期保值</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 14　二叉树（Binomial Trees）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm14.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html" class="current" aria-current="page">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-14-二叉树binomial-trees">VRM 14　二叉树（Binomial Trees）</h1>
+<p>建议用时：3.5 小时（读讲义 120 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>用单步二叉树给期权定价：构造无风险组合，算出 delta 和期权价格。</li>
+<li>风险中性定价（risk-neutral valuation）的含义，风险中性概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 的公式。</li>
+<li>用两步二叉树给欧式看涨和看跌期权定价。</li>
+<li>给美式期权定价：在每个节点比较“继续持有”和“立即行权”。</li>
+<li>用波动率确定上涨倍数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 和下跌倍数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>。</li>
+<li>把二叉树用到股票指数、外汇和期货的期权上。</li>
+<li>二叉树里 delta 的计算，以及步数增加时二叉树价格向 BSM 价格收敛。</li>
+</ol>
+<p>考试重点是风险中性概率的计算、一步或两步树上的期权价格、美式看跌期权在节点上的提前行权判断、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt></mrow></msup></mrow><annotation encoding="application/x-tex">u = e^{\sigma\sqrt{\Delta t}}</annotation></semantics></math>，以及不同标的对应的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 公式。本章是全科第一次真正“算出”期权价格，下一章的 BSM 公式可以看作步数趋于无穷时的二叉树。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-记号">1. 记号</h3>
+<p>金融市场与产品第 13 章只用无套利原理得到了期权价格的上下界和平价关系，没有给出价格本身。要算出价格，必须对股价未来怎么变动做假设。二叉树（binomial tree）做的是最简单的假设：每经过一段时间，股价只有两种可能，要么涨到原来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 倍，要么跌到原来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> 倍。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>符号</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math></td>
+<td>当前股价</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math></td>
+<td>上涨倍数（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">u &gt; 1</annotation></semantics></math>）和下跌倍数（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">d &lt; 1</annotation></semantics></math>），上涨后股价为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>u</mi></mrow><annotation encoding="application/x-tex">S_0u</annotation></semantics></math>，下跌后为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>d</mi></mrow><annotation encoding="application/x-tex">S_0d</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math></td>
+<td>期权今天的价值</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mi>u</mi></msub><annotation encoding="application/x-tex">f_u</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mi>d</mi></msub><annotation encoding="application/x-tex">f_d</annotation></semantics></math></td>
+<td>股价上涨、下跌后期权的价值</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math></td>
+<td>行权价</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math></td>
+<td>无风险利率，本章一律连续复利</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math></td>
+<td>期权期限（年）；多步树中每一步的时间长度记作 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math></td>
+<td>为对冲 1 份期权所需的股票数量（delta）</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math></td>
+<td>风险中性概率（上涨）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-单步二叉树无套利定价">2. 单步二叉树：无套利定价</h3>
+<p>构造组合：买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 股股票，卖出 1 份期权。选择 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 使组合在上涨和下跌两种情况下价值相同：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>u</mi><mi mathvariant="normal">Δ</mi><mo>−</mo><msub><mi>f</mi><mi>u</mi></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mi>d</mi><mi mathvariant="normal">Δ</mi><mo>−</mo><msub><mi>f</mi><mi>d</mi></msub><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi mathvariant="normal">Δ</mi><mo>=</mo><mfrac><mrow><msub><mi>f</mi><mi>u</mi></msub><mo>−</mo><msub><mi>f</mi><mi>d</mi></msub></mrow><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>u</mi><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mi>d</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">S_0u\Delta - f_u = S_0d\Delta - f_d \quad\Longrightarrow\quad \Delta = \frac{f_u - f_d}{S_0u - S_0d}</annotation></semantics></math></p>
+<p>这样的组合没有风险，收益率必须等于无风险利率。组合今天的成本是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mi mathvariant="normal">Δ</mi><mo>−</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">S_0\Delta - f</annotation></semantics></math>，到期时的价值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>u</mi><mi mathvariant="normal">Δ</mi><mo>−</mo><msub><mi>f</mi><mi>u</mi></msub></mrow><annotation encoding="application/x-tex">S_0u\Delta - f_u</annotation></semantics></math>，所以：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mi mathvariant="normal">Δ</mi><mo>−</mo><mi>f</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mi>u</mi><mi mathvariant="normal">Δ</mi><mo>−</mo><msub><mi>f</mi><mi>u</mi></msub><mo stretchy="false" form="postfix">)</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0\Delta - f = (S_0u\Delta - f_u)e^{-rT}</annotation></semantics></math></p>
+<p>从中解出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>。</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 是期权价值的变动与股价变动之比。看涨期权的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 在 0 和 1 之间，看跌期权的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 在 −1 和 0 之间。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 为负表示组合里要卖空股票；换个说法，买入 1 份看跌期权的同时买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">|\Delta|</annotation></semantics></math> 股股票，组合无风险。</li>
+</ul>
+<h3 id="3-风险中性定价">3. 风险中性定价</h3>
+<p>把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 的表达式代入上式整理，得到一个更好用的公式：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mrow><mo stretchy="true" form="prefix">[</mo><mi>p</mi><msub><mi>f</mi><mi>u</mi></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><msub><mi>f</mi><mi>d</mi></msub><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>p</mi><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup><mo>−</mo><mi>d</mi></mrow><mrow><mi>u</mi><mo>−</mo><mi>d</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">f = e^{-rT}\left[p f_u + (1-p) f_d\right],\qquad p = \frac{e^{rT} - d}{u - d}</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 叫风险中性概率（risk-neutral probability）。公式的读法：期权价格等于到期收益按概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">1-p</annotation></semantics></math> 求出的期望值，再按无风险利率折现。</li>
+<li>公式里<strong>没有</strong>股价上涨的真实概率，也没有股票的期望收益率。</li>
+<li>无套利要求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>&lt;</mo><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup><mo>&lt;</mo><mi>u</mi></mrow><annotation encoding="application/x-tex">d &lt; e^{rT} &lt; u</annotation></semantics></math>，这时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>p</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0 &lt; p &lt; 1</annotation></semantics></math>。</li>
+<li>多步树中把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 换成每一步的长度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msup><mi>e</mi><mrow><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><mo>−</mo><mi>d</mi></mrow><mrow><mi>u</mi><mo>−</mo><mi>d</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">p = \dfrac{e^{r\Delta t} - d}{u - d}</annotation></semantics></math>。</li>
+</ul>
+<h3 id="4-两步二叉树">4. 两步二叉树</h3>
+<p>两步之后有三个末端节点：涨涨（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>u</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">S_0u^2</annotation></semantics></math>）、一涨一跌（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>u</mi><mi>d</mi></mrow><annotation encoding="application/x-tex">S_0ud</annotation></semantics></math>）、跌跌（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>d</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">S_0d^2</annotation></semantics></math>）。做法是<strong>从后往前</strong>逐个节点套用单步公式（倒推，backward induction）。对欧式期权，也可以一步写出：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><mrow><mo stretchy="true" form="prefix">[</mo><msup><mi>p</mi><mn>2</mn></msup><msub><mi>f</mi><mrow><mi>u</mi><mi>u</mi></mrow></msub><mo>+</mo><mn>2</mn><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><msub><mi>f</mi><mrow><mi>u</mi><mi>d</mi></mrow></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><msub><mi>f</mi><mrow><mi>d</mi><mi>d</mi></mrow></msub><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">f = e^{-2r\Delta t}\left[p^2 f_{uu} + 2p(1-p) f_{ud} + (1-p)^2 f_{dd}\right]</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mn>2</mn></msup><annotation encoding="application/x-tex">p^2</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">2p(1-p)</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(1-p)^2</annotation></semantics></math> 是到达三个末端节点的风险中性概率。中间那个节点有“先涨后跌”和“先跌后涨”两条路径，所以系数是 2。</p>
+<h3 id="5-美式期权">5. 美式期权</h3>
+<p>美式期权同样从后往前算，但在每个节点多做一步比较：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">节点价值</mtext><mo>=</mo><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mtext mathvariant="normal">继续持有的价值</mtext><mo>,</mo><mspace width="0.222em"></mspace><mtext mathvariant="normal">立即行权的价值</mtext><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\text{节点价值} = \max\left(\text{继续持有的价值},\ \text{立即行权的价值}\right)</annotation></semantics></math></p>
+<ul>
+<li>继续持有的价值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><mrow><mo stretchy="true" form="prefix">[</mo><mi>p</mi><msub><mi>f</mi><mi>u</mi></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><msub><mi>f</mi><mi>d</mi></msub><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">e^{-r\Delta t}\left[p f_u + (1-p) f_d\right]</annotation></semantics></math>，其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mi>u</mi></msub><annotation encoding="application/x-tex">f_u</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mi>d</mi></msub><annotation encoding="application/x-tex">f_d</annotation></semantics></math> 是后面两个节点<strong>已经比较过</strong>的价值。</li>
+<li>立即行权的价值：看涨为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mo>−</mo><mi>K</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(S - K,\ 0)</annotation></semantics></math>，看跌为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo>−</mo><mi>S</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(K - S,\ 0)</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> 是该节点的股价。</li>
+<li>末端节点上两者相同，都是到期收益。</li>
+</ul>
+<h3 id="6-用波动率确定-u-和-d">6. 用波动率确定 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math></h3>
+<p>实际使用时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> 不是随便给的，而是由标的资产的年波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 决定：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt></mrow></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>d</mi><mo>=</mo><mfrac><mn>1</mn><mi>u</mi></mfrac><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt></mrow></msup></mrow><annotation encoding="application/x-tex">u = e^{\sigma\sqrt{\Delta t}},\qquad d = \frac{1}{u} = e^{-\sigma\sqrt{\Delta t}}</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math> 以年为单位。3 个月一步时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">\Delta t = 0.25</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\sqrt{\Delta t} = 0.5</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mi>d</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">ud = 1</annotation></semantics></math>，所以一涨一跌后股价回到原处，树的节点会重合（重合树，recombining tree）。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 步树只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n+1</annotation></semantics></math> 个末端节点，而不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>2</mn><mi>n</mi></msup><annotation encoding="application/x-tex">2^n</annotation></semantics></math> 个。</li>
+<li>波动率越大或步长越长，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> 离 1 越远，树张得越开。</li>
+</ul>
+<h3 id="7-其他标的资产">7. 其他标的资产</h3>
+<p>对有收益的标的，树的画法、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>、折现方式都不变，只需修改 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 公式里的增长因子。记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> 为风险中性世界里标的价格一步的增长倍数：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mrow><mi>a</mi><mo>−</mo><mi>d</mi></mrow><mrow><mi>u</mi><mo>−</mo><mi>d</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">p = \frac{a - d}{u - d}</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>标的资产</th>
+<th>增长因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math></th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>无股息股票</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{r\Delta t}</annotation></semantics></math></td>
+<td>基本情形</td>
+</tr>
+<tr>
+<td>股票指数（连续股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{(r-q)\Delta t}</annotation></semantics></math></td>
+<td>总收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 中有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> 以股息形式发放，价格只增长 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>−</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">r - q</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>外汇（外币无风险利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>f</mi></msub><annotation encoding="application/x-tex">r_f</annotation></semantics></math>）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><msub><mi>r</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">)</mo><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{(r-r_f)\Delta t}</annotation></semantics></math></td>
+<td>持有外币能赚外币利息，相当于股息率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>f</mi></msub><annotation encoding="application/x-tex">r_f</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>期货</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math></td>
+<td>建立期货头寸不需要投入资金，风险中性世界里期货价格的期望增长率为 0</td>
+</tr>
+</tbody>
+</table></div>
+<p>不管哪种标的，期权价值的折现都用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{-r\Delta t}</annotation></semantics></math>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 是本币无风险利率）。</p>
+<h3 id="8-树上的-delta-与收敛">8. 树上的 delta 与收敛</h3>
+<ul>
+<li>任一节点的 delta 都按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msub><mi>f</mi><mi>u</mi></msub><mo>−</mo><msub><mi>f</mi><mi>d</mi></msub></mrow><mrow><msub><mi>S</mi><mi>u</mi></msub><mo>−</mo><msub><mi>S</mi><mi>d</mi></msub></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\Delta = \dfrac{f_u - f_d}{S_u - S_d}</annotation></semantics></math> 计算，用的是该节点后面两个节点的数值。</li>
+<li>不同节点的 delta 不同，所以要让组合始终无风险，必须随股价变化不断调整股票数量。这就是第 16 章的动态对冲。</li>
+<li>步数增加、步长缩短时，欧式期权的二叉树价格收敛到 Black-Scholes-Merton（BSM）公式的价格。实务中一般用 30 步以上。</li>
+</ul>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么要学二叉树">1. 为什么要学二叉树</h3>
+<p>三个理由。</p>
+<ul>
+<li><strong>它把定价的道理摆在明面上。</strong> 期权能被定价，不是因为我们能预测股价，而是因为可以用股票把期权的风险完全对冲掉，对冲后的组合只能赚无风险利率。BSM 公式背后是同一个道理，只是数学更复杂。</li>
+<li><strong>它能处理 BSM 公式处理不了的期权。</strong> BSM 公式只适用于欧式期权。美式期权没有简单的公式，实务中主要靠二叉树一类的数值方法。</li>
+<li><strong>它直接给出对冲方法。</strong> 每个节点的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 就是当时应该持有的股票数量。</li>
+</ul>
+<h3 id="2-单步二叉树的完整算例">2. 单步二叉树的完整算例</h3>
+<p>股票现价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">S_0 = 40</annotation></semantics></math> 元，6 个月后要么涨到 48 元（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1.2</mn></mrow><annotation encoding="application/x-tex">u = 1.2</annotation></semantics></math>），要么跌到 32 元（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">d = 0.8</annotation></semantics></math>）。无风险利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 6\%</annotation></semantics></math>（连续复利）。求行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>44</mn></mrow><annotation encoding="application/x-tex">K = 44</annotation></semantics></math> 元、6 个月后到期的欧式看涨期权的价格。</p>
+<p><strong>第一步：到期收益。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>u</mi></msub><mo>=</mo><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>48</mn><mo>−</mo><mn>44</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">f_u = \max(48 - 44,\ 0) = 4</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>d</mi></msub><mo>=</mo><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>32</mn><mo>−</mo><mn>44</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f_d = \max(32 - 44,\ 0) = 0</annotation></semantics></math>。</p>
+<p><strong>第二步：求 delta。</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mfrac><mrow><msub><mi>f</mi><mi>u</mi></msub><mo>−</mo><msub><mi>f</mi><mi>d</mi></msub></mrow><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>u</mi><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mi>d</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn><mo>−</mo><mn>0</mn></mrow><mrow><mn>48</mn><mo>−</mo><mn>32</mn></mrow></mfrac><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">\Delta = \frac{f_u - f_d}{S_0u - S_0d} = \frac{4 - 0}{48 - 32} = 0.25</annotation></semantics></math></p>
+<p><strong>第三步：验证组合无风险。</strong> 买入 0.25 股股票，卖出 1 份看涨期权。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期时</th>
+<th>股票价值</th>
+<th>期权负债</th>
+<th>组合价值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>股价涨到 48 元</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.25</mn><mo>×</mo><mn>48</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">0.25 \times 48 = 12</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">-4</annotation></semantics></math></td>
+<td>8</td>
+</tr>
+<tr>
+<td>股价跌到 32 元</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.25</mn><mo>×</mo><mn>32</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">0.25 \times 32 = 8</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math></td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+<p>无论涨跌，组合都值 8 元。</p>
+<p><strong>第四步：折现并解出期权价格。</strong> 组合今天的价值必须是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.06</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>8</mn><mo>×</mo><mn>0.97045</mn><mo>=</mo><mn>7.764</mn></mrow><annotation encoding="application/x-tex">8e^{-0.06 \times 0.5} = 8 \times 0.97045 = 7.764</annotation></semantics></math> 元。而今天建立组合的成本是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.25</mn><mo>×</mo><mn>40</mn><mo>−</mo><mi>f</mi><mo>=</mo><mn>10</mn><mo>−</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">0.25 \times 40 - f = 10 - f</annotation></semantics></math>，所以：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>−</mo><mi>f</mi><mo>=</mo><mn>7.764</mn><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>f</mi><mo>=</mo><mn>2.236</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">10 - f = 7.764 \quad\Longrightarrow\quad f = 2.236 \text{ 元}</annotation></semantics></math></p>
+<p><strong>用风险中性公式复核。</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mn>0.06</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>−</mo><mn>0.8</mn></mrow><mrow><mn>1.2</mn><mo>−</mo><mn>0.8</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1.03045</mn><mo>−</mo><mn>0.8</mn></mrow><mn>0.4</mn></mfrac><mo>=</mo><mn>0.5761</mn></mrow><annotation encoding="application/x-tex">p = \frac{e^{0.06 \times 0.5} - 0.8}{1.2 - 0.8} = \frac{1.03045 - 0.8}{0.4} = 0.5761</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.03</mn></mrow></msup><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.5761</mn><mo>×</mo><mn>4</mn><mo>+</mo><mn>0.4239</mn><mo>×</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.97045</mn><mo>×</mo><mn>2.3045</mn><mo>=</mo><mn>2.236</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">f = e^{-0.03} \times (0.5761 \times 4 + 0.4239 \times 0) = 0.97045 \times 2.3045 = 2.236 \text{ 元}</annotation></semantics></math></p>
+<p>两种算法结果相同。考试时直接用风险中性公式，速度快得多；无风险组合的算法要会解释。</p>
+<h3 id="3-价格偏离时怎么套利">3. 价格偏离时怎么套利</h3>
+<p>接上例。如果市场上这份看涨期权卖 3.00 元，比 2.236 元贵。套利方法是卖出贵的期权，用股票对冲：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>操作</th>
+<th>现金流（元）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>今天</td>
+<td>卖出 1 份看涨期权</td>
+<td>＋3.00</td>
+</tr>
+<tr>
+<td>今天</td>
+<td>买入 0.25 股股票</td>
+<td>−10.00</td>
+</tr>
+<tr>
+<td>今天</td>
+<td>借入 7.00 元</td>
+<td>＋7.00</td>
+</tr>
+<tr>
+<td>到期</td>
+<td>“0.25 股股票 − 1 份期权”的价值（涨跌都一样）</td>
+<td>＋8.00</td>
+</tr>
+<tr>
+<td>到期</td>
+<td>归还借款 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7.00</mn><msup><mi>e</mi><mn>0.03</mn></msup></mrow><annotation encoding="application/x-tex">7.00e^{0.03}</annotation></semantics></math></td>
+<td>−7.213</td>
+</tr>
+<tr>
+<td></td>
+<td>净利润</td>
+<td>＋0.787</td>
+</tr>
+</tbody>
+</table></div>
+<p>期初不需要投入资金，到期无论涨跌都赚 0.787 元，正好是定价偏差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.00</mn><mo>−</mo><mn>2.236</mn><mo>=</mo><mn>0.764</mn></mrow><annotation encoding="application/x-tex">3.00 - 2.236 = 0.764</annotation></semantics></math> 元的终值。如果期权卖得比 2.236 元便宜，就反过来：买入期权，卖空 0.25 股股票，把余款贷出。套利者的交易会把价格推回 2.236 元。</p>
+<h3 id="4-真实概率为什么不出现">4. 真实概率为什么不出现</h3>
+<p>很多人第一次看到这个结果会觉得奇怪：股价上涨的可能性是 50% 还是 90%，期权价格居然一样？</p>
+<p>原因是我们不是在“孤立地”给期权定价，而是<strong>相对于股票</strong>给期权定价。上涨概率高这件事，已经反映在股票今天 40 元的价格里了。给定股价之后，期权可以用 0.25 股股票和借款完全复制出来，复制成本就是期权价格，这个成本与概率无关。</p>
+<p>那么 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 是什么？在上例中，如果把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.5761</mn></mrow><annotation encoding="application/x-tex">p = 0.5761</annotation></semantics></math> 当作上涨概率，股票的期望价格是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5761</mn><mo>×</mo><mn>48</mn><mo>+</mo><mn>0.4239</mn><mo>×</mo><mn>32</mn><mo>=</mo><mn>41.218</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow><mo>=</mo><mn>40</mn><msup><mi>e</mi><mn>0.03</mn></msup></mrow><annotation encoding="application/x-tex">0.5761 \times 48 + 0.4239 \times 32 = 41.218 \text{ 元} = 40e^{0.03}</annotation></semantics></math></p>
+<p>也就是说，按概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 计算，股票的期望收益率恰好等于无风险利率。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 是这样一个假想世界里的上涨概率：所有投资者都不要求风险补偿，一切资产的期望收益率都是无风险利率。这个世界叫风险中性世界（risk-neutral world）。</p>
+<p>风险中性定价的结论是：<strong>在风险中性世界里算出的期权价格，在真实世界里同样正确。</strong> 所以定价时可以放心地做两件事：假设标的资产的期望收益率是无风险利率；用无风险利率给期望收益折现。</p>
+<p><strong>用真实概率算会怎样？</strong> 假设股票真实的期望收益率是 14%，真实的上涨概率是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>p</mi><mo>*</mo></msup><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mn>0.14</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>−</mo><mn>0.8</mn></mrow><mn>0.4</mn></mfrac><mo>=</mo><mn>0.6813</mn></mrow><annotation encoding="application/x-tex">p^* = \frac{e^{0.14 \times 0.5} - 0.8}{0.4} = 0.6813</annotation></semantics></math></p>
+<p>期权的真实期望收益是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.6813</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>2.725</mn></mrow><annotation encoding="application/x-tex">0.6813 \times 4 = 2.725</annotation></semantics></math> 元。要得到正确价格 2.236 元，折现率必须是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>2.725</mn><mi>/</mi><mn>2.236</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>39.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\ln(2.725/2.236)/0.5 = 39.5\%</annotation></semantics></math>。看涨期权相当于加了杠杆的股票，风险比股票大得多，要求的回报率也高得多，而且这个折现率随股价和时间不断变化，事先根本不知道。风险中性定价的好处就是绕开了这个难题。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>真实世界</th>
+<th>风险中性世界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>上涨概率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>p</mi><mo>*</mo></msup><mo>=</mo><mn>0.6813</mn></mrow><annotation encoding="application/x-tex">p^* = 0.6813</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.5761</mn></mrow><annotation encoding="application/x-tex">p = 0.5761</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>股票的期望收益率</td>
+<td>14%</td>
+<td>6%（无风险利率）</td>
+</tr>
+<tr>
+<td>期权收益的折现率</td>
+<td>39.5%（未知，随时变化）</td>
+<td>6%（无风险利率）</td>
+</tr>
+<tr>
+<td>算出的期权价格</td>
+<td>2.236 元</td>
+<td>2.236 元</td>
+</tr>
+<tr>
+<td>波动率（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>）</td>
+<td>相同</td>
+<td>相同</td>
+</tr>
+</tbody>
+</table></div>
+<p>最后一行很重要：从真实世界换到风险中性世界，改变的只是期望收益率，波动率不变。所以可以用历史数据估计的波动率来建树。</p>
+<h3 id="5-看跌期权的-delta-是负数">5. 看跌期权的 delta 是负数</h3>
+<p>仍用上例的股票，换成行权价 44 元的欧式看跌期权。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>u</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f_u = 0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>d</mi></msub><mo>=</mo><mn>44</mn><mo>−</mo><mn>32</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">f_d = 44 - 32 = 12</annotation></semantics></math> 元。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mfrac><mrow><mn>0</mn><mo>−</mo><mn>12</mn></mrow><mrow><mn>48</mn><mo>−</mo><mn>32</mn></mrow></mfrac><mo>=</mo><mi>−</mi><mn>0.75</mn></mrow><annotation encoding="application/x-tex">\Delta = \frac{0 - 12}{48 - 32} = -0.75</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.03</mn></mrow></msup><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.5761</mn><mo>×</mo><mn>0</mn><mo>+</mo><mn>0.4239</mn><mo>×</mo><mn>12</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.97045</mn><mo>×</mo><mn>5.0864</mn><mo>=</mo><mn>4.936</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">f = e^{-0.03} \times (0.5761 \times 0 + 0.4239 \times 12) = 0.97045 \times 5.0864 = 4.936 \text{ 元}</annotation></semantics></math></p>
+<p>delta 为负，意味着无风险组合是“买入 1 份看跌期权 ＋ 买入 0.75 股股票”：上涨时值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.75</mn><mo>×</mo><mn>48</mn><mo>+</mo><mn>0</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">0.75 \times 48 + 0 = 36</annotation></semantics></math> 元，下跌时值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.75</mn><mo>×</mo><mn>32</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">0.75 \times 32 + 12 = 36</annotation></semantics></math> 元。</p>
+<p>用金融市场与产品第 13 章的看跌—看涨平价检查：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>−</mo><mi>p</mi><mo>=</mo><mn>2.236</mn><mo>−</mo><mn>4.936</mn><mo>=</mo><mi>−</mi><mn>2.700</mn></mrow><annotation encoding="application/x-tex">c - p = 2.236 - 4.936 = -2.700</annotation></semantics></math> 元；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>40</mn><mo>−</mo><mn>44</mn><mo>×</mo><mn>0.97045</mn><mo>=</mo><mi>−</mi><mn>2.700</mn></mrow><annotation encoding="application/x-tex">S_0 - Ke^{-rT} = 40 - 44 \times 0.97045 = -2.700</annotation></semantics></math> 元。两者一致。二叉树算出的欧式期权价格一定满足平价关系，这是检查计算的好办法。</p>
+<h3 id="6-两步二叉树欧式看跌期权">6. 两步二叉树：欧式看跌期权</h3>
+<p>股票现价 100 元，每一步 6 个月，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1.1</mn></mrow><annotation encoding="application/x-tex">u = 1.1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">d = 0.9</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 6\%</annotation></semantics></math>（连续复利）。求行权价 100 元、1 年后到期的欧式看跌期权的价格。</p>
+<p>先算公共参数：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mn>0.06</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>−</mo><mn>0.9</mn></mrow><mrow><mn>1.1</mn><mo>−</mo><mn>0.9</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1.03045</mn><mo>−</mo><mn>0.9</mn></mrow><mn>0.2</mn></mfrac><mo>=</mo><mn>0.6523</mn><mo>,</mo><mspace width="2.0em"></mspace><mn>1</mn><mo>−</mo><mi>p</mi><mo>=</mo><mn>0.3477</mn><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><mo>=</mo><mn>0.97045</mn></mrow><annotation encoding="application/x-tex">p = \frac{e^{0.06 \times 0.5} - 0.9}{1.1 - 0.9} = \frac{1.03045 - 0.9}{0.2} = 0.6523,\qquad 1 - p = 0.3477,\qquad e^{-r\Delta t} = 0.97045</annotation></semantics></math></p>
+<p>从后往前逐节点计算：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>节点</th>
+<th>时间</th>
+<th>股价（元）</th>
+<th>期权价值（元）</th>
+<th>计算过程</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>涨涨</td>
+<td>1 年</td>
+<td>121</td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mo>−</mo><mn>121</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(100 - 121,\ 0)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>一涨一跌</td>
+<td>1 年</td>
+<td>99</td>
+<td>1</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mo>−</mo><mn>99</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(100 - 99,\ 0)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>跌跌</td>
+<td>1 年</td>
+<td>81</td>
+<td>19</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mo>−</mo><mn>81</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(100 - 81,\ 0)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>涨</td>
+<td>6 个月</td>
+<td>110</td>
+<td>0.3375</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.97045</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.6523</mn><mo>×</mo><mn>0</mn><mo>+</mo><mn>0.3477</mn><mo>×</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">0.97045 \times (0.6523 \times 0 + 0.3477 \times 1)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>跌</td>
+<td>6 个月</td>
+<td>90</td>
+<td>7.0446</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.97045</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.6523</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>0.3477</mn><mo>×</mo><mn>19</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">0.97045 \times (0.6523 \times 1 + 0.3477 \times 19)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>起点</td>
+<td>今天</td>
+<td>100</td>
+<td>2.5908</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.97045</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.6523</mn><mo>×</mo><mn>0.3375</mn><mo>+</mo><mn>0.3477</mn><mo>×</mo><mn>7.0446</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">0.97045 \times (0.6523 \times 0.3375 + 0.3477 \times 7.0446)</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" class="fg" role="img" aria-label="两步二叉树上欧式看跌期权各节点的股价和期权价值">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<text class="fg-tick" x="110" y="18" text-anchor="middle">今天</text>
+<text class="fg-tick" x="320" y="18" text-anchor="middle">6 个月后</text>
+<text class="fg-tick" x="530" y="18" text-anchor="middle">1 年后（到期）</text>
+<line class="fg-axis" x1="166.0" y1="158.0" x2="264.0" y2="102.0"/>
+<text class="fg-tick" x="209.0" y="118.0" text-anchor="middle">概率 0.6523</text>
+<line class="fg-axis" x1="166.0" y1="158.0" x2="264.0" y2="214.0"/>
+<text class="fg-tick" x="209.0" y="208.0" text-anchor="middle">概率 0.3477</text>
+<line class="fg-axis" x1="376.0" y1="102.0" x2="474.0" y2="58.0"/>
+<line class="fg-axis" x1="376.0" y1="102.0" x2="474.0" y2="158.0"/>
+<line class="fg-axis" x1="376.0" y1="214.0" x2="474.0" y2="158.0"/>
+<line class="fg-axis" x1="376.0" y1="214.0" x2="474.0" y2="258.0"/>
+<rect class="fg-box fg-box-on" x="54.0" y="133.0" width="112" height="50" rx="6"/>
+<text class="fg-lab" x="110" y="154.0" text-anchor="middle">股价 100</text>
+<text class="fg-lab" x="110" y="171.0" text-anchor="middle">期权 2.59</text>
+<rect class="fg-box" x="264.0" y="77.0" width="112" height="50" rx="6"/>
+<text class="fg-lab" x="320" y="98.0" text-anchor="middle">股价 110</text>
+<text class="fg-lab" x="320" y="115.0" text-anchor="middle">期权 0.34</text>
+<rect class="fg-box" x="264.0" y="189.0" width="112" height="50" rx="6"/>
+<text class="fg-lab" x="320" y="210.0" text-anchor="middle">股价 90</text>
+<text class="fg-lab" x="320" y="227.0" text-anchor="middle">期权 7.04</text>
+<rect class="fg-box" x="474.0" y="33.0" width="112" height="50" rx="6"/>
+<text class="fg-lab" x="530" y="54.0" text-anchor="middle">股价 121</text>
+<text class="fg-lab" x="530" y="71.0" text-anchor="middle">收益 0</text>
+<rect class="fg-box" x="474.0" y="133.0" width="112" height="50" rx="6"/>
+<text class="fg-lab" x="530" y="154.0" text-anchor="middle">股价 99</text>
+<text class="fg-lab" x="530" y="171.0" text-anchor="middle">收益 1</text>
+<rect class="fg-box" x="474.0" y="233.0" width="112" height="50" rx="6"/>
+<text class="fg-lab" x="530" y="254.0" text-anchor="middle">股价 81</text>
+<text class="fg-lab" x="530" y="271.0" text-anchor="middle">收益 19</text>
+</svg>
+<figcaption>图 1　上表的两步二叉树。每个节点上面一行是股价，下面一行是期权价值。计算从右往左：先算到期时的收益，再逐层折现回来，每个节点的值等于 0.97045 ×（0.6523 × 右上节点的值 + 0.3477 × 右下节点的值）。</figcaption>
+</figure>
+<p>欧式看跌期权的价格是 2.59 元。（表中的结果是用未经四舍五入的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 算出的，用四位小数的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 手算时末位可能相差几个单位，不影响选答案。）</p>
+<p>用一步公式复核：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>p</mi><mn>2</mn></msup><mo>=</mo><mn>0.42546</mn></mrow><annotation encoding="application/x-tex">p^2 = 0.42546</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.45363</mn></mrow><annotation encoding="application/x-tex">2p(1-p) = 0.45363</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mn>0.12091</mn></mrow><annotation encoding="application/x-tex">(1-p)^2 = 0.12091</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.06</mn></mrow></msup><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.42546</mn><mo>×</mo><mn>0</mn><mo>+</mo><mn>0.45363</mn><mo>×</mo><mn>1</mn><mo>+</mo><mn>0.12091</mn><mo>×</mo><mn>19</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.94176</mn><mo>×</mo><mn>2.7510</mn><mo>=</mo><mn>2.5908</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">f = e^{-0.06} \times (0.42546 \times 0 + 0.45363 \times 1 + 0.12091 \times 19) = 0.94176 \times 2.7510 = 2.5908 \text{ 元}</annotation></semantics></math></p>
+<h3 id="7-两步二叉树美式看跌期权">7. 两步二叉树：美式看跌期权</h3>
+<p>同一棵树，期权改成美式。末端节点不变，中间节点要比较提前行权：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>节点</th>
+<th>股价（元）</th>
+<th>继续持有的价值</th>
+<th>立即行权的价值</th>
+<th>节点价值</th>
+<th>决策</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>涨（6 个月）</td>
+<td>110</td>
+<td>0.3375</td>
+<td>0</td>
+<td>0.3375</td>
+<td>持有</td>
+</tr>
+<tr>
+<td>跌（6 个月）</td>
+<td>90</td>
+<td>7.0446</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>90</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">100 - 90 = 10</annotation></semantics></math></td>
+<td>10</td>
+<td><strong>行权</strong></td>
+</tr>
+<tr>
+<td>起点（今天）</td>
+<td>100</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.97045</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.6523</mn><mo>×</mo><mn>0.3375</mn><mo>+</mo><mn>0.3477</mn><mo>×</mo><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3.5881</mn></mrow><annotation encoding="application/x-tex">0.97045 \times (0.6523 \times 0.3375 + 0.3477 \times 10) = 3.5881</annotation></semantics></math></td>
+<td>0</td>
+<td>3.5881</td>
+<td>持有</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" class="fg" role="img" aria-label="两步二叉树上美式看跌期权各节点的股价和期权价值，股价 90 的节点提前行权">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<text class="fg-tick" x="110" y="18" text-anchor="middle">今天</text>
+<text class="fg-tick" x="320" y="18" text-anchor="middle">6 个月后</text>
+<text class="fg-tick" x="530" y="18" text-anchor="middle">1 年后（到期）</text>
+<line class="fg-axis" x1="166.0" y1="158.0" x2="264.0" y2="102.0"/>
+<text class="fg-tick" x="209.0" y="118.0" text-anchor="middle">概率 0.6523</text>
+<line class="fg-axis" x1="166.0" y1="158.0" x2="264.0" y2="214.0"/>
+<text class="fg-tick" x="209.0" y="208.0" text-anchor="middle">概率 0.3477</text>
+<line class="fg-axis" x1="376.0" y1="102.0" x2="474.0" y2="58.0"/>
+<line class="fg-axis" x1="376.0" y1="102.0" x2="474.0" y2="158.0"/>
+<line class="fg-axis" x1="376.0" y1="214.0" x2="474.0" y2="158.0"/>
+<line class="fg-axis" x1="376.0" y1="214.0" x2="474.0" y2="258.0"/>
+<rect class="fg-box fg-box-on" x="54.0" y="133.0" width="112" height="50" rx="6"/>
+<text class="fg-lab" x="110" y="154.0" text-anchor="middle">股价 100</text>
+<text class="fg-lab" x="110" y="171.0" text-anchor="middle">期权 3.59</text>
+<rect class="fg-box" x="264.0" y="77.0" width="112" height="50" rx="6"/>
+<text class="fg-lab" x="320" y="98.0" text-anchor="middle">股价 110</text>
+<text class="fg-lab" x="320" y="115.0" text-anchor="middle">持有：0.34</text>
+<rect class="fg-box fg-box-on" x="264.0" y="189.0" width="112" height="50" rx="6"/>
+<text class="fg-lab" x="320" y="210.0" text-anchor="middle">股价 90</text>
+<text class="fg-lab" x="320" y="227.0" text-anchor="middle">行权：10</text>
+<rect class="fg-box" x="474.0" y="33.0" width="112" height="50" rx="6"/>
+<text class="fg-lab" x="530" y="54.0" text-anchor="middle">股价 121</text>
+<text class="fg-lab" x="530" y="71.0" text-anchor="middle">收益 0</text>
+<rect class="fg-box" x="474.0" y="133.0" width="112" height="50" rx="6"/>
+<text class="fg-lab" x="530" y="154.0" text-anchor="middle">股价 99</text>
+<text class="fg-lab" x="530" y="171.0" text-anchor="middle">收益 1</text>
+<rect class="fg-box" x="474.0" y="233.0" width="112" height="50" rx="6"/>
+<text class="fg-lab" x="530" y="254.0" text-anchor="middle">股价 81</text>
+<text class="fg-lab" x="530" y="271.0" text-anchor="middle">收益 19</text>
+</svg>
+<figcaption>图 2　同一棵树上的美式看跌期权。股价 90 元的节点上，继续持有值 7.04 元，立即行权得 10 元，所以行权（蓝框）；起点用的是比较之后的 10 元。</figcaption>
+</figure>
+<p>美式看跌期权的价格是 3.59 元，比欧式的 2.59 元高 1.00 元。这 1.00 元是提前行权权利的价值。</p>
+<p>几点说明：</p>
+<ul>
+<li>在“跌”节点上，继续持有只值 7.04 元，行权能拿到 10 元，所以行权。这与金融市场与产品第 13 章的结论一致：深度实值的美式看跌期权应该提前行权，早拿到行权价可以多赚利息。</li>
+<li>起点的计算用的是“跌”节点<strong>比较之后</strong>的价值 10，而不是 7.0446。这是美式期权计算中最容易出错的地方。</li>
+<li>同一棵树上的美式看涨期权（无股息）不会在任何节点提前行权，价格与欧式相同。可以验证：“涨”节点继续持有的价值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.97045</mn><mo>×</mo><mn>0.6523</mn><mo>×</mo><mn>21</mn><mo>=</mo><mn>13.29</mn></mrow><annotation encoding="application/x-tex">0.97045 \times 0.6523 \times 21 = 13.29</annotation></semantics></math> 元，高于行权所得 10 元。欧式和美式看涨期权的价格都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.97045</mn><mo>×</mo><mn>0.6523</mn><mo>×</mo><mn>13.2929</mn><mo>=</mo><mn>8.41</mn></mrow><annotation encoding="application/x-tex">0.97045 \times 0.6523 \times 13.2929 = 8.41</annotation></semantics></math> 元。</li>
+<li>平价检查（只对欧式）：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>−</mo><mi>p</mi><mo>=</mo><mn>8.4143</mn><mo>−</mo><mn>2.5908</mn><mo>=</mo><mn>5.8235</mn></mrow><annotation encoding="application/x-tex">c - p = 8.4143 - 2.5908 = 5.8235</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>100</mn><mo>−</mo><mn>100</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.06</mn></mrow></msup><mo>=</mo><mn>5.8235</mn></mrow><annotation encoding="application/x-tex">S_0 - Ke^{-rT} = 100 - 100e^{-0.06} = 5.8235</annotation></semantics></math> 元。</li>
+</ul>
+<h3 id="8-delta-在树上是变化的">8. delta 在树上是变化的</h3>
+<p>用第 6 节的欧式看跌期权，算各节点的 delta：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>节点</th>
+<th>计算</th>
+<th>delta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>起点</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.3375</mn><mo>−</mo><mn>7.0446</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>110</mn><mo>−</mo><mn>90</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0.3375 - 7.0446)/(110 - 90)</annotation></semantics></math></td>
+<td>−0.335</td>
+</tr>
+<tr>
+<td>涨（6 个月）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>121</mn><mo>−</mo><mn>99</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0 - 1)/(121 - 99)</annotation></semantics></math></td>
+<td>−0.045</td>
+</tr>
+<tr>
+<td>跌（6 个月）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>19</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>99</mn><mo>−</mo><mn>81</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1 - 19)/(99 - 81)</annotation></semantics></math></td>
+<td>−1.000</td>
+</tr>
+</tbody>
+</table></div>
+<p>股价上涨后，看跌期权变成虚值，delta 接近 0；股价下跌后，看跌期权必定被行权，delta 等于 −1。对冲者在起点为每份看跌期权多头持有 0.335 股股票；如果股价下跌，要把持股增加到 1 股；如果上涨，要减到 0.045 股。<strong>对冲不是一次完成的，而是随股价变化不断调整。</strong> 步长越短，调整越频繁，对冲越精确。</p>
+<h3 id="9-用波动率建树">9. 用波动率建树</h3>
+<p>前面的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> 都是直接给定的。实际中，交易员先估计波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>，再用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt></mrow></msup></mrow><annotation encoding="application/x-tex">u = e^{\sigma\sqrt{\Delta t}}</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>1</mn><mi>/</mi><mi>u</mi></mrow><annotation encoding="application/x-tex">d = 1/u</annotation></semantics></math> 建树。这样选择的理由是：一步之内股价对数的变动是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">+\sigma\sqrt{\Delta t}</annotation></semantics></math> 或 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">-\sigma\sqrt{\Delta t}</annotation></semantics></math>，标准差约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sigma\sqrt{\Delta t}</annotation></semantics></math>，正好与“年波动率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>”的含义一致（数量分析里讲过，波动率按时间的平方根缩放）。</p>
+<p><strong>算例。</strong> 股票现价 50 元，波动率 30%，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 5\%</annotation></semantics></math>（连续复利）。用两步二叉树给行权价 50 元、6 个月后到期的欧式看涨期权定价。每步 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">\Delta t = 0.25</annotation></semantics></math> 年。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mn>0.30</mn><mo>×</mo><msqrt><mn>0.25</mn></msqrt></mrow></msup><mo>=</mo><msup><mi>e</mi><mn>0.15</mn></msup><mo>=</mo><mn>1.1618</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>d</mi><mo>=</mo><mfrac><mn>1</mn><mn>1.1618</mn></mfrac><mo>=</mo><mn>0.8607</mn></mrow><annotation encoding="application/x-tex">u = e^{0.30 \times \sqrt{0.25}} = e^{0.15} = 1.1618,\qquad d = \frac{1}{1.1618} = 0.8607</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mn>0.05</mn><mo>×</mo><mn>0.25</mn></mrow></msup><mo>−</mo><mn>0.8607</mn></mrow><mrow><mn>1.1618</mn><mo>−</mo><mn>0.8607</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1.01258</mn><mo>−</mo><mn>0.8607</mn></mrow><mn>0.3011</mn></mfrac><mo>=</mo><mn>0.5043</mn><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><mo>=</mo><mn>0.98758</mn></mrow><annotation encoding="application/x-tex">p = \frac{e^{0.05 \times 0.25} - 0.8607}{1.1618 - 0.8607} = \frac{1.01258 - 0.8607}{0.3011} = 0.5043,\qquad e^{-r\Delta t} = 0.98758</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>节点</th>
+<th>股价（元）</th>
+<th>期权价值（元）</th>
+<th>计算过程</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>涨涨</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>×</mo><msup><mn>1.1618</mn><mn>2</mn></msup><mo>=</mo><mn>67.49</mn></mrow><annotation encoding="application/x-tex">50 \times 1.1618^2 = 67.49</annotation></semantics></math></td>
+<td>17.49</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>67.49</mn><mo>−</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">67.49 - 50</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>一涨一跌</td>
+<td>50.00</td>
+<td>0</td>
+<td>平值，收益为 0</td>
+</tr>
+<tr>
+<td>跌跌</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>×</mo><msup><mn>0.8607</mn><mn>2</mn></msup><mo>=</mo><mn>37.04</mn></mrow><annotation encoding="application/x-tex">50 \times 0.8607^2 = 37.04</annotation></semantics></math></td>
+<td>0</td>
+<td>虚值</td>
+</tr>
+<tr>
+<td>涨</td>
+<td>58.09</td>
+<td>8.713</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.98758</mn><mo>×</mo><mn>0.5043</mn><mo>×</mo><mn>17.49</mn></mrow><annotation encoding="application/x-tex">0.98758 \times 0.5043 \times 17.49</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>跌</td>
+<td>43.04</td>
+<td>0</td>
+<td>后面两个节点都是 0</td>
+</tr>
+<tr>
+<td>起点</td>
+<td>50.00</td>
+<td>4.340</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.98758</mn><mo>×</mo><mn>0.5043</mn><mo>×</mo><mn>8.713</mn></mrow><annotation encoding="application/x-tex">0.98758 \times 0.5043 \times 8.713</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>两步树给出的价格是 4.34 元。</p>
+<h3 id="10-步数增加时收敛到-bsm">10. 步数增加时收敛到 BSM</h3>
+<p>上例如果用 BSM 公式（下一章）计算，价格是 4.82 元。两步树的 4.34 元差得不少，因为“6 个月里股价只有三种结局”太粗糙。把步数加大：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>步数</th>
+<th>1</th>
+<th>2</th>
+<th>5</th>
+<th>10</th>
+<th>20</th>
+<th>50</th>
+<th>100</th>
+<th>500</th>
+<th>BSM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>看涨期权价格（元）</td>
+<td>5.84</td>
+<td>4.34</td>
+<td>5.02</td>
+<td>4.71</td>
+<td>4.77</td>
+<td>4.80</td>
+<td>4.81</td>
+<td>4.815</td>
+<td>4.817</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="二叉树的步数增加时，看涨期权价格围绕 BSM 价格上下摆动并收敛" data-plot="58,616,46,296,1,40" data-x="步数|0|" data-y="3|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="268.2" x2="616" y2="268.2"/>
+<text class="fg-tick" x="50" y="272.2" text-anchor="end">4.4</text>
+<line class="fg-grid" x1="58" y1="212.7" x2="616" y2="212.7"/>
+<text class="fg-tick" x="50" y="216.7" text-anchor="end">4.8</text>
+<line class="fg-grid" x1="58" y1="157.1" x2="616" y2="157.1"/>
+<text class="fg-tick" x="50" y="161.1" text-anchor="end">5.2</text>
+<line class="fg-grid" x1="58" y1="101.6" x2="616" y2="101.6"/>
+<text class="fg-tick" x="50" y="105.6" text-anchor="end">5.6</text>
+<line class="fg-grid" x1="58" y1="46.0" x2="616" y2="46.0"/>
+<text class="fg-tick" x="50" y="50.0" text-anchor="end">6.0</text>
+<line class="fg-ref" x1="58" y1="210.2" x2="616" y2="210.2"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">1</text>
+<line class="fg-axis" x1="115.2" y1="296" x2="115.2" y2="300"/>
+<text class="fg-tick" x="115.2" y="314" text-anchor="middle">5</text>
+<line class="fg-axis" x1="186.8" y1="296" x2="186.8" y2="300"/>
+<text class="fg-tick" x="186.8" y="314" text-anchor="middle">10</text>
+<line class="fg-axis" x1="258.3" y1="296" x2="258.3" y2="300"/>
+<text class="fg-tick" x="258.3" y="314" text-anchor="middle">15</text>
+<line class="fg-axis" x1="329.8" y1="296" x2="329.8" y2="300"/>
+<text class="fg-tick" x="329.8" y="314" text-anchor="middle">20</text>
+<line class="fg-axis" x1="401.4" y1="296" x2="401.4" y2="300"/>
+<text class="fg-tick" x="401.4" y="314" text-anchor="middle">25</text>
+<line class="fg-axis" x1="472.9" y1="296" x2="472.9" y2="300"/>
+<text class="fg-tick" x="472.9" y="314" text-anchor="middle">30</text>
+<line class="fg-axis" x1="544.5" y1="296" x2="544.5" y2="300"/>
+<text class="fg-tick" x="544.5" y="314" text-anchor="middle">35</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">40</text>
+<path class="fg-line fg-s1" d="M58.0,68.8 L72.3,276.6 L86.6,162.3 L100.9,245.2 L115.2,181.6 L129.5,233.9 L143.8,189.9 L158.2,228.1 L172.5,194.4 L186.8,224.6 L201.1,197.3 L215.4,222.3 L229.7,199.3 L244.0,220.6 L258.3,200.8 L272.6,219.3 L286.9,201.9 L301.2,218.3 L315.5,202.8 L329.8,217.5 L344.2,203.5 L358.5,216.8 L372.8,204.1 L387.1,216.3 L401.4,204.6 L415.7,215.8 L430.0,205.0 L444.3,215.4 L458.6,205.4 L472.9,215.1 L487.2,205.7 L501.5,214.8 L515.8,206.0 L530.2,214.5 L544.5,206.2 L558.8,214.3 L573.1,206.4 L587.4,214.1 L601.7,206.6 L616.0,213.9" data-name="二叉树给出的价格" data-v="5.836,4.340,5.163,4.565,5.024,4.647,4.964,4.689,4.931,4.714,4.910,4.731,4.896,4.743,4.885,4.752,4.877,4.760,4.871,4.765,4.866,4.770,4.862,4.774,4.858,4.777,4.855,4.780,4.853,4.783,4.850,4.785,4.848,4.787,4.846,4.788,4.845,4.790,4.844,4.791"/>
+<text class="fg-lab" x="612" y="204.2" text-anchor="end"></text>
+<text class="fg-lab" x="608.8" y="202.2" text-anchor="end">BSM 价格 4.817</text>
+<circle class="fg-dot fg-f1" cx="58.0" cy="68.8" r="5"><title>1 步：5.84</title></circle>
+<text class="fg-lab" x="68.0" y="72.8" text-anchor="start">1 步：5.84</text>
+<circle class="fg-dot fg-f1" cx="72.3" cy="276.6" r="5"><title>2 步：4.34</title></circle>
+<text class="fg-lab" x="82.3" y="288.6" text-anchor="start">2 步：4.34</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">二叉树的步数</text>
+<text class="fg-tick" x="8" y="34">看涨期权价格（元）</text>
+</svg>
+<figcaption>图 3　二叉树的步数从 1 增加到 40 时，看涨期权价格的变化。价格在 BSM 价格 4.817 元的上下来回摆动，摆幅逐渐缩小。把鼠标移到图上可以读出每个步数对应的价格。</figcaption>
+</figure>
+<p>图 3 里的锯齿形是二叉树的特点：步数是奇数还是偶数，决定了行权价落在末端节点上还是落在两个节点之间，所以奇数步和偶数步的结果分别偏高和偏低。实务中常把相邻两个步数的结果取平均，收敛得更快。</p>
+<ul>
+<li>价格围绕 BSM 价格上下摆动，摆幅越来越小，最终收敛。</li>
+<li>步数趋于无穷时，末端股价的分布趋于对数正态分布，这正是 BSM 模型的假设。所以 BSM 公式是二叉树的极限，二叉树是 BSM 的离散近似。</li>
+<li>步数越多越准，计算量也越大。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 步重合树共有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">(n+1)(n+2)/2</annotation></semantics></math> 个节点，计算机处理几百步毫无困难。</li>
+</ul>
+<h3 id="11-股票指数外汇和期货上的期权">11. 股票指数、外汇和期货上的期权</h3>
+<p><strong>为什么增长因子不同。</strong> 在风险中性世界里，持有任何资产的<strong>总</strong>收益率都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>。股票指数的总收益由股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> 和价格增长两部分组成，所以价格的增长率只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>−</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">r - q</annotation></semantics></math>。外汇可以看作“股息率等于外币利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>f</mi></msub><annotation encoding="application/x-tex">r_f</annotation></semantics></math>”的资产。期货合约建仓时不用付钱，如果期货价格有正的期望增长，就等于白拿收益，所以风险中性世界里期货价格的期望增长率为 0，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a = 1</annotation></semantics></math>。</p>
+<p><strong>算例一：股票指数。</strong> 指数现在 4,000 点，波动率 20%，股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">q = 2\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 5\%</annotation></semantics></math>（均为连续复利）。两步二叉树，每步 3 个月，求行权价 4,000 点、6 个月后到期的欧式看涨期权。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mn>0.20</mn><mo>×</mo><msqrt><mn>0.25</mn></msqrt></mrow></msup><mo>=</mo><mn>1.1052</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>d</mi><mo>=</mo><mn>0.9048</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>a</mi><mo>=</mo><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>−</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.25</mn></mrow></msup><mo>=</mo><mn>1.00753</mn></mrow><annotation encoding="application/x-tex">u = e^{0.20 \times \sqrt{0.25}} = 1.1052,\qquad d = 0.9048,\qquad a = e^{(0.05 - 0.02) \times 0.25} = 1.00753</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mrow><mn>1.00753</mn><mo>−</mo><mn>0.9048</mn></mrow><mrow><mn>1.1052</mn><mo>−</mo><mn>0.9048</mn></mrow></mfrac><mo>=</mo><mn>0.5126</mn></mrow><annotation encoding="application/x-tex">p = \frac{1.00753 - 0.9048}{1.1052 - 0.9048} = 0.5126</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>节点</th>
+<th>指数</th>
+<th>期权价值</th>
+<th>计算过程</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>涨涨</td>
+<td>4,885.61</td>
+<td>885.61</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>,</mo><mn>885.61</mn><mo>−</mo><mn>4</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">4{,}885.61 - 4{,}000</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>一涨一跌</td>
+<td>4,000.00</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr>
+<td>跌跌</td>
+<td>3,274.92</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr>
+<td>涨</td>
+<td>4,420.68</td>
+<td>448.32</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.98758</mn><mo>×</mo><mn>0.5126</mn><mo>×</mo><mn>885.61</mn></mrow><annotation encoding="application/x-tex">0.98758 \times 0.5126 \times 885.61</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>跌</td>
+<td>3,619.35</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr>
+<td>起点</td>
+<td>4,000.00</td>
+<td>226.96</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.98758</mn><mo>×</mo><mn>0.5126</mn><mo>×</mo><mn>448.32</mn></mrow><annotation encoding="application/x-tex">0.98758 \times 0.5126 \times 448.32</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>期权价值约 227 点。注意折现仍然用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.0125</mn></mrow></msup><mo>=</mo><mn>0.98758</mn></mrow><annotation encoding="application/x-tex">e^{-r\Delta t} = e^{-0.0125} = 0.98758</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{-(r-q)\Delta t}</annotation></semantics></math>。如果忽略股息率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 会变成 0.5378，算出 249.8 点，高估了看涨期权。</p>
+<p><strong>算例二：外汇。</strong> 欧元兑美元汇率为 1.10 美元，波动率 10%，美元利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 4\%</annotation></semantics></math>，欧元利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>f</mi></msub><mo>=</mo><mn>2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r_f = 2\%</annotation></semantics></math>。单步二叉树，求行权价 1.10 美元、6 个月后到期的欧式欧元看涨期权。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mn>0.10</mn><mo>×</mo><msqrt><mn>0.5</mn></msqrt></mrow></msup><mo>=</mo><mn>1.0733</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>d</mi><mo>=</mo><mn>0.9317</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>a</mi><mo>=</mo><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.04</mn><mo>−</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>1.01005</mn></mrow><annotation encoding="application/x-tex">u = e^{0.10 \times \sqrt{0.5}} = 1.0733,\qquad d = 0.9317,\qquad a = e^{(0.04 - 0.02) \times 0.5} = 1.01005</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mrow><mn>1.01005</mn><mo>−</mo><mn>0.9317</mn></mrow><mrow><mn>1.0733</mn><mo>−</mo><mn>0.9317</mn></mrow></mfrac><mo>=</mo><mn>0.5533</mn></mrow><annotation encoding="application/x-tex">p = \frac{1.01005 - 0.9317}{1.0733 - 0.9317} = 0.5533</annotation></semantics></math></p>
+<p>上涨后汇率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.10</mn><mo>×</mo><mn>1.0733</mn><mo>=</mo><mn>1.1806</mn></mrow><annotation encoding="application/x-tex">1.10 \times 1.0733 = 1.1806</annotation></semantics></math> 美元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>u</mi></msub><mo>=</mo><mn>0.0806</mn></mrow><annotation encoding="application/x-tex">f_u = 0.0806</annotation></semantics></math> 美元；下跌后期权作废。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>×</mo><mn>0.5533</mn><mo>×</mo><mn>0.0806</mn><mo>=</mo><mn>0.0437</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 美元</mtext></mrow></mrow><annotation encoding="application/x-tex">f = e^{-0.04 \times 0.5} \times 0.5533 \times 0.0806 = 0.0437 \text{ 美元}</annotation></semantics></math></p>
+<p><strong>算例三：期货。</strong> 期货价格 50 元，波动率 30%，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 5\%</annotation></semantics></math>。单步二叉树，求行权价 50 元、3 个月后到期的欧式期货看跌期权。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mn>0.30</mn><mo>×</mo><msqrt><mn>0.25</mn></msqrt></mrow></msup><mo>=</mo><mn>1.1618</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>d</mi><mo>=</mo><mn>0.8607</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>p</mi><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mn>0.8607</mn></mrow><mrow><mn>1.1618</mn><mo>−</mo><mn>0.8607</mn></mrow></mfrac><mo>=</mo><mn>0.4626</mn></mrow><annotation encoding="application/x-tex">u = e^{0.30 \times \sqrt{0.25}} = 1.1618,\qquad d = 0.8607,\qquad p = \frac{1 - 0.8607}{1.1618 - 0.8607} = 0.4626</annotation></semantics></math></p>
+<p>下跌后期货价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>×</mo><mn>0.8607</mn><mo>=</mo><mn>43.04</mn></mrow><annotation encoding="application/x-tex">50 \times 0.8607 = 43.04</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>d</mi></msub><mo>=</mo><mn>6.96</mn></mrow><annotation encoding="application/x-tex">f_d = 6.96</annotation></semantics></math> 元。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn><mo>×</mo><mn>0.25</mn></mrow></msup><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.4626</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>6.96</mn><mo>=</mo><mn>0.98758</mn><mo>×</mo><mn>0.5374</mn><mo>×</mo><mn>6.96</mn><mo>=</mo><mn>3.70</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">f = e^{-0.05 \times 0.25} \times (1 - 0.4626) \times 6.96 = 0.98758 \times 0.5374 \times 6.96 = 3.70 \text{ 元}</annotation></semantics></math></p>
+<h3 id="12-与其他章节和实务的联系">12. 与其他章节和实务的联系</h3>
+<ul>
+<li><strong>与远期定价的联系。</strong> 增长因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{(r-q)\Delta t}</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><msub><mi>r</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">)</mo><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{(r-r_f)\Delta t}</annotation></semantics></math> 与金融市场与产品里的远期价格公式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">F_0 = S_0e^{(r-q)T}</annotation></semantics></math>、利率平价公式是同一回事：风险中性世界里资产价格的期望值就是它的远期价格。</li>
+<li><strong>与 BSM 的联系。</strong> 下一章的 BSM 公式给出欧式期权的解析解；美式期权、有复杂条款的期权仍然要靠树。</li>
+<li><strong>与希腊字母的联系。</strong> 树上的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 就是第 16 章的 delta。树还可以用来近似计算 gamma、theta 等其他敏感度。</li>
+<li><strong>与债券定价的联系。</strong> 给含权债券定价的利率树用的是完全相同的倒推方法，只是树上的变量从股价换成了利率。</li>
+<li><strong>模型的局限。</strong> 二叉树的输出质量取决于输入的波动率。它假设波动率不变、可以无成本地连续交易。1987 年股灾等事件表明，市场剧烈波动时对冲无法按模型进行，按模型“无风险”的头寸实际上可能亏损。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　单步二叉树上的看跌期权</strong></p>
+<p>股票现价 60 元，3 个月后要么涨到 66 元，要么跌到 54 元。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 4\%</annotation></semantics></math>（连续复利）。求行权价 62 元、3 个月后到期的欧式看跌期权的价格和 delta。</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1.1</mn></mrow><annotation encoding="application/x-tex">u = 1.1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">d = 0.9</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>u</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f_u = 0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>d</mi></msub><mo>=</mo><mn>62</mn><mo>−</mo><mn>54</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">f_d = 62 - 54 = 8</annotation></semantics></math> 元。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msup><mi>e</mi><mrow><mn>0.04</mn><mo>×</mo><mn>0.25</mn></mrow></msup><mo>−</mo><mn>0.9</mn></mrow><mrow><mn>1.1</mn><mo>−</mo><mn>0.9</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>1.01005</mn><mo>−</mo><mn>0.9</mn></mrow><mn>0.2</mn></mfrac></mstyle><mo>=</mo><mn>0.5503</mn></mrow><annotation encoding="application/x-tex">p = \dfrac{e^{0.04 \times 0.25} - 0.9}{1.1 - 0.9} = \dfrac{1.01005 - 0.9}{0.2} = 0.5503</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.01</mn></mrow></msup><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.5503</mn><mo>×</mo><mn>0</mn><mo>+</mo><mn>0.4497</mn><mo>×</mo><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.99005</mn><mo>×</mo><mn>3.598</mn><mo>=</mo><mn>3.56</mn></mrow><annotation encoding="application/x-tex">f = e^{-0.01} \times (0.5503 \times 0 + 0.4497 \times 8) = 0.99005 \times 3.598 = 3.56</annotation></semantics></math> 元。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>0</mn><mo>−</mo><mn>8</mn></mrow><mrow><mn>66</mn><mo>−</mo><mn>54</mn></mrow></mfrac></mstyle><mo>=</mo><mi>−</mi><mn>0.667</mn></mrow><annotation encoding="application/x-tex">\Delta = \dfrac{0 - 8}{66 - 54} = -0.667</annotation></semantics></math>。买入 1 份看跌期权的同时买入 0.667 股股票，组合无风险。</li>
+</ul>
+<p><strong>例 2　由波动率求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math></strong></p>
+<p>股票的波动率为 40%，用每步 1 个月的二叉树，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 6\%</annotation></semantics></math>（连续复利），股票不付股息。</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mn>0.40</mn><mo>×</mo><msqrt><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msqrt></mrow></msup><mo>=</mo><msup><mi>e</mi><mn>0.11547</mn></msup><mo>=</mo><mn>1.1224</mn></mrow><annotation encoding="application/x-tex">u = e^{0.40 \times \sqrt{1/12}} = e^{0.11547} = 1.1224</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>1.1224</mn><mo>=</mo><mn>0.8909</mn></mrow><annotation encoding="application/x-tex">d = 1/1.1224 = 0.8909</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msup><mi>e</mi><mrow><mn>0.06</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>−</mo><mn>0.8909</mn></mrow><mrow><mn>1.1224</mn><mo>−</mo><mn>0.8909</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>1.00501</mn><mo>−</mo><mn>0.8909</mn></mrow><mn>0.2315</mn></mfrac></mstyle><mo>=</mo><mn>0.493</mn></mrow><annotation encoding="application/x-tex">p = \dfrac{e^{0.06/12} - 0.8909}{1.1224 - 0.8909} = \dfrac{1.00501 - 0.8909}{0.2315} = 0.493</annotation></semantics></math>。</li>
+</ul>
+<p><strong>例 3　美式看跌期权的提前行权判断</strong></p>
+<p>二叉树的某个中间节点上股价为 40 元，后面两个节点的美式看跌期权价值分别是 2.00 元（上涨）和 14.00 元（下跌）。行权价 48 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.55</mn></mrow><annotation encoding="application/x-tex">p = 0.55</annotation></semantics></math>，每步 3 个月，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 4\%</annotation></semantics></math>（连续复利）。</p>
+<ul>
+<li>继续持有：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.01</mn></mrow></msup><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.55</mn><mo>×</mo><mn>2.00</mn><mo>+</mo><mn>0.45</mn><mo>×</mo><mn>14.00</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.99005</mn><mo>×</mo><mn>7.40</mn><mo>=</mo><mn>7.33</mn></mrow><annotation encoding="application/x-tex">e^{-0.01} \times (0.55 \times 2.00 + 0.45 \times 14.00) = 0.99005 \times 7.40 = 7.33</annotation></semantics></math> 元。</li>
+<li>立即行权：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>48</mn><mo>−</mo><mn>40</mn><mo>=</mo><mn>8.00</mn></mrow><annotation encoding="application/x-tex">48 - 40 = 8.00</annotation></semantics></math> 元。</li>
+<li>行权所得更多，应提前行权，该节点的价值记为 8.00 元。往前倒推时用 8.00 元。</li>
+</ul>
+<p><strong>例 4　期货期权的风险中性概率</strong></p>
+<p>期货价格的波动率为 20%，每步 3 个月。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mn>0.20</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>1.1052</mn></mrow><annotation encoding="application/x-tex">u = e^{0.20 \times 0.5} = 1.1052</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.9048</mn></mrow><annotation encoding="application/x-tex">d = 0.9048</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mi>d</mi></mrow><mrow><mi>u</mi><mo>−</mo><mi>d</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mn>0.9048</mn></mrow><mrow><mn>1.1052</mn><mo>−</mo><mn>0.9048</mn></mrow></mfrac><mo>=</mo><mn>0.4750</mn></mrow><annotation encoding="application/x-tex">p = \frac{1 - d}{u - d} = \frac{1 - 0.9048}{1.1052 - 0.9048} = 0.4750</annotation></semantics></math></p>
+<p>期货期权的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 与利率无关，而且总是略小于 0.5；利率只出现在折现因子里。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>风险中性概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 不是股价上涨的真实概率。题目给出“分析师认为上涨概率为 60%”之类的信息是干扰项，定价时不用。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 公式里的时间是<strong>一步的长度</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>，不是期权的总期限；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt></mrow></msup></mrow><annotation encoding="application/x-tex">u = e^{\sigma\sqrt{\Delta t}}</annotation></semantics></math> 的指数里是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{\Delta t}</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>。</li>
+<li>美式期权倒推时，前一个节点要用后面节点<strong>比较之后</strong>的价值（继续持有与行权取大），不能用欧式的继续持有价值。</li>
+<li>换标的只改 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 的分子：指数用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{(r-q)\Delta t}</annotation></semantics></math>，外汇用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><msub><mi>r</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">)</mo><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{(r-r_f)\Delta t}</annotation></semantics></math>，期货用 1。折现始终用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{-r\Delta t}</annotation></semantics></math>。</li>
+<li>两步树的中间末端节点概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">2p(1-p)</annotation></semantics></math>，不要漏掉系数 2。</li>
+<li>看涨期权的 delta 为正，对冲空头要买入股票；看跌期权的 delta 为负。delta 在每个节点都不同，对冲要动态调整。</li>
+<li>题目用按年复利时，把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{r\Delta t}</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">(1+r)^{\Delta t}</annotation></semantics></math>，折现因子换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">1/(1+r)^{\Delta t}</annotation></semantics></math>，其余不变。先看清复利方式再动手。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某股票现价 60 元，6 个月后要么涨到 66 元，要么跌到 54 元。交易员卖出了 1 份行权价为 62 元、6 个月后到期的欧式看涨期权。要构造无风险组合，交易员应：</p>
+<ul>
+<li>A. 卖空 0.33 股股票</li>
+<li>B. 买入 0.33 股股票</li>
+<li>C. 买入 0.50 股股票</li>
+<li>D. 买入 0.67 股股票</li>
+</ul>
+<p><strong>2.</strong> 单步二叉树中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1.1</mn></mrow><annotation encoding="application/x-tex">u = 1.1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">d = 0.9</annotation></semantics></math>，步长为 6 个月，无风险利率为 8%（连续复利），股票不付股息。股价上涨的风险中性概率最接近：</p>
+<ul>
+<li>A. 0.296</li>
+<li>B. 0.700</li>
+<li>C. 0.704</li>
+<li>D. 0.916</li>
+</ul>
+<p><strong>3.</strong> 沿用第 1 题和第 2 题的数据（股票现价 60 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1.1</mn></mrow><annotation encoding="application/x-tex">u = 1.1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">d = 0.9</annotation></semantics></math>，期限 6 个月，无风险利率 8%，连续复利）。分析师估计股价上涨的真实概率为 60%。行权价为 62 元的欧式看涨期权的价格最接近：</p>
+<ul>
+<li>A. 1.92 元</li>
+<li>B. 2.31 元</li>
+<li>C. 2.82 元</li>
+<li>D. 2.71 元</li>
+</ul>
+<p><strong>4.</strong> 关于用二叉树给期权定价，以下哪项说法正确？</p>
+<ul>
+<li>A. 期权价格不依赖股价上涨的真实概率，因为真实概率的影响已经体现在当前股价中</li>
+<li>B. 股价上涨的真实概率越高，看涨期权的价格越高</li>
+<li>C. 风险中性定价假设投资者在现实中不要求风险补偿，因此只是近似</li>
+<li>D. 在风险中性世界里，股票的期望收益率等于其真实期望收益率，但折现率改用无风险利率</li>
+</ul>
+<p><strong>5.</strong> 某无股息股票现价 80 元。两步二叉树每步 6 个月，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1.15</mn></mrow><annotation encoding="application/x-tex">u = 1.15</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.85</mn></mrow><annotation encoding="application/x-tex">d = 0.85</annotation></semantics></math>，无风险利率为 4%（连续复利），风险中性概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.5673</mn></mrow><annotation encoding="application/x-tex">p = 0.5673</annotation></semantics></math>。行权价为 80 元、1 年后到期的欧式看跌期权的价格最接近：</p>
+<ul>
+<li>A. 5.04 元</li>
+<li>B. 4.84 元</li>
+<li>C. 5.51 元</li>
+<li>D. 6.20 元</li>
+</ul>
+<p><strong>6.</strong> 沿用第 5 题的数据，把期权改为美式看跌期权。其价格最接近：</p>
+<ul>
+<li>A. 4.84 元</li>
+<li>B. 5.04 元</li>
+<li>C. 5.51 元</li>
+<li>D. 12.00 元</li>
+</ul>
+<p><strong>7.</strong> 某股票的年波动率为 20%。用每步 1 个月的二叉树建模时，上涨倍数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 最接近：</p>
+<ul>
+<li>A. 1.0594</li>
+<li>B. 1.0168</li>
+<li>C. 1.2214</li>
+<li>D. 0.9439</li>
+</ul>
+<p><strong>8.</strong> 某股票指数的波动率为 20%，股息率为 3%，无风险利率为 5%（均为连续复利）。二叉树每步 3 个月，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1.1052</mn></mrow><annotation encoding="application/x-tex">u = 1.1052</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.9048</mn></mrow><annotation encoding="application/x-tex">d = 0.9048</annotation></semantics></math>。指数上涨的风险中性概率最接近：</p>
+<ul>
+<li>A. 0.475</li>
+<li>B. 0.538</li>
+<li>C. 0.576</li>
+<li>D. 0.500</li>
+</ul>
+<p><strong>9.</strong> 用单步二叉树给期货期权定价，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1.25</mn></mrow><annotation encoding="application/x-tex">u = 1.25</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.80</mn></mrow><annotation encoding="application/x-tex">d = 0.80</annotation></semantics></math>，步长 6 个月，无风险利率为 6%（连续复利）。期货价格上涨的风险中性概率最接近：</p>
+<ul>
+<li>A. 0.512</li>
+<li>B. 0.444</li>
+<li>C. 0.500</li>
+<li>D. 0.556</li>
+</ul>
+<p><strong>10.</strong> 用二叉树给美式看跌期权定价时，以下哪种做法正确？</p>
+<ul>
+<li>A. 先按欧式期权算出起点价值，再与起点的内在价值比较，取较大者</li>
+<li>B. 只在末端节点比较行权价值和继续持有的价值</li>
+<li>C. 在每个节点取继续持有价值和行权价值的平均值</li>
+<li>D. 从末端往前倒推，在每个节点取继续持有价值和立即行权价值中的较大者</li>
+</ul>
+<p><strong>11.</strong> 关于二叉树的步数，以下哪项说法正确？</p>
+<ul>
+<li>A. 步数增加时，欧式期权的二叉树价格收敛到 BSM 公式的价格</li>
+<li>B. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 步重合二叉树有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>2</mn><mi>n</mi></msup><annotation encoding="application/x-tex">2^n</annotation></semantics></math> 个末端节点</li>
+<li>C. 步数增加时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> 都增大</li>
+<li>D. 步数只影响美式期权的价格，不影响欧式期权的价格</li>
+</ul>
+<p><strong>12.</strong> 某外汇期权以美元计价，标的为外币。美元无风险利率为 3%，外币无风险利率为 5%（均为连续复利）。单步二叉树步长 6 个月，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><mn>1.05</mn></mrow><annotation encoding="application/x-tex">u = 1.05</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.95</mn></mrow><annotation encoding="application/x-tex">d = 0.95</annotation></semantics></math>。汇率上涨的风险中性概率最接近：</p>
+<ul>
+<li>A. 0.651</li>
+<li>B. 0.601</li>
+<li>C. 0.400</li>
+<li>D. 0.500</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>u</mi></msub><mo>=</mo><mn>66</mn><mo>−</mo><mn>62</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">f_u = 66 - 62 = 4</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>d</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f_d = 0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>−</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>66</mn><mo>−</mo><mn>54</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.33</mn></mrow><annotation encoding="application/x-tex">\Delta = (4 - 0)/(66 - 54) = 0.33</annotation></semantics></math>。卖出看涨期权后要<strong>买入</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 股股票对冲：上涨时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.33</mn><mo>×</mo><mn>66</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">0.33 \times 66 - 4 = 18</annotation></semantics></math> 元，下跌时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.33</mn><mo>×</mo><mn>54</mn><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">0.33 \times 54 = 18</annotation></semantics></math> 元。A 方向反了；C 误用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>66</mn><mo>−</mo><mn>60</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">(66 - 60)/12</annotation></semantics></math>；D 是用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>62</mn><mo>−</mo><mn>54</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">(62 - 54)/12</annotation></semantics></math> 算的，那是看跌期权 delta 的绝对值。</p>
+<p><strong>2. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>e</mi><mrow><mn>0.08</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>−</mo><mn>0.9</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1.1</mn><mo>−</mo><mn>0.9</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1.04081</mn><mo>−</mo><mn>0.9</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.2</mn><mo>=</mo><mn>0.704</mn></mrow><annotation encoding="application/x-tex">p = (e^{0.08 \times 0.5} - 0.9)/(1.1 - 0.9) = (1.04081 - 0.9)/0.2 = 0.704</annotation></semantics></math>。A 是下跌的概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">1 - p</annotation></semantics></math>；B 用单利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1.04</mn><annotation encoding="application/x-tex">1.04</annotation></semantics></math> 代替了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mn>0.04</mn></msup><annotation encoding="application/x-tex">e^{0.04}</annotation></semantics></math>，在连续复利下不准确；D 没有把利率按半年折算，用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mn>0.08</mn></msup><annotation encoding="application/x-tex">e^{0.08}</annotation></semantics></math>。</p>
+<p><strong>3. D。</strong> 用风险中性概率 0.704，不用真实概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn></mrow></msup><mo>×</mo><mn>0.704</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>0.96079</mn><mo>×</mo><mn>2.816</mn><mo>=</mo><mn>2.71</mn></mrow><annotation encoding="application/x-tex">f = e^{-0.04} \times 0.704 \times 4 = 0.96079 \times 2.816 = 2.71</annotation></semantics></math> 元。B 用了真实概率 60%（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn></mrow></msup><mo>×</mo><mn>0.6</mn><mo>×</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">e^{-0.04} \times 0.6 \times 4</annotation></semantics></math>）；C 忘了折现；A 把概率当成了 0.5。</p>
+<p><strong>4. A。</strong> 期权是相对于股票定价的，真实概率和投资者的风险偏好已经反映在股价里。B 是最常见的直觉错误。C 错：风险中性定价的结果在真实世界里严格成立，并不是近似。D 错：风险中性世界里股票的期望收益率等于无风险利率。</p>
+<p><strong>5. B。</strong> 末端股价为 105.80、78.20、57.80 元，看跌期权收益为 0、1.80、22.20 元。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>p</mi><mo>=</mo><mn>0.4327</mn></mrow><annotation encoding="application/x-tex">1 - p = 0.4327</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn></mrow></msup><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>×</mo><mn>0.5673</mn><mo>×</mo><mn>0.4327</mn><mo>×</mo><mn>1.80</mn><mo>+</mo><msup><mn>0.4327</mn><mn>2</mn></msup><mo>×</mo><mn>22.20</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.96079</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.8837</mn><mo>+</mo><mn>4.1565</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4.84</mn></mrow><annotation encoding="application/x-tex">f = e^{-0.04} \times (2 \times 0.5673 \times 0.4327 \times 1.80 + 0.4327^2 \times 22.20) = 0.96079 \times (0.8837 + 4.1565) = 4.84</annotation></semantics></math> 元。A 忘了折现；C 是美式期权的价格；D 把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 当成了 0.5。</p>
+<p><strong>6. C。</strong> “跌”节点股价 68 元：继续持有的价值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn></mrow></msup><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.5673</mn><mo>×</mo><mn>1.80</mn><mo>+</mo><mn>0.4327</mn><mo>×</mo><mn>22.20</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>10.42</mn></mrow><annotation encoding="application/x-tex">e^{-0.02} \times (0.5673 \times 1.80 + 0.4327 \times 22.20) = 10.42</annotation></semantics></math> 元，立即行权得 12 元，取 12 元。“涨”节点股价 92 元：继续持有的价值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn></mrow></msup><mo>×</mo><mn>0.4327</mn><mo>×</mo><mn>1.80</mn><mo>=</mo><mn>0.7634</mn></mrow><annotation encoding="application/x-tex">e^{-0.02} \times 0.4327 \times 1.80 = 0.7634</annotation></semantics></math> 元，不行权。起点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn></mrow></msup><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.5673</mn><mo>×</mo><mn>0.7634</mn><mo>+</mo><mn>0.4327</mn><mo>×</mo><mn>12</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.98020</mn><mo>×</mo><mn>5.6255</mn><mo>=</mo><mn>5.51</mn></mrow><annotation encoding="application/x-tex">e^{-0.02} \times (0.5673 \times 0.7634 + 0.4327 \times 12) = 0.98020 \times 5.6255 = 5.51</annotation></semantics></math> 元，高于起点的行权价值 0。A 是欧式价格，说明没有在中间节点比较；D 是“跌”节点的行权价值，不是起点的价值。</p>
+<p><strong>7. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mn>0.20</mn><mo>×</mo><msqrt><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msqrt></mrow></msup><mo>=</mo><msup><mi>e</mi><mn>0.0577</mn></msup><mo>=</mo><mn>1.0594</mn></mrow><annotation encoding="application/x-tex">u = e^{0.20 \times \sqrt{1/12}} = e^{0.0577} = 1.0594</annotation></semantics></math>。B 用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math> 而不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{\Delta t}</annotation></semantics></math>；C 没有按步长调整；D 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>。</p>
+<p><strong>8. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>−</mo><mn>0.03</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.25</mn></mrow></msup><mo>=</mo><mn>1.00501</mn></mrow><annotation encoding="application/x-tex">a = e^{(0.05 - 0.03) \times 0.25} = 1.00501</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1.00501</mn><mo>−</mo><mn>0.9048</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1.1052</mn><mo>−</mo><mn>0.9048</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.500</mn></mrow><annotation encoding="application/x-tex">p = (1.00501 - 0.9048)/(1.1052 - 0.9048) = 0.500</annotation></semantics></math>。B 忽略了股息率（用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mn>0.05</mn><mo>×</mo><mn>0.25</mn></mrow></msup><annotation encoding="application/x-tex">e^{0.05 \times 0.25}</annotation></semantics></math>）；A 是期货期权的公式（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a = 1</annotation></semantics></math>）；C 把股息率加到了利率上。</p>
+<p><strong>9. B。</strong> 期货的增长因子为 1：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.80</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1.25</mn><mo>−</mo><mn>0.80</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.444</mn></mrow><annotation encoding="application/x-tex">p = (1 - 0.80)/(1.25 - 0.80) = 0.444</annotation></semantics></math>。A 用了股票的公式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msup><mi>e</mi><mn>0.03</mn></msup><mo>−</mo><mn>0.80</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.45</mn></mrow><annotation encoding="application/x-tex">(e^{0.03} - 0.80)/0.45</annotation></semantics></math>；期货期权的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 与利率无关。</p>
+<p><strong>10. D。</strong> 美式期权在每个节点（不只是起点或末端）都可能行权，倒推时每个节点都要比较，并把比较后的价值带到前一个节点。A 会漏掉中间节点的提前行权，低估期权价值。</p>
+<p><strong>11. A。</strong> 步数趋于无穷时末端股价趋于对数正态分布，欧式期权价格收敛到 BSM 价格。B 错：重合树有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n + 1</annotation></semantics></math> 个末端节点，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>2</mn><mi>n</mi></msup><annotation encoding="application/x-tex">2^n</annotation></semantics></math> 是路径数。C 错：步数增加则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math> 变小，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 减小并趋近 1，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> 增大并趋近 1。D 错：步数对两种期权的精度都有影响。</p>
+<p><strong>12. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.03</mn><mo>−</mo><mn>0.05</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.01</mn></mrow></msup><mo>=</mo><mn>0.99005</mn></mrow><annotation encoding="application/x-tex">a = e^{(0.03 - 0.05) \times 0.5} = e^{-0.01} = 0.99005</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.99005</mn><mo>−</mo><mn>0.95</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1.05</mn><mo>−</mo><mn>0.95</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.400</mn></mrow><annotation encoding="application/x-tex">p = (0.99005 - 0.95)/(1.05 - 0.95) = 0.400</annotation></semantics></math>。外币利率高于本币利率时，风险中性世界里汇率的期望变动为负，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 小于 0.5。A 忽略了外币利率；B 把两个利率的位置弄反了。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm13.html">上一章：VRM 13　非平行期限结构变动的建模与套期保值</a><a class="next" href="vrm15.html">下一章：VRM 15　BSM模型</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

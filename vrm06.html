@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 6　信用风险的度量（Measuring Credit Risk）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm06.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html" class="current" aria-current="page">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-6-信用风险的度量measuring-credit-risk">VRM 6　信用风险的度量（Measuring Credit Risk）</h1>
+<p>建议用时：3.5 小时（读讲义 120 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>经济资本（economic capital）与监管资本（regulatory capital）的区别，资本与预期损失、非预期损失的关系。</li>
+<li>违约概率、违约损失率、违约风险敞口的含义，计算预期损失。</li>
+<li>计算单笔贷款损失的标准差。</li>
+<li>计算贷款组合损失的均值和标准差，理解相关系数的作用。</li>
+<li>用均值和标准差估计资本的方法及其缺陷。</li>
+<li>Vasicek 单因子模型：由违约概率和相关系数计算最坏情形违约率（WCDR）和所需资本。</li>
+<li>CreditMetrics 模型的思路，它与 Vasicek 模型的区别。</li>
+<li>用欧拉定理把组合的资本分配给各个业务或头寸。</li>
+<li>度量信用风险时的困难和模型的局限。</li>
+</ol>
+<p>考试重点是四类计算：预期损失、单笔贷款损失的标准差、组合损失的标准差、WCDR 及对应的资本。概念上常考经济资本与监管资本的区别、相关系数对组合风险的影响、欧拉分配的性质。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-三个基本参数与预期损失">1. 三个基本参数与预期损失</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>参数</th>
+<th>英文</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>违约概率 PD</td>
+<td>probability of default</td>
+<td>借款人在给定期限内（通常 1 年）违约的概率</td>
+</tr>
+<tr>
+<td>违约损失率 LGD</td>
+<td>loss given default</td>
+<td>违约发生后，损失占敞口的比例，等于 1 减回收率</td>
+</tr>
+<tr>
+<td>违约风险敞口 EAD</td>
+<td>exposure at default</td>
+<td>违约发生时借款人欠银行的金额</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>预期损失</strong>（expected loss，EL）是损失的均值：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>L</mi><mo>=</mo><mi>P</mi><mi>D</mi><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">EL = PD \times LGD \times EAD</annotation></semantics></math></p>
+<p>贷款组合的预期损失是各笔贷款预期损失之和，与贷款之间的相关性无关：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><msub><mi>L</mi><mi>P</mi></msub><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mi>P</mi><msub><mi>D</mi><mi>i</mi></msub><mo>×</mo><mi>L</mi><mi>G</mi><msub><mi>D</mi><mi>i</mi></msub><mo>×</mo><mi>E</mi><mi>A</mi><msub><mi>D</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">EL_P = \sum_{i=1}^{n} PD_i \times LGD_i \times EAD_i</annotation></semantics></math></p>
+<h3 id="2-预期损失非预期损失与资本">2. 预期损失、非预期损失与资本</h3>
+<ul>
+<li><strong>预期损失</strong>是做信贷业务的正常成本，像零售店的商品损耗。银行通过贷款定价（利差）和计提拨备来覆盖它。</li>
+<li><strong>非预期损失</strong>（unexpected loss，UL）是实际损失超过预期损失的部分。它由<strong>资本</strong>来吸收。</li>
+</ul>
+<p>度量非预期损失有两种口径，本章都会用到：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>口径</th>
+<th>定义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标准差口径</td>
+<td>损失分布的标准差</td>
+</tr>
+<tr>
+<td>分位数口径</td>
+<td>损失分布在高置信水平下的分位数减去预期损失</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">所需资本</mtext><mo>=</mo><mrow><mtext mathvariant="normal">置信水平 </mtext><mspace width="0.333em"></mspace></mrow><mi>X</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 下的损失分位数</mtext></mrow><mo>−</mo><mi>E</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">\text{所需资本} = \text{置信水平 } X \text{ 下的损失分位数} - EL</annotation></semantics></math></p>
+<h3 id="3-经济资本与监管资本">3. 经济资本与监管资本</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>经济资本</th>
+<th>监管资本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>谁来定</td>
+<td>银行用自己的模型估计</td>
+<td>监管机构（巴塞尔委员会的规则）规定算法</td>
+</tr>
+<tr>
+<td>目的</td>
+<td>银行自己认为需要多少资本来吸收损失，用于定价、绩效考核、业务配置</td>
+<td>银行至少必须持有多少资本</td>
+</tr>
+<tr>
+<td>置信水平</td>
+<td>银行自定，常与目标评级挂钩，如 99.97%</td>
+<td>信用风险内部评级法为 99.9%，期限 1 年</td>
+</tr>
+<tr>
+<td>相关性</td>
+<td>银行自行估计，可以反映行业、地区间的分散化</td>
+<td>由监管公式给定</td>
+</tr>
+</tbody>
+</table></div>
+<p>监管资本规则的演变：</p>
+<ul>
+<li><strong>巴塞尔协议 I</strong>（1988 年）：按资产类别给固定的风险权重，资本不得低于风险加权资产的 8%。同一类别内不区分借款人的好坏。</li>
+<li><strong>巴塞尔协议 II</strong>：允许银行用<strong>内部评级法</strong>（internal ratings-based approach，IRB），自己估计 PD（高级法还可以估计 LGD 和 EAD），代入监管给定的公式。这个公式就是下面的 Vasicek 模型。</li>
+</ul>
+<h3 id="4-单笔贷款损失的标准差">4. 单笔贷款损失的标准差</h3>
+<p>假设 LGD 和 EAD 是确定的数，损失只有两种结果：违约（概率 PD，损失 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">LGD \times EAD</annotation></semantics></math>）和不违约（损失 0）。损失的标准差为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>i</mi></msub><mo>=</mo><msqrt><mrow><mi>P</mi><msub><mi>D</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>P</mi><msub><mi>D</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow></msqrt><mo>×</mo><mi>L</mi><mi>G</mi><msub><mi>D</mi><mi>i</mi></msub><mo>×</mo><mi>E</mi><mi>A</mi><msub><mi>D</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_i = \sqrt{PD_i\,(1 - PD_i)} \times LGD_i \times EAD_i</annotation></semantics></math></p>
+<p>也常写成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mi>P</mi><msub><mi>D</mi><mi>i</mi></msub><mo>−</mo><mi>P</mi><msubsup><mi>D</mi><mi>i</mi><mn>2</mn></msubsup></mrow></msqrt><mo>×</mo><mi>L</mi><mi>G</mi><msub><mi>D</mi><mi>i</mi></msub><mo>×</mo><mi>E</mi><mi>A</mi><msub><mi>D</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\sqrt{PD_i - PD_i^2} \times LGD_i \times EAD_i</annotation></semantics></math>，两者相同。</p>
+<h3 id="5-组合损失的标准差">5. 组合损失的标准差</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 笔贷款，第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 笔和第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math> 笔的损失之间的相关系数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ρ</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><annotation encoding="application/x-tex">\rho_{ij}</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>P</mi><mn>2</mn></msubsup><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>ρ</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_P^2 = \sum_{i=1}^{n}\sum_{j=1}^{n} \rho_{ij}\,\sigma_i\,\sigma_j</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mrow><mi>i</mi><mi>i</mi></mrow></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho_{ii} = 1</annotation></semantics></math>。这与数量分析中多个随机变量之和的方差公式是同一个式子。</p>
+<p><strong>特殊情形</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 笔贷款完全相同（同样的 PD、LGD、EAD，单笔标准差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>），两两相关系数都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>P</mi><mn>2</mn></msubsup><mo>=</mo><mi>n</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>ρ</mi><mspace width="0.167em"></mspace><msup><mi>σ</mi><mn>2</mn></msup><mspace width="2.0em"></mspace><mo>⇒</mo><mspace width="2.0em"></mspace><msub><mi>σ</mi><mi>P</mi></msub><mo>=</mo><mi>σ</mi><msqrt><mrow><mi>n</mi><mo>+</mo><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>ρ</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sigma_P^2 = n\sigma^2 + n(n-1)\rho\,\sigma^2 \qquad\Longrightarrow\qquad \sigma_P = \sigma\sqrt{n + n(n-1)\rho}</annotation></semantics></math></p>
+<p>把它除以组合的总金额 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">n \times EAD</annotation></semantics></math>，得到损失率的标准差：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mfrac><msub><mi>σ</mi><mi>P</mi></msub><mrow><mi>n</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msqrt><mrow><mi>P</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo></mrow></msqrt><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><msqrt><mrow><mn>1</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>ρ</mi></mrow></msqrt></mrow><msqrt><mi>n</mi></msqrt></mfrac></mrow><annotation encoding="application/x-tex">\alpha = \frac{\sigma_P}{n \times EAD} = \frac{\sqrt{PD(1-PD)} \times LGD \times \sqrt{1 + (n-1)\rho}}{\sqrt{n}}</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>相关系数</th>
+<th>组合标准差</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho = 0</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma\sqrt{n}</annotation></semantics></math></td>
+<td>分散化效果最强，损失率的标准差随 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 增大趋于零</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>ρ</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0 &lt; \rho &lt; 1</annotation></semantics></math></td>
+<td>介于两者之间</td>
+<td>分散化有效，但有下限</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho = 1</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>σ</mi></mrow><annotation encoding="application/x-tex">n\sigma</annotation></semantics></math></td>
+<td>完全没有分散化，等于各笔标准差直接相加</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="6-vasicek-单因子模型">6. Vasicek 单因子模型</h3>
+<p>模型假设所有借款人受一个共同的经济因子影响，借款人之间的相关性由参数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>（copula 相关系数）刻画。对一个由大量小额贷款组成的组合，在置信水平 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 下的<strong>最坏情形违约率</strong>（worst-case default rate，WCDR）为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>C</mi><mi>D</mi><mi>R</mi><mo>=</mo><mi>N</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msqrt><mi>ρ</mi></msqrt><mspace width="0.278em"></mspace><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><msqrt><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow></msqrt></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">WCDR = N\!\left(\frac{N^{-1}(PD) + \sqrt{\rho}\;N^{-1}(X)}{\sqrt{1 - \rho}}\right)</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>⋅</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(\cdot)</annotation></semantics></math> 是标准正态分布的累积分布函数，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>⋅</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N^{-1}(\cdot)</annotation></semantics></math> 是它的反函数。巴塞尔协议 II 取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><mn>99.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">X = 99.9\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.999</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3.090</mn></mrow><annotation encoding="application/x-tex">N^{-1}(0.999) = 3.090</annotation></semantics></math>。</p>
+<p>含义：有 99.9% 的把握，未来一年组合的违约率不会超过 WCDR。</p>
+<p>所需资本为最坏情形下的损失减去预期损失：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">资本</mtext><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>W</mi><mi>C</mi><mi>D</mi><mi>R</mi><mo>−</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">\text{资本} = (WCDR - PD) \times LGD \times EAD</annotation></semantics></math></p>
+<p>性质：</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho = 0</annotation></semantics></math> 时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>C</mi><mi>D</mi><mi>R</mi><mo>=</mo><mi>P</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">WCDR = PD</annotation></semantics></math>。大量相互独立的贷款，实际违约率几乎一定等于 PD，没有非预期损失。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 越大，WCDR 越高。</li>
+<li>PD 越大，WCDR 越高。</li>
+</ul>
+<h3 id="7-creditmetrics">7. CreditMetrics</h3>
+<p>CreditMetrics 是银行计算经济资本常用的模型，要点：</p>
+<ul>
+<li>不只考虑违约，还考虑<strong>评级迁移</strong>（rating migration）：借款人被降级时，贷款或债券的市场价值下降，这也是损失。</li>
+<li>输入是<strong>评级转移矩阵</strong>（VRM 4）：从每个评级出发，一年后落在各评级和违约状态的概率。</li>
+<li>用<strong>蒙特卡洛模拟</strong>（数量分析讲过）：每次模拟为每个借款人抽取一年后的评级，对组合重新估值，得到一个损失数；重复多次得到损失分布，从中读取分位数。</li>
+<li>借款人之间的相关性通过相关的正态变量引入（高斯 copula），相关系数通常由借款人股票收益率的相关性估计。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Vasicek 模型</th>
+<th>CreditMetrics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>损失的来源</td>
+<td>只有违约</td>
+<td>违约和评级变动</td>
+</tr>
+<tr>
+<td>求解方式</td>
+<td>解析公式</td>
+<td>蒙特卡洛模拟</td>
+</tr>
+<tr>
+<td>相关结构</td>
+<td>单因子，一个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math></td>
+<td>可以有多个因子，各对借款人的相关系数不同</td>
+</tr>
+<tr>
+<td>主要用途</td>
+<td>监管资本</td>
+<td>经济资本</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="8-欧拉定理与风险分配">8. 欧拉定理与风险分配</h3>
+<p>银行算出全行的资本后，要把它分配给各个业务单元。设组合的风险度量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>（如标准差、VaR、经济资本）是各单元规模 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>x</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">x_1, \dots, x_n</annotation></semantics></math> 的函数，并且是<strong>一次齐次</strong>的：所有头寸放大 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 倍，风险也放大 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 倍。那么欧拉定理（Euler's theorem）成立：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>x</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><mfrac><mrow><mi>∂</mi><mi>F</mi></mrow><mrow><mi>∂</mi><msub><mi>x</mi><mi>i</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">F = \sum_{i=1}^{n} x_i\,\frac{\partial F}{\partial x_i}</annotation></semantics></math></p>
+<p>第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 个单元的<strong>风险贡献</strong>定义为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mi>i</mi></msub><mo>=</mo><msub><mi>x</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><mfrac><mrow><mi>∂</mi><mi>F</mi></mrow><mrow><mi>∂</mi><msub><mi>x</mi><mi>i</mi></msub></mrow></mfrac><mo>≈</mo><mfrac><mrow><mi mathvariant="normal">Δ</mi><msub><mi>F</mi><mi>i</mi></msub></mrow><mrow><mi mathvariant="normal">Δ</mi><msub><mi>x</mi><mi>i</mi></msub><mi>/</mi><msub><mi>x</mi><mi>i</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">Q_i = x_i\,\frac{\partial F}{\partial x_i} \approx \frac{\Delta F_i}{\Delta x_i / x_i}</annotation></semantics></math></p>
+<p>实际计算时，把第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 个单元的规模增加一个小比例（如 1%），看总风险增加多少，再除以这个比例。</p>
+<p>关键性质：各单元的风险贡献加起来<strong>正好等于</strong>总风险。</p>
+<h3 id="9-度量信用风险的困难">9. 度量信用风险的困难</h3>
+<ul>
+<li><strong>衍生品的敞口不确定</strong>。贷款的 EAD 大致已知，衍生品的 EAD 取决于违约时合约的市场价值，本身是随机的。</li>
+<li><strong>PD 的口径</strong>。时点（point-in-time）PD 反映当前经济状况，随周期波动大；跨周期（through-the-cycle）PD 是整个经济周期的平均，较稳定。评级机构的评级偏跨周期；监管资本要求的 PD 也偏向长期平均。</li>
+<li><strong>相关性难估计</strong>。违约是稀有事件，直接估计违约相关性的数据很少；相关性在经济下行时会上升。</li>
+<li><strong>PD 与 LGD 相关</strong>。经济衰退时违约多，抵押品价格也低，回收率下降。把 LGD 当常数会低估风险。</li>
+<li><strong>损失分布不是正态的</strong>。分布右偏、尾部厚，用均值加若干倍标准差估计高分位数并不可靠。</li>
+</ul>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么预期损失不算风险">1. 为什么预期损失不算“风险”</h3>
+<p>一家银行发放了 1,000 笔相似的小企业贷款，每笔 100 万美元，违约概率 2%，违约损失率 40%。</p>
+<p>每笔的预期损失：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>×</mo><mn>40</mn><mi>%</mi><mo>=</mo><mn>8</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">1{,}000{,}000 \times 2\% \times 40\% = 8{,}000</annotation></semantics></math> 美元。全部贷款的预期损失是 800 万美元，占贷款总额的 0.8%。</p>
+<p>这 0.8% 是事先就知道的平均成本。银行在定价时把它加进贷款利率。假设资金成本 3%、运营成本 1%、预期损失 0.8%，贷款利率至少要 4.8% 才不亏。平均而言，收到的利差正好抵掉坏账。</p>
+<p>真正的风险是某一年的损失远超 0.8%。如果遇上衰退，违约率从 2% 升到 10%，损失就是 4,000 万美元，比预期多出 3,200 万美元。这部分没有被定价覆盖，要靠股东的资本吸收；资本不够，银行就倒闭。</p>
+<p>所以信用风险的度量分成两个问题：平均损失多少（EL，决定定价和拨备），以及损失可能比平均水平高出多少（UL，决定资本）。本章大部分内容回答第二个问题。</p>
+<h3 id="2-单笔贷款标准差公式的推导">2. 单笔贷款标准差公式的推导</h3>
+<p>把一笔贷款的损失写成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mi>D</mi><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">L = D \times LGD \times EAD</annotation></semantics></math>，其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> 是违约指示变量：违约时为 1，否则为 0。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> 服从伯努利分布（数量分析讲过）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mi>D</mi><mo>,</mo><mspace width="2.0em"></mspace><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mi>D</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E(D) = PD, \qquad \mathrm{Var}(D) = PD\,(1 - PD)</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">LGD \times EAD</annotation></semantics></math> 是常数，常数乘随机变量，标准差乘以这个常数：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>L</mi></msub><mo>=</mo><msqrt><mrow><mi>P</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo></mrow></msqrt><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">\sigma_L = \sqrt{PD(1 - PD)} \times LGD \times EAD</annotation></semantics></math></p>
+<p>也可以按方差的定义直接算。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>L</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mi>D</mi><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E(L^2) = PD \times (LGD \times EAD)^2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mi>L</mi><mo stretchy="false" form="postfix">)</mo><msup><mo stretchy="false" form="postfix">]</mo><mn>2</mn></msup><mo>=</mo><mi>P</mi><msup><mi>D</mi><mn>2</mn></msup><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">[E(L)]^2 = PD^2 \times (LGD \times EAD)^2</annotation></semantics></math>，两者相减得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>D</mi><mo>−</mo><mi>P</mi><msup><mi>D</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(PD - PD^2)(LGD \times EAD)^2</annotation></semantics></math>，结果相同。</p>
+<p><strong>算例</strong>。贷款 1,000 万美元，PD 为 2%，LGD 为 40%。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>L</mi><mo>=</mo><mn>0.02</mn><mo>×</mo><mn>0.40</mn><mo>×</mo><mn>10</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>80</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">EL = 0.02 \times 0.40 \times 10{,}000{,}000 = 80{,}000</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mrow><mn>0.02</mn><mo>×</mo><mn>0.98</mn></mrow></msqrt><mo>×</mo><mn>0.40</mn><mo>×</mo><mn>10</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>0.14</mn><mo>×</mo><mn>4</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>560</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">\sigma = \sqrt{0.02 \times 0.98} \times 0.40 \times 10{,}000{,}000 = 0.14 \times 4{,}000{,}000 = 560{,}000</annotation></semantics></math></p>
+<p>标准差是预期损失的 7 倍。单笔贷款的损失要么是 0，要么是 400 万美元，“平均损失 8 万美元”几乎不描述任何一种实际会出现的结果。PD 越小，标准差相对于均值越大：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><mi>E</mi><mi>L</mi><mo>=</mo><msqrt><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>P</mi><mi>D</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sigma / EL = \sqrt{(1 - PD)/PD}</annotation></semantics></math>。</p>
+<h3 id="3-完整算例两笔贷款的组合">3. 完整算例：两笔贷款的组合</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>贷款 A</th>
+<th>贷款 B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EAD</td>
+<td>500 万美元</td>
+<td>300 万美元</td>
+</tr>
+<tr>
+<td>PD</td>
+<td>1%</td>
+<td>3%</td>
+</tr>
+<tr>
+<td>LGD</td>
+<td>50%</td>
+<td>40%</td>
+</tr>
+</tbody>
+</table></div>
+<p>两笔贷款损失的相关系数为 0.2。</p>
+<p><strong>第一步，各自的预期损失</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><msub><mi>L</mi><mi>A</mi></msub><mo>=</mo><mn>0.01</mn><mo>×</mo><mn>0.5</mn><mo>×</mo><mn>5</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>25</mn><mo>,</mo><mn>000</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>E</mi><msub><mi>L</mi><mi>B</mi></msub><mo>=</mo><mn>0.03</mn><mo>×</mo><mn>0.4</mn><mo>×</mo><mn>3</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>36</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">EL_A = 0.01 \times 0.5 \times 5{,}000{,}000 = 25{,}000, \qquad EL_B = 0.03 \times 0.4 \times 3{,}000{,}000 = 36{,}000</annotation></semantics></math></p>
+<p>组合的预期损失：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>36</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>61</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">25{,}000 + 36{,}000 = 61{,}000</annotation></semantics></math> 美元。</p>
+<p><strong>第二步，各自的标准差</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>A</mi></msub><mo>=</mo><msqrt><mrow><mn>0.01</mn><mo>×</mo><mn>0.99</mn></mrow></msqrt><mo>×</mo><mn>2</mn><mo>,</mo><mn>500</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>248</mn><mo>,</mo><mn>747</mn></mrow><annotation encoding="application/x-tex">\sigma_A = \sqrt{0.01 \times 0.99} \times 2{,}500{,}000 = 248{,}747</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>B</mi></msub><mo>=</mo><msqrt><mrow><mn>0.03</mn><mo>×</mo><mn>0.97</mn></mrow></msqrt><mo>×</mo><mn>1</mn><mo>,</mo><mn>200</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>204</mn><mo>,</mo><mn>705</mn></mrow><annotation encoding="application/x-tex">\sigma_B = \sqrt{0.03 \times 0.97} \times 1{,}200{,}000 = 204{,}705</annotation></semantics></math></p>
+<p><strong>第三步，组合的标准差</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>P</mi></msub><mo>=</mo><msqrt><mrow><msubsup><mi>σ</mi><mi>A</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mi>B</mi><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.2</mn><mo>×</mo><msub><mi>σ</mi><mi>A</mi></msub><msub><mi>σ</mi><mi>B</mi></msub></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>6.188</mn><mo>×</mo><msup><mn>10</mn><mn>10</mn></msup><mo>+</mo><mn>4.190</mn><mo>×</mo><msup><mn>10</mn><mn>10</mn></msup><mo>+</mo><mn>2.037</mn><mo>×</mo><msup><mn>10</mn><mn>10</mn></msup></mrow></msqrt><mo>=</mo><mn>352</mn><mo>,</mo><mn>345</mn></mrow><annotation encoding="application/x-tex">\sigma_P = \sqrt{\sigma_A^2 + \sigma_B^2 + 2 \times 0.2 \times \sigma_A \sigma_B} = \sqrt{6.188 \times 10^{10} + 4.190 \times 10^{10} + 2.037 \times 10^{10}} = 352{,}345</annotation></semantics></math></p>
+<p>对比：相关系数为 0 时组合标准差是 322,147 美元，为 1 时是 453,452 美元（即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>A</mi></msub><mo>+</mo><msub><mi>σ</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_A + \sigma_B</annotation></semantics></math>）。预期损失可以直接相加，标准差不能。只要相关系数小于 1，组合的标准差就小于各笔标准差之和。</p>
+<h3 id="4-完整算例100-笔相同的贷款与分散化的极限">4. 完整算例：100 笔相同的贷款与分散化的极限</h3>
+<p>100 笔贷款，每笔 100 万美元，PD 均为 2%，LGD 均为 40%，两两之间损失的相关系数为 0.1。</p>
+<p>单笔：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>0.14</mn><mo>×</mo><mn>0.4</mn><mo>×</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>56</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">\sigma = 0.14 \times 0.4 \times 1{,}000{,}000 = 56{,}000</annotation></semantics></math> 美元。</p>
+<p>组合：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>P</mi></msub><mo>=</mo><mn>56</mn><mo>,</mo><mn>000</mn><mo>×</mo><msqrt><mrow><mn>100</mn><mo>+</mo><mn>100</mn><mo>×</mo><mn>99</mn><mo>×</mo><mn>0.1</mn></mrow></msqrt><mo>=</mo><mn>56</mn><mo>,</mo><mn>000</mn><mo>×</mo><msqrt><mrow><mn>1</mn><mo>,</mo><mn>090</mn></mrow></msqrt><mo>=</mo><mn>1</mn><mo>,</mo><mn>848</mn><mo>,</mo><mn>848</mn></mrow><annotation encoding="application/x-tex">\sigma_P = 56{,}000 \times \sqrt{100 + 100 \times 99 \times 0.1} = 56{,}000 \times \sqrt{1{,}090} = 1{,}848{,}848</annotation></semantics></math></p>
+<p>组合的预期损失为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>8</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>800</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">100 \times 8{,}000 = 800{,}000</annotation></semantics></math> 美元。损失率的标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>848</mn><mo>,</mo><mn>848</mn><mi>/</mi><mn>100</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>1.85</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\alpha = 1{,}848{,}848 / 100{,}000{,}000 = 1.85\%</annotation></semantics></math>。</p>
+<p>贷款笔数变化时的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>贷款笔数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">\rho = 0.1</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho = 0</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>5.60%</td>
+<td>5.60%</td>
+</tr>
+<tr>
+<td>10</td>
+<td>2.44%</td>
+<td>1.77%</td>
+</tr>
+<tr>
+<td>100</td>
+<td>1.85%</td>
+<td>0.56%</td>
+</tr>
+<tr>
+<td>1,000</td>
+<td>1.78%</td>
+<td>0.18%</td>
+</tr>
+<tr>
+<td>趋于无穷</td>
+<td>1.77%</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho = 0</annotation></semantics></math> 时，笔数越多风险越小，没有下限。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho &gt; 0</annotation></semantics></math> 时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 很大后 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 趋于</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mi>P</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo></mrow></msqrt><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><msqrt><mi>ρ</mi></msqrt><mo>=</mo><mn>0.14</mn><mo>×</mo><mn>0.4</mn><mo>×</mo><msqrt><mn>0.1</mn></msqrt><mo>=</mo><mn>1.77</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sqrt{PD(1 - PD)} \times LGD \times \sqrt{\rho} = 0.14 \times 0.4 \times \sqrt{0.1} = 1.77\%</annotation></semantics></math></p>
+<p>从 100 笔增加到 1,000 笔，风险几乎没有再下降。分散化能消除的是各个借款人自身的特殊风险，消除不了它们共同承担的系统性风险。相关系数决定了这个下限，所以它是组合信用风险中最重要、也最难估计的参数。</p>
+<h3 id="5-用均值和标准差估计资本以及它的问题">5. 用均值和标准差估计资本，以及它的问题</h3>
+<p>最简单的做法是假设组合损失服从正态分布，资本取若干倍标准差。99.9% 置信水平对应 3.09 倍：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">资本</mtext><mo>≈</mo><mn>3.09</mn><mo>×</mo><msub><mi>σ</mi><mi>P</mi></msub></mrow><annotation encoding="application/x-tex">\text{资本} \approx 3.09 \times \sigma_P</annotation></semantics></math></p>
+<p>这种方法简单，但信用损失的分布不是正态的。看一个极端的例子：100 笔相互独立的贷款，PD 均为 2%。违约笔数服从二项分布（数量分析讲过）：一笔都不违约的概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.98</mn><mn>100</mn></msup><mo>=</mo><mn>13.3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.98^{100} = 13.3\%</annotation></semantics></math>，恰好 1 笔的概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>0.02</mn><mo>×</mo><msup><mn>0.98</mn><mn>99</mn></msup><mo>=</mo><mn>27.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">100 \times 0.02 \times 0.98^{99} = 27.1\%</annotation></semantics></math>，2 笔及以上的概率是 59.7%。</p>
+<p>违约笔数不可能为负，左边被 0 截断，右边却可以拖得很长。分布是右偏的。加入相关性之后，右尾更厚：好年景几乎没有违约，坏年景违约成片出现。</p>
+<p>对这样的分布，“均值加 3.09 倍标准差”与真实的 99.9% 分位数可能相差很远。要得到可靠的高分位数，需要对损失分布的形状建模，这就是 Vasicek 模型和 CreditMetrics 要做的事。</p>
+<h3 id="6-vasicek-模型的推导">6. Vasicek 模型的推导</h3>
+<p><strong>第一步，给每个借款人一个“资产价值”变量</strong>。借款人 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 的状况用一个标准正态变量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>U</mi><mi>i</mi></msub><annotation encoding="application/x-tex">U_i</annotation></semantics></math> 表示，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>U</mi><mi>i</mi></msub><annotation encoding="application/x-tex">U_i</annotation></semantics></math> 低于某个门槛就违约。要让违约概率等于 PD，门槛应为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N^{-1}(PD)</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><msub><mi>U</mi><mi>i</mi></msub><mo>&lt;</mo><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mo>=</mo><mi>P</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">P\big(U_i &lt; N^{-1}(PD)\big) = PD</annotation></semantics></math></p>
+<p>例如 PD = 2% 时，门槛为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>2.054</mn></mrow><annotation encoding="application/x-tex">N^{-1}(0.02) = -2.054</annotation></semantics></math>。</p>
+<p><strong>第二步，用一个共同因子引入相关性</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mi>i</mi></msub><mo>=</mo><msqrt><mi>ρ</mi></msqrt><mspace width="0.167em"></mspace><mi>F</mi><mo>+</mo><msqrt><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow></msqrt><mspace width="0.167em"></mspace><msub><mi>Z</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">U_i = \sqrt{\rho}\,F + \sqrt{1 - \rho}\,Z_i</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> 是所有借款人共有的因子，代表整体经济状况；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mi>i</mi></msub><annotation encoding="application/x-tex">Z_i</annotation></semantics></math> 是借款人 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 自己的特殊因子。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> 和各个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mi>i</mi></msub><annotation encoding="application/x-tex">Z_i</annotation></semantics></math> 都服从标准正态分布且相互独立。这样 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>U</mi><mi>i</mi></msub><annotation encoding="application/x-tex">U_i</annotation></semantics></math> 的方差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ρ</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho + (1 - \rho) = 1</annotation></semantics></math>，任意两个借款人的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>U</mi><mi>i</mi></msub><annotation encoding="application/x-tex">U_i</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>U</mi><mi>j</mi></msub><annotation encoding="application/x-tex">U_j</annotation></semantics></math> 的相关系数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>。</p>
+<p><strong>第三步，给定经济状况，求违约概率</strong>。假设已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> 的取值。借款人 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 违约的条件是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>ρ</mi></msqrt><mspace width="0.167em"></mspace><mi>F</mi><mo>+</mo><msqrt><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow></msqrt><mspace width="0.167em"></mspace><msub><mi>Z</mi><mi>i</mi></msub><mo>&lt;</mo><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mspace width="1.0em"></mspace><mo>⇔</mo><mspace width="1.0em"></mspace><msub><mi>Z</mi><mi>i</mi></msub><mo>&lt;</mo><mfrac><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msqrt><mi>ρ</mi></msqrt><mspace width="0.167em"></mspace><mi>F</mi></mrow><msqrt><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow></msqrt></mfrac></mrow><annotation encoding="application/x-tex">\sqrt{\rho}\,F + \sqrt{1 - \rho}\,Z_i &lt; N^{-1}(PD) \quad\Longleftrightarrow\quad Z_i &lt; \frac{N^{-1}(PD) - \sqrt{\rho}\,F}{\sqrt{1 - \rho}}</annotation></semantics></math></p>
+<p>所以给定 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> 时的违约概率为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mi>F</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>N</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msqrt><mi>ρ</mi></msqrt><mspace width="0.167em"></mspace><mi>F</mi></mrow><msqrt><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow></msqrt></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">PD(F) = N\!\left(\frac{N^{-1}(PD) - \sqrt{\rho}\,F}{\sqrt{1 - \rho}}\right)</annotation></semantics></math></p>
+<p>以 PD = 2%、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">\rho = 0.1</annotation></semantics></math> 为例：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>经济状况 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math></th>
+<th>条件违约概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+2（很好）</td>
+<td>0.23%</td>
+</tr>
+<tr>
+<td>0（正常）</td>
+<td>1.52%</td>
+</tr>
+<tr>
+<td>−2（很差）</td>
+<td>6.70%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>第四步，大组合的违约率等于条件违约概率</strong>。给定 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> 之后，各借款人是否违约只取决于各自的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mi>i</mi></msub><annotation encoding="application/x-tex">Z_i</annotation></semantics></math>，彼此独立。贷款笔数很多时，由大数定律，实际违约的比例几乎就等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mi>F</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">PD(F)</annotation></semantics></math>。于是组合违约率的不确定性全部来自 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>。</p>
+<p><strong>第五步，取最坏的经济状况</strong>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> 越小违约率越高。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> 有 99.9% 的概率大于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.001</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>3.090</mn></mrow><annotation encoding="application/x-tex">N^{-1}(0.001) = -3.090</annotation></semantics></math>。把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>−</mi><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.999</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F = -N^{-1}(0.999)</annotation></semantics></math> 代入，就得到 99.9% 置信水平下的最坏情形违约率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>C</mi><mi>D</mi><mi>R</mi><mo>=</mo><mi>N</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msqrt><mi>ρ</mi></msqrt><mspace width="0.278em"></mspace><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.999</mn><mo stretchy="false" form="postfix">)</mo></mrow><msqrt><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow></msqrt></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">WCDR = N\!\left(\frac{N^{-1}(PD) + \sqrt{\rho}\;N^{-1}(0.999)}{\sqrt{1 - \rho}}\right)</annotation></semantics></math></p>
+<h3 id="7-完整算例wcdr-与资本">7. 完整算例：WCDR 与资本</h3>
+<p>某银行有一个由大量小额贷款组成的组合，总额 1 亿美元，PD 为 2%，LGD 为 40%，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">\rho = 0.1</annotation></semantics></math>。求 99.9% 置信水平下的 WCDR 和所需资本。</p>
+<p><strong>第一步，查两个分位数</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>2.054</mn></mrow><annotation encoding="application/x-tex">N^{-1}(0.02) = -2.054</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.999</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3.090</mn></mrow><annotation encoding="application/x-tex">N^{-1}(0.999) = 3.090</annotation></semantics></math>。</p>
+<p><strong>第二步，算括号里的数</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>−</mi><mn>2.054</mn><mo>+</mo><msqrt><mn>0.1</mn></msqrt><mo>×</mo><mn>3.090</mn></mrow><msqrt><mn>0.9</mn></msqrt></mfrac><mo>=</mo><mfrac><mrow><mi>−</mi><mn>2.054</mn><mo>+</mo><mn>0.3162</mn><mo>×</mo><mn>3.090</mn></mrow><mn>0.9487</mn></mfrac><mo>=</mo><mfrac><mrow><mi>−</mi><mn>1.077</mn></mrow><mn>0.9487</mn></mfrac><mo>=</mo><mi>−</mi><mn>1.135</mn></mrow><annotation encoding="application/x-tex">\frac{-2.054 + \sqrt{0.1} \times 3.090}{\sqrt{0.9}} = \frac{-2.054 + 0.3162 \times 3.090}{0.9487} = \frac{-1.077}{0.9487} = -1.135</annotation></semantics></math></p>
+<p><strong>第三步，求 WCDR</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1.135</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>12.82</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">N(-1.135) = 12.82\%</annotation></semantics></math>。</p>
+<p><strong>第四步，求资本</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">最坏情形损失</mtext><mo>=</mo><mn>12.82</mn><mi>%</mi><mo>×</mo><mn>40</mn><mi>%</mi><mo>×</mo><mn>100</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>5</mn><mo>,</mo><mn>129</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">\text{最坏情形损失} = 12.82\% \times 40\% \times 100{,}000{,}000 = 5{,}129{,}000</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>L</mi><mo>=</mo><mn>2</mn><mi>%</mi><mo>×</mo><mn>40</mn><mi>%</mi><mo>×</mo><mn>100</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>800</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">EL = 2\% \times 40\% \times 100{,}000{,}000 = 800{,}000</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">资本</mtext><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>12.82</mn><mi>%</mi><mo>−</mo><mn>2</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>40</mn><mi>%</mi><mo>×</mo><mn>100</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>4</mn><mo>,</mo><mn>329</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">\text{资本} = (12.82\% - 2\%) \times 40\% \times 100{,}000{,}000 = 4{,}329{,}000</annotation></semantics></math></p>
+<p>平均每年有 2% 的贷款违约，但千年一遇的坏年份里会有 12.82% 违约，是平均水平的 6 倍多。资本约为贷款总额的 4.33%。</p>
+<p><strong>相关系数的影响</strong>（PD = 2%，99.9%）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math></th>
+<th>WCDR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>2.00%</td>
+</tr>
+<tr>
+<td>0.05</td>
+<td>8.10%</td>
+</tr>
+<tr>
+<td>0.10</td>
+<td>12.82%</td>
+</tr>
+<tr>
+<td>0.20</td>
+<td>22.63%</td>
+</tr>
+<tr>
+<td>0.40</td>
+<td>44.90%</td>
+</tr>
+</tbody>
+</table></div>
+<p>相关系数从 0.1 升到 0.2，最坏情形违约率接近翻倍。巴塞尔协议 II 的公式中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 不由银行估计，而是按资产类别规定：公司类敞口的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 是 PD 的递减函数，大约在 0.12～0.24 之间（PD 越高，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 越低）；住房抵押贷款固定为 0.15。完整的监管公式在公司类敞口上还有期限调整，属于后续内容。</p>
+<h3 id="8-两种相关系数不要混淆">8. 两种相关系数不要混淆</h3>
+<p>第 4 节用的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 是<strong>损失（违约事件）之间</strong>的相关系数，Vasicek 模型的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 是<strong>资产价值变量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>U</mi><mi>i</mi></msub><annotation encoding="application/x-tex">U_i</annotation></semantics></math> 之间</strong>的相关系数（copula 相关系数）。两者数值相差很大。</p>
+<p>PD 为 2%、copula 相关系数为 0.1 时，可以算出两个借款人同时违约的概率约为 0.069%，对应的违约相关系数为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>0.00069</mn><mo>−</mo><msup><mn>0.02</mn><mn>2</mn></msup></mrow><mrow><mn>0.02</mn><mo>×</mo><mn>0.98</mn></mrow></mfrac><mo>≈</mo><mn>0.015</mn></mrow><annotation encoding="application/x-tex">\frac{0.00069 - 0.02^2}{0.02 \times 0.98} \approx 0.015</annotation></semantics></math></p>
+<p>也就是说，资产相关系数 0.1 只对应约 0.015 的违约相关系数。违约是小概率事件，两个低概率事件同时发生需要两家公司的资产同时大幅下跌，所以违约相关系数远小于资产相关系数。做题时看清题目给的是哪一种：给“损失的相关系数”就用标准差公式，给“copula 相关系数”或提到 Vasicek 模型就用 WCDR 公式。</p>
+<h3 id="9-creditmetrics-的思路一个简化的例子">9. CreditMetrics 的思路：一个简化的例子</h3>
+<p>一只 A 级债券，当前价值 100。一年后三种可能：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>一年后的状态</th>
+<th>概率</th>
+<th>债券价值（含票息）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>仍为 A 级</td>
+<td>90%</td>
+<td>102</td>
+</tr>
+<tr>
+<td>降为 BBB 级</td>
+<td>8%</td>
+<td>98</td>
+</tr>
+<tr>
+<td>违约</td>
+<td>2%</td>
+<td>40</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>均值</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.90</mn><mo>×</mo><mn>102</mn><mo>+</mo><mn>0.08</mn><mo>×</mo><mn>98</mn><mo>+</mo><mn>0.02</mn><mo>×</mo><mn>40</mn><mo>=</mo><mn>100.44</mn></mrow><annotation encoding="application/x-tex">0.90 \times 102 + 0.08 \times 98 + 0.02 \times 40 = 100.44</annotation></semantics></math>。</p>
+<p><strong>标准差</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>0.90</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>102</mn><mo>−</mo><mn>100.44</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mn>0.08</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>98</mn><mo>−</mo><mn>100.44</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mn>0.02</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>40</mn><mo>−</mo><mn>100.44</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>75.73</mn></msqrt><mo>=</mo><mn>8.70</mn></mrow><annotation encoding="application/x-tex">\sqrt{0.90 \times (102 - 100.44)^2 + 0.08 \times (98 - 100.44)^2 + 0.02 \times (40 - 100.44)^2} = \sqrt{75.73} = 8.70</annotation></semantics></math></p>
+<p>降级时债券并没有违约，但价值从 102 降到 98，因为市场对 BBB 级债券要求更高的收益率。只看违约的模型会漏掉这 8% 概率下的损失。对持有可交易债券、以市价计量的机构，这部分损失很重要。</p>
+<p>真实的 CreditMetrics 有七八个评级状态，组合里有成百上千个借款人。各借款人的评级变动不是独立的，做法与 Vasicek 模型的第一、二步一样：给每个借款人一个正态变量，按转移概率把数轴切成若干段（最低的一段对应违约，往上依次是各个评级），变量落在哪一段就迁移到哪个评级；借款人的正态变量之间有相关性。每次模拟抽一组相关的正态变量，确定每个借款人的新评级，对组合重新估值。模拟上万次，把结果排序，读出 99.9% 分位数。</p>
+<h3 id="10-欧拉分配的算例">10. 欧拉分配的算例</h3>
+<p>某银行有两个业务单元，损失的标准差分别为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mn>1</mn></msub><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">\sigma_1 = 30</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mn>2</mn></msub><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">\sigma_2 = 40</annotation></semantics></math>（百万美元），相关系数 0.5。以标准差作为风险度量。</p>
+<p><strong>总风险</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>P</mi></msub><mo>=</mo><msqrt><mrow><msup><mn>30</mn><mn>2</mn></msup><mo>+</mo><msup><mn>40</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.5</mn><mo>×</mo><mn>30</mn><mo>×</mo><mn>40</mn></mrow></msqrt><mo>=</mo><msqrt><mrow><mn>3</mn><mo>,</mo><mn>700</mn></mrow></msqrt><mo>=</mo><mn>60.83</mn></mrow><annotation encoding="application/x-tex">\sigma_P = \sqrt{30^2 + 40^2 + 2 \times 0.5 \times 30 \times 40} = \sqrt{3{,}700} = 60.83</annotation></semantics></math></p>
+<p>小于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>+</mo><mn>40</mn><mo>=</mo><mn>70</mn></mrow><annotation encoding="application/x-tex">30 + 40 = 70</annotation></semantics></math>，分散化带来约 9.17 的好处。问题是：60.83 该怎样分给两个单元？</p>
+<p><strong>方法一：独立风险</strong>（stand-alone）。各算各的，30 和 40。合计 70，超过总数，分散化的好处没人领。</p>
+<p><strong>方法二：增量风险</strong>（incremental）。去掉该单元后总风险减少多少。单元 1：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60.83</mn><mo>−</mo><mn>40</mn><mo>=</mo><mn>20.83</mn></mrow><annotation encoding="application/x-tex">60.83 - 40 = 20.83</annotation></semantics></math>；单元 2：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60.83</mn><mo>−</mo><mn>30</mn><mo>=</mo><mn>30.83</mn></mrow><annotation encoding="application/x-tex">60.83 - 30 = 30.83</annotation></semantics></math>。合计 51.66，小于总数。</p>
+<p><strong>方法三：欧拉分配</strong>。对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>P</mi></msub><mo>=</mo><msqrt><mrow><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mi>ρ</mi><msub><mi>σ</mi><mn>1</mn></msub><msub><mi>σ</mi><mn>2</mn></msub></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sigma_P = \sqrt{\sigma_1^2 + \sigma_2^2 + 2\rho\sigma_1\sigma_2}</annotation></semantics></math> 求偏导再乘以自身规模：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mn>1</mn></msub><mo>=</mo><msub><mi>σ</mi><mn>1</mn></msub><mfrac><mrow><mi>∂</mi><msub><mi>σ</mi><mi>P</mi></msub></mrow><mrow><mi>∂</mi><msub><mi>σ</mi><mn>1</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>σ</mi><mn>1</mn></msub><msub><mi>σ</mi><mn>2</mn></msub></mrow><msub><mi>σ</mi><mi>P</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>900</mn><mo>+</mo><mn>600</mn></mrow><mn>60.83</mn></mfrac><mo>=</mo><mn>24.66</mn></mrow><annotation encoding="application/x-tex">Q_1 = \sigma_1 \frac{\partial \sigma_P}{\partial \sigma_1} = \frac{\sigma_1^2 + \rho\,\sigma_1\sigma_2}{\sigma_P} = \frac{900 + 600}{60.83} = 24.66</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><msubsup><mi>σ</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>σ</mi><mn>1</mn></msub><msub><mi>σ</mi><mn>2</mn></msub></mrow><msub><mi>σ</mi><mi>P</mi></msub></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn><mo>,</mo><mn>600</mn><mo>+</mo><mn>600</mn></mrow><mn>60.83</mn></mfrac><mo>=</mo><mn>36.17</mn></mrow><annotation encoding="application/x-tex">Q_2 = \frac{\sigma_2^2 + \rho\,\sigma_1\sigma_2}{\sigma_P} = \frac{1{,}600 + 600}{60.83} = 36.17</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24.66</mn><mo>+</mo><mn>36.17</mn><mo>=</mo><mn>60.83</mn></mrow><annotation encoding="application/x-tex">24.66 + 36.17 = 60.83</annotation></semantics></math>，正好等于总数。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>单元 1</th>
+<th>单元 2</th>
+<th>合计</th>
+<th>与总风险 60.83 比较</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>独立风险</td>
+<td>30.00</td>
+<td>40.00</td>
+<td>70.00</td>
+<td>偏大</td>
+</tr>
+<tr>
+<td>增量风险</td>
+<td>20.83</td>
+<td>30.83</td>
+<td>51.66</td>
+<td>偏小</td>
+</tr>
+<tr>
+<td>欧拉分配</td>
+<td>24.66</td>
+<td>36.17</td>
+<td>60.83</td>
+<td>相等</td>
+</tr>
+</tbody>
+</table></div>
+<p>欧拉分配的含义是边际的：单元 1 的规模每增加 1%，总风险增加约 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24.66</mn><mo>×</mo><mn>1</mn><mi>%</mi><mo>=</mo><mn>0.2466</mn></mrow><annotation encoding="application/x-tex">24.66 \times 1\% = 0.2466</annotation></semantics></math>。它适合用来考核各业务单元占用了多少资本，以及判断扩大某项业务对全行风险的影响。</p>
+<h3 id="11-模型的局限与历史教训">11. 模型的局限与历史教训</h3>
+<ul>
+<li><strong>参数靠估计</strong>。PD 来自历史违约数据，高评级借款人的违约极少，估计误差大。相关系数的误差更大，而上面的表格显示资本对它极为敏感。</li>
+<li><strong>正态 copula 低估尾部相依</strong>。Vasicek 模型和 CreditMetrics 都用正态变量刻画相关性，正态分布下极端事件同时发生的可能性偏低。</li>
+<li><strong>经济下行时一切同时恶化</strong>。PD 上升、LGD 上升、相关性上升、额度被提用使 EAD 上升，四者叠加。</li>
+<li><strong>模型假设组合高度分散</strong>。WCDR 公式假设每笔贷款都很小。组合如果集中在少数大客户上，实际风险高于公式的结果。</li>
+</ul>
+<p>2007～2009 年的危机集中暴露了这些问题。美国各地的住房抵押贷款曾被认为相关性很低，因为历史上各地房价没有同时下跌过；基于低相关性假设构造的证券化产品被评为 AAA 级。全国房价同时下跌后，违约率和损失率一起飙升，实际相关性远高于模型的假设，高评级产品出现巨额损失。</p>
+<h3 id="12-与其他章节的联系">12. 与其他章节的联系</h3>
+<ul>
+<li><strong>数量分析</strong>：伯努利分布和二项分布给出单笔和独立组合的损失分布；随机变量之和的方差公式给出组合标准差；蒙特卡洛模拟是 CreditMetrics 的计算工具。</li>
+<li><strong>VRM 1～3</strong>：WCDR 是违约率分布的分位数，与 VaR 是同一种思路；欧拉分配同样用于把组合 VaR 分解为成分 VaR。</li>
+<li><strong>VRM 4</strong>：评级和转移矩阵是 PD 和 CreditMetrics 的输入。</li>
+<li><strong>VRM 5</strong>：同一国家的借款人共同受国家因素影响，是相关性的一个来源。</li>
+<li><strong>VRM 8</strong>：压力测试用来弥补模型对极端情景估计不足的缺陷。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　预期损失与标准差</strong></p>
+<p>某银行向一家公司发放 2,000 万美元贷款，PD 为 1.5%，违约时预计回收 55%。求预期损失和损失的标准差。</p>
+<p>回收率 55%，所以 LGD 为 45%。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>L</mi><mo>=</mo><mn>0.015</mn><mo>×</mo><mn>0.45</mn><mo>×</mo><mn>20</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>135</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">EL = 0.015 \times 0.45 \times 20{,}000{,}000 = 135{,}000</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><msqrt><mrow><mn>0.015</mn><mo>×</mo><mn>0.985</mn></mrow></msqrt><mo>×</mo><mn>0.45</mn><mo>×</mo><mn>20</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>0.12155</mn><mo>×</mo><mn>9</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>093</mn><mo>,</mo><mn>972</mn></mrow><annotation encoding="application/x-tex">\sigma = \sqrt{0.015 \times 0.985} \times 0.45 \times 20{,}000{,}000 = 0.12155 \times 9{,}000{,}000 = 1{,}093{,}972</annotation></semantics></math></p>
+<p>注意题目给的是回收率，要先换成损失率。</p>
+<p><strong>例 2　WCDR 与监管资本</strong></p>
+<p>某组合由大量小额贷款组成，总额 2 亿美元，PD 为 1.5%，LGD 为 50%，copula 相关系数为 0.12。已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.015</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>2.170</mn></mrow><annotation encoding="application/x-tex">N^{-1}(0.015) = -2.170</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.999</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3.090</mn></mrow><annotation encoding="application/x-tex">N^{-1}(0.999) = 3.090</annotation></semantics></math>。求 99.9% 置信水平下所需的资本。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>−</mi><mn>2.170</mn><mo>+</mo><msqrt><mn>0.12</mn></msqrt><mo>×</mo><mn>3.090</mn></mrow><msqrt><mn>0.88</mn></msqrt></mfrac><mo>=</mo><mfrac><mrow><mi>−</mi><mn>2.170</mn><mo>+</mo><mn>1.0705</mn></mrow><mn>0.9381</mn></mfrac><mo>=</mo><mi>−</mi><mn>1.172</mn></mrow><annotation encoding="application/x-tex">\frac{-2.170 + \sqrt{0.12} \times 3.090}{\sqrt{0.88}} = \frac{-2.170 + 1.0705}{0.9381} = -1.172</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mi>C</mi><mi>D</mi><mi>R</mi><mo>=</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1.172</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>12.06</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">WCDR = N(-1.172) = 12.06\%</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">资本</mtext><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>12.06</mn><mi>%</mi><mo>−</mo><mn>1.5</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>50</mn><mi>%</mi><mo>×</mo><mn>200</mn><mo>=</mo><mn>10.56</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万美元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{资本} = (12.06\% - 1.5\%) \times 50\% \times 200 = 10.56 \text{ 百万美元}</annotation></semantics></math></p>
+<p>最坏情形下的损失是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12.06</mn><mi>%</mi><mo>×</mo><mn>50</mn><mi>%</mi><mo>×</mo><mn>200</mn><mo>=</mo><mn>12.06</mn></mrow><annotation encoding="application/x-tex">12.06\% \times 50\% \times 200 = 12.06</annotation></semantics></math> 百万美元，其中 1.5 百万美元是预期损失，已由定价和拨备覆盖，资本只需覆盖其余部分。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>LGD 等于 1 减回收率。题目给回收率时要先转换。</li>
+<li>单笔贷款标准差的公式里是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi>P</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{PD(1 - PD)}</annotation></semantics></math>，不要漏掉根号，也不要写成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi>P</mi><mi>D</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{PD}</annotation></semantics></math>。</li>
+<li>预期损失可以直接相加，与相关性无关；标准差不能直接相加，除非相关系数为 1。</li>
+<li>WCDR 公式的分子是<strong>加上</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>ρ</mi></msqrt><mspace width="0.167em"></mspace><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.999</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sqrt{\rho}\,N^{-1}(0.999)</annotation></semantics></math>，用的是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>ρ</mi></msqrt><annotation encoding="application/x-tex">\sqrt{\rho}</annotation></semantics></math> 而不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>；分母是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{1 - \rho}</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N^{-1}(PD)</annotation></semantics></math> 是负数。</li>
+<li>资本等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>W</mi><mi>C</mi><mi>D</mi><mi>R</mi><mo>−</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">(WCDR - PD) \times LGD \times EAD</annotation></semantics></math>，要减去预期损失，还要乘 LGD。</li>
+<li>经济资本是银行自己估计的，监管资本是监管规定的最低要求，两者的置信水平和相关性假设都可以不同。</li>
+<li>欧拉分配的各项贡献之和等于总风险；独立风险之和大于总风险，增量风险之和小于总风险。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某银行发放一笔 2,000 万美元的贷款，借款人的违约概率为 1.5%，违约损失率为 45%。这笔贷款的预期损失是：</p>
+<ul>
+<li>A. 9,000,000 美元</li>
+<li>B. 165,000 美元</li>
+<li>C. 135,000 美元</li>
+<li>D. 300,000 美元</li>
+</ul>
+<p><strong>2.</strong> 一笔贷款的违约风险敞口为 500 万美元，违约概率为 4%，违约损失率为 50%（视为常数）。这笔贷款损失的标准差最接近：</p>
+<ul>
+<li>A. 489,898 美元</li>
+<li>B. 500,000 美元</li>
+<li>C. 100,000 美元</li>
+<li>D. 96,000 美元</li>
+</ul>
+<p><strong>3.</strong> 某组合由 50 笔相同的贷款组成，每笔 200 万美元，违约概率 1%，违约损失率 40%，任意两笔贷款损失的相关系数为 0.2。组合损失的标准差最接近：</p>
+<ul>
+<li>A. 562,850 美元</li>
+<li>B. 3,979,950 美元</li>
+<li>C. 251,714 美元</li>
+<li>D. 1,849,713 美元</li>
+</ul>
+<p><strong>4.</strong> 关于经济资本和监管资本，以下哪项正确？</p>
+<ul>
+<li>A. 经济资本由监管机构规定，监管资本由银行自行估计</li>
+<li>B. 经济资本是银行用内部模型估计的、为吸收非预期损失所需的资本，置信水平由银行自定</li>
+<li>C. 两者都用来覆盖预期损失</li>
+<li>D. 经济资本的计算必须使用监管规定的相关系数</li>
+</ul>
+<p><strong>5.</strong> 某贷款组合由大量小额贷款组成，违约概率为 1%，copula 相关系数为 0.2。已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.01</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>2.326</mn></mrow><annotation encoding="application/x-tex">N^{-1}(0.01) = -2.326</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mn>0.999</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3.090</mn></mrow><annotation encoding="application/x-tex">N^{-1}(0.999) = 3.090</annotation></semantics></math>。按 Vasicek 模型，99.9% 置信水平下的最坏情形违约率最接近：</p>
+<ul>
+<li>A. 14.6%</li>
+<li>B. 17.3%</li>
+<li>C. 1.0%</li>
+<li>D. 2.8%</li>
+</ul>
+<p><strong>6.</strong> 某贷款组合总额 2 亿美元，违约概率 1.5%，违约损失率 50%。按 Vasicek 模型算出 99.9% 置信水平下的最坏情形违约率为 12.06%。所需的资本最接近：</p>
+<ul>
+<li>A. 1.50 百万美元</li>
+<li>B. 12.06 百万美元</li>
+<li>C. 10.56 百万美元</li>
+<li>D. 21.12 百万美元</li>
+</ul>
+<p><strong>7.</strong> 在 Vasicek 模型中，如果 copula 相关系数为零，那么对一个由大量小额贷款组成的组合：</p>
+<ul>
+<li>A. 最坏情形违约率等于 100%</li>
+<li>B. 最坏情形违约率等于违约概率，所需资本为零</li>
+<li>C. 最坏情形违约率等于零</li>
+<li>D. 最坏情形违约率无法确定</li>
+</ul>
+<p><strong>8.</strong> 某银行有两个业务单元，损失的标准差分别为 30 和 40（百万美元），相关系数为 0.5，组合损失的标准差为 60.83。按欧拉定理分配，标准差为 30 的那个单元的风险贡献最接近：</p>
+<ul>
+<li>A. 30.00</li>
+<li>B. 20.83</li>
+<li>C. 26.07</li>
+<li>D. 24.66</li>
+</ul>
+<p><strong>9.</strong> 关于 CreditMetrics，以下哪项正确？</p>
+<ul>
+<li>A. 它只考虑违约造成的损失，不考虑评级变动</li>
+<li>B. 它用评级转移矩阵和蒙特卡洛模拟，同时考虑违约和评级变动引起的价值变化</li>
+<li>C. 它给出最坏情形违约率的解析公式，不需要模拟</li>
+<li>D. 它假设各借款人的评级变动相互独立</li>
+</ul>
+<p><strong>10.</strong> 关于度量信用风险的困难，以下哪项正确？</p>
+<ul>
+<li>A. 时点违约概率比跨周期违约概率更稳定</li>
+<li>B. 经济衰退时违约概率上升而违约损失率下降，两者相互抵消</li>
+<li>C. 衍生品的违约风险敞口比贷款更容易确定</li>
+<li>D. 违约相关性在经济下行时往往上升，且由于违约数据稀少而难以估计</li>
+</ul>
+<p><strong>11.</strong> 某组合由 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 笔相同的贷款组成，违约概率 2%，违约损失率 40%，任意两笔贷款损失的相关系数为 0.1。当 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 趋于无穷大时，组合损失率（损失占贷款总额的比例）的标准差趋于：</p>
+<ul>
+<li>A. 1.77%</li>
+<li>B. 0</li>
+<li>C. 5.60%</li>
+<li>D. 0.56%</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>L</mi><mo>=</mo><mn>0.015</mn><mo>×</mo><mn>0.45</mn><mo>×</mo><mn>20</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>135</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">EL = 0.015 \times 0.45 \times 20{,}000{,}000 = 135{,}000</annotation></semantics></math> 美元。B 把 LGD 当成了回收率，用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>0.45</mn></mrow><annotation encoding="application/x-tex">1 - 0.45</annotation></semantics></math>；D 漏掉了 LGD；A 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">LGD \times EAD</annotation></semantics></math>，即违约发生后的损失，不是预期损失。</p>
+<p><strong>2. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>0.04</mn><mo>×</mo><mn>0.96</mn></mrow></msqrt><mo>×</mo><mn>0.5</mn><mo>×</mo><mn>5</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>0.19596</mn><mo>×</mo><mn>2</mn><mo>,</mo><mn>500</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>489</mn><mo>,</mo><mn>898</mn></mrow><annotation encoding="application/x-tex">\sqrt{0.04 \times 0.96} \times 0.5 \times 5{,}000{,}000 = 0.19596 \times 2{,}500{,}000 = 489{,}898</annotation></semantics></math> 美元。B 用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi>P</mi><mi>D</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{PD}</annotation></semantics></math>，漏掉 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>P</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">1 - PD</annotation></semantics></math>；C 是预期损失；D 没有开根号，用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">PD(1 - PD)</annotation></semantics></math>。</p>
+<p><strong>3. D。</strong> 单笔标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>0.01</mn><mo>×</mo><mn>0.99</mn></mrow></msqrt><mo>×</mo><mn>0.4</mn><mo>×</mo><mn>2</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>79</mn><mo>,</mo><mn>599</mn></mrow><annotation encoding="application/x-tex">\sqrt{0.01 \times 0.99} \times 0.4 \times 2{,}000{,}000 = 79{,}599</annotation></semantics></math> 美元。组合：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>79</mn><mo>,</mo><mn>599</mn><mo>×</mo><msqrt><mrow><mn>50</mn><mo>+</mo><mn>50</mn><mo>×</mo><mn>49</mn><mo>×</mo><mn>0.2</mn></mrow></msqrt><mo>=</mo><mn>79</mn><mo>,</mo><mn>599</mn><mo>×</mo><msqrt><mn>540</mn></msqrt><mo>=</mo><mn>1</mn><mo>,</mo><mn>849</mn><mo>,</mo><mn>713</mn></mrow><annotation encoding="application/x-tex">79{,}599 \times \sqrt{50 + 50 \times 49 \times 0.2} = 79{,}599 \times \sqrt{540} = 1{,}849{,}713</annotation></semantics></math> 美元。A 把相关系数当成零，只算了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma\sqrt{n}</annotation></semantics></math>；B 把相关系数当成 1，算的是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>σ</mi></mrow><annotation encoding="application/x-tex">n\sigma</annotation></semantics></math>。</p>
+<p><strong>4. B。</strong> 经济资本是银行自己对所需资本的估计，置信水平、相关性假设都由银行决定。A 把两者说反了。C 错：资本覆盖的是非预期损失，预期损失由定价和拨备覆盖。D 错：监管规定的相关系数只用于监管资本。</p>
+<p><strong>5. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mi>−</mi><mn>2.326</mn><mo>+</mo><msqrt><mn>0.2</mn></msqrt><mo>×</mo><mn>3.090</mn></mrow><msqrt><mn>0.8</mn></msqrt></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>−</mi><mn>2.326</mn><mo>+</mo><mn>1.382</mn></mrow><mn>0.8944</mn></mfrac></mstyle><mo>=</mo><mi>−</mi><mn>1.056</mn></mrow><annotation encoding="application/x-tex">\dfrac{-2.326 + \sqrt{0.2} \times 3.090}{\sqrt{0.8}} = \dfrac{-2.326 + 1.382}{0.8944} = -1.056</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1.056</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>14.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">N(-1.056) = 14.6\%</annotation></semantics></math>。B 漏掉了分母 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mn>1</mn><mo>−</mo><mi>ρ</mi></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{1 - \rho}</annotation></semantics></math>；D 在分子里用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 而不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>ρ</mi></msqrt><annotation encoding="application/x-tex">\sqrt{\rho}</annotation></semantics></math>；C 是没有任何相关性时的结果。</p>
+<p><strong>6. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>12.06</mn><mi>%</mi><mo>−</mo><mn>1.5</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>50</mn><mi>%</mi><mo>×</mo><mn>200</mn><mo>=</mo><mn>10.56</mn></mrow><annotation encoding="application/x-tex">(12.06\% - 1.5\%) \times 50\% \times 200 = 10.56</annotation></semantics></math> 百万美元。B 没有减去预期损失；D 漏掉了 LGD；A 是预期损失本身。</p>
+<p><strong>7. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho = 0</annotation></semantics></math> 时公式化为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>N</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">N(N^{-1}(PD)) = PD</annotation></semantics></math>。贷款相互独立且数量很多，由大数定律，实际违约率几乎一定等于 PD，没有非预期损失，资本为零。这也说明信用组合的风险本质上来自相关性。</p>
+<p><strong>8. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mn>1</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>ρ</mi><msub><mi>σ</mi><mn>1</mn></msub><msub><mi>σ</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><msub><mi>σ</mi><mi>P</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>900</mn><mo>+</mo><mn>600</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>60.83</mn><mo>=</mo><mn>24.66</mn></mrow><annotation encoding="application/x-tex">Q_1 = (\sigma_1^2 + \rho\sigma_1\sigma_2)/\sigma_P = (900 + 600)/60.83 = 24.66</annotation></semantics></math>。A 是独立风险；B 是增量风险（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60.83</mn><mo>−</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">60.83 - 40</annotation></semantics></math>）；C 是按独立风险的比例分摊（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60.83</mn><mo>×</mo><mn>30</mn><mi>/</mi><mn>70</mn></mrow><annotation encoding="application/x-tex">60.83 \times 30/70</annotation></semantics></math>），不是欧拉分配。</p>
+<p><strong>9. B。</strong> CreditMetrics 用转移矩阵描述评级变动，用相关的正态变量引入相关性，通过模拟得到组合价值的分布。A 和 C 描述的是 Vasicek 模型。D 错：评级变动之间有相关性。</p>
+<p><strong>10. D。</strong> 违约是稀有事件，估计相关性的数据很少，而且相关性在衰退时上升。A 说反了：时点 PD 随周期波动更大。B 错：衰退时 PD 和 LGD 同时上升，相互叠加而不是抵消。C 错：衍生品的敞口取决于违约时的市场价值，更难确定。</p>
+<p><strong>11. A。</strong> 极限为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mi>P</mi><mi>D</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>P</mi><mi>D</mi><mo stretchy="false" form="postfix">)</mo></mrow></msqrt><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><msqrt><mi>ρ</mi></msqrt><mo>=</mo><mn>0.14</mn><mo>×</mo><mn>0.4</mn><mo>×</mo><msqrt><mn>0.1</mn></msqrt><mo>=</mo><mn>1.77</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sqrt{PD(1 - PD)} \times LGD \times \sqrt{\rho} = 0.14 \times 0.4 \times \sqrt{0.1} = 1.77\%</annotation></semantics></math>。B 是相关系数为零时的结论，有正的相关性时分散化有下限；C 是单笔贷款损失率的标准差；D 用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 而不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>ρ</mi></msqrt><annotation encoding="application/x-tex">\sqrt{\rho}</annotation></semantics></math>。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm05.html">上一章：VRM 5　国家风险</a><a class="next" href="vrm07.html">下一章：VRM 7　操作风险</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

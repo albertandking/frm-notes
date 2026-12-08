@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 16　利率的性质（Properties of Interest Rates）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp16.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html" class="current" aria-current="page">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-16-利率的性质properties-of-interest-rates">FMP 16　利率的性质（Properties of Interest Rates）</h1>
+<p>建议用时：3.75 小时（读讲义 135 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>区分几类常见利率：国债利率、隔夜利率、回购利率、LIBOR，以及取代 LIBOR 的 SOFR 等隔夜参考利率。</li>
+<li>在不同复利频率之间换算利率，特别是连续复利与每年 m 次复利之间的换算。</li>
+<li>用零息利率（即期利率）给债券定价，计算债券收益率和平价收益率。</li>
+<li>用票息剥离法（bootstrap method）从债券价格中求出零息利率。</li>
+<li>由零息利率计算远期利率，掌握远期利率协议（FRA）的结算金额和估值。</li>
+<li>理解久期、修正久期、美元久期和凸性，用它们估计债券价格的变动。</li>
+<li>说明三种期限结构理论各自的观点。</li>
+</ol>
+<p>考试重点是复利换算、远期利率的计算、票息剥离法、FRA 的结算金额，以及用久期和凸性估计价格变动。这一章是整个固定收益和利率衍生品部分的地基：后面的利率期货、互换，以及估值与风险模型里的债券部分，都直接用这里的公式。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：同样写着“5%”的利率，借钱的人不同、计息的办法不同、对应的时间段不同，就是不同的东西。这一章先分清这三件事，再用利率给债券定价，并衡量利率变动时价格变多少。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>这是谁借钱的利率，有没有担保</td>
+<td>几类利率（第 1 节）</td>
+</tr>
+<tr>
+<td>一年计几次息，不同报法怎样换算</td>
+<td>复利频率（第 2 节）</td>
+</tr>
+<tr>
+<td>每个期限的利率是多少，怎样用来定价</td>
+<td>零息利率（第 3 节）和票息剥离法（第 4 节）</td>
+</tr>
+<tr>
+<td>未来某一段时间的利率是多少，怎样锁定</td>
+<td>远期利率（第 5 节）和 FRA（第 6 节）</td>
+</tr>
+<tr>
+<td>利率变动一点，债券价格变多少</td>
+<td>久期和凸性（第 7 节）</td>
+</tr>
+<tr>
+<td>利率曲线为什么是这个形状</td>
+<td>期限结构理论（第 8 节）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="1-几类利率">1. 几类利率</h3>
+<p><strong>它在回答什么</strong>：利率是借钱的价格，借款人越可靠、抵押越充分，价格越低。读下面的表时，对每种利率问两件事：借钱的是谁，有没有抵押品。利率的另外两个维度见“深入理解”第 1 节。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>利率</th>
+<th>含义</th>
+<th>要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>国债利率（Treasury rate）</td>
+<td>政府以本币借款的利率</td>
+<td>本币计价的政府债务一般视为没有违约风险</td>
+</tr>
+<tr>
+<td>隔夜利率（overnight rate）</td>
+<td>银行之间无担保隔夜拆借的利率</td>
+<td>美国是联邦基金利率，成交的加权平均叫有效联邦基金利率（effective federal funds rate）</td>
+</tr>
+<tr>
+<td>回购利率（repo rate）</td>
+<td>以证券作抵押的短期借款利率</td>
+<td>有担保，所以略低于同期限的无担保利率</td>
+</tr>
+<tr>
+<td>LIBOR</td>
+<td>伦敦银行同业拆借利率，报价行估计的无担保拆借利率</td>
+<td>含银行信用风险；2023 年年中已停止报价</td>
+</tr>
+<tr>
+<td>SOFR</td>
+<td>有担保隔夜融资利率（Secured Overnight Financing Rate）</td>
+<td>根据美国国债隔夜回购的实际成交计算，是美元 LIBOR 的替代者</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>回购</strong>（repurchase agreement，repo）：甲方今天把证券卖给乙方，同时约定明天（或若干天后）以略高的价格买回。价差就是利息，对应的利率叫回购利率。实质是甲方以证券为抵押向乙方借钱。</p>
+<p><strong>LIBOR 及其退出</strong></p>
+<ul>
+<li>LIBOR 由一组大银行每天报出“自己能以什么利率从同业借到无担保资金”，覆盖多个币种和多个期限（隔夜到 12 个月）。它曾是数百万亿美元贷款和衍生品的参考利率。</li>
+<li>问题有两个：一是无担保同业拆借的实际成交越来越少，报价主要靠估计；二是报价行被发现操纵报价。监管机构因此决定让它退出：多数币种和期限在 2021 年年底停止，美元 LIBOR 的主要期限在 2023 年 6 月底停止。</li>
+<li>替代者是各币种基于实际成交的隔夜利率：</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>币种</th>
+<th>新参考利率</th>
+<th>是否有担保</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美元</td>
+<td>SOFR</td>
+<td>有担保（回购）</td>
+</tr>
+<tr>
+<td>英镑</td>
+<td>SONIA</td>
+<td>无担保</td>
+</tr>
+<tr>
+<td>欧元</td>
+<td>ESTER（€STR）</td>
+<td>无担保</td>
+</tr>
+<tr>
+<td>瑞士法郎</td>
+<td>SARON</td>
+<td>有担保</td>
+</tr>
+<tr>
+<td>日元</td>
+<td>TONAR</td>
+<td>无担保</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>LIBOR 与 SOFR 的区别</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>LIBOR</th>
+<th>SOFR 等隔夜参考利率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>依据</td>
+<td>报价行的估计</td>
+<td>实际成交</td>
+</tr>
+<tr>
+<td>期限</td>
+<td>本身有 1 个月、3 个月等期限</td>
+<td>只有隔夜；较长期限的利率由每日隔夜利率复利得到</td>
+</tr>
+<tr>
+<td>何时知道利率</td>
+<td>计息期<strong>开始</strong>时就知道（前瞻）</td>
+<td>计息期<strong>结束</strong>时才知道（后顾，in arrears）</td>
+</tr>
+<tr>
+<td>信用风险</td>
+<td>含银行信用利差</td>
+<td>基本不含，接近无风险利率</td>
+</tr>
+</tbody>
+</table></div>
+<p>考题里仍可能给出 LIBOR 的设定（例如“3 个月 LIBOR 为 4%”），照题目给的利率计算即可，方法不变；换成 SOFR 时，浮动利率是计息期内每日 SOFR 复利的结果。</p>
+<p><strong>怎么读这张表</strong>：重点是第三行。用 SOFR 时，一期的利息要等这一期的每一天都过完才知道。每日复利的算法见“深入理解”第 6 节末尾。</p>
+<p><strong>无风险利率用哪个</strong>：衍生品定价需要无风险利率。国债利率通常被认为偏低（国债有税收和监管上的优待，需求被人为推高），所以实务中用隔夜利率及由它衍生的隔夜指数互换（OIS）利率作为无风险利率的代表。</p>
+<h3 id="2-复利频率">2. 复利频率</h3>
+<p><strong>它在回答什么</strong>：报出来的年利率还要配上一年计几次息，才能算出到期拿到多少钱。同一个实际收益可以有多种报法，这一节讲它们怎样换算。</p>
+<p>年利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>、每年复利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 次，投资 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> 元 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 年后的终值：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mi>R</mi><mi>m</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>m</mi><mi>n</mi></mrow></msup></mrow><annotation encoding="application/x-tex">A\left(1 + \frac{R}{m}\right)^{mn}</annotation></semantics></math></p>
+<p><strong>小例子</strong>：100 元，年利率 12%，半年复利，存 1 年。每期利率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>/</mi><mi>m</mi><mo>=</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R/m = 6\%</annotation></semantics></math>，共 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">mn = 2</annotation></semantics></math> 期，终值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><msup><mn>1.06</mn><mn>2</mn></msup><mo>=</mo><mn>112.36</mn></mrow><annotation encoding="application/x-tex">100 \times 1.06^2 = 112.36</annotation></semantics></math> 元。比按年复利多出的 0.36 元，是上半年的 6 元利息在下半年生的息。</p>
+<p>当 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>→</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">m \to \infty</annotation></semantics></math> 时得到连续复利（continuous compounding）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msup><mi>e</mi><mrow><mi>R</mi><mi>n</mi></mrow></msup></mrow><annotation encoding="application/x-tex">A e^{Rn}</annotation></semantics></math></p>
+<p>折现则反过来：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 年后的 1 元，现值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>R</mi><mi>n</mi></mrow></msup><annotation encoding="application/x-tex">e^{-Rn}</annotation></semantics></math>。</p>
+<p><strong>换算公式</strong>：设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>c</mi></msub><annotation encoding="application/x-tex">R_c</annotation></semantics></math> 为连续复利利率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>m</mi></msub><annotation encoding="application/x-tex">R_m</annotation></semantics></math> 为每年复利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 次的等价利率。令两者终值相等，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><msub><mi>R</mi><mi>c</mi></msub></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mi>m</mi></msub><mi>/</mi><mi>m</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>m</mi></msup></mrow><annotation encoding="application/x-tex">e^{R_c} = (1 + R_m/m)^m</annotation></semantics></math>，得到：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>c</mi></msub><mo>=</mo><mi>m</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><msub><mi>R</mi><mi>m</mi></msub><mi>m</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>R</mi><mi>m</mi></msub><mo>=</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>e</mi><mrow><msub><mi>R</mi><mi>c</mi></msub><mi>/</mi><mi>m</mi></mrow></msup><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">R_c = m \ln\left(1 + \frac{R_m}{m}\right),\qquad R_m = m\left(e^{R_c/m} - 1\right)</annotation></semantics></math></p>
+<p><strong>怎么读换算公式</strong>：两个公式都由“终值相等”解出。上例中 12% 半年复利与 12.36% 按年复利是同一个利率的两种报法。带连续复利的换算见“深入理解”第 2 节和例 1。</p>
+<p>两种不同频率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mn>1</mn></msub><annotation encoding="application/x-tex">m_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>m</mi><mn>2</mn></msub><annotation encoding="application/x-tex">m_2</annotation></semantics></math> 之间的换算同理：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><msub><mi>m</mi><mn>1</mn></msub></msub><mi>/</mi><msub><mi>m</mi><mn>1</mn></msub><msup><mo stretchy="false" form="postfix">)</mo><msub><mi>m</mi><mn>1</mn></msub></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><msub><mi>m</mi><mn>2</mn></msub></msub><mi>/</mi><msub><mi>m</mi><mn>2</mn></msub><msup><mo stretchy="false" form="postfix">)</mo><msub><mi>m</mi><mn>2</mn></msub></msup></mrow><annotation encoding="application/x-tex">(1 + R_{m_1}/m_1)^{m_1} = (1 + R_{m_2}/m_2)^{m_2}</annotation></semantics></math>。</p>
+<h3 id="3-零息利率债券定价收益率和平价收益率">3. 零息利率、债券定价、收益率和平价收益率</h3>
+<p><strong>它在回答什么</strong>：付息债券的现金流发生在不同的时间，1 年后的钱和 5 年后的钱该用不同的利率折现，所以先要有一把“每个期限一个利率”的尺子，这就是零息利率。收益率和平价收益率是把这把尺子压缩成一个数的两种办法。</p>
+<ul>
+<li><strong>零息利率</strong>（zero rate），也叫即期利率（spot rate）：今天投入、到期一次性还本付息、中间没有任何支付的投资所对应的利率。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 年期零息利率记作 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">R(T)</annotation></semantics></math>。</li>
+<li><strong>债券定价</strong>：把每一笔现金流按<strong>各自期限</strong>的零息利率折现后相加。</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>c</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mi>R</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>t</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>t</mi><mi>i</mi></msub></mrow></msup></mrow><annotation encoding="application/x-tex">B = \sum_{i} c_i\, e^{-R(t_i)\, t_i}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>R</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>t</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>t</mi><mi>i</mi></msub></mrow></msup><annotation encoding="application/x-tex">e^{-R(t_i)\,t_i}</annotation></semantics></math> 是折现因子，即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mi>i</mi></msub><annotation encoding="application/x-tex">t_i</annotation></semantics></math> 年后的 1 元在今天值多少。</p>
+<ul>
+<li><strong>债券收益率</strong>（bond yield，到期收益率 YTM）：用<strong>同一个</strong>折现率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 折现所有现金流，使现值等于市场价格的那个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>。</li>
+<li><strong>平价收益率</strong>（par yield）：使债券价格恰好等于面值的票息率。设每年付息 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 次，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> 为到期日的折现因子，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> 为每个付息日折现因子之和（年金因子），则：</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mo>−</mo><mn>100</mn><mi>d</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>m</mi></mrow><mi>A</mi></mfrac></mrow><annotation encoding="application/x-tex">c = \frac{(100 - 100d)\, m}{A}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：它由 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mi>c</mi><mi>m</mi></mfrac></mstyle><mo>×</mo><mi>A</mi><mo>+</mo><mn>100</mn><mi>d</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">\dfrac{c}{m} \times A + 100d = 100</annotation></semantics></math> 解出，即票息的现值加本金的现值正好等于面值。三个概念放在同一只债券上的完整算例见“深入理解”第 3 节。</p>
+<h3 id="4-票息剥离法">4. 票息剥离法</h3>
+<p>市场上直接观察到的零息利率通常只有短端（国库券）。较长期限的零息利率要从付息债券的价格里“剥”出来：按期限从短到长，每次只有最后一笔现金流对应的零息利率未知，解出它，再用于下一只债券。</p>
+<p>5 只债券的完整算例见“深入理解”第 4 节。</p>
+<h3 id="5-远期利率">5. 远期利率</h3>
+<p><strong>它在回答什么</strong>：今天能看到 1 年期和 2 年期的利率，那么“1 年后开始、为期 1 年”的利率，今天能锁定在多少？答案由这两个利率就能算出，不需要预测。</p>
+<p><strong>远期利率</strong>（forward rate）：由今天的零息利率曲线隐含的、未来某一段时间的利率。设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 年期零息利率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>1</mn></msub><annotation encoding="application/x-tex">R_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>2</mn></msub><annotation encoding="application/x-tex">R_2</annotation></semantics></math>（连续复利），则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 之间的远期利率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>F</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>R</mi><mn>2</mn></msub><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>R</mi><mn>1</mn></msub><msub><mi>T</mi><mn>1</mn></msub></mrow><mrow><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">R_F = \frac{R_2 T_2 - R_1 T_1}{T_2 - T_1}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：连续复利下，利率乘以年数是这段时间累计的增长。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>2</mn></msub><msub><mi>T</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">R_2 T_2</annotation></semantics></math> 是整个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 年的累计，减去前 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 年的累计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>1</mn></msub><msub><mi>T</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">R_1 T_1</annotation></semantics></math>，得到后一段的累计，再除以后一段的长度。</p>
+<p><strong>小例子</strong>：1 年期零息利率 2%，2 年期 3%（连续复利）。两年累计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>%</mi><mo>×</mo><mn>2</mn><mo>=</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">3\% \times 2 = 6\%</annotation></semantics></math>，第一年占了 2%，第二年的远期利率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>6</mn><mi>%</mi><mo>−</mo><mn>2</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>1</mn><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(6\% - 2\%)/1 = 4\%</annotation></semantics></math>。</p>
+<p>也可以写成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>F</mi></msub><mo>=</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mn>2</mn></msub><mo>−</mo><msub><mi>R</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mstyle displaystyle="true"><mfrac><msub><mi>T</mi><mn>1</mn></msub><mrow><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">R_F = R_2 + (R_2 - R_1)\dfrac{T_1}{T_2 - T_1}</annotation></semantics></math>。由此可见：</p>
+<ul>
+<li>零息利率曲线向上倾斜（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>2</mn></msub><mo>&gt;</mo><msub><mi>R</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">R_2 &gt; R_1</annotation></semantics></math>）时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>F</mi></msub><mo>&gt;</mo><msub><mi>R</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">R_F &gt; R_2</annotation></semantics></math>。</li>
+<li>零息利率曲线向下倾斜时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>F</mi></msub><mo>&lt;</mo><msub><mi>R</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">R_F &lt; R_2</annotation></semantics></math>。</li>
+</ul>
+<p>当 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 无限接近 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 时得到瞬时远期利率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>F</mi></msub><mo>=</mo><mi>R</mi><mo>+</mo><mi>T</mi><mspace width="0.167em"></mspace><mstyle displaystyle="true"><mfrac><mrow><mi>∂</mi><mi>R</mi></mrow><mrow><mi>∂</mi><mi>T</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">R_F = R + T\,\dfrac{\partial R}{\partial T}</annotation></semantics></math>。</p>
+<p>向上倾斜的曲线下三者的顺序是：<strong>远期利率 &gt; 零息利率 &gt; 平价收益率</strong>；向下倾斜时顺序相反。</p>
+<p>公式的无套利推导和 5 年期的算例见“深入理解”第 5 节，例 2 是同类计算。</p>
+<h3 id="6-远期利率协议">6. 远期利率协议</h3>
+<p><strong>远期利率协议</strong>（forward rate agreement，FRA）：场外合约，双方约定未来某一段时间（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math>）对名义本金 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> 适用固定利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>K</mi></msub><annotation encoding="application/x-tex">R_K</annotation></semantics></math>，到时与实际的市场利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> 比较，只交换差额。</p>
+<ul>
+<li>支付固定利率、收取浮动利率的一方（通常称买方或多头）在利率<strong>上升</strong>时获利，相当于提前锁定了借款成本。</li>
+<li>收取固定利率的一方在利率<strong>下降</strong>时获利，相当于提前锁定了存款收益。</li>
+<li>“3×6 FRA”指 3 个月后开始、6 个月后结束的 3 个月期利率。</li>
+</ul>
+<p><strong>结算金额</strong>（买方角度，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>τ</mi><mo>=</mo><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">\tau = T_2 - T_1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>K</mi></msub><annotation encoding="application/x-tex">R_K</annotation></semantics></math> 的复利频率与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math> 相同）：</p>
+<p>如果在计息期<strong>期末</strong>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math>）支付：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo>−</mo><msub><mi>R</mi><mi>K</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>τ</mi></mrow><annotation encoding="application/x-tex">L\,(R - R_K)\,\tau</annotation></semantics></math></p>
+<p>FRA 通常在计息期<strong>期初</strong>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math>）结算，这时要把上面的金额折现一个计息期：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mi>L</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo>−</mo><msub><mi>R</mi><mi>K</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>τ</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>R</mi><mspace width="0.167em"></mspace><mi>τ</mi></mrow></mfrac><annotation encoding="application/x-tex">\frac{L\,(R - R_K)\,\tau}{1 + R\,\tau}</annotation></semantics></math></p>
+<p><strong>怎么读这两个公式</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>−</mo><msub><mi>R</mi><mi>K</mi></msub></mrow><annotation encoding="application/x-tex">R - R_K</annotation></semantics></math> 是市场利率高出约定利率的部分，是年利率，要乘以计息期长度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math> 和本金 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> 才是金额。除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mi>R</mi><mi>τ</mi></mrow><annotation encoding="application/x-tex">1 + R\tau</annotation></semantics></math> 是把本该在期末支付的钱提前到期初支付时打的折扣。</p>
+<p><strong>小例子</strong>：本金 100 万元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>K</mi></msub><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R_K = 4\%</annotation></semantics></math>，到期时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R = 5\%</annotation></semantics></math>，计息期半年。期末支付是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><mn>1</mn><mi>%</mi><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>5000</mn></mrow><annotation encoding="application/x-tex">100 \text{ 万} \times 1\% \times 0.5 = 5000</annotation></semantics></math> 元；期初结算是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5000</mn><mi>/</mi><mn>1.025</mn><mo>=</mo><mn>4878.05</mn></mrow><annotation encoding="application/x-tex">5000/1.025 = 4878.05</annotation></semantics></math> 元。</p>
+<p><strong>估值</strong>：在到期之前，把未知的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> 换成当前的远期利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>F</mi></msub><annotation encoding="application/x-tex">R_F</annotation></semantics></math>，再把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 时点的差额折现到今天。对收取固定利率的一方：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>L</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>K</mi></msub><mo>−</mo><msub><mi>R</mi><mi>F</mi></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>τ</mi><mspace width="0.278em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>R</mi><mn>2</mn></msub><msub><mi>T</mi><mn>2</mn></msub></mrow></msup></mrow><annotation encoding="application/x-tex">V = L\,(R_K - R_F)\,\tau\; e^{-R_2 T_2}</annotation></semantics></math></p>
+<p>支付固定利率的一方取相反数。签约时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>K</mi></msub><mo>=</mo><msub><mi>R</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">R_K = R_F</annotation></semantics></math>，价值为 0。</p>
+<p><strong>怎么读估值公式</strong>：与结算公式是同一个结构，只是实际利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> 还不知道，用今天能锁定的远期利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>F</mi></msub><annotation encoding="application/x-tex">R_F</annotation></semantics></math> 代替。FRA 的用途、结算和估值的算例见“深入理解”第 6 节和例 3。</p>
+<h3 id="7-久期和凸性">7. 久期和凸性</h3>
+<p><strong>它在回答什么</strong>：利率变动一点，手里的债券会涨跌多少。久期把答案压缩成一个数。</p>
+<p>设债券价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>，现金流 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>i</mi></msub><annotation encoding="application/x-tex">c_i</annotation></semantics></math> 发生在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mi>i</mi></msub><annotation encoding="application/x-tex">t_i</annotation></semantics></math>，收益率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>。</p>
+<p><strong>久期</strong>（duration，麦考利久期）：以各笔现金流的现值占比为权重的平均期限。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>t</mi><mi>i</mi></msub><mo>⋅</mo><mfrac><mrow><msub><mi>c</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mi>y</mi><msub><mi>t</mi><mi>i</mi></msub></mrow></msup></mrow><mi>B</mi></mfrac></mrow><annotation encoding="application/x-tex">D = \sum_i t_i \cdot \frac{c_i\, e^{-y t_i}}{B}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：分数部分是第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 笔现金流的现值占债券价格的比重。久期是到账时间 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mi>i</mi></msub><annotation encoding="application/x-tex">t_i</annotation></semantics></math> 按这个比重求的平均。钱回来得越晚，久期越长，价格对利率越敏感。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>复利方式</th>
+<th>价格变动的近似公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 为连续复利</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>B</mi><mo>≈</mo><mi>−</mi><mi>B</mi><mspace width="0.167em"></mspace><mi>D</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">\Delta B \approx -B\,D\,\Delta y</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 为每年复利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 次</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>B</mi><mo>≈</mo><mi>−</mi><mi>B</mi><mspace width="0.167em"></mspace><msup><mi>D</mi><mo>*</mo></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">\Delta B \approx -B\,D^*\,\Delta y</annotation></semantics></math>，其中修正久期 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>D</mi><mo>*</mo></msup><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>D</mi><mrow><mn>1</mn><mo>+</mo><mi>y</mi><mi>/</mi><mi>m</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">D^* = \dfrac{D}{1 + y/m}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>修正久期</strong>（modified duration）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>D</mi><mo>*</mo></msup><annotation encoding="application/x-tex">D^*</annotation></semantics></math>：收益率变动 1 个单位时，价格变动的百分比。</li>
+<li><strong>美元久期</strong>（dollar duration）：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>×</mo><msup><mi>D</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">B \times D^*</annotation></semantics></math>，收益率变动 1 个单位时价格变动的金额。</li>
+<li><strong>DV01</strong>：收益率变动 1 个基点（0.01%）时价格变动的金额，等于美元久期 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>×</mi><mspace width="0.222em"></mspace><mn>0.0001</mn></mrow><annotation encoding="application/x-tex">\times\ 0.0001</annotation></semantics></math>。</li>
+<li>零息债券的麦考利久期等于它的期限；付息债券的久期小于期限。</li>
+<li>组合的久期等于各债券久期按<strong>市值</strong>加权的平均（隐含假设：所有收益率变动相同，即收益率曲线平行移动）。</li>
+</ul>
+<p><strong>小例子</strong>：债券价格 100 元，修正久期 4。收益率上升 0.5%，价格大约下跌 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>4</mn><mo>×</mo><mn>0.005</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">100 \times 4 \times 0.005 = 2</annotation></semantics></math> 元。美元久期是 400，DV01 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>400</mn><mo>×</mo><mn>0.0001</mn><mo>=</mo><mn>0.04</mn></mrow><annotation encoding="application/x-tex">400 \times 0.0001 = 0.04</annotation></semantics></math> 元。</p>
+<p><strong>凸性</strong>（convexity）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mfrac><mn>1</mn><mi>B</mi></mfrac><mfrac><mrow><msup><mi>d</mi><mn>2</mn></msup><mi>B</mi></mrow><mrow><mi>d</mi><msup><mi>y</mi><mn>2</mn></msup></mrow></mfrac><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msubsup><mi>t</mi><mi>i</mi><mn>2</mn></msubsup><mo>⋅</mo><mfrac><mrow><msub><mi>c</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mi>y</mi><msub><mi>t</mi><mi>i</mi></msub></mrow></msup></mrow><mi>B</mi></mfrac><mspace width="1.0em"></mspace><mtext mathvariant="normal">（连续复利）</mtext></mrow><annotation encoding="application/x-tex">C = \frac{1}{B}\frac{d^2 B}{dy^2} = \sum_i t_i^2 \cdot \frac{c_i\, e^{-y t_i}}{B}\quad\text{（连续复利）}</annotation></semantics></math></p>
+<p>加入凸性后的二阶近似：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>B</mi></mrow><mi>B</mi></mfrac><mo>≈</mo><mi>−</mi><mi>D</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>y</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mspace width="0.167em"></mspace><mi>C</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>y</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\frac{\Delta B}{B} \approx -D\,\Delta y + \frac{1}{2}\,C\,(\Delta y)^2</annotation></semantics></math></p>
+<p>凸性项总是正的：利率下降时价格涨得比久期预测的多，利率上升时跌得比久期预测的少。</p>
+<p><strong>怎么读凸性</strong>：久期把价格和收益率的关系当成一条直线，实际是一条曲线，凸性衡量弯曲的程度。公式里的权重与久期相同，只是把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mi>i</mi></msub><annotation encoding="application/x-tex">t_i</annotation></semantics></math> 换成了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>t</mi><mi>i</mi><mn>2</mn></msubsup><annotation encoding="application/x-tex">t_i^2</annotation></semantics></math>。逐笔计算的表格和三种估计的对比见“深入理解”第 7 节，久期的用法和局限见第 8 节，组合久期见例 4。</p>
+<h3 id="8-期限结构理论">8. 期限结构理论</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>理论</th>
+<th>观点</th>
+<th>对曲线形状的解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>预期理论（expectations theory）</td>
+<td>远期利率等于市场对未来即期利率的预期</td>
+<td>曲线向上表示市场预期利率上升</td>
+</tr>
+<tr>
+<td>市场分割理论（market segmentation theory）</td>
+<td>短期、中期、长期资金市场各自独立，利率由各自的供求决定</td>
+<td>任何形状都可以出现，各期限之间没有必然联系</td>
+</tr>
+<tr>
+<td>流动性偏好理论（liquidity preference theory）</td>
+<td>投资者偏好短期资产，借款人偏好长期负债；要让投资者持有长期资产，必须给溢价</td>
+<td>远期利率<strong>高于</strong>预期的未来即期利率，所以曲线多数时候向上倾斜</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：三种理论都在解释长短期利率的差距从哪里来。各自解释不了什么，见“深入理解”第 9 节。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么要专门学利率的性质">1. 为什么要专门学“利率的性质”</h3>
+<p>同一个“5%”，可以是按年复利的 5%、半年复利的 5%，也可以是连续复利的 5%；可以是国债的 5%，也可以是银行同业的 5%；可以是今天起算 3 年的 5%，也可以是 2 年后起算 1 年的 5%。这些“5%”对应的现金流各不相同。利率产品的定价出错，多数不是模型高深，而是把这几件事弄混了。本章的任务就是把利率的三个维度讲清楚：</p>
+<ul>
+<li><strong>谁的利率</strong>：信用风险和担保不同（国债、回购、同业）。</li>
+<li><strong>怎么计的利率</strong>：复利频率不同。</li>
+<li><strong>哪一段时间的利率</strong>：即期还是远期。</li>
+</ul>
+<h3 id="2-复利频率只是计量单位">2. 复利频率只是“计量单位”</h3>
+<p>利率的复利频率好比长度的单位：1 英里和 1.609 公里是同一段距离。10% 半年复利和 10.25% 按年复利是同一个利率，因为 100 元一年后都变成 110.25 元。</p>
+<p>100 元以 10% 的年利率投资一年，不同复利频率下的终值：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>复利频率</th>
+<th>终值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>每年 1 次</td>
+<td>110.00</td>
+</tr>
+<tr>
+<td>每年 2 次</td>
+<td>110.25</td>
+</tr>
+<tr>
+<td>每年 4 次</td>
+<td>110.38</td>
+</tr>
+<tr>
+<td>每年 12 次</td>
+<td>110.47</td>
+</tr>
+<tr>
+<td>每天 1 次</td>
+<td>110.52</td>
+</tr>
+<tr>
+<td>连续复利</td>
+<td>110.52</td>
+</tr>
+</tbody>
+</table></div>
+<p>复利越频繁，终值越大，但增幅越来越小，极限就是连续复利的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><msup><mi>e</mi><mn>0.10</mn></msup><mo>=</mo><mn>110.52</mn></mrow><annotation encoding="application/x-tex">100e^{0.10} = 110.52</annotation></semantics></math>。每日复利和连续复利几乎没有差别。</p>
+<p><strong>换算算例一</strong>：10% 半年复利，等价的连续复利利率是多少？</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>c</mi></msub><mo>=</mo><mn>2</mn><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>0.10</mn><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>1.05</mn><mo>=</mo><mn>9.758</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R_c = 2\ln\left(1 + \frac{0.10}{2}\right) = 2\ln 1.05 = 9.758\%</annotation></semantics></math></p>
+<p><strong>换算算例二</strong>：8% 连续复利，等价的季度复利利率是多少？</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>4</mn></msub><mo>=</mo><mn>4</mn><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>e</mi><mrow><mn>0.08</mn><mi>/</mi><mn>4</mn></mrow></msup><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>4</mn><mo>×</mo><mn>0.020201</mn><mo>=</mo><mn>8.081</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R_4 = 4\left(e^{0.08/4} - 1\right) = 4 \times 0.020201 = 8.081\%</annotation></semantics></math></p>
+<p>一个有用的规律：对同一个实际收益，复利越频繁，<strong>报出来的利率数字越小</strong>。所以连续复利利率总是小于等价的按年复利利率。换算后可以用这一点检查方向。</p>
+<p>衍生品定价偏爱连续复利，是因为公式简洁：多期折现直接把指数相加，远期利率是简单的加权差。考试题目里如果写“连续复利”，就用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>R</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-RT}</annotation></semantics></math>；写“半年复利”，就用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><mi>/</mi><mn>2</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>2</mn><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">(1 + R/2)^{-2T}</annotation></semantics></math>。两者不能混用。</p>
+<h3 id="3-用零息利率给债券定价的完整算例">3. 用零息利率给债券定价的完整算例</h3>
+<p>设零息利率（连续复利）如下：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期限（年）</th>
+<th>零息利率</th>
+<th>折现因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>R</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-RT}</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5</td>
+<td>4.0%</td>
+<td>0.980199</td>
+</tr>
+<tr>
+<td>1.0</td>
+<td>4.5%</td>
+<td>0.955997</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>4.8%</td>
+<td>0.930531</td>
+</tr>
+<tr>
+<td>2.0</td>
+<td>5.0%</td>
+<td>0.904837</td>
+</tr>
+</tbody>
+</table></div>
+<p>一只 2 年期债券，面值 100，票息率 6%，每半年付息一次（每次 3 元）。</p>
+<p><strong>第一步，定价</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>3</mn><mo>×</mo><mn>0.980199</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>0.955997</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>0.930531</mn><mo>+</mo><mn>103</mn><mo>×</mo><mn>0.904837</mn><mo>=</mo><mn>2.9406</mn><mo>+</mo><mn>2.8680</mn><mo>+</mo><mn>2.7916</mn><mo>+</mo><mn>93.1983</mn><mo>=</mo><mn>101.798</mn></mrow><annotation encoding="application/x-tex">B = 3 \times 0.980199 + 3 \times 0.955997 + 3 \times 0.930531 + 103 \times 0.904837 = 2.9406 + 2.8680 + 2.7916 + 93.1983 = 101.798</annotation></semantics></math></p>
+<p><strong>第二步，求收益率</strong>：找一个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 使 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.5</mn><mi>y</mi></mrow></msup><mo>+</mo><mn>3</mn><msup><mi>e</mi><mrow><mi>−</mi><mi>y</mi></mrow></msup><mo>+</mo><mn>3</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>1.5</mn><mi>y</mi></mrow></msup><mo>+</mo><mn>103</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>y</mi></mrow></msup><mo>=</mo><mn>101.798</mn></mrow><annotation encoding="application/x-tex">3e^{-0.5y} + 3e^{-y} + 3e^{-1.5y} + 103e^{-2y} = 101.798</annotation></semantics></math>。试算得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>4.981</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">y = 4.981\%</annotation></semantics></math>（连续复利），换算成半年复利是 5.043%。收益率是各期零息利率的某种“平均”，由于最大的一笔现金流在第 2 年，它很接近 2 年期零息利率 5.0%。</p>
+<p><strong>第三步，求 2 年期平价收益率</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.904837</mn></mrow><annotation encoding="application/x-tex">d = 0.904837</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>0.980199</mn><mo>+</mo><mn>0.955997</mn><mo>+</mo><mn>0.930531</mn><mo>+</mo><mn>0.904837</mn><mo>=</mo><mn>3.771564</mn></mrow><annotation encoding="application/x-tex">A = 0.980199 + 0.955997 + 0.930531 + 0.904837 = 3.771564</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">m = 2</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mo>−</mo><mn>90.4837</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>2</mn></mrow><mn>3.771564</mn></mfrac><mo>=</mo><mn>5.046</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">c = \frac{(100 - 90.4837) \times 2}{3.771564} = 5.046\%</annotation></semantics></math></p>
+<p>意思是：票息率为 5.046%（半年付息）的 2 年期债券今天正好按面值交易。上面那只债券的票息率 6% 高于平价收益率，所以价格高于面值。</p>
+<h3 id="4-票息剥离法的完整算例">4. 票息剥离法的完整算例</h3>
+<p>市场上有 5 只国债：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期限（年）</th>
+<th>年票息</th>
+<th>价格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.25</td>
+<td>0</td>
+<td>99.0</td>
+</tr>
+<tr>
+<td>0.5</td>
+<td>0</td>
+<td>97.8</td>
+</tr>
+<tr>
+<td>1.0</td>
+<td>0</td>
+<td>95.0</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>4（半年付 2）</td>
+<td>98.5</td>
+</tr>
+<tr>
+<td>2.0</td>
+<td>5（半年付 2.5）</td>
+<td>99.6</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>前三只是零息债券，直接求</strong>（连续复利）。由 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>99.0</mn><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mn>0.25</mn><mi>R</mi></mrow></msup><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">99.0\,e^{0.25R} = 100</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mn>0.25</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mi>/</mi><mn>99.0</mn><mo stretchy="false" form="postfix">)</mo></mrow><mn>0.25</mn></mfrac><mo>=</mo><mn>4.020</mn><mi>%</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mi>/</mi><mn>97.8</mn><mo stretchy="false" form="postfix">)</mo></mrow><mn>0.5</mn></mfrac><mo>=</mo><mn>4.449</mn><mi>%</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mfrac><mn>100</mn><mn>95.0</mn></mfrac><mo>=</mo><mn>5.129</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R(0.25) = \frac{\ln(100/99.0)}{0.25} = 4.020\%,\quad R(0.5) = \frac{\ln(100/97.8)}{0.5} = 4.449\%,\quad R(1) = \ln\frac{100}{95.0} = 5.129\%</annotation></semantics></math></p>
+<p><strong>第四只</strong>：现金流是 0.5 年的 2、1 年的 2、1.5 年的 102。前两笔的折现因子已知，分别是 0.978 和 0.950：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>0.978</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.950</mn><mo>+</mo><mn>102</mn><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mn>1.5</mn><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mn>1.5</mn><mo stretchy="false" form="postfix">)</mo></mrow></msup><mo>=</mo><mn>98.5</mn></mrow><annotation encoding="application/x-tex">2 \times 0.978 + 2 \times 0.950 + 102\, e^{-1.5R(1.5)} = 98.5</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>1.5</mn><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mn>1.5</mn><mo stretchy="false" form="postfix">)</mo></mrow></msup><mo>=</mo><mfrac><mrow><mn>98.5</mn><mo>−</mo><mn>1.956</mn><mo>−</mo><mn>1.900</mn></mrow><mn>102</mn></mfrac><mo>=</mo><mn>0.927882</mn><mo>,</mo><mspace width="1.0em"></mspace><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mn>1.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.927882</mn></mrow><mn>1.5</mn></mfrac><mo>=</mo><mn>4.990</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{-1.5R(1.5)} = \frac{98.5 - 1.956 - 1.900}{102} = 0.927882,\quad R(1.5) = -\frac{\ln 0.927882}{1.5} = 4.990\%</annotation></semantics></math></p>
+<p><strong>第五只</strong>：现金流是 0.5、1、1.5 年各 2.5，2 年的 102.5。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.5</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.978</mn><mo>+</mo><mn>0.950</mn><mo>+</mo><mn>0.927882</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>102.5</mn><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow></msup><mo>=</mo><mn>99.6</mn></mrow><annotation encoding="application/x-tex">2.5 \times (0.978 + 0.950 + 0.927882) + 102.5\, e^{-2R(2)} = 99.6</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow></msup><mo>=</mo><mfrac><mrow><mn>99.6</mn><mo>−</mo><mn>7.139706</mn></mrow><mn>102.5</mn></mfrac><mo>=</mo><mn>0.902052</mn><mo>,</mo><mspace width="1.0em"></mspace><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.902052</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>5.154</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{-2R(2)} = \frac{99.6 - 7.139706}{102.5} = 0.902052,\quad R(2) = -\frac{\ln 0.902052}{2} = 5.154\%</annotation></semantics></math></p>
+<p>剥离出的零息利率曲线：4.020%、4.449%、5.129%、4.990%、5.154%。中间期限（如 1.25 年）的利率一般用线性插值得到。</p>
+<p>国债市场里真的有人做这件“剥离”的事：交易商把付息国债的每笔票息和本金拆开，作为单独的零息证券出售，称为本息分离债券（STRIPS）。</p>
+<h3 id="5-远期利率公式是怎么来的">5. 远期利率公式是怎么来的</h3>
+<p>考虑两种把钱放 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 年的办法：</p>
+<ul>
+<li>办法一：直接按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 年期零息利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>2</mn></msub><annotation encoding="application/x-tex">R_2</annotation></semantics></math> 投资，终值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><msub><mi>R</mi><mn>2</mn></msub><msub><mi>T</mi><mn>2</mn></msub></mrow></msup><annotation encoding="application/x-tex">e^{R_2 T_2}</annotation></semantics></math>。</li>
+<li>办法二：先按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>1</mn></msub><annotation encoding="application/x-tex">R_1</annotation></semantics></math> 投资 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 年，同时今天就锁定 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 的利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>F</mi></msub><annotation encoding="application/x-tex">R_F</annotation></semantics></math>，终值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><msub><mi>R</mi><mn>1</mn></msub><msub><mi>T</mi><mn>1</mn></msub></mrow></msup><mo>⋅</mo><msup><mi>e</mi><mrow><msub><mi>R</mi><mi>F</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">e^{R_1 T_1} \cdot e^{R_F (T_2 - T_1)}</annotation></semantics></math>。</li>
+</ul>
+<p>两种办法今天都没有不确定性，终值必须相等，否则存在套利：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mn>2</mn></msub><msub><mi>T</mi><mn>2</mn></msub><mo>=</mo><msub><mi>R</mi><mn>1</mn></msub><msub><mi>T</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mi>F</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><msub><mi>R</mi><mi>F</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>R</mi><mn>2</mn></msub><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>R</mi><mn>1</mn></msub><msub><mi>T</mi><mn>1</mn></msub></mrow><mrow><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">R_2 T_2 = R_1 T_1 + R_F (T_2 - T_1)\ \Rightarrow\ R_F = \frac{R_2 T_2 - R_1 T_1}{T_2 - T_1}</annotation></semantics></math></p>
+<p>也就是说，长期利率是各段远期利率按时间加权的平均。</p>
+<p><strong>算例</strong>：零息利率（连续复利）1 年 3.0%、2 年 4.0%、3 年 4.6%、4 年 5.0%、5 年 5.2%。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>远期区间</th>
+<th>计算</th>
+<th>远期利率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 2 年</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>4.0</mn><mi>%</mi><mo>×</mo><mn>2</mn><mo>−</mo><mn>3.0</mn><mi>%</mi><mo>×</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">(4.0\% \times 2 - 3.0\% \times 1)/1</annotation></semantics></math></td>
+<td>5.0%</td>
+</tr>
+<tr>
+<td>第 3 年</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>4.6</mn><mi>%</mi><mo>×</mo><mn>3</mn><mo>−</mo><mn>4.0</mn><mi>%</mi><mo>×</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">(4.6\% \times 3 - 4.0\% \times 2)/1</annotation></semantics></math></td>
+<td>5.8%</td>
+</tr>
+<tr>
+<td>第 4 年</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>5.0</mn><mi>%</mi><mo>×</mo><mn>4</mn><mo>−</mo><mn>4.6</mn><mi>%</mi><mo>×</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">(5.0\% \times 4 - 4.6\% \times 3)/1</annotation></semantics></math></td>
+<td>6.2%</td>
+</tr>
+<tr>
+<td>第 5 年</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>5.2</mn><mi>%</mi><mo>×</mo><mn>5</mn><mo>−</mo><mn>5.0</mn><mi>%</mi><mo>×</mo><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">(5.2\% \times 5 - 5.0\% \times 4)/1</annotation></semantics></math></td>
+<td>6.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p>曲线向上倾斜，所以每个远期利率都高于对应的零息利率。注意第 5 年的远期利率 6.0% 比第 4 年的 6.2% 低：零息利率仍在上升，但上升得慢了，远期利率就可能回落。远期利率是“边际”利率，零息利率是“平均”利率，两者的关系和边际成本与平均成本一样。</p>
+<p>如果利率不是连续复利，就不能用这个简单的加权差，要用终值相等的原理。例如按年复利：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msub><mi>R</mi><mi>F</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1 + R_2)^{2} = (1 + R_1)(1 + R_F)</annotation></semantics></math>。</p>
+<h3 id="6-fra把远期利率变成合约">6. FRA：把远期利率变成合约</h3>
+<p><strong>为什么需要 FRA</strong>：一家公司 3 个月后要借入一笔 3 个月的资金，担心届时利率上升。它可以今天买入一份 3×6 FRA，锁定固定利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>K</mi></msub><annotation encoding="application/x-tex">R_K</annotation></semantics></math>。3 个月后如果市场利率高于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>K</mi></msub><annotation encoding="application/x-tex">R_K</annotation></semantics></math>，FRA 赔给它差额，正好弥补多付的利息；如果低于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>K</mi></msub><annotation encoding="application/x-tex">R_K</annotation></semantics></math>，它在 FRA 上赔钱，但借款成本降低了。无论哪种情况，实际的借款成本都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>K</mi></msub><annotation encoding="application/x-tex">R_K</annotation></semantics></math>。</p>
+<p><strong>结算算例</strong>：名义本金 1 亿美元，合约利率 4.0%，计息期 3 个月（按 0.25 年计），到期时 3 个月市场利率为 4.6%（利率均为季度复利）。</p>
+<ul>
+<li>买方（付固定、收浮动）在计息期期末应得：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 亿</mtext></mrow><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>4.6</mn><mi>%</mi><mo>−</mo><mn>4.0</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.25</mn><mo>=</mo><mn>150</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">1 \text{ 亿} \times (4.6\% - 4.0\%) \times 0.25 = 150\,000</annotation></semantics></math> 美元。</li>
+<li>在计息期期初结算，要折现 3 个月：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>150</mn><mspace width="0.167em"></mspace><mn>000</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>4.6</mn><mi>%</mi><mo>×</mo><mn>0.25</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>148</mn><mspace width="0.167em"></mspace><mn>295</mn></mrow><annotation encoding="application/x-tex">150\,000 / (1 + 4.6\% \times 0.25) = 148\,295</annotation></semantics></math> 美元。</li>
+</ul>
+<p>折现用的是<strong>实际的市场利率</strong> 4.6%，不是合约利率。为什么要折现：差额本来对应的是 3 个月后才支付的利息，提前给就要打折。</p>
+<p><strong>估值算例</strong>：某银行持有一份 FRA，将在 1.5 年到 1.75 年之间对 1 亿美元本金<strong>收取</strong> 5.8% 的固定利率（季度复利）。当前 1.5 年和 1.75 年的零息利率分别为 4.5% 和 4.6%（连续复利）。</p>
+<p>第一步，求远期利率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>F</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>4.6</mn><mi>%</mi><mo>×</mo><mn>1.75</mn><mo>−</mo><mn>4.5</mn><mi>%</mi><mo>×</mo><mn>1.5</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.25</mn><mo>=</mo><mn>5.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R_F = (4.6\% \times 1.75 - 4.5\% \times 1.5)/0.25 = 5.2\%</annotation></semantics></math>（连续复利），换算成季度复利：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo stretchy="false" form="prefix">(</mo><msup><mi>e</mi><mrow><mn>0.052</mn><mi>/</mi><mn>4</mn></mrow></msup><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5.234</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">4(e^{0.052/4} - 1) = 5.234\%</annotation></semantics></math>。</p>
+<p>第二步，算 1.75 年时点的差额：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 亿</mtext></mrow><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>5.8</mn><mi>%</mi><mo>−</mo><mn>5.234</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.25</mn><mo>=</mo><mn>141</mn><mspace width="0.167em"></mspace><mn>513</mn></mrow><annotation encoding="application/x-tex">1 \text{ 亿} \times (5.8\% - 5.234\%) \times 0.25 = 141\,513</annotation></semantics></math> 美元。</p>
+<p>第三步，折现：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>141</mn><mspace width="0.167em"></mspace><mn>513</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.046</mn><mo>×</mo><mn>1.75</mn></mrow></msup><mo>=</mo><mn>141</mn><mspace width="0.167em"></mspace><mn>513</mn><mo>×</mo><mn>0.922655</mn><mo>=</mo><mn>130</mn><mspace width="0.167em"></mspace><mn>568</mn></mrow><annotation encoding="application/x-tex">141\,513 \times e^{-0.046 \times 1.75} = 141\,513 \times 0.922655 = 130\,568</annotation></semantics></math> 美元。</p>
+<p>FRA 对银行的价值是正的 13.06 万美元，因为它锁定收取的 5.8% 高于现在市场上能锁定的 5.234%。这个“假设远期利率会实现，然后把现金流折现”的做法，也是下一步给利率互换估值的基本方法。</p>
+<p><strong>换成 SOFR 之后</strong>：LIBOR 在计息期开始时就已确定，所以 LIBOR 的 FRA 可以在期初结算。SOFR 的 3 个月利率要等这 3 个月的每日利率都出来后才能算出：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">复利后的利率</mtext><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><munder><mo>∏</mo><mi>i</mi></munder><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mrow><msub><mi>r</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msub><mi>d</mi><mi>i</mi></msub></mrow><mn>360</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>×</mo><mfrac><mn>360</mn><mi>D</mi></mfrac></mrow><annotation encoding="application/x-tex">\text{复利后的利率} = \left[\prod_{i}\left(1 + \frac{r_i\, d_i}{360}\right) - 1\right] \times \frac{360}{D}</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>i</mi></msub><annotation encoding="application/x-tex">r_i</annotation></semantics></math> 是第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 个营业日的 SOFR，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mi>i</mi></msub><annotation encoding="application/x-tex">d_i</annotation></semantics></math> 是该利率适用的天数（周五的利率适用 3 天），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> 是总天数。例如一个从周三到下周一的 5 天期间，周三、周四、周五的 SOFR 分别为 5.30%、5.31%、5.32%：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>0.0530</mn><mn>360</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>0.0531</mn><mn>360</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mrow><mn>0.0532</mn><mo>×</mo><mn>3</mn></mrow><mn>360</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mn>1</mn><mo>=</mo><mn>0.073821</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\left(1 + \frac{0.0530}{360}\right)\left(1 + \frac{0.0531}{360}\right)\left(1 + \frac{0.0532 \times 3}{360}\right) - 1 = 0.073821\%</annotation></semantics></math></p>
+<p>年化后为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.073821</mn><mi>%</mi><mo>×</mo><mn>360</mn><mi>/</mi><mn>5</mn><mo>=</mo><mn>5.315</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.073821\% \times 360/5 = 5.315\%</annotation></semantics></math>。因此以 SOFR 为标的的合约自然在期末结算。估值的思路不变：仍然用远期利率代替未知的浮动利率，再折现。</p>
+<h3 id="7-久期公式的推导和算例">7. 久期公式的推导和算例</h3>
+<p>连续复利下 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mo>∑</mo><msub><mi>c</mi><mi>i</mi></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>y</mi><msub><mi>t</mi><mi>i</mi></msub></mrow></msup></mrow><annotation encoding="application/x-tex">B = \sum c_i e^{-y t_i}</annotation></semantics></math>，对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 求导：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>B</mi></mrow><mrow><mi>d</mi><mi>y</mi></mrow></mfrac><mo>=</mo><mi>−</mi><mo>∑</mo><msub><mi>t</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msub><mi>c</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mi>y</mi><msub><mi>t</mi><mi>i</mi></msub></mrow></msup><mo>=</mo><mi>−</mi><mi>B</mi><mo>⋅</mo><mi>D</mi></mrow><annotation encoding="application/x-tex">\frac{dB}{dy} = -\sum t_i\, c_i\, e^{-y t_i} = -B \cdot D</annotation></semantics></math></p>
+<p>所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>B</mi><mo>≈</mo><mi>−</mi><mi>B</mi><mi>D</mi><mi mathvariant="normal">Δ</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">\Delta B \approx -B D \Delta y</annotation></semantics></math>，即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>B</mi><mi>/</mi><mi>B</mi><mo>≈</mo><mi>−</mi><mi>D</mi><mi mathvariant="normal">Δ</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">\Delta B / B \approx -D \Delta y</annotation></semantics></math>：久期是价格对收益率的敏感度，久期 5 年表示收益率上升 1% 时价格大约下跌 5%。</p>
+<p>如果 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> 是每年复利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math> 次，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mo>∑</mo><msub><mi>c</mi><mi>i</mi></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>y</mi><mi>/</mi><mi>m</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mi>m</mi><msub><mi>t</mi><mi>i</mi></msub></mrow></msup></mrow><annotation encoding="application/x-tex">B = \sum c_i (1 + y/m)^{-m t_i}</annotation></semantics></math>，求导后多出一个因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>y</mi><mi>/</mi><mi>m</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">1/(1 + y/m)</annotation></semantics></math>，这就是修正久期的来历。</p>
+<p><strong>算例</strong>：3 年期债券，票息率 8%，半年付息，收益率 6%（连续复利）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时间 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math></th>
+<th>现金流</th>
+<th>现值</th>
+<th>权重</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>×</mo></mrow><annotation encoding="application/x-tex">t \times</annotation></semantics></math> 权重</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>×</mo></mrow><annotation encoding="application/x-tex">t^2 \times</annotation></semantics></math> 权重</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5</td>
+<td>4</td>
+<td>3.8818</td>
+<td>0.0369</td>
+<td>0.0185</td>
+<td>0.0092</td>
+</tr>
+<tr>
+<td>1.0</td>
+<td>4</td>
+<td>3.7671</td>
+<td>0.0358</td>
+<td>0.0358</td>
+<td>0.0358</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>4</td>
+<td>3.6557</td>
+<td>0.0348</td>
+<td>0.0521</td>
+<td>0.0782</td>
+</tr>
+<tr>
+<td>2.0</td>
+<td>4</td>
+<td>3.5477</td>
+<td>0.0337</td>
+<td>0.0675</td>
+<td>0.1349</td>
+</tr>
+<tr>
+<td>2.5</td>
+<td>4</td>
+<td>3.4428</td>
+<td>0.0327</td>
+<td>0.0818</td>
+<td>0.2046</td>
+</tr>
+<tr>
+<td>3.0</td>
+<td>104</td>
+<td>86.8681</td>
+<td>0.8260</td>
+<td>2.4781</td>
+<td>7.4343</td>
+</tr>
+<tr>
+<td>合计</td>
+<td></td>
+<td>105.1632</td>
+<td>1.0000</td>
+<td>2.7338</td>
+<td>7.8971</td>
+</tr>
+</tbody>
+</table></div>
+<p>价格 105.163，久期 2.734 年，凸性 7.897。</p>
+<p><strong>用久期估计价格变动</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>收益率变动</th>
+<th>实际价格变动</th>
+<th>只用久期</th>
+<th>久期加凸性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+0.1%</td>
+<td>−0.2871</td>
+<td>−0.2875</td>
+<td>−0.2871</td>
+</tr>
+<tr>
+<td>+1%</td>
+<td>−2.8339</td>
+<td>−2.8750</td>
+<td>−2.8335</td>
+</tr>
+<tr>
+<td>−1%</td>
+<td>+2.9169</td>
+<td>+2.8750</td>
+<td>+2.9165</td>
+</tr>
+</tbody>
+</table></div>
+<p>以 +1% 为例：只用久期，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>105.163</mn><mo>×</mo><mn>2.734</mn><mo>×</mo><mn>0.01</mn><mo>=</mo><mi>−</mi><mn>2.875</mn></mrow><annotation encoding="application/x-tex">-105.163 \times 2.734 \times 0.01 = -2.875</annotation></semantics></math>；凸性修正 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>105.163</mn><mo>×</mo><mn>7.897</mn><mo>×</mo><msup><mn>0.01</mn><mn>2</mn></msup><mo>=</mo><mi>+</mi><mn>0.0415</mn></mrow><annotation encoding="application/x-tex">\frac{1}{2} \times 105.163 \times 7.897 \times 0.01^2 = +0.0415</annotation></semantics></math>，合计 −2.8335。</p>
+<p>从表中可以读出三点：</p>
+<ul>
+<li>利率变动很小时，久期已经足够准。</li>
+<li>利率变动大时，只用久期会<strong>高估下跌、低估上涨</strong>，加上凸性后误差大幅缩小。</li>
+<li>同样变动 1%，下跌时价格涨 2.917，上升时价格跌 2.834。涨多跌少，这就是正凸性对持有人的好处。</li>
+</ul>
+<p>这只债券的 DV01 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>105.163</mn><mo>×</mo><mn>2.734</mn><mo>×</mo><mn>0.0001</mn><mo>=</mo><mn>0.0288</mn></mrow><annotation encoding="application/x-tex">105.163 \times 2.734 \times 0.0001 = 0.0288</annotation></semantics></math>：收益率每变动 1 个基点，每 100 元面值的价格变动约 2.9 分。把收益率换成半年复利是 6.091%，修正久期为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.734</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.06091</mn><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2.653</mn></mrow><annotation encoding="application/x-tex">2.734 / (1 + 0.06091/2) = 2.653</annotation></semantics></math>。</p>
+<h3 id="8-久期在风险管理中的用法和局限">8. 久期在风险管理中的用法和局限</h3>
+<p><strong>用法</strong>：银行的资产（长期贷款）久期长，负债（存款）久期短，利率上升时资产价值跌得比负债多，净值受损。让资产和负债的久期（按金额加权）相匹配，净值就对利率的小幅平行变动免疫。后面的章节会用国债期货和互换来调整久期。</p>
+<p><strong>局限</strong>：</p>
+<ul>
+<li>久期假设收益率曲线<strong>平行移动</strong>。现实中短端和长端的变动常常不一样，曲线会变陡、变平或扭曲。</li>
+<li>久期是一阶近似，只适用于利率的小幅变动；大幅变动要加凸性。</li>
+<li>对含期权的债券（可赎回债券、抵押贷款支持证券），现金流本身会随利率变化，上面的公式不适用，要用有效久期，在抵押贷款支持证券一章会看到它们可能出现负凸性。</li>
+</ul>
+<p><strong>历史案例</strong>：20 世纪 80 年代美国储贷协会（S&amp;L）危机是久期错配的典型。储贷机构吸收短期存款，发放 30 年期固定利率住房贷款。利率大幅上升后，存款成本迅速跟着上升，而贷款利率早已锁定，利差由正转负，大批机构资不抵债。2023 年硅谷银行的倒闭是同一个故事的重演：用活期存款买入大量长期债券，利率快速上升后债券浮亏侵蚀了资本，引发挤兑。</p>
+<h3 id="9-三种期限结构理论各自解释了什么">9. 三种期限结构理论各自解释了什么</h3>
+<ul>
+<li><strong>预期理论</strong>最简单：5 年后的 1 年期远期利率是 6%，就表示市场预期 5 年后的 1 年期利率是 6%。它解释不了一个事实：历史上收益率曲线多数时候向上倾斜。如果预期理论成立，这意味着市场几乎总是预期利率上升，这不合理。</li>
+<li><strong>市场分割理论</strong>认为养老金只买长期债、货币基金只买短期债，各管各的。它解释不了不同期限的利率为什么通常同向变动。</li>
+<li><strong>流动性偏好理论</strong>最符合现实。存款人愿意存短期，借款人（比如办房贷的人）愿意借长期并锁定利率。银行夹在中间，如果长短期利率相同，大家都存短借长，银行就背上巨大的期限错配。银行的应对是抬高长期利率：既吸引一部分存款人存长期，又劝退一部分长期借款人。结果是远期利率里含有一个正的风险溢价，曲线在“市场预期利率不变”时也向上倾斜；只有市场预期利率将明显下降时，曲线才会倒挂。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　复利换算</strong></p>
+<p>某银行报出的贷款利率是 6%、按季度复利。等价的连续复利利率和按年复利利率各是多少？</p>
+<p>连续复利：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>c</mi></msub><mo>=</mo><mn>4</mn><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.06</mn><mi>/</mi><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>1.015</mn><mo>=</mo><mn>5.955</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R_c = 4\ln(1 + 0.06/4) = 4\ln 1.015 = 5.955\%</annotation></semantics></math>。</p>
+<p>按年复利：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.015</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>4</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>6.136</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(1 + 0.015)^4 - 1 = 6.136\%</annotation></semantics></math>。</p>
+<p>三个数字的顺序是连续复利 5.955% &lt; 季度复利 6% &lt; 按年复利 6.136%，符合“复利越频繁，报出的数字越小”。</p>
+<p><strong>例 2　由剥离出的零息利率求远期利率</strong></p>
+<p>零息利率（连续复利）：0.5 年 4.0%、1 年 4.5%、1.5 年 4.8%、2 年 5.0%。求 1.5 年到 2 年之间的远期利率。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>F</mi></msub><mo>=</mo><mfrac><mrow><mn>5.0</mn><mi>%</mi><mo>×</mo><mn>2</mn><mo>−</mo><mn>4.8</mn><mi>%</mi><mo>×</mo><mn>1.5</mn></mrow><mrow><mn>2</mn><mo>−</mo><mn>1.5</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>10.0</mn><mi>%</mi><mo>−</mo><mn>7.2</mn><mi>%</mi></mrow><mn>0.5</mn></mfrac><mo>=</mo><mn>5.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R_F = \frac{5.0\% \times 2 - 4.8\% \times 1.5}{2 - 1.5} = \frac{10.0\% - 7.2\%}{0.5} = 5.6\%</annotation></semantics></math></p>
+<p>同样可得 1 年到 1.5 年的远期利率为 5.4%，0.5 年到 1 年的远期利率为 5.0%。</p>
+<p><strong>例 3　FRA 结算（实际天数/360）</strong></p>
+<p>一家公司买入名义本金 5 000 万美元的 FRA，合约利率 4.5%，计息期 91 天，计息日惯例为实际天数/360。结算日的市场利率为 5.2%，在计息期期初结算。</p>
+<p>期末应得：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mspace width="0.167em"></mspace><mn>000</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>5.2</mn><mi>%</mi><mo>−</mo><mn>4.5</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>91</mn><mi>/</mi><mn>360</mn><mo>=</mo><mn>88</mn><mspace width="0.167em"></mspace><mn>472</mn></mrow><annotation encoding="application/x-tex">5\,000 \text{ 万} \times (5.2\% - 4.5\%) \times 91/360 = 88\,472</annotation></semantics></math> 美元。</p>
+<p>期初结算金额：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>88</mn><mspace width="0.167em"></mspace><mn>472</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>5.2</mn><mi>%</mi><mo>×</mo><mn>91</mn><mi>/</mi><mn>360</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>87</mn><mspace width="0.167em"></mspace><mn>324</mn></mrow><annotation encoding="application/x-tex">88\,472 / (1 + 5.2\% \times 91/360) = 87\,324</annotation></semantics></math> 美元。公司是买方，利率上升，公司<strong>收到</strong>这笔钱。</p>
+<p><strong>例 4　组合久期</strong></p>
+<p>组合里有两只债券：甲的市值 4 000 万元，久期 2.5 年；乙的市值 6 000 万元，久期 7.0 年。组合久期为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.4</mn><mo>×</mo><mn>2.5</mn><mo>+</mo><mn>0.6</mn><mo>×</mo><mn>7.0</mn><mo>=</mo><mn>5.2</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 年</mtext></mrow></mrow><annotation encoding="application/x-tex">0.4 \times 2.5 + 0.6 \times 7.0 = 5.2 \text{ 年}</annotation></semantics></math></p>
+<p>收益率曲线平行上移 0.2% 时，组合价值大约下跌 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 亿</mtext></mrow><mo>×</mo><mn>5.2</mn><mo>×</mo><mn>0.002</mn><mo>=</mo><mn>104</mn></mrow><annotation encoding="application/x-tex">1 \text{ 亿} \times 5.2 \times 0.002 = 104</annotation></semantics></math> 万元（把久期当作连续复利下的久期）。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>换算复利频率时方向弄反。记住：复利越频繁，等价利率的数字越小；连续复利利率最小。算完检查大小关系。</li>
+<li>远期利率公式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>F</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mn>2</mn></msub><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>R</mi><mn>1</mn></msub><msub><mi>T</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">R_F = (R_2 T_2 - R_1 T_1)/(T_2 - T_1)</annotation></semantics></math> 只适用于<strong>连续复利</strong>。离散复利要用终值相等来解。</li>
+<li>FRA 在期初结算时，折现用的是<strong>结算时的实际市场利率</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>，不是合约利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>K</mi></msub><annotation encoding="application/x-tex">R_K</annotation></semantics></math>；计息期要乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>，不要把年利率差直接乘本金。</li>
+<li>FRA 的方向：付固定的一方在利率上升时获利。题目问“收到还是支付”时先判断方向，再算金额。</li>
+<li>票息剥离时，付息债券的每一笔票息要用<strong>各自期限</strong>的零息利率折现，不能全部用最后一期的利率。</li>
+<li>麦考利久期与修正久期的区别：收益率是离散复利时，估计价格变动要用修正久期（除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mi>y</mi><mi>/</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">1 + y/m</annotation></semantics></math>，其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>/</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">y/m</annotation></semantics></math> 是<strong>每期</strong>收益率）；连续复利时两者相同。</li>
+<li>收益率曲线向上倾斜时，远期利率 &gt; 零息利率 &gt; 平价收益率。不要把顺序记反。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某存款的年利率为 8%，按季度复利。等价的连续复利年利率最接近：</p>
+<ul>
+<li>A. 7.84%</li>
+<li>B. 7.92%</li>
+<li>C. 8.00%</li>
+<li>D. 8.24%</li>
+</ul>
+<p><strong>2.</strong> 连续复利年利率为 5%。等价的半年复利年利率最接近：</p>
+<ul>
+<li>A. 4.94%</li>
+<li>B. 5.00%</li>
+<li>C. 5.06%</li>
+<li>D. 5.13%</li>
+</ul>
+<p><strong>3.</strong> 2 年期和 3 年期的零息利率分别为 4.0% 和 4.6%（连续复利）。第 3 年（2 年后开始的 1 年期）的远期利率是：</p>
+<ul>
+<li>A. 4.3%</li>
+<li>B. 4.6%</li>
+<li>C. 5.2%</li>
+<li>D. 5.8%</li>
+</ul>
+<p><strong>4.</strong> 6 个月期零息利率为 4%（连续复利）。一只 1 年期国债的票息率为 6%，每半年付息一次，价格为 101.2（面值 100）。用票息剥离法求出的 1 年期零息利率（连续复利）最接近：</p>
+<ul>
+<li>A. 4.71%</li>
+<li>B. 4.80%</li>
+<li>C. 5.36%</li>
+<li>D. 6.00%</li>
+</ul>
+<p><strong>5.</strong> 某公司是一份 FRA 的买方（支付固定利率），名义本金 2 000 万美元，合约利率 3.5%，计息期为 6 个月（按 0.5 年计，利率为半年复利）。结算日 6 个月期市场利率为 4.1%，在计息期期初结算。该公司：</p>
+<ul>
+<li>A. 收到约 58 795 美元</li>
+<li>B. 收到 60 000 美元</li>
+<li>C. 支付约 58 795 美元</li>
+<li>D. 支付 60 000 美元</li>
+</ul>
+<p><strong>6.</strong> 某债券价格为 95，久期为 7.2 年（收益率按连续复利计）。收益率上升 25 个基点时，价格变动最接近：</p>
+<ul>
+<li>A. −1.71</li>
+<li>B. −1.80</li>
+<li>C. −0.17</li>
+<li>D. +1.71</li>
+</ul>
+<p><strong>7.</strong> 某债券的麦考利久期为 6.0 年，收益率为 8%（半年复利）。修正久期最接近：</p>
+<ul>
+<li>A. 5.56</li>
+<li>B. 5.77</li>
+<li>C. 6.00</li>
+<li>D. 6.24</li>
+</ul>
+<p><strong>8.</strong> 某债券的久期为 5，凸性为 40（收益率按连续复利计）。收益率上升 1% 时，价格变动的百分比最接近：</p>
+<ul>
+<li>A. −5.2%</li>
+<li>B. −5.0%</li>
+<li>C. −4.8%</li>
+<li>D. −4.6%</li>
+</ul>
+<p><strong>9.</strong> 关于 LIBOR 和 SOFR，以下哪项正确？</p>
+<ul>
+<li>A. SOFR 是无担保利率，含有银行信用利差</li>
+<li>B. LIBOR 根据国债回购的实际成交计算</li>
+<li>C. 以复利 SOFR 计息时，计息期的利率在期末才能确定</li>
+<li>D. SOFR 本身有 1 个月、3 个月、6 个月等多个期限的报价行报价</li>
+</ul>
+<p><strong>10.</strong> 历史上收益率曲线多数时候向上倾斜。哪种期限结构理论对此的解释是“远期利率高于预期的未来即期利率”？</p>
+<ul>
+<li>A. 预期理论</li>
+<li>B. 市场分割理论</li>
+<li>C. 流动性偏好理论</li>
+<li>D. 购买力平价理论</li>
+</ul>
+<p><strong>11.</strong> 零息利率曲线向上倾斜。对同一期限，以下排序正确的是：</p>
+<ul>
+<li>A. 远期利率 &gt; 零息利率 &gt; 平价收益率</li>
+<li>B. 平价收益率 &gt; 零息利率 &gt; 远期利率</li>
+<li>C. 零息利率 &gt; 远期利率 &gt; 平价收益率</li>
+<li>D. 远期利率 &gt; 平价收益率 &gt; 零息利率</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.08</mn><mi>/</mi><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>1.02</mn><mo>=</mo><mn>7.921</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">4\ln(1 + 0.08/4) = 4\ln 1.02 = 7.921\%</annotation></semantics></math>。连续复利的数字应小于 8%，所以 C、D 可以直接排除；D 的 8.24% 是等价的按年复利利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>1.02</mn><mn>4</mn></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1.02^4 - 1</annotation></semantics></math>。</p>
+<p><strong>2. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><msup><mi>e</mi><mrow><mn>0.05</mn><mi>/</mi><mn>2</mn></mrow></msup><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5.063</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2(e^{0.05/2} - 1) = 5.063\%</annotation></semantics></math>。半年复利的数字应大于连续复利的 5%。A 是把公式用反了（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>1.025</mn></mrow><annotation encoding="application/x-tex">2\ln 1.025</annotation></semantics></math>）；D 是等价的按年复利利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>0.05</mn></msup><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">e^{0.05} - 1</annotation></semantics></math>。</p>
+<p><strong>3. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>4.6</mn><mi>%</mi><mo>×</mo><mn>3</mn><mo>−</mo><mn>4.0</mn><mi>%</mi><mo>×</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>13.8</mn><mi>%</mi><mo>−</mo><mn>8.0</mn><mi>%</mi><mo>=</mo><mn>5.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(4.6\% \times 3 - 4.0\% \times 2)/(3 - 2) = 13.8\% - 8.0\% = 5.8\%</annotation></semantics></math>。A 是两个利率的简单平均，C 是只加了一次利差。曲线向上倾斜时远期利率必须高于 3 年期零息利率 4.6%。</p>
+<p><strong>4. A。</strong> 6 个月的票息 3 元的现值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>2.9406</mn></mrow><annotation encoding="application/x-tex">3e^{-0.04 \times 0.5} = 2.9406</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>103</mn><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mi>R</mi></mrow></msup><mo>=</mo><mn>101.2</mn><mo>−</mo><mn>2.9406</mn><mo>=</mo><mn>98.2594</mn></mrow><annotation encoding="application/x-tex">103\,e^{-R} = 101.2 - 2.9406 = 98.2594</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mi>R</mi></mrow></msup><mo>=</mo><mn>0.953975</mn></mrow><annotation encoding="application/x-tex">e^{-R} = 0.953975</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>4.71</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R = 4.71\%</annotation></semantics></math>。D 是票息率，与零息利率无关。</p>
+<p><strong>5. A。</strong> 市场利率 4.1% 高于合约利率 3.5%，付固定的买方获利，所以是“收到”。期末金额 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mspace width="0.167em"></mspace><mn>000</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><mn>0.6</mn><mi>%</mi><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>60</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">2\,000 \text{ 万} \times 0.6\% \times 0.5 = 60\,000</annotation></semantics></math>；期初结算要折现：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mspace width="0.167em"></mspace><mn>000</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>4.1</mn><mi>%</mi><mo>×</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>58</mn><mspace width="0.167em"></mspace><mn>795</mn></mrow><annotation encoding="application/x-tex">60\,000 / (1 + 4.1\% \times 0.5) = 58\,795</annotation></semantics></math>。B 忘了折现，C 和 D 方向错。</p>
+<p><strong>6. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>B</mi><mo>=</mo><mi>−</mi><mn>95</mn><mo>×</mo><mn>7.2</mn><mo>×</mo><mn>0.0025</mn><mo>=</mo><mi>−</mi><mn>1.71</mn></mrow><annotation encoding="application/x-tex">\Delta B = -95 \times 7.2 \times 0.0025 = -1.71</annotation></semantics></math>。B 把价格当成 100；C 把 25 个基点当成 0.025%；D 符号错，收益率上升价格下跌。</p>
+<p><strong>7. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.0</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.08</mn><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5.77</mn></mrow><annotation encoding="application/x-tex">6.0 / (1 + 0.08/2) = 5.77</annotation></semantics></math>。A 除以的是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>0.08</mn></mrow><annotation encoding="application/x-tex">1 + 0.08</annotation></semantics></math>，忘了半年复利时要用每期收益率 4%。</p>
+<p><strong>8. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>5</mn><mo>×</mo><mn>0.01</mn><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>40</mn><mo>×</mo><msup><mn>0.01</mn><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>5</mn><mi>%</mi><mo>+</mo><mn>0.2</mn><mi>%</mi><mo>=</mo><mi>−</mi><mn>4.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">-5 \times 0.01 + \frac{1}{2} \times 40 \times 0.01^2 = -5\% + 0.2\% = -4.8\%</annotation></semantics></math>。B 没加凸性；A 把凸性项的符号弄反了，凸性项永远是正的。</p>
+<p><strong>9. C。</strong> SOFR 是隔夜利率，较长计息期的利率由每日利率复利得到，期末才知道。A 错：SOFR 以国债回购为基础，是有担保利率，基本不含信用利差。B 说的是 SOFR 而不是 LIBOR。D 描述的是 LIBOR 的特点。</p>
+<p><strong>10. C。</strong> 流动性偏好理论认为投资者持有长期资产要求溢价，远期利率因此高于预期的未来即期利率。预期理论认为两者相等；市场分割理论认为各期限互不相关；D 是汇率理论，与期限结构无关。</p>
+<p><strong>11. A。</strong> 远期利率是“边际”利率，零息利率是到该期限为止的“平均”，所以曲线向上时远期利率最高。平价收益率对应的债券有一部分现金流在较早的时点、用较低的利率折现，所以略低于同期限的零息利率。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp15.html">上一章：FMP 15　奇异期权</a><a class="next" href="fmp17.html">下一章：FMP 17　公司债券</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

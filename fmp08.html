@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 8　期货套期保值（Using Futures for Hedging）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp08.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html" class="current" aria-current="page">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-8-期货套期保值using-futures-for-hedging">FMP 8　期货套期保值（Using Futures for Hedging）</h1>
+<p>建议用时：3.25 小时（读讲义 115 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>空头套期保值（short hedge）和多头套期保值（long hedge）各自适用的情形。</li>
+<li>支持和反对套期保值的理由。</li>
+<li>基差（basis）的定义，基差风险（basis risk）的来源，以及套保后实际价格的计算。</li>
+<li>交叉套期保值（cross hedging）和合约的选择。</li>
+<li>最小方差套期保值比率（minimum variance hedge ratio）的公式、推导和套保有效性。</li>
+<li>最优合约数的计算，包括考虑逐日盯市后的尾部调整（tailing the hedge）。</li>
+<li>用股指期货对冲股票组合、调整组合的贝塔。</li>
+<li>展期套保（stack and roll）的做法和风险。</li>
+</ol>
+<p>考试重点是三组计算：套保后的实际价格（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">F_1 + b_2</annotation></semantics></math>）、最小方差套保比率和最优合约数、用股指期货调整贝塔所需的合约数。概念题常考基差走强或走弱对多头和空头套保者的影响。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：手里有价格风险，想用期货抵掉。这一章依次回答：朝哪个方向做，做完还剩什么风险，该用多少份合约。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>买期货还是卖期货，该不该做</td>
+<td>两种套保（第 1 节），支持和反对的理由（第 2 节）</td>
+</tr>
+<tr>
+<td>套保后实际成交在什么价格，还剩什么风险</td>
+<td>基差（第 3 节），交叉套保与合约的选择（第 4 节）</td>
+</tr>
+<tr>
+<td>该用多少期货</td>
+<td>套保比率（第 5 节），合约数（第 6 节）；对冲股票组合用贝塔（第 7 节）</td>
+</tr>
+<tr>
+<td>期货的期限不够长怎么办</td>
+<td>展期（第 8 节）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="1-空头套保与多头套保">1. 空头套保与多头套保</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>空头套保</th>
+<th>多头套保</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>期货头寸</td>
+<td>卖出期货</td>
+<td>买入期货</td>
+</tr>
+<tr>
+<td>适用情形</td>
+<td>已持有资产，或将来要卖出资产</td>
+<td>将来要买入资产</td>
+</tr>
+<tr>
+<td>担心的事</td>
+<td>价格下跌</td>
+<td>价格上涨</td>
+</tr>
+<tr>
+<td>典型例子</td>
+<td>农场主锁定收获后的售价；石油公司锁定产量的售价</td>
+<td>航空公司锁定燃油成本；铜加工厂锁定原料成本</td>
+</tr>
+</tbody>
+</table></div>
+<p>套保的逻辑：现货价格朝不利方向变动时，期货头寸盈利，两者相抵。相应地，现货价格朝有利方向变动时，期货头寸亏损，好处也被抵掉。套保的目的是降低不确定性，不是提高利润。</p>
+<p><strong>怎么判断方向</strong>：看自己怕涨还是怕跌。怕价格跌的卖期货，怕价格涨的买期货，期货一侧在自己害怕的情形下赚钱。带数字的例子见“深入理解”第 1 节。</p>
+<h3 id="2-支持和反对套保的理由">2. 支持和反对套保的理由</h3>
+<p><strong>支持</strong></p>
+<ul>
+<li>多数公司的专长在制造、零售或服务，不在预测利率、汇率和商品价格。套保后可以专注于主业。</li>
+<li>减少利润的波动，降低陷入财务困境的可能。</li>
+</ul>
+<p><strong>反对</strong></p>
+<ul>
+<li><strong>股东可以自己分散风险</strong>：持有分散化组合的股东可能本来就对冲掉了某家公司的价格风险，甚至可以自己做套保。不过公司通常比股东更了解自身的风险敞口，交易成本也更低。</li>
+<li><strong>同行不套保时，套保反而增加风险</strong>：如果行业内普遍不套保，原料价格上涨时产品价格也跟着涨，利润率本来就相对稳定；这时单独套保的公司，利润率反而会波动。</li>
+<li><strong>事后难以解释</strong>：现货价格朝有利方向变动时，期货一侧亏损，管理层要向董事会解释“为什么亏了这么多钱”。</li>
+</ul>
+<h3 id="3-基差与基差风险">3. 基差与基差风险</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">基差</mtext><mo>=</mo><mtext mathvariant="normal">被套保资产的现货价格</mtext><mo>−</mo><mtext mathvariant="normal">所用期货合约的价格</mtext><mo>,</mo><mspace width="1.0em"></mspace><mi>b</mi><mo>=</mo><mi>S</mi><mo>−</mo><mi>F</mi></mrow><annotation encoding="application/x-tex">\text{基差} = \text{被套保资产的现货价格} - \text{所用期货合约的价格},\quad b = S - F</annotation></semantics></math></p>
+<p>（少数场合也有反过来定义为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>−</mo><mi>S</mi></mrow><annotation encoding="application/x-tex">F - S</annotation></semantics></math> 的，考试以现货减期货为准。）</p>
+<ul>
+<li>基差增大叫<strong>走强</strong>（strengthening），减小叫<strong>走弱</strong>（weakening）。</li>
+<li>如果被套保的资产就是期货的标的资产，到期时基差为零。到期之前基差可正可负。</li>
+</ul>
+<p>设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>1</mn></msub><annotation encoding="application/x-tex">t_1</annotation></semantics></math> 时建立套保，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>2</mn></msub><annotation encoding="application/x-tex">t_2</annotation></semantics></math> 时平仓。记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>1</mn></msub><mo>,</mo><msub><mi>F</mi><mn>1</mn></msub><mo>,</mo><msub><mi>b</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_1, F_1, b_1</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>2</mn></msub><mo>,</mo><msub><mi>F</mi><mn>2</mn></msub><mo>,</mo><msub><mi>b</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_2, F_2, b_2</annotation></semantics></math> 为两个时刻的现货价格、期货价格和基差。</p>
+<p>空头套保者在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>2</mn></msub><annotation encoding="application/x-tex">t_2</annotation></semantics></math> 卖出资产得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>2</mn></msub><annotation encoding="application/x-tex">S_2</annotation></semantics></math>，期货盈利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>−</mo><msub><mi>F</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">F_1 - F_2</annotation></semantics></math>，实际得到的价格是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>2</mn></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>F</mi><mn>1</mn></msub><mo>−</mo><msub><mi>F</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_2 + (F_1 - F_2) = F_1 + b_2</annotation></semantics></math></p>
+<p>多头套保者在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>2</mn></msub><annotation encoding="application/x-tex">t_2</annotation></semantics></math> 买入资产付出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>2</mn></msub><annotation encoding="application/x-tex">S_2</annotation></semantics></math>，期货盈利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>2</mn></msub><mo>−</mo><msub><mi>F</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">F_2 - F_1</annotation></semantics></math>，实际付出的价格是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>2</mn></msub><mo>−</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>F</mi><mn>2</mn></msub><mo>−</mo><msub><mi>F</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_2 - (F_2 - F_1) = F_1 + b_2</annotation></semantics></math></p>
+<p>两种情况的实际价格都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">F_1 + b_2</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mn>1</mn></msub><annotation encoding="application/x-tex">F_1</annotation></semantics></math> 在建立套保时已知，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>b</mi><mn>2</mn></msub><annotation encoding="application/x-tex">b_2</annotation></semantics></math> 未知。套保把价格风险换成了基差风险：不确定性从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>2</mn></msub><annotation encoding="application/x-tex">S_2</annotation></semantics></math> 缩小为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>b</mi><mn>2</mn></msub><annotation encoding="application/x-tex">b_2</annotation></semantics></math>。</p>
+<p><strong>怎么读 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">F_1 + b_2</annotation></semantics></math></strong>：第一项是建仓时的期货价格，当时就定下来了。第二项是平仓那天现货比期货贵多少，到那天才知道。</p>
+<p><strong>小例子</strong>：以 50 卖出期货。平仓时现货 46、期货 45，基差是 +1：卖现货得 46，期货赚 5，合计 51，即 50 + 1。如果平仓时现货 44、期货 45，基差是 −1：卖现货得 44，期货赚 5，合计 49，即 50 − 1。完整算例见“深入理解”第 2 节和例 1。</p>
+<p>下表的读法：空头套保者是卖方，实际价格越高越好，所以基差走强有利；多头套保者是买方，正好相反。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>基差出乎意料地</th>
+<th>空头套保者（实际卖价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">F_1 + b_2</annotation></semantics></math>）</th>
+<th>多头套保者（实际买价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">F_1 + b_2</annotation></semantics></math>）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>走强（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>b</mi><mn>2</mn></msub><annotation encoding="application/x-tex">b_2</annotation></semantics></math> 变大）</td>
+<td>有利</td>
+<td>不利</td>
+</tr>
+<tr>
+<td>走弱（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>b</mi><mn>2</mn></msub><annotation encoding="application/x-tex">b_2</annotation></semantics></math> 变小）</td>
+<td>不利</td>
+<td>有利</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>基差风险的三个来源</strong></p>
+<ol type="1">
+<li>被套保的资产与期货的标的资产不完全相同。</li>
+<li>不确定买卖资产的确切日期。</li>
+<li>套保需要在期货到期之前平仓。</li>
+</ol>
+<h3 id="4-交叉套保与合约的选择">4. 交叉套保与合约的选择</h3>
+<p><strong>交叉套保</strong>：被套保的资产没有对应的期货，改用价格相关的另一种资产的期货。例如航空公司用取暖油期货对冲航空燃油。这时基差可以拆成两部分：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>b</mi><mn>2</mn></msub><mo>=</mo><munder><munder><mrow><mo stretchy="false" form="prefix">(</mo><msubsup><mi>S</mi><mn>2</mn><mo>*</mo></msubsup><mo>−</mo><msub><mi>F</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">期货标的资产的基差</mtext></munder><mo>+</mo><munder><munder><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>2</mn></msub><mo>−</mo><msubsup><mi>S</mi><mn>2</mn><mo>*</mo></msubsup><mo stretchy="false" form="postfix">)</mo></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">两种资产的价差</mtext></munder></mrow><annotation encoding="application/x-tex">b_2 = \underbrace{(S_2^* - F_2)}_{\text{期货标的资产的基差}} + \underbrace{(S_2 - S_2^*)}_{\text{两种资产的价差}}</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>S</mi><mn>2</mn><mo>*</mo></msubsup><annotation encoding="application/x-tex">S_2^*</annotation></semantics></math> 是期货标的资产的现货价格。第二项是交叉套保额外带来的基差风险。</p>
+<p><strong>怎么读这个公式</strong>：右边只是把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>2</mn></msub><mo>−</mo><msub><mi>F</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_2 - F_2</annotation></semantics></math> 加一个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>S</mi><mn>2</mn><mo>*</mo></msubsup><annotation encoding="application/x-tex">S_2^*</annotation></semantics></math> 再减一个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>S</mi><mn>2</mn><mo>*</mo></msubsup><annotation encoding="application/x-tex">S_2^*</annotation></semantics></math>。第一项是期货与它自己的标的之间的差，普通套保也有；第二项是要对冲的资产与期货标的之间的差，只有交叉套保才有。完整算例见“深入理解”第 5 节。</p>
+<p><strong>选择合约的两条原则</strong></p>
+<ul>
+<li><strong>标的资产</strong>：选期货价格与被套保资产价格相关性最高的合约。</li>
+<li><strong>交割月份</strong>：选交割月在套保到期日<strong>之后</strong>、且离它最近的合约。原因是进入交割月后期货价格有时很不稳定，多头套保者还可能被迫接受实物交割。例如套保在 5 月到期，可选的合约月份有 3 月、6 月、9 月，应选 6 月合约。</li>
+</ul>
+<p>流动性也要考虑：近月合约通常流动性最好，所以长期套保有时用近月合约不断展期。</p>
+<h3 id="5-最小方差套保比率">5. 最小方差套保比率</h3>
+<p>套保比率（hedge ratio）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> 是期货头寸的规模与现货敞口的规模之比。记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\Delta S</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">\Delta F</annotation></semantics></math> 为套保期内现货价格和期货价格的变动，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>S</mi></msub><annotation encoding="application/x-tex">\sigma_S</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>F</mi></msub><annotation encoding="application/x-tex">\sigma_F</annotation></semantics></math> 是它们的标准差，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 是两者的相关系数。使套保后头寸方差最小的比率是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><mfrac><msub><mi>σ</mi><mi>S</mi></msub><msub><mi>σ</mi><mi>F</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">h^* = \rho\,\frac{\sigma_S}{\sigma_F}</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mo>*</mo></msup><annotation encoding="application/x-tex">h^*</annotation></semantics></math> 就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\Delta S</annotation></semantics></math> 对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">\Delta F</annotation></semantics></math> 做线性回归的斜率。</li>
+<li><strong>套保有效性</strong>（hedge effectiveness）：套保消除的方差占原方差的比例，等于这个回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>，也就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ρ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\rho^2</annotation></semantics></math>。</li>
+<li>只有当 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho = 1</annotation></semantics></math> 且 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>S</mi></msub><mo>=</mo><msub><mi>σ</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_S = \sigma_F</annotation></semantics></math> 时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h^* = 1</annotation></semantics></math>。</li>
+</ul>
+<p><strong>怎么读这个公式</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>S</mi></msub><mi>/</mi><msub><mi>σ</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_S/\sigma_F</annotation></semantics></math> 是幅度的换算，现货的波动只有期货的一半，每单位现货就只需要半单位期货。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 是折扣，相关性越低，期货越帮不上忙，用得就越少。</p>
+<p><strong>小例子</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">\rho = 0.8</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>S</mi></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma_S = 2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>F</mi></msub><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\sigma_F = 4</annotation></semantics></math>，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mn>0.8</mn><mo>×</mo><mn>2</mn><mi>/</mi><mn>4</mn><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">h^* = 0.8 \times 2/4 = 0.4</annotation></semantics></math>，套保有效性是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.8</mn><mn>2</mn></msup><mo>=</mo><mn>0.64</mn></mrow><annotation encoding="application/x-tex">0.8^2 = 0.64</annotation></semantics></math>。公式的推导见“深入理解”第 3 节，最优比率为什么通常不是 1 见第 4 节，算例见例 2。</p>
+<h3 id="6-最优合约数">6. 最优合约数</h3>
+<p>记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mi>A</mi></msub><annotation encoding="application/x-tex">Q_A</annotation></semantics></math> 为被套保头寸的数量（单位），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mi>F</mi></msub><annotation encoding="application/x-tex">Q_F</annotation></semantics></math> 为一份期货合约的规模（单位）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mfrac><mrow><msup><mi>h</mi><mo>*</mo></msup><mspace width="0.167em"></mspace><msub><mi>Q</mi><mi>A</mi></msub></mrow><msub><mi>Q</mi><mi>F</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">N^* = \frac{h^*\,Q_A}{Q_F}</annotation></semantics></math></p>
+<p><strong>尾部调整</strong>（tailing the hedge）：期货逐日盯市，更准确的做法是按<strong>价值</strong>而不是按数量来配比。记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>A</mi></msub><annotation encoding="application/x-tex">V_A</annotation></semantics></math> 为被套保头寸的价值（数量乘以现货价格），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>F</mi></msub><annotation encoding="application/x-tex">V_F</annotation></semantics></math> 为一份期货合约的价值（合约规模乘以期货价格）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mfrac><mrow><mover><mi>h</mi><mo accent="true">̂</mo></mover><mspace width="0.167em"></mspace><msub><mi>V</mi><mi>A</mi></msub></mrow><msub><mi>V</mi><mi>F</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">N^* = \frac{\hat{h}\,V_A}{V_F}</annotation></semantics></math></p>
+<p>这里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>h</mi><mo accent="true">̂</mo></mover><mo>=</mo><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mspace width="0.167em"></mspace><msub><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mi>S</mi></msub><mi>/</mi><msub><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">\hat{h} = \hat{\rho}\,\hat{\sigma}_S/\hat{\sigma}_F</annotation></semantics></math> 用现货和期货的每日<strong>百分比</strong>变动（收益率）来估计。与不做尾部调整的结果相比，相当于乘了一个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>/</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">S/F</annotation></semantics></math> 的因子。用远期合约套保时没有逐日盯市，不需要这个调整。</p>
+<p><strong>小例子</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">h^* = 0.4</annotation></semantics></math>，要对冲 10 万单位，每份合约 1,000 单位，需要 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.4</mn><mo>×</mo><mn>100</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>1</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">0.4 \times 100{,}000/1{,}000 = 40</annotation></semantics></math> 份。做尾部调整时，设现货价格为 9、期货价格为 10，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>h</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat{h}</annotation></semantics></math> 也是 0.4，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>A</mi></msub><mo>=</mo><mn>900</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">V_A = 900{,}000</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>F</mi></msub><mo>=</mo><mn>10</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">V_F = 10{,}000</annotation></semantics></math>，需要 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.4</mn><mo>×</mo><mn>90</mn><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">0.4 \times 90 = 36</annotation></semantics></math> 份，正好是 40 份乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>/</mi><mi>F</mi><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">S/F = 0.9</annotation></semantics></math>。完整的算例见“深入理解”第 5 节。</p>
+<h3 id="7-用股指期货对冲股票组合">7. 用股指期货对冲股票组合</h3>
+<p>记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>A</mi></msub><annotation encoding="application/x-tex">V_A</annotation></semantics></math> 为股票组合的当前价值，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>F</mi></msub><annotation encoding="application/x-tex">V_F</annotation></semantics></math> 为一份股指期货的当前价值（期货价格乘以合约乘数），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 为组合的贝塔。</p>
+<p><strong>完全对冲系统性风险</strong>（把贝塔降为 0），卖出：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mi>β</mi><mspace width="0.167em"></mspace><mfrac><msub><mi>V</mi><mi>A</mi></msub><msub><mi>V</mi><mi>F</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">N^* = \beta\,\frac{V_A}{V_F}</annotation></semantics></math></p>
+<p><strong>把贝塔从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 调整为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>β</mi><mo>*</mo></msup><annotation encoding="application/x-tex">\beta^*</annotation></semantics></math></strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>β</mi><mo>*</mo></msup><mo>−</mo><mi>β</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mfrac><msub><mi>V</mi><mi>A</mi></msub><msub><mi>V</mi><mi>F</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">N = (\beta^* - \beta)\,\frac{V_A}{V_F}</annotation></semantics></math></p>
+<p>结果为负表示卖出期货（降低贝塔），为正表示买入期货（提高贝塔）。</p>
+<p><strong>怎么读这两个公式</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>A</mi></msub><mi>/</mi><msub><mi>V</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">V_A/V_F</annotation></semantics></math> 是组合的价值相当于多少份期货；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 是组合对指数涨跌的敏感程度，所以期货要按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 倍配。</p>
+<p><strong>小例子</strong>：组合价值 1,000 万美元，一份期货价值 100 万美元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">\beta = 1.5</annotation></semantics></math>。完全对冲要卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">1.5 \times 10 = 15</annotation></semantics></math> 份；只想把贝塔降到 0.5，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo>−</mo><mn>1.5</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>10</mn><mo>=</mo><mi>−</mi><mn>10</mn></mrow><annotation encoding="application/x-tex">(0.5 - 1.5) \times 10 = -10</annotation></semantics></math>，卖出 10 份。公式的来历、对冲之后组合还赚什么，见“深入理解”第 6 节，另见例 3。</p>
+<h3 id="8-展期套保">8. 展期套保</h3>
+<p>套保期限比能交易的期货合约的期限长时，可以用短期合约不断展期（rolling the hedge forward，也叫 stack and roll）：先建立近月合约的头寸，临近到期时平掉，同时建立下一个月份合约的头寸，如此重复。</p>
+<p>风险有两个：</p>
+<ul>
+<li><strong>展期基差风险</strong>：每次展期时，旧合约平仓价与新合约开仓价之间的价差是不确定的。</li>
+<li><strong>现金流风险</strong>：期货一侧的亏损要逐日用现金补足，被套保一侧的盈利要到很久以后才实现，两者时间错配。</li>
+</ul>
+<p>展期的逐步算例见“深入理解”第 7 节；现金流风险把一家公司拖垮的案例见第 8 节。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-套保在做什么">1. 套保在做什么</h3>
+<p>一家石油公司 3 个月后要卖出 100 万桶原油。油价每跌 1 美元，它少收 100 万美元。如果现在卖出 1,000 份原油期货（每份 1,000 桶），油价每跌 1 美元，期货盈利 100 万美元，正好抵掉。</p>
+<p>这个例子里套保是完美的，因为三个条件同时成立：被套保的资产就是期货的标的，套保到期日就是期货交割日，数量是合约规模的整数倍。现实中这三个条件很少同时满足，偏离带来的剩余风险就是基差风险。本章的内容可以看成对三个问题的回答：</p>
+<ul>
+<li>条件不满足时，套保后的实际价格是多少？（基差）</li>
+<li>期货价格和现货价格不是一比一变动时，该用多少期货？（最小方差套保比率）</li>
+<li>被套保的是一个股票组合时，该用多少股指期货？（贝塔）</li>
+</ul>
+<h3 id="2-完整算例基差与实际价格">2. 完整算例：基差与实际价格</h3>
+<p>3 月 1 日，一家石油生产商知道自己将在 5 月底卖出原油，于是卖出 6 月原油期货。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>3 月 1 日</th>
+<th>5 月底</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>现货价格</td>
+<td>80.00</td>
+<td>78.50</td>
+</tr>
+<tr>
+<td>6 月期货价格</td>
+<td>82.00</td>
+<td>78.00</td>
+</tr>
+<tr>
+<td>基差</td>
+<td>−2.00</td>
+<td>+0.50</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>方法一</strong>：现货卖价加期货盈利。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>78.50</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>82.00</mn><mo>−</mo><mn>78.00</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>82.50</mn></mrow><annotation encoding="application/x-tex">78.50 + (82.00 - 78.00) = 82.50</annotation></semantics></math></p>
+<p><strong>方法二</strong>：建仓时的期货价格加平仓时的基差。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub><mo>=</mo><mn>82.00</mn><mo>+</mo><mn>0.50</mn><mo>=</mo><mn>82.50</mn></mrow><annotation encoding="application/x-tex">F_1 + b_2 = 82.00 + 0.50 = 82.50</annotation></semantics></math></p>
+<p>两种方法结果相同。几点观察：</p>
+<ul>
+<li>现货价格从 80.00 美元跌到 78.50 美元，但套保后每桶实际得到 82.50 美元。套保锁定的基准是<strong>期货价格</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mn>1</mn></msub><annotation encoding="application/x-tex">F_1</annotation></semantics></math>，不是建仓时的现货价格。</li>
+<li>基差从 −2.00 走强到 +0.50。如果平仓时基差为零（比如持有到交割），实际价格正好是 82.00 美元；基差比零多了 0.50 美元，空头套保者多得 0.50 美元。</li>
+<li>如果这是一个多头套保者（比如炼油厂），实际买价同样是 82.50 美元，基差走强对它不利。</li>
+</ul>
+<h3 id="3-最小方差套保比率的推导">3. 最小方差套保比率的推导</h3>
+<p>持有 1 单位现货、卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> 单位期货，套保期内头寸价值的变动是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>S</mi><mo>−</mo><mi>h</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">\Delta S - h\,\Delta F</annotation></semantics></math>，方差为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><msubsup><mi>σ</mi><mi>S</mi><mn>2</mn></msubsup><mo>+</mo><msup><mi>h</mi><mn>2</mn></msup><msubsup><mi>σ</mi><mi>F</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><mi>h</mi><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>S</mi></msub><msub><mi>σ</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">v = \sigma_S^2 + h^2\sigma_F^2 - 2h\rho\,\sigma_S\sigma_F</annotation></semantics></math></p>
+<p>这是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> 的二次函数，开口向上。对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> 求导并令其为零：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>v</mi></mrow><mrow><mi>d</mi><mi>h</mi></mrow></mfrac><mo>=</mo><mn>2</mn><mi>h</mi><msubsup><mi>σ</mi><mi>F</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>S</mi></msub><msub><mi>σ</mi><mi>F</mi></msub><mo>=</mo><mn>0</mn><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><mfrac><msub><mi>σ</mi><mi>S</mi></msub><msub><mi>σ</mi><mi>F</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\frac{dv}{dh} = 2h\sigma_F^2 - 2\rho\,\sigma_S\sigma_F = 0 \quad\Longrightarrow\quad h^* = \rho\,\frac{\sigma_S}{\sigma_F}</annotation></semantics></math></p>
+<p>多头套保（将来买入现货、现在买入期货）的头寸变动是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>F</mi><mo>−</mo><mi mathvariant="normal">Δ</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">h\,\Delta F - \Delta S</annotation></semantics></math>，方差的式子完全一样，结果相同。</p>
+<p>把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mo>*</mo></msup><annotation encoding="application/x-tex">h^*</annotation></semantics></math> 代回，得到最小方差：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi mathvariant="normal">min</mi></msub><mo>=</mo><msubsup><mi>σ</mi><mi>S</mi><mn>2</mn></msubsup><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">v_{\min} = \sigma_S^2\,(1 - \rho^2)</annotation></semantics></math></p>
+<p>所以套保消除的方差比例是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ρ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\rho^2</annotation></semantics></math>，剩余的标准差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>S</mi></msub><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sigma_S\sqrt{1 - \rho^2}</annotation></semantics></math>。</p>
+<p><strong>与回归的联系</strong>。数量分析里一元回归的斜率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>Y</mi></msub><mi>/</mi><msub><mi>σ</mi><mi>X</mi></msub></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(X, Y)/\mathrm{Var}(X) = \rho\,\sigma_Y/\sigma_X</annotation></semantics></math>。把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\Delta S</annotation></semantics></math> 当作 Y、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">\Delta F</annotation></semantics></math> 当作 X，斜率正好是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mo>*</mo></msup><annotation encoding="application/x-tex">h^*</annotation></semantics></math>。这不是巧合：回归找的是让残差平方和最小的斜率，套保找的是让“现货变动减去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math> 倍期货变动”的方差最小的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>，是同一个最小化问题。于是：</p>
+<ul>
+<li>回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">R^2 = \rho^2</annotation></semantics></math> 就是套保有效性；</li>
+<li>回归的残差就是套保后剩下的、期货解释不了的那部分价格变动，也就是基差风险。</li>
+</ul>
+<p>实务中估计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mo>*</mo></msup><annotation encoding="application/x-tex">h^*</annotation></semantics></math> 的做法也是回归：取一段历史数据，按与套保期限相当的间隔计算 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\Delta S</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">\Delta F</annotation></semantics></math>，回归得到斜率。</p>
+<h3 id="4-为什么最优比率通常不是-1">4. 为什么最优比率通常不是 1</h3>
+<p>直觉上“有多少现货就卖多少期货”最自然，但只要期货和现货不是同步变动，这就不是最优的。</p>
+<ul>
+<li>相关系数低于 1 时，期货的变动里有一部分与现货无关。卖出太多期货，等于引入了额外的噪音。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> 越低，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mo>*</mo></msup><annotation encoding="application/x-tex">h^*</annotation></semantics></math> 越小。</li>
+<li>期货的波动比现货大时（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>F</mi></msub><mo>&gt;</mo><msub><mi>σ</mi><mi>S</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_F &gt; \sigma_S</annotation></semantics></math>），少量期货就能抵消现货的变动，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mo>*</mo></msup><annotation encoding="application/x-tex">h^*</annotation></semantics></math> 变小；反之 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mo>*</mo></msup><annotation encoding="application/x-tex">h^*</annotation></semantics></math> 变大，甚至可以超过 1。</li>
+</ul>
+<p>极端情形：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho = 0</annotation></semantics></math> 时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h^* = 0</annotation></semantics></math>，期货对降低风险毫无帮助，不如不做。</p>
+<h3 id="5-完整算例航空公司的交叉套保">5. 完整算例：航空公司的交叉套保</h3>
+<p>一家航空公司 1 个月后要买入 200 万加仑航空燃油，用取暖油期货套保。每份取暖油期货 42,000 加仑。历史数据：</p>
+<ul>
+<li>航空燃油每加仑价格月度变动的标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>S</mi></msub><mo>=</mo><mn>0.030</mn></mrow><annotation encoding="application/x-tex">\sigma_S = 0.030</annotation></semantics></math> 美元</li>
+<li>取暖油期货价格月度变动的标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>F</mi></msub><mo>=</mo><mn>0.040</mn></mrow><annotation encoding="application/x-tex">\sigma_F = 0.040</annotation></semantics></math> 美元</li>
+<li>相关系数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.90</mn></mrow><annotation encoding="application/x-tex">\rho = 0.90</annotation></semantics></math></li>
+</ul>
+<p><strong>第一步，套保比率</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mn>0.90</mn><mo>×</mo><mfrac><mn>0.030</mn><mn>0.040</mn></mfrac><mo>=</mo><mn>0.675</mn></mrow><annotation encoding="application/x-tex">h^* = 0.90 \times \frac{0.030}{0.040} = 0.675</annotation></semantics></math></p>
+<p><strong>第二步，合约数</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mfrac><mrow><mn>0.675</mn><mo>×</mo><mn>2</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow><mrow><mn>42</mn><mo>,</mo><mn>000</mn></mrow></mfrac><mo>=</mo><mn>32.1</mn></mrow><annotation encoding="application/x-tex">N^* = \frac{0.675 \times 2{,}000{,}000}{42{,}000} = 32.1</annotation></semantics></math></p>
+<p>买入 32 份（将来要买入燃油，做多头套保）。</p>
+<p><strong>第三步，套保效果</strong>：</p>
+<ul>
+<li>套保有效性：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>ρ</mi><mn>2</mn></msup><mo>=</mo><mn>0.81</mn></mrow><annotation encoding="application/x-tex">\rho^2 = 0.81</annotation></semantics></math>，方差减少 81%。</li>
+<li>套保前每加仑成本的标准差是 0.030 美元；套保后是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.030</mn><mo>×</mo><msqrt><mrow><mn>1</mn><mo>−</mo><mn>0.81</mn></mrow></msqrt><mo>=</mo><mn>0.0131</mn></mrow><annotation encoding="application/x-tex">0.030 \times \sqrt{1 - 0.81} = 0.0131</annotation></semantics></math> 美元。</li>
+</ul>
+<p>注意方差减少 81%，标准差只减少约 56%。相关系数 0.9 听起来很高，但仍有近一半的标准差对冲不掉。</p>
+<p><strong>第四步，尾部调整</strong>。假设航空燃油现货价格为每加仑 1.90 美元，取暖油期货价格为每加仑 2.00 美元，并且用每日收益率估计出的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>h</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat{h}</annotation></semantics></math> 同样是 0.675：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>A</mi></msub><mo>=</mo><mn>2</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>1.90</mn><mo>=</mo><mn>3</mn><mo>,</mo><mn>800</mn><mo>,</mo><mn>000</mn><mo>,</mo><mspace width="1.0em"></mspace><msub><mi>V</mi><mi>F</mi></msub><mo>=</mo><mn>42</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>2.00</mn><mo>=</mo><mn>84</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">V_A = 2{,}000{,}000 \times 1.90 = 3{,}800{,}000,\quad V_F = 42{,}000 \times 2.00 = 84{,}000</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mfrac><mrow><mn>0.675</mn><mo>×</mo><mn>3</mn><mo>,</mo><mn>800</mn><mo>,</mo><mn>000</mn></mrow><mrow><mn>84</mn><mo>,</mo><mn>000</mn></mrow></mfrac><mo>=</mo><mn>30.5</mn></mrow><annotation encoding="application/x-tex">N^* = \frac{0.675 \times 3{,}800{,}000}{84{,}000} = 30.5</annotation></semantics></math></p>
+<p>四舍五入取 31 份，比不调整时的 32 份略少。期货价格高于现货价格时，尾部调整会减少合约数；反之增加。</p>
+<h3 id="6-股指期货套保公式是怎么来的">6. 股指期货套保公式是怎么来的</h3>
+<p>CAPM 说，组合的收益率对市场收益率的敏感度是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>：市场变动 1%，组合平均变动 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>%。于是：</p>
+<ul>
+<li>市场变动 1% 时，组合价值变动约 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>×</mo><mn>1</mn><mi>%</mi><mo>×</mo><msub><mi>V</mi><mi>A</mi></msub></mrow><annotation encoding="application/x-tex">\beta \times 1\% \times V_A</annotation></semantics></math>；</li>
+<li>市场变动 1% 时，一份股指期货的价值变动约 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>%</mi><mo>×</mo><msub><mi>V</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">1\% \times V_F</annotation></semantics></math>。</li>
+</ul>
+<p>要让 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> 份期货的盈亏抵消组合的盈亏，需要 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>×</mo><msub><mi>V</mi><mi>F</mi></msub><mo>=</mo><mi>β</mi><mo>×</mo><msub><mi>V</mi><mi>A</mi></msub></mrow><annotation encoding="application/x-tex">N \times V_F = \beta \times V_A</annotation></semantics></math>，即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mi>β</mi><msub><mi>V</mi><mi>A</mi></msub><mi>/</mi><msub><mi>V</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">N = \beta V_A/V_F</annotation></semantics></math>。</p>
+<p>这其实是上一节公式的特例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 是组合收益率对市场收益率回归的斜率，扮演的正是按收益率估计的套保比率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>h</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat{h}</annotation></semantics></math> 的角色，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mover><mi>h</mi><mo accent="true">̂</mo></mover><mspace width="0.167em"></mspace><msub><mi>V</mi><mi>A</mi></msub><mi>/</mi><msub><mi>V</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">N = \hat{h}\,V_A/V_F</annotation></semantics></math> 就变成了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mi>β</mi><msub><mi>V</mi><mi>A</mi></msub><mi>/</mi><msub><mi>V</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">N = \beta V_A/V_F</annotation></semantics></math>。</p>
+<p><strong>算例</strong>。某基金经理管理 5,000 万美元的股票组合，贝塔为 1.2。股指期货价格为 4,000 点，合约乘数每点 250 美元。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>F</mi></msub><mo>=</mo><mn>4</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>250</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>,</mo><mspace width="1.0em"></mspace><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mn>1.2</mn><mo>×</mo><mfrac><mrow><mn>50</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow><mrow><mn>1</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow></mfrac><mo>=</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">V_F = 4{,}000 \times 250 = 1{,}000{,}000,\quad N^* = 1.2 \times \frac{50{,}000{,}000}{1{,}000{,}000} = 60</annotation></semantics></math></p>
+<p>卖出 60 份。</p>
+<p>粗略验证（忽略无风险利率和股息）：指数下跌 10%，即 400 点。</p>
+<ul>
+<li>组合预期下跌 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2</mn><mo>×</mo><mn>10</mn><mi>%</mi><mo>=</mo><mn>12</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.2 \times 10\% = 12\%</annotation></semantics></math>，亏损 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.12</mn><mo>×</mo><mn>50</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>6</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">0.12 \times 50{,}000{,}000 = 6{,}000{,}000</annotation></semantics></math> 美元；</li>
+<li>期货空头盈利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>×</mo><mn>250</mn><mo>×</mo><mn>400</mn><mo>=</mo><mn>6</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">60 \times 250 \times 400 = 6{,}000{,}000</annotation></semantics></math> 美元。</li>
+</ul>
+<p>两者相抵。</p>
+<p><strong>对冲后赚什么</strong>。贝塔为零的组合不承担系统性风险，预期收益率大致等于无风险利率，再加上经理选股带来的超额收益（阿尔法）。所以对冲不是“把钱换成现金”那么简单，它的用途是：</p>
+<ul>
+<li>经理相信自己选的股票能跑赢市场，但不想承担市场本身的涨跌。对冲掉贝塔后，剩下的就是阿尔法。</li>
+<li>经理打算长期持有组合，只想在一段时间内规避市场风险。卖期货比卖出再买回全部股票的交易成本低得多。</li>
+</ul>
+<p><strong>调整贝塔</strong>。同一个组合：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>目标贝塔</th>
+<th>计算</th>
+<th>操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>−</mo><mn>1.2</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>50</mn><mo>=</mo><mi>−</mi><mn>60</mn></mrow><annotation encoding="application/x-tex">(0 - 1.2) \times 50 = -60</annotation></semantics></math></td>
+<td>卖出 60 份</td>
+</tr>
+<tr>
+<td>0.6</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.6</mn><mo>−</mo><mn>1.2</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>50</mn><mo>=</mo><mi>−</mi><mn>30</mn></mrow><annotation encoding="application/x-tex">(0.6 - 1.2) \times 50 = -30</annotation></semantics></math></td>
+<td>卖出 30 份</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1.5</mn><mo>−</mo><mn>1.2</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>50</mn><mo>=</mo><mi>+</mi><mn>15</mn></mrow><annotation encoding="application/x-tex">(1.5 - 1.2) \times 50 = +15</annotation></semantics></math></td>
+<td>买入 15 份</td>
+</tr>
+</tbody>
+</table></div>
+<p>看好后市时买入期货提高贝塔，看淡时卖出期货降低贝塔，都不需要调整股票持仓。</p>
+<p>要注意的是，这种对冲只消除系统性风险。组合的特质风险还在；贝塔本身是估计值，也会随时间变化。对冲单只股票时这个问题更明显：一只贝塔为 1.2 的股票，对冲后仍然留着全部的特质风险，而单只股票的特质风险通常占总风险的大部分。</p>
+<h3 id="7-展期套保的算例">7. 展期套保的算例</h3>
+<p>某公司 4 月时知道自己要在次年 6 月卖出原油，但流动性好的只有半年以内的合约，于是用三份合约接力（单位：美元/桶）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>操作</th>
+<th>价格</th>
+<th>该段期货盈亏</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>当年 4 月</td>
+<td>卖出 10 月合约</td>
+<td>88.20</td>
+<td></td>
+</tr>
+<tr>
+<td>当年 9 月</td>
+<td>平掉 10 月合约</td>
+<td>87.40</td>
+<td>+0.80</td>
+</tr>
+<tr>
+<td>当年 9 月</td>
+<td>卖出次年 3 月合约</td>
+<td>87.00</td>
+<td></td>
+</tr>
+<tr>
+<td>次年 2 月</td>
+<td>平掉 3 月合约</td>
+<td>86.50</td>
+<td>+0.50</td>
+</tr>
+<tr>
+<td>次年 2 月</td>
+<td>卖出次年 7 月合约</td>
+<td>86.30</td>
+<td></td>
+</tr>
+<tr>
+<td>次年 6 月</td>
+<td>平掉 7 月合约</td>
+<td>85.90</td>
+<td>+0.40</td>
+</tr>
+</tbody>
+</table></div>
+<p>期货合计盈利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.80</mn><mo>+</mo><mn>0.50</mn><mo>+</mo><mn>0.40</mn><mo>=</mo><mn>1.70</mn></mrow><annotation encoding="application/x-tex">0.80 + 0.50 + 0.40 = 1.70</annotation></semantics></math> 美元。</p>
+<p>这段时间现货价格从 89.00 美元跌到 86.00 美元，下跌 3.00 美元，期货只补回 1.70 美元。原因不是套保失败：每次建仓时，期货价格都低于当时的现货价格，套保锁定的是期货价格而不是现货价格。远月期货价格低于现货价格，意味着市场本来就预期（或者说定价了）价格下行，这部分下跌是锁不住的。</p>
+<h3 id="8-历史案例德国金属公司">8. 历史案例：德国金属公司</h3>
+<p>20 世纪 90 年代初，德国金属公司（Metallgesellschaft）在美国的子公司与客户签订了大量 5～10 年期的固定价格供油合同（取暖油和汽油），承诺按略高于当时市价的固定价格供货。这相当于卖出了长期远期，油价上涨时会亏损。</p>
+<p>公司用买入短期期货并不断展期的办法对冲。1993 年下半年油价下跌：</p>
+<ul>
+<li>期货多头出现大额亏损，逐日盯市要求立即用现金补足保证金；</li>
+<li>固定价格供油合同的价值上升了，但这些盈利要在未来 5～10 年里随着供货才逐步实现，眼下拿不到现金；</li>
+<li>当时原油市场转为远月价格高于近月价格的形态，多头每次展期都是低卖高买，展期本身也在亏钱。</li>
+</ul>
+<p>短期的现金流出压力越来越大，母公司最终决定平掉全部套保头寸、与客户解除供油合同，损失约 13 亿美元。</p>
+<p>这个案例说明：套保在经济上有效，不等于在现金流上可行。设计套保方案时，必须考虑期货保证金带来的流动性风险；期限错配越严重，这种风险越大。</p>
+<h3 id="9-与其他章节的联系">9. 与其他章节的联系</h3>
+<ul>
+<li><strong>数量分析的线性回归</strong>：最小方差套保比率是回归斜率，套保有效性是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>，贝塔也是回归斜率。三个概念是同一个公式。</li>
+<li><strong>FMP 7</strong>：逐日盯市是尾部调整和现金流风险的来源。</li>
+<li><strong>FMP 10 和 FMP 11</strong>：期货价格与现货价格之间的定价关系决定了基差的大小和变化规律；到期时基差收敛为零。</li>
+<li><strong>风险管理实务</strong>：估计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mo>*</mo></msup><annotation encoding="application/x-tex">h^*</annotation></semantics></math> 用的是历史数据，相关系数在市场承压时可能突变，平时有效的交叉套保在危机中可能失效。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　多头套保的实际成本</strong></p>
+<p>一家铜加工厂 2 月时知道自己要在 5 月买入铜，于是以每磅 4.10 美元买入 7 月铜期货。5 月买铜时，现货价格为 4.35 美元，7 月期货价格为 4.30 美元。</p>
+<p>期货盈利：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.30</mn><mo>−</mo><mn>4.10</mn><mo>=</mo><mn>0.20</mn></mrow><annotation encoding="application/x-tex">4.30 - 4.10 = 0.20</annotation></semantics></math> 美元。实际成本：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.35</mn><mo>−</mo><mn>0.20</mn><mo>=</mo><mn>4.15</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 美元</mtext></mrow></mrow><annotation encoding="application/x-tex">4.35 - 0.20 = 4.15 \text{ 美元}</annotation></semantics></math></p>
+<p>或者：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub><mo>=</mo><mn>4.10</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>4.35</mn><mo>−</mo><mn>4.30</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4.15</mn></mrow><annotation encoding="application/x-tex">F_1 + b_2 = 4.10 + (4.35 - 4.30) = 4.15</annotation></semantics></math> 美元。</p>
+<p><strong>例 2　最小方差套保比率与合约数</strong></p>
+<p>某公司要对冲 50 万单位的某种商品。现货价格变动的标准差为 0.65，期货价格变动的标准差为 0.81，相关系数为 0.8。每份期货合约 25,000 单位。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mn>0.8</mn><mo>×</mo><mfrac><mn>0.65</mn><mn>0.81</mn></mfrac><mo>=</mo><mn>0.642</mn></mrow><annotation encoding="application/x-tex">h^* = 0.8 \times \frac{0.65}{0.81} = 0.642</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mfrac><mrow><mn>0.642</mn><mo>×</mo><mn>500</mn><mo>,</mo><mn>000</mn></mrow><mrow><mn>25</mn><mo>,</mo><mn>000</mn></mrow></mfrac><mo>=</mo><mn>12.8</mn><mo>≈</mo><mn>13</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 份</mtext></mrow></mrow><annotation encoding="application/x-tex">N^* = \frac{0.642 \times 500{,}000}{25{,}000} = 12.8 \approx 13 \text{ 份}</annotation></semantics></math></p>
+<p>套保有效性为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.8^2 = 64\%</annotation></semantics></math>。</p>
+<p><strong>例 3　降低组合的贝塔</strong></p>
+<p>某组合价值 2,000 万美元，贝塔为 1.5。股指期货价格为 2,500 点，乘数 250 美元。要把贝塔降到 0.75。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>F</mi></msub><mo>=</mo><mn>2</mn><mo>,</mo><mn>500</mn><mo>×</mo><mn>250</mn><mo>=</mo><mn>625</mn><mo>,</mo><mn>000</mn><mo>,</mo><mspace width="1.0em"></mspace><mfrac><msub><mi>V</mi><mi>A</mi></msub><msub><mi>V</mi><mi>F</mi></msub></mfrac><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">V_F = 2{,}500 \times 250 = 625{,}000,\quad \frac{V_A}{V_F} = 32</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.75</mn><mo>−</mo><mn>1.5</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>32</mn><mo>=</mo><mi>−</mi><mn>24</mn></mrow><annotation encoding="application/x-tex">N = (0.75 - 1.5) \times 32 = -24</annotation></semantics></math></p>
+<p>卖出 24 份。如果要完全对冲，卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mo>×</mo><mn>32</mn><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">1.5 \times 32 = 48</annotation></semantics></math> 份。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>基差是<strong>现货减期货</strong>。空头套保者从基差走强中受益，多头套保者从基差走弱中受益，不要记反。</li>
+<li>套保后的实际价格是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">F_1 + b_2</annotation></semantics></math>，锁定的基准是建仓时的<strong>期货</strong>价格，不是建仓时的现货价格。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>σ</mi><mi>S</mi></msub><mi>/</mi><msub><mi>σ</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">h^* = \rho\,\sigma_S/\sigma_F</annotation></semantics></math>，现货的标准差在分子上。写反是最常见的错误。</li>
+<li>套保有效性是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ρ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\rho^2</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>；剩余标准差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>S</mi></msub><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sigma_S\sqrt{1 - \rho^2}</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>S</mi></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sigma_S(1 - \rho^2)</annotation></semantics></math>。</li>
+<li>算合约数时别忘了乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>h</mi><mo>*</mo></msup><annotation encoding="application/x-tex">h^*</annotation></semantics></math> 或 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>F</mi></msub><annotation encoding="application/x-tex">V_F</annotation></semantics></math> 是期货价格乘以合约乘数，不是保证金。</li>
+<li>调整贝塔的公式是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msup><mi>β</mi><mo>*</mo></msup><mo>−</mo><mi>β</mi><mo stretchy="false" form="postfix">)</mo><msub><mi>V</mi><mi>A</mi></msub><mi>/</mi><msub><mi>V</mi><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">(\beta^* - \beta)V_A/V_F</annotation></semantics></math>，结果为负是卖出。目标贝塔高于现有贝塔时要<strong>买入</strong>期货。</li>
+<li>交割月份选套保到期日<strong>之后</strong>最近的月份，不是之前的。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 现货价格变动的标准差为 0.05，期货价格变动的标准差为 0.08，两者的相关系数为 0.8。最小方差套期保值比率是：</p>
+<ul>
+<li>A. 0.50</li>
+<li>B. 0.64</li>
+<li>C. 0.80</li>
+<li>D. 1.28</li>
+</ul>
+<p><strong>2.</strong> 某电缆厂 3 个月后要买入 100 万磅铜，最小方差套保比率为 0.8，每份铜期货合约 25,000 磅。不做尾部调整，该厂应该：</p>
+<ul>
+<li>A. 买入 32 份</li>
+<li>B. 卖出 32 份</li>
+<li>C. 买入 40 份</li>
+<li>D. 买入 50 份</li>
+</ul>
+<p><strong>3.</strong> 某粮商 6 月以每蒲式耳 3.20 美元卖出 9 月玉米期货做套保。8 月卖出玉米时，现货价格为 2.95 美元，9 月期货价格为 2.90 美元。套保后他每蒲式耳实际得到：</p>
+<ul>
+<li>A. 2.95 美元</li>
+<li>B. 3.15 美元</li>
+<li>C. 3.20 美元</li>
+<li>D. 3.25 美元</li>
+</ul>
+<p><strong>4.</strong> 套保期间基差出乎意料地走强。以下哪项正确？</p>
+<ul>
+<li>A. 空头套保者和多头套保者都受益</li>
+<li>B. 空头套保者受益，多头套保者受损</li>
+<li>C. 空头套保者受损，多头套保者受益</li>
+<li>D. 对两者都没有影响，因为套保已锁定价格</li>
+</ul>
+<p><strong>5.</strong> 某股票组合价值 2,000 万美元，贝塔为 1.5。股指期货价格为 2,500 点，合约乘数为每点 250 美元。要完全对冲组合的系统性风险，应该：</p>
+<ul>
+<li>A. 卖出 21 份</li>
+<li>B. 卖出 32 份</li>
+<li>C. 卖出 48 份</li>
+<li>D. 买入 48 份</li>
+</ul>
+<p><strong>6.</strong> 沿用上题的组合和期货。基金经理看好后市，想把组合的贝塔从 1.5 提高到 2.0，应该：</p>
+<ul>
+<li>A. 买入 16 份</li>
+<li>B. 卖出 16 份</li>
+<li>C. 买入 64 份</li>
+<li>D. 买入 32 份</li>
+</ul>
+<p><strong>7.</strong> 某交叉套保中，现货价格变动与期货价格变动的相关系数为 0.7。按最小方差套保比率套保后，价格变动的方差减少了：</p>
+<ul>
+<li>A. 30%</li>
+<li>B. 49%</li>
+<li>C. 51%</li>
+<li>D. 70%</li>
+</ul>
+<p><strong>8.</strong> 某公司持有 10,000 单位某商品，现货价格为每单位 45 美元。期货价格为每单位 50 美元，每份合约 1,000 单位。用每日收益率估计的套保比率为 0.9。考虑尾部调整后，应卖出的合约数最接近：</p>
+<ul>
+<li>A. 8 份</li>
+<li>B. 9 份</li>
+<li>C. 10 份</li>
+<li>D. 11 份</li>
+</ul>
+<p><strong>9.</strong> 以下哪种情形<strong>不会</strong>带来基差风险？</p>
+<ul>
+<li>A. 被套保的资产与期货的标的资产不同</li>
+<li>B. 套保到期日不确定</li>
+<li>C. 套保在期货到期前一个月平仓</li>
+<li>D. 被套保的资产就是期货的标的资产，且套保持有到期货交割日</li>
+</ul>
+<p><strong>10.</strong> 德国金属公司用短期期货展期来对冲长期固定价格供油合同，最终遭受重大损失。导致问题的直接原因是：</p>
+<ul>
+<li>A. 期货头寸方向做反了，油价下跌时期货和供油合同同时亏损</li>
+<li>B. 油价下跌使期货多头亏损并需要立即补缴保证金，而供油合同上的盈利要多年后才实现</li>
+<li>C. 取暖油和汽油没有对应的期货合约</li>
+<li>D. 交易对手违约，没有履行期货合约</li>
+</ul>
+<p><strong>11.</strong> 现货价格变动的标准差为 0.04，与期货价格变动的相关系数为 0.9。按最小方差套保比率套保后，头寸价值变动的标准差最接近：</p>
+<ul>
+<li>A. 0.0040</li>
+<li>B. 0.0076</li>
+<li>C. 0.0174</li>
+<li>D. 0.0360</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mn>0.8</mn><mo>×</mo><mn>0.05</mn><mi>/</mi><mn>0.08</mn><mo>=</mo><mn>0.50</mn></mrow><annotation encoding="application/x-tex">h^* = 0.8 \times 0.05/0.08 = 0.50</annotation></semantics></math>。D 把两个标准差写反了（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mo>×</mo><mn>0.08</mn><mi>/</mi><mn>0.05</mn><mo>=</mo><mn>1.28</mn></mrow><annotation encoding="application/x-tex">0.8 \times 0.08/0.05 = 1.28</annotation></semantics></math>）；B 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ρ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\rho^2</annotation></semantics></math>，那是套保有效性；C 只取了相关系数。</p>
+<p><strong>2. A。</strong> 将来要买入，做多头套保，买入期货。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mn>0.8</mn><mo>×</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>25</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">N^* = 0.8 \times 1{,}000{,}000/25{,}000 = 32</annotation></semantics></math> 份。C 忘了乘套保比率；D 是除以了套保比率；B 方向错。</p>
+<p><strong>3. D。</strong> 现货卖价 2.95 美元，加期货盈利 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.20</mn><mo>−</mo><mn>2.90</mn><mo>=</mo><mn>0.30</mn></mrow><annotation encoding="application/x-tex">3.20 - 2.90 = 0.30</annotation></semantics></math> 美元，合计 3.25 美元。或者 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub><mo>=</mo><mn>3.20</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>2.95</mn><mo>−</mo><mn>2.90</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3.25</mn></mrow><annotation encoding="application/x-tex">F_1 + b_2 = 3.20 + (2.95 - 2.90) = 3.25</annotation></semantics></math> 美元。C 忽略了平仓时的基差；A 没算期货盈利。</p>
+<p><strong>4. B。</strong> 实际价格是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">F_1 + b_2</annotation></semantics></math>。基差走强即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>b</mi><mn>2</mn></msub><annotation encoding="application/x-tex">b_2</annotation></semantics></math> 变大：空头套保者卖得更贵，受益；多头套保者买得更贵，受损。D 错在套保锁定的只是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mn>1</mn></msub><annotation encoding="application/x-tex">F_1</annotation></semantics></math>，基差仍然不确定。</p>
+<p><strong>5. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>F</mi></msub><mo>=</mo><mn>2</mn><mo>,</mo><mn>500</mn><mo>×</mo><mn>250</mn><mo>=</mo><mn>625</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">V_F = 2{,}500 \times 250 = 625{,}000</annotation></semantics></math> 美元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>A</mi></msub><mi>/</mi><msub><mi>V</mi><mi>F</mi></msub><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">V_A/V_F = 32</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mn>1.5</mn><mo>×</mo><mn>32</mn><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">N^* = 1.5 \times 32 = 48</annotation></semantics></math> 份，卖出。B 忘了乘贝塔；A 是除以贝塔（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>32</mn><mi>/</mi><mn>1.5</mn><mo>≈</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">32/1.5 \approx 21</annotation></semantics></math>）；D 方向错。</p>
+<p><strong>6. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>2.0</mn><mo>−</mo><mn>1.5</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>32</mn><mo>=</mo><mi>+</mi><mn>16</mn></mrow><annotation encoding="application/x-tex">N = (2.0 - 1.5) \times 32 = +16</annotation></semantics></math>，买入 16 份。C 用了目标贝塔而不是贝塔之差（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.0</mn><mo>×</mo><mn>32</mn><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">2.0 \times 32 = 64</annotation></semantics></math>）；B 方向错：提高贝塔要买入期货。</p>
+<p><strong>7. B。</strong> 套保有效性等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>ρ</mi><mn>2</mn></msup><mo>=</mo><msup><mn>0.7</mn><mn>2</mn></msup><mo>=</mo><mn>49</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\rho^2 = 0.7^2 = 49\%</annotation></semantics></math>。C 是剩余方差的比例；D 把相关系数当成了有效性。</p>
+<p><strong>8. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>A</mi></msub><mo>=</mo><mn>10</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>45</mn><mo>=</mo><mn>450</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">V_A = 10{,}000 \times 45 = 450{,}000</annotation></semantics></math> 美元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>F</mi></msub><mo>=</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>50</mn><mo>=</mo><mn>50</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">V_F = 1{,}000 \times 50 = 50{,}000</annotation></semantics></math> 美元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>*</mo></msup><mo>=</mo><mn>0.9</mn><mo>×</mo><mn>450</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>50</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>8.1</mn></mrow><annotation encoding="application/x-tex">N^* = 0.9 \times 450{,}000/50{,}000 = 8.1</annotation></semantics></math>，取 8 份。B 是不做尾部调整的结果（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.9</mn><mo>×</mo><mn>10</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>1</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">0.9 \times 10{,}000/1{,}000 = 9</annotation></semantics></math>）；C 既没调整也没乘套保比率。</p>
+<p><strong>9. D。</strong> 标的相同且持有到交割日，期货价格收敛到现货价格，基差为零，没有基差风险。A、B、C 正是基差风险的三个来源。</p>
+<p><strong>10. B。</strong> 公司买入期货对冲的方向是对的。油价下跌时期货亏损要逐日用现金补足，供油合同价值上升但盈利要在 5～10 年里逐步实现，现金流严重错配；加上展期亏损，母公司被迫平仓。A 错在两侧盈亏方向相反，并非同时亏损。</p>
+<p><strong>11. C。</strong> 剩余标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msub><mi>σ</mi><mi>S</mi></msub><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mn>0.04</mn><mo>×</mo><msqrt><mn>0.19</mn></msqrt><mo>=</mo><mn>0.0174</mn></mrow><annotation encoding="application/x-tex">= \sigma_S\sqrt{1 - \rho^2} = 0.04 \times \sqrt{0.19} = 0.0174</annotation></semantics></math>。B 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.04</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.81</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">0.04 \times (1 - 0.81)</annotation></semantics></math>，把方差的比例直接乘到了标准差上；A 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.04</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.9</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">0.04 \times (1 - 0.9)</annotation></semantics></math>；D 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.04</mn><mo>×</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">0.04 \times 0.9</annotation></semantics></math>。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp07.html">上一章：FMP 7　期货市场</a><a class="next" href="fmp09.html">下一章：FMP 9　外汇市场</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

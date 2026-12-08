@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 5　样本矩（Sample Moments）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa05.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html" class="current" aria-current="page">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-5-样本矩sample-moments">QA 5　样本矩（Sample Moments）</h1>
+<p>建议用时：3 小时（读讲义 90 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>用样本数据估计均值、方差、标准差，以及偏度和峰度。</li>
+<li>区分总体矩和样本矩，理解估计量（estimator）与估计值（estimate）。</li>
+<li>判断估计量的好坏：无偏性、一致性、BLUE。</li>
+<li>大数定律（LLN）和中心极限定理（CLT）。</li>
+<li>样本中位数和分位数的特点。</li>
+<li>样本协方差、相关系数，以及协偏度和协峰度的概念。</li>
+</ol>
+<p>考试重点是样本方差为什么除以 n−1、均值的标准误、中心极限定理的应用，以及无偏性和一致性的辨析。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：前四章假设分布是已知的。现实中只有一段数据，均值、方差都要靠数据去估计。这一章讲怎样估计，以及估出来的数有多可靠。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>用数据怎样估计均值、方差和更高阶的矩</td>
+<td>第 1、5、8 节</td>
+</tr>
+<tr>
+<td>估出来的均值有多准</td>
+<td>标准误（第 1 节）</td>
+</tr>
+<tr>
+<td>什么样的估计方法算好</td>
+<td>无偏性、一致性、有效性（第 2、3 节）</td>
+</tr>
+<tr>
+<td>数据越来越多时，样本均值会怎样</td>
+<td>大数定律和中心极限定理（第 4 节）</td>
+</tr>
+<tr>
+<td>日度、月度的结果怎样换算成年度</td>
+<td>年化（第 6 节）</td>
+</tr>
+<tr>
+<td>数据里有极端值时用什么</td>
+<td>样本中位数和分位数（第 7 节）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="1-样本均值和样本方差">1. 样本均值和样本方差</h3>
+<p>设样本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>x</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">x_1, \dots, x_n</annotation></semantics></math> 独立同分布，总体均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>、方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>μ</mi><mo accent="true">̂</mo></mover><mo>=</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>x</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\hat{\mu} = \bar{x} = \frac{1}{n}\sum_{i=1}^{n} x_i</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">s^2 = \frac{1}{n-1}\sum_{i=1}^{n}(x_i - \bar{x})^2</annotation></semantics></math></p>
+<p><strong>怎么读这两个公式</strong>：样本均值是把数据加起来除以 n。样本方差是先算每个数据到样本均值的离差，平方后加起来，再除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - 1</annotation></semantics></math>（为什么不除以 n，见第 2 节）。</p>
+<p><strong>小例子</strong>：三个数据 2、4、6。样本均值是 4，离差是 −2、0、2，离差平方和是 8，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mn>8</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">s^2 = 8/2 = 4</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">s = 2</annotation></semantics></math>。</p>
+<p>样本均值本身是随机变量，它的性质是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>μ</mi><mo>,</mo><mspace width="1.0em"></mspace><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>n</mi></mfrac></mrow><annotation encoding="application/x-tex">E[\bar{X}] = \mu,\quad \mathrm{Var}(\bar{X}) = \frac{\sigma^2}{n}</annotation></semantics></math></p>
+<p><strong>均值的标准误（standard error）</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mi>σ</mi><msqrt><mi>n</mi></msqrt></mfrac><mspace width="1.0em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>σ</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 未知时用 </mtext><mspace width="0.333em"></mspace></mrow><mi>s</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 代替</mtext></mrow><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">SE(\bar{X}) = \frac{\sigma}{\sqrt{n}}\quad(\sigma \text{ 未知时用 } s \text{ 代替})</annotation></semantics></math></p>
+<p>标准差描述单个数据的离散程度，标准误描述样本均值这个估计量的精度。样本量扩大到 4 倍，标准误才减半。</p>
+<p><strong>怎么读标准误</strong>：换一批样本，算出来的样本均值会不一样，标准误说的是它通常会偏离真实均值多远。分子是数据本身的离散程度，分母是样本量的平方根。例如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">s = 6\%</annotation></semantics></math>，36 个数据的标准误是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>%</mi><mi>/</mi><msqrt><mn>36</mn></msqrt><mo>=</mo><mn>1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6\%/\sqrt{36} = 1\%</annotation></semantics></math>，144 个数据是 0.5%。公式的推导见“深入理解”第 2 节，标准差和标准误的对比见第 3 节，完整的计算见例 1。</p>
+<h3 id="2-为什么除以-n1">2. 为什么除以 n−1</h3>
+<ul>
+<li>除以 n 的估计量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\hat{\sigma}^2 = \frac{1}{n}\sum(x_i - \bar{x})^2</annotation></semantics></math> 是<strong>有偏</strong>的：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mi>n</mi></mfrac><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E[\hat{\sigma}^2] = \frac{n-1}{n}\sigma^2</annotation></semantics></math>，系统性地低估方差，偏差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">-\sigma^2/n</annotation></semantics></math>。</li>
+<li>原因是用样本均值代替了真实均值，数据离样本均值总是更近，损失了 1 个自由度。</li>
+<li>除以 n−1 的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>s</mi><mn>2</mn></msup><annotation encoding="application/x-tex">s^2</annotation></semantics></math> 是<strong>无偏</strong>的。</li>
+<li>有偏的那个估计量方差更小，且在 n 很大时偏差趋于 0，所以它是有偏但一致的。</li>
+<li>注意：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>s</mi><mn>2</mn></msup><annotation encoding="application/x-tex">s^2</annotation></semantics></math> 无偏，但样本标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> 对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 是有偏的（平方根是非线性变换）。</li>
+</ul>
+<p><strong>最极端的情形</strong>：只有一个数据时，样本均值就是它自己，离差是 0。除以 n 会得出“方差为 0”，但一个数据看不出波动有多大；除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - 1</annotation></semantics></math> 时分母是 0，算不出来，如实反映了这一点。用四个样本逐一验证的例子和严格的推导，见“深入理解”第 4 节。</p>
+<h3 id="3-估计量的性质">3. 估计量的性质</h3>
+<p><strong>它在回答什么</strong>：同一个参数可以有多种估计方法，哪一种更好。估计量的值随样本而变，所以要看的是它在反复抽样时的表现。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>性质</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>无偏性（unbiased）</td>
+<td>估计量的期望等于真实参数：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">E[\hat{\theta}] = \theta</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>一致性（consistent）</td>
+<td>样本量趋于无穷时，估计量收敛到真实参数</td>
+</tr>
+<tr>
+<td>有效性（efficient）</td>
+<td>在无偏估计量中方差最小</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>偏差（bias）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">= E[\hat{\theta}] - \theta</annotation></semantics></math>。</li>
+<li>无偏和一致是两回事：无偏是任意样本量下“平均来说没有偏”，一致是大样本下“越来越准”。</li>
+<li><strong>BLUE</strong>（best linear unbiased estimator，最优线性无偏估计量）：在所有线性无偏估计量中方差最小。对独立同分布数据，样本均值是总体均值的 BLUE。</li>
+</ul>
+<p><strong>小例子</strong>：手里有 100 个数据，一种做法是用全部数据算均值，另一种是只用前 50 个。两者都无偏，方差分别是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>100</mn></mrow><annotation encoding="application/x-tex">\sigma^2/100</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>50</mn></mrow><annotation encoding="application/x-tex">\sigma^2/50</annotation></semantics></math>，前者的波动更小，更有效。有偏的估计量有时反而更好，以及无偏和一致的四种组合，见“深入理解”第 5 节。</p>
+<h3 id="4-大数定律和中心极限定理">4. 大数定律和中心极限定理</h3>
+<p><strong>它在回答什么</strong>：样本均值本身是随机的。这两个定理说明数据增多时它会怎样：大数定律说它会靠近真实均值，中心极限定理说它在真实均值周围怎样分布。</p>
+<p><strong>大数定律（LLN）</strong>：独立同分布且均值存在时，样本均值随样本量增大收敛到总体均值。它保证了样本均值的一致性。</p>
+<p><strong>中心极限定理（CLT）</strong>：独立同分布且方差有限时，无论总体是什么分布，样本量足够大时样本均值近似服从正态分布：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>≈</mo><mi>N</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>μ</mi><mo>,</mo><mspace width="0.222em"></mspace><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>n</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="1.0em"></mspace><mfrac><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>−</mo><mi>μ</mi></mrow><mrow><mi>σ</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow></mfrac><mo>≈</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\bar{X} \approx N\!\left(\mu,\ \frac{\sigma^2}{n}\right),\quad \frac{\bar{X} - \mu}{\sigma/\sqrt{n}} \approx N(0, 1)</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：样本均值的分布以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 为中心，标准差就是第 1 节的标准误 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma/\sqrt{n}</annotation></semantics></math>。第二个式子是把样本均值标准化，之后就可以查标准正态分布表。</p>
+<p><strong>小例子</strong>：一颗骰子的点数是均匀分布，均值 3.5，标准差 1.71，和正态分布毫不相像。掷 100 颗取平均，标准误是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.71</mn><mi>/</mi><msqrt><mn>100</mn></msqrt><mo>=</mo><mn>0.171</mn></mrow><annotation encoding="application/x-tex">1.71/\sqrt{100} = 0.171</annotation></semantics></math>，平均点数大约有 95% 的可能落在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.5</mn><mo>±</mo><mn>1.96</mn><mo>×</mo><mn>0.171</mn></mrow><annotation encoding="application/x-tex">3.5 \pm 1.96 \times 0.171</annotation></semantics></math>，即 3.17～3.83 之间。</p>
+<ul>
+<li>LLN 说的是“收敛到哪里”，CLT 说的是“收敛过程中的分布形状”。</li>
+<li>CLT 不要求总体是正态分布，这是它的价值所在；一般认为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">n \ge 30</annotation></semantics></math> 近似效果就不错，总体越偏、尾部越厚，需要的样本量越大。</li>
+<li>CLT 是下一章假设检验和置信区间的理论基础。</li>
+</ul>
+<p>贷款损失的算例和近似的精度，见“深入理解”第 6 节；标准的计算题见例 2。</p>
+<h3 id="5-样本偏度和峰度">5. 样本偏度和峰度</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mtext mathvariant="normal">skew</mtext><mo accent="true">̂</mo></mover><mo>=</mo><mfrac><mrow><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>3</mn></msup></mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>3</mn></msup></mfrac><mo>,</mo><mspace width="1.0em"></mspace><mover><mtext mathvariant="normal">kurt</mtext><mo accent="true">̂</mo></mover><mo>=</mo><mfrac><mrow><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>4</mn></msup></mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>4</mn></msup></mfrac></mrow><annotation encoding="application/x-tex">\widehat{\text{skew}} = \frac{\frac{1}{n}\sum(x_i - \bar{x})^3}{\hat{\sigma}^3},\quad \widehat{\text{kurt}} = \frac{\frac{1}{n}\sum(x_i - \bar{x})^4}{\hat{\sigma}^4}</annotation></semantics></math></p>
+<p><strong>怎么读这两个公式</strong>：它们和 <a href="qa02.html">QA 2</a> 里偏度、峰度的定义相同，只是把期望换成了样本平均。分子是离差三次方（四次方）的平均，分母里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>σ</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat{\sigma}</annotation></semantics></math> 是第 2 节那个除以 n 的方差估计量的平方根。</p>
+<p>高阶矩对极端值非常敏感，估计误差大，需要较多数据才可靠。</p>
+<p>一个极端值能把偏度和峰度改变多少，见“深入理解”第 9 节。</p>
+<h3 id="6-收益率的年化">6. 收益率的年化</h3>
+<p>假设收益率独立同分布：</p>
+<ul>
+<li>均值按时间线性缩放：年化均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>12</mn><mo>×</mo></mrow><annotation encoding="application/x-tex">= 12 \times</annotation></semantics></math> 月均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>252</mn><mo>×</mo></mrow><annotation encoding="application/x-tex">= 252 \times</annotation></semantics></math> 日均值。</li>
+<li>标准差按时间的平方根缩放：年化波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msqrt><mn>12</mn></msqrt><mo>×</mo></mrow><annotation encoding="application/x-tex">= \sqrt{12} \times</annotation></semantics></math> 月波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msqrt><mn>252</mn></msqrt><mo>×</mo></mrow><annotation encoding="application/x-tex">= \sqrt{252} \times</annotation></semantics></math> 日波动率。</li>
+</ul>
+<p><strong>为什么两者的缩放不同</strong>：一年的收益率是 12 个月收益率之和。均值逐月累加，是 12 倍；各月的波动有正有负，相加时抵消一部分，标准差只是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>12</mn></msqrt><annotation encoding="application/x-tex">\sqrt{12}</annotation></semantics></math> 倍，这就是 <a href="qa04.html">QA 4</a> 的平方根法则。</p>
+<p><strong>小例子</strong>：月均收益率 1%，月波动率 5%。年化均值是 12%，年化波动率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>%</mi><mo>×</mo><msqrt><mn>12</mn></msqrt><mo>=</mo><mn>17.3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">5\% \times \sqrt{12} = 17.3\%</annotation></semantics></math>。夏普比率怎样年化，见“深入理解”第 8 节。</p>
+<h3 id="7-样本中位数和分位数">7. 样本中位数和分位数</h3>
+<ul>
+<li>中位数：数据排序后，n 为奇数取中间一个，n 为偶数取中间两个的平均。</li>
+<li>优点：对极端值稳健（robust），一个异常值可以把均值拉得很远，但基本不影响中位数。</li>
+<li>分位数和四分位距（IQR）同样稳健，适合描述厚尾数据。</li>
+</ul>
+<p><strong>小例子</strong>：五个数据 1、2、3、4、100。均值是 22，五个数据里有四个远小于它；中位数是 3，最后一个数是 100 还是 1000 都不影响它。用收益率数据做的对比见“深入理解”第 9 节。</p>
+<h3 id="8-两个变量的样本矩">8. 两个变量的样本矩</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mrow><mi>X</mi><mi>Y</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="1.0em"></mspace><msub><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mrow><mi>X</mi><mi>Y</mi></mrow></msub><mo>=</mo><mfrac><msub><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mrow><mi>X</mi><mi>Y</mi></mrow></msub><mrow><msub><mi>s</mi><mi>X</mi></msub><mspace width="0.167em"></mspace><msub><mi>s</mi><mi>Y</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">\hat{\sigma}_{XY} = \frac{1}{n-1}\sum(x_i - \bar{x})(y_i - \bar{y}),\quad \hat{\rho}_{XY} = \frac{\hat{\sigma}_{XY}}{s_X\,s_Y}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：样本协方差和样本方差的形式相同，把“离差的平方”换成“两个变量离差的乘积”，同样除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - 1</annotation></semantics></math>。</p>
+<p><strong>小例子</strong>：x 是 1、2、3，y 是 2、1、6，均值分别是 2 和 3。离差乘积之和是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>0</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>1</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">(-1)(-1) + 0 \times (-2) + 1 \times 3 = 4</annotation></semantics></math>，样本协方差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">4/2 = 2</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>X</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">s_X = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>Y</mi></msub><mo>=</mo><msqrt><mn>7</mn></msqrt><mo>=</mo><mn>2.65</mn></mrow><annotation encoding="application/x-tex">s_Y = \sqrt{7} = 2.65</annotation></semantics></math>，样本相关系数是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>/</mi><mn>2.65</mn><mo>=</mo><mn>0.76</mn></mrow><annotation encoding="application/x-tex">2/2.65 = 0.76</annotation></semantics></math>。</p>
+<ul>
+<li><strong>协偏度（coskewness）</strong> 和 <strong>协峰度（cokurtosis）</strong> 是偏度和峰度向多变量的推广，衡量一个变量的极端值是否与另一个变量的波动或极端值同时出现。</li>
+<li>风险含义：相关系数相同的两对资产，尾部一起大跌的程度可能很不一样，协偏度和协峰度能捕捉这种差别。</li>
+</ul>
+<p><strong>怎样理解协偏度和协峰度</strong>：相关系数概括的是两个变量在全部数据上一起变动的平均程度。风险管理更关心坏的时候：一个资产大跌时，另一个是否也在大跌。协偏度和协峰度用三次方、四次方把这些极端的时刻放大来看。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-总体和样本前四章与这一章的区别">1. 总体和样本：前四章与这一章的区别</h3>
+<p>前四章假设我们知道分布：违约概率就是 2%，收益率的标准差就是 20%。现实中这些数字没人知道，只能拿一段历史数据去估计。</p>
+<ul>
+<li><strong>总体</strong>（population）：我们关心的那个真实分布，参数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 是固定但未知的数。</li>
+<li><strong>样本</strong>（sample）：手里的 n 个观测值。</li>
+<li><strong>估计量</strong>（estimator）：一个计算规则，如“把样本加起来除以 n”。</li>
+<li><strong>估计值</strong>（estimate）：把具体数据代入规则后得到的数。</li>
+</ul>
+<p>关键的一点：换一批样本，估计值就会变。所以估计量本身是随机变量，有自己的均值和方差。评价一个估计量好不好，就是看它的分布：中心是否对准真实参数（无偏性），散布是否够窄（有效性），样本增大时是否收拢到真实参数（一致性）。</p>
+<h3 id="2-样本均值方差的推导">2. 样本均值方差的推导</h3>
+<p>各观测值独立，方差都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><msub><mi>X</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><msup><mi>n</mi><mn>2</mn></msup></mfrac><mo>∑</mo><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>1</mn><msup><mi>n</mi><mn>2</mn></msup></mfrac><mo>×</mo><mi>n</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>n</mi></mfrac></mrow><annotation encoding="application/x-tex">\mathrm{Var}(\bar{X}) = \mathrm{Var}\!\left(\frac{1}{n}\sum X_i\right) = \frac{1}{n^2}\sum \mathrm{Var}(X_i) = \frac{1}{n^2} \times n\sigma^2 = \frac{\sigma^2}{n}</annotation></semantics></math></p>
+<p>开方就是标准误 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma/\sqrt{n}</annotation></semantics></math>。推导中用到了独立性：如果观测值之间正相关，求和时还要加上协方差项，真实的标准误会比 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma/\sqrt{n}</annotation></semantics></math> 大。</p>
+<p><strong>用数字看相关性的影响</strong>：设任意两个观测值的相关系数都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>。求和时除了 n 个方差项，还有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">n(n-1)</annotation></semantics></math> 个协方差项，每个是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\rho\sigma^2</annotation></semantics></math>（与 <a href="qa04.html">QA 4</a> 里等权重组合的方差是同一个算法）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>1</mn><msup><mi>n</mi><mn>2</mn></msup></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>+</mo><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>ρ</mi><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>n</mi></mfrac><mspace width="0.167em"></mspace><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>ρ</mi><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\mathrm{Var}(\bar{X}) = \frac{1}{n^2}\left[n\sigma^2 + n(n-1)\rho\sigma^2\right] = \frac{\sigma^2}{n}\,\big[1 + (n-1)\rho\big]</annotation></semantics></math></p>
+<p>取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">n = 100</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">\rho = 0.1</annotation></semantics></math>：方括号里是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>99</mn><mo>×</mo><mn>0.1</mn><mo>=</mo><mn>10.9</mn></mrow><annotation encoding="application/x-tex">1 + 99 \times 0.1 = 10.9</annotation></semantics></math>，标准误是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma/\sqrt{n}</annotation></semantics></math> 的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>10.9</mn></msqrt><mo>=</mo><mn>3.3</mn></mrow><annotation encoding="application/x-tex">\sqrt{10.9} = 3.3</annotation></semantics></math> 倍。换个说法，这 100 个相关的观测值只相当于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mi>/</mi><mn>10.9</mn><mo>≈</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">100/10.9 \approx 9</annotation></semantics></math> 个独立的观测值。</p>
+<p>行情数据里这一点很常见：相邻快照的成交量、价差、波动水平都高度相关，一天 4800 笔快照提供的独立信息远没有 4800 份。直接套 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma/\sqrt{n}</annotation></semantics></math> 会把估计的精度说得过高。</p>
+<h3 id="3-标准差和标准误的区别">3. 标准差和标准误的区别</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>标准差</th>
+<th>标准误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>描述的对象</td>
+<td>单个观测值</td>
+<td>估计量（如样本均值）</td>
+</tr>
+<tr>
+<td>回答的问题</td>
+<td>数据本身有多分散</td>
+<td>估计得有多准</td>
+</tr>
+<tr>
+<td>样本量增大时</td>
+<td>基本不变</td>
+<td>按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">1/\sqrt{n}</annotation></semantics></math> 缩小</td>
+</tr>
+</tbody>
+</table></div>
+<p>月收益率的标准差是 5%，说的是任何一个月的收益可能偏离均值 5% 左右。60 个月的平均收益率的标准误是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>%</mi><mi>/</mi><msqrt><mn>60</mn></msqrt><mo>=</mo><mn>0.65</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">5\%/\sqrt{60} = 0.65\%</annotation></semantics></math>，说的是这个平均值作为“真实平均收益”的估计，误差在 0.65% 左右。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="标准误随样本量按 1 除以根号 n 下降" data-plot="58,616,46,296,1,240" data-x="样本量|0|" data-y="2|%">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0%</text>
+<line class="fg-grid" x1="58" y1="247.9" x2="616" y2="247.9"/>
+<text class="fg-tick" x="50" y="251.9" text-anchor="end">1%</text>
+<line class="fg-grid" x1="58" y1="199.8" x2="616" y2="199.8"/>
+<text class="fg-tick" x="50" y="203.8" text-anchor="end">2%</text>
+<line class="fg-grid" x1="58" y1="151.8" x2="616" y2="151.8"/>
+<text class="fg-tick" x="50" y="155.8" text-anchor="end">3%</text>
+<line class="fg-grid" x1="58" y1="103.7" x2="616" y2="103.7"/>
+<text class="fg-tick" x="50" y="107.7" text-anchor="end">4%</text>
+<line class="fg-grid" x1="58" y1="55.6" x2="616" y2="55.6"/>
+<text class="fg-tick" x="50" y="59.6" text-anchor="end">5%</text>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">1</text>
+<line class="fg-axis" x1="195.7" y1="296" x2="195.7" y2="300"/>
+<text class="fg-tick" x="195.7" y="314" text-anchor="middle">60</text>
+<line class="fg-axis" x1="335.8" y1="296" x2="335.8" y2="300"/>
+<text class="fg-tick" x="335.8" y="314" text-anchor="middle">120</text>
+<line class="fg-axis" x1="475.9" y1="296" x2="475.9" y2="300"/>
+<text class="fg-tick" x="475.9" y="314" text-anchor="middle">180</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">240</text>
+<path class="fg-line fg-s1" d="M58.0,55.6 L60.3,126.0 L62.7,157.2 L65.0,175.8 L67.3,188.5 L69.7,197.9 L72.0,205.1 L74.3,211.0 L76.7,215.9 L79.0,220.0 L81.3,223.5 L83.7,226.6 L86.0,229.3 L88.4,231.8 L90.7,233.9 L93.0,235.9 L95.4,237.7 L97.7,239.3 L100.0,240.9 L102.4,242.2 L104.7,243.5 L107.0,244.7 L109.4,245.9 L111.7,246.9 L114.0,247.9 L116.4,248.9 L118.7,249.7 L121.0,250.6 L123.4,251.4 L125.7,252.1 L128.0,252.8 L130.4,253.5 L132.7,254.2 L135.0,254.8 L137.4,255.4 L139.7,255.9 L142.1,256.5 L144.4,257.0 L146.7,257.5 L149.1,258.0 L151.4,258.5 L153.7,258.9 L156.1,259.3 L158.4,259.8 L160.7,260.2 L163.1,260.6 L165.4,260.9 L167.7,261.3 L170.1,261.7 L172.4,262.0 L174.7,262.3 L177.1,262.7 L179.4,263.0 L181.7,263.3 L184.1,263.6 L186.4,263.9 L188.7,264.2 L191.1,264.4 L193.4,264.7 L195.7,265.0 L198.1,265.2 L200.4,265.5 L202.8,265.7 L205.1,266.0 L207.4,266.2 L209.8,266.4 L212.1,266.6 L214.4,266.8 L216.8,267.1 L219.1,267.3 L221.4,267.5 L223.8,267.7 L226.1,267.9 L228.4,268.1 L230.8,268.2 L233.1,268.4 L235.4,268.6 L237.8,268.8 L240.1,269.0 L242.4,269.1 L244.8,269.3 L247.1,269.5 L249.4,269.6 L251.8,269.8 L254.1,269.9 L256.5,270.1 L258.8,270.2 L261.1,270.4 L263.5,270.5 L265.8,270.7 L268.1,270.8 L270.5,270.9 L272.8,271.1 L275.1,271.2 L277.5,271.3 L279.8,271.5 L282.1,271.6 L284.5,271.7 L286.8,271.8 L289.1,272.0 L291.5,272.1 L293.8,272.2 L296.1,272.3 L298.5,272.4 L300.8,272.5 L303.1,272.7 L305.5,272.8 L307.8,272.9 L310.2,273.0 L312.5,273.1 L314.8,273.2 L317.2,273.3 L319.5,273.4 L321.8,273.5 L324.2,273.6 L326.5,273.7 L328.8,273.8 L331.2,273.9 L333.5,274.0 L335.8,274.1 L338.2,274.1 L340.5,274.2 L342.8,274.3 L345.2,274.4 L347.5,274.5 L349.8,274.6 L352.2,274.7 L354.5,274.8 L356.8,274.8 L359.2,274.9 L361.5,275.0 L363.8,275.1 L366.2,275.2 L368.5,275.2 L370.9,275.3 L373.2,275.4 L375.5,275.5 L377.9,275.5 L380.2,275.6 L382.5,275.7 L384.9,275.8 L387.2,275.8 L389.5,275.9 L391.9,276.0 L394.2,276.0 L396.5,276.1 L398.9,276.2 L401.2,276.2 L403.5,276.3 L405.9,276.4 L408.2,276.4 L410.5,276.5 L412.9,276.6 L415.2,276.6 L417.5,276.7 L419.9,276.8 L422.2,276.8 L424.6,276.9 L426.9,276.9 L429.2,277.0 L431.6,277.1 L433.9,277.1 L436.2,277.2 L438.6,277.2 L440.9,277.3 L443.2,277.3 L445.6,277.4 L447.9,277.5 L450.2,277.5 L452.6,277.6 L454.9,277.6 L457.2,277.7 L459.6,277.7 L461.9,277.8 L464.2,277.8 L466.6,277.9 L468.9,277.9 L471.2,278.0 L473.6,278.0 L475.9,278.1 L478.3,278.1 L480.6,278.2 L482.9,278.2 L485.3,278.3 L487.6,278.3 L489.9,278.4 L492.3,278.4 L494.6,278.5 L496.9,278.5 L499.3,278.6 L501.6,278.6 L503.9,278.7 L506.3,278.7 L508.6,278.7 L510.9,278.8 L513.3,278.8 L515.6,278.9 L517.9,278.9 L520.3,279.0 L522.6,279.0 L524.9,279.0 L527.3,279.1 L529.6,279.1 L531.9,279.2 L534.3,279.2 L536.6,279.3 L539.0,279.3 L541.3,279.3 L543.6,279.4 L546.0,279.4 L548.3,279.5 L550.6,279.5 L553.0,279.5 L555.3,279.6 L557.6,279.6 L560.0,279.6 L562.3,279.7 L564.6,279.7 L567.0,279.8 L569.3,279.8 L571.6,279.8 L574.0,279.9 L576.3,279.9 L578.6,279.9 L581.0,280.0 L583.3,280.0 L585.6,280.0 L588.0,280.1 L590.3,280.1 L592.7,280.1 L595.0,280.2 L597.3,280.2 L599.7,280.3 L602.0,280.3 L604.3,280.3 L606.7,280.4 L609.0,280.4 L611.3,280.4 L613.7,280.5 L616.0,280.5" data-name="标准误 5%/√n" data-v="5.00,3.54,2.89,2.50,2.24,2.04,1.89,1.77,1.67,1.58,1.51,1.44,1.39,1.34,1.29,1.25,1.21,1.18,1.15,1.12,1.09,1.07,1.04,1.02,1.00,0.98,0.96,0.94,0.93,0.91,0.90,0.88,0.87,0.86,0.85,0.83,0.82,0.81,0.80,0.79,0.78,0.77,0.76,0.75,0.75,0.74,0.73,0.72,0.71,0.71,0.70,0.69,0.69,0.68,0.67,0.67,0.66,0.66,0.65,0.65,0.64,0.64,0.63,0.62,0.62,0.62,0.61,0.61,0.60,0.60,0.59,0.59,0.59,0.58,0.58,0.57,0.57,0.57,0.56,0.56,0.56,0.55,0.55,0.55,0.54,0.54,0.54,0.53,0.53,0.53,0.52,0.52,0.52,0.52,0.51,0.51,0.51,0.51,0.50,0.50,0.50,0.50,0.49,0.49,0.49,0.49,0.48,0.48,0.48,0.48,0.47,0.47,0.47,0.47,0.47,0.46,0.46,0.46,0.46,0.46,0.45,0.45,0.45,0.45,0.45,0.45,0.44,0.44,0.44,0.44,0.44,0.44,0.43,0.43,0.43,0.43,0.43,0.43,0.42,0.42,0.42,0.42,0.42,0.42,0.42,0.41,0.41,0.41,0.41,0.41,0.41,0.41,0.40,0.40,0.40,0.40,0.40,0.40,0.40,0.40,0.39,0.39,0.39,0.39,0.39,0.39,0.39,0.39,0.38,0.38,0.38,0.38,0.38,0.38,0.38,0.38,0.38,0.37,0.37,0.37,0.37,0.37,0.37,0.37,0.37,0.37,0.37,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.36,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.34,0.34,0.34,0.34,0.34,0.34,0.34,0.34,0.34,0.34,0.34,0.34,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.33,0.32,0.32,0.32,0.32"/>
+<circle class="fg-dot fg-f1" cx="195.7" cy="265.0" r="5"><title>60 个月：0.65%</title></circle>
+<text class="fg-lab" x="203.7" y="255.0" text-anchor="start">60 个月：0.65%</text>
+<circle class="fg-dot fg-f1" cx="616.0" cy="280.5" r="5"><title>240 个月：0.32%</title></circle>
+<text class="fg-lab" x="608.0" y="268.5" text-anchor="end">240 个月：0.32%</text>
+<text class="fg-lab" x="125.7" y="94.1" text-anchor="start">样本量变成 4 倍，标准误才减半</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">样本量 n（月数）</text>
+<text class="fg-tick" x="8" y="34">平均收益率的标准误</text>
+</svg>
+<figcaption>图 1　月收益率标准差为 5% 时，平均收益率的标准误随样本量的变化。把鼠标移到图上可以读数。</figcaption>
+</figure>
+<p>图 1 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">1/\sqrt{n}</annotation></semantics></math> 的形状：开始降得很快，后面越来越平。60 个月时标准误是 0.65%，要减半到 0.32% 得有 240 个月，也就是 20 年的数据。想靠“多攒数据”把均值估准，代价非常高。</p>
+<h3 id="4-用一个小例子看清为什么除以-n1">4. 用一个小例子看清为什么除以 n−1</h3>
+<p>总体只有两个取值：0 和 2，各占一半。真实均值是 1，真实方差是 1。</p>
+<p>每次抽两个观测值，共四种等可能的样本：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>样本</th>
+<th>样本均值</th>
+<th>离差平方和</th>
+<th>除以 n</th>
+<th>除以 n−1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(0, 0)</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>(0, 2)</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+</tr>
+<tr>
+<td>(2, 0)</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+</tr>
+<tr>
+<td>(2, 2)</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>平均</td>
+<td>1</td>
+<td></td>
+<td>0.5</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p>除以 n 的估计量平均只有 0.5，是真实方差的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>n</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">(n-1)/n = 1/2</annotation></semantics></math>；除以 n−1 的估计量平均正好是 1。</p>
+<p>原因在第一行和第四行：两个观测值恰好相同，样本均值跟着数据跑到了 0 或 2，离差平方和成了 0，而它们离真实均值 1 的距离其实并不是 0。样本均值总是比真实均值更贴近数据，所以离差平方和系统性地偏小，除以 n−1 正好补偿这一点。</p>
+<p><strong>为什么补偿的幅度恰好是 n−1</strong>：把每个观测值到真实均值的距离拆成两段，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mi>μ</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">x_i - \mu = (x_i - \bar{x}) + (\bar{x} - \mu)</annotation></semantics></math>。两边平方再对 i 求和，交叉项因为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sum(x_i - \bar{x}) = 0</annotation></semantics></math> 而消失：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mi>μ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>−</mo><mi>μ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\sum(x_i - \mu)^2 = \sum(x_i - \bar{x})^2 + n(\bar{x} - \mu)^2</annotation></semantics></math></p>
+<p>两边取期望。左边是 n 个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>，即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">n\sigma^2</annotation></semantics></math>；右边第二项是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>n</mi><mo>×</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi><mo>=</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">n\,\mathrm{Var}(\bar{X}) = n \times \sigma^2/n = \sigma^2</annotation></semantics></math>。所以</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">[</mo><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mi>n</mi><msup><mi>σ</mi><mn>2</mn></msup><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E\!\left[\sum(x_i - \bar{x})^2\right] = n\sigma^2 - \sigma^2 = (n-1)\sigma^2</annotation></semantics></math></p>
+<p>离差平方和的期望是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(n-1)\sigma^2</annotation></semantics></math>，除以 n−1 才正好得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>。少掉的那一份 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>，就是样本均值自己围绕真实均值波动所占去的。上面的小例子里，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n = 2</annotation></semantics></math>，离差平方和的平均是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>4</mn><mo>=</mo><mn>1</mn><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">(0 + 2 + 2 + 0)/4 = 1 = (2 - 1) \times 1</annotation></semantics></math>，与公式一致。</p>
+<p><strong>用同一个例子看为什么 s 是有偏的</strong>：四个样本的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>s</mi><mn>2</mn></msup><annotation encoding="application/x-tex">s^2</annotation></semantics></math> 是 0、2、2、0，平均为 1，无偏。开方后 s 是 0、1.414、1.414、0，平均只有 0.707，小于真实标准差 1。平方根是凹函数，按 <a href="qa02.html">QA 2</a> 的詹森不等式，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>s</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">[</mo><msqrt><msup><mi>s</mi><mn>2</mn></msup></msqrt><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">]</mo><mo>≤</mo><msqrt><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>s</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo></mrow></msqrt><mo>=</mo><mi>σ</mi></mrow><annotation encoding="application/x-tex">E[s] = E\big[\sqrt{s^2}\big] \le \sqrt{E[s^2]} = \sigma</annotation></semantics></math>，所以 s 平均来说偏小。样本量大时这个偏差很小，实务中照常用 s。</p>
+<h3 id="5-均方误差偏差和方差的总账">5. 均方误差：偏差和方差的总账</h3>
+<p>无偏的估计量不一定最好。衡量估计量整体好坏的指标是均方误差（mean squared error，MSE）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo>−</mo><mi>θ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><msup><mtext mathvariant="normal">偏差</mtext><mn>2</mn></msup><mo>+</mo><mtext mathvariant="normal">方差</mtext></mrow><annotation encoding="application/x-tex">MSE(\hat{\theta}) = E[(\hat{\theta} - \theta)^2] = \text{偏差}^2 + \text{方差}</annotation></semantics></math></p>
+<p>算例：估计量 A 无偏，方差为 4；估计量 B 的偏差为 1，方差为 2。</p>
+<ul>
+<li>A 的 MSE <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">= 0 + 4 = 4</annotation></semantics></math></li>
+<li>B 的 MSE <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">= 1 + 2 = 3</annotation></semantics></math></li>
+</ul>
+<p>按均方误差，有偏的 B 反而更好。接受一点偏差来换取方差的明显下降，这个思路叫偏差—方差权衡，在 QA 9 的模型选择和 QA 15 的正则化里还会出现。</p>
+<p><strong>为什么 MSE 正好等于偏差的平方加方差</strong>：这和 <a href="qa02.html">QA 2</a> 里 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E[X^2] = \mathrm{Var}(X) + (E[X])^2</annotation></semantics></math> 是同一个公式。把估计误差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo>−</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">\hat{\theta} - \theta</annotation></semantics></math> 看成一个随机变量：它的均值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">E[\hat{\theta}] - \theta</annotation></semantics></math>，也就是偏差；它的方差等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>θ</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat{\theta}</annotation></semantics></math> 的方差（减去常数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> 不改变方差）。“平方的期望等于方差加均值的平方”，套上去就是 MSE = 方差 + 偏差²。可以把估计想成打靶：偏差是弹着点的中心离靶心有多远，方差是弹着点散得有多开，MSE 是每一枪到靶心的平均平方距离，两种误差都算在里面。</p>
+<p><strong>无偏和一致的四种组合</strong>：设数据独立同分布，要估计的是总体均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 或方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>估计量</th>
+<th>无偏</th>
+<th>一致</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>样本均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>x</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar{x}</annotation></semantics></math></td>
+<td>是</td>
+<td>是</td>
+<td>期望是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>，方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\sigma^2/n</annotation></semantics></math> 趋于 0</td>
+</tr>
+<tr>
+<td>除以 n 的方差估计量</td>
+<td>否</td>
+<td>是</td>
+<td>偏差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">-\sigma^2/n</annotation></semantics></math> 随 n 增大而消失</td>
+</tr>
+<tr>
+<td>只用第一个观测值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mn>1</mn></msub><annotation encoding="application/x-tex">x_1</annotation></semantics></math> 估计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math></td>
+<td>是</td>
+<td>否</td>
+<td>期望是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>，但方差始终是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>，数据再多也不会变准</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\bar{x} + 1</annotation></semantics></math></td>
+<td>否</td>
+<td>否</td>
+<td>偏差恒为 1，不随 n 消失</td>
+</tr>
+</tbody>
+</table></div>
+<p>无偏说的是“中心对不对”，一致说的是“数据足够多时能不能收拢到真值”。一个估计量只要偏差和方差都随 n 趋于 0，就是一致的。</p>
+<h3 id="6-中心极限定理为什么重要">6. 中心极限定理为什么重要</h3>
+<p>单笔贷款的损失分布极不对称：绝大多数时候是 0，偶尔是一大笔。但把很多笔独立贷款的损失平均起来，平均损失的分布就接近正态了。</p>
+<p>算例：每笔贷款违约概率 2%，违约时损失 100，不违约时损失 0。</p>
+<ul>
+<li>单笔损失的均值：2</li>
+<li>单笔损失的方差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>100</mn><mn>2</mn></msup><mo>×</mo><mn>0.02</mn><mo>×</mo><mn>0.98</mn><mo>=</mo><mn>196</mn></mrow><annotation encoding="application/x-tex">100^2 \times 0.02 \times 0.98 = 196</annotation></semantics></math>，标准差 14</li>
+<li>400 笔独立贷款的平均损失：均值 2，标准误 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>14</mn><mi>/</mi><msqrt><mn>400</mn></msqrt><mo>=</mo><mn>0.7</mn></mrow><annotation encoding="application/x-tex">14/\sqrt{400} = 0.7</annotation></semantics></math></li>
+<li>平均损失超过 3.4 的概率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mo stretchy="false" form="prefix">(</mo><mn>3.4</mn><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.7</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2.28</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(Z &gt; (3.4 - 2)/0.7) = P(Z &gt; 2) = 2.28\%</annotation></semantics></math></li>
+</ul>
+<p>单笔损失的分布和正态分布毫无相似之处，但 400 笔的平均值可以放心地用正态分布来算。这就是为什么假设检验、置信区间这些工具可以用在各种不同分布的数据上。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="400 笔贷款平均损失的精确分布与正态近似" data-plot="58,616,46,296,0,5.5" data-x="平均损失|2|" data-y="4|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0.00</text>
+<line class="fg-grid" x1="58" y1="233.5" x2="616" y2="233.5"/>
+<text class="fg-tick" x="50" y="237.5" text-anchor="end">0.04</text>
+<line class="fg-grid" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<text class="fg-tick" x="50" y="175.0" text-anchor="end">0.08</text>
+<line class="fg-grid" x1="58" y1="108.5" x2="616" y2="108.5"/>
+<text class="fg-tick" x="50" y="112.5" text-anchor="end">0.12</text>
+<line class="fg-grid" x1="58" y1="46.0" x2="616" y2="46.0"/>
+<text class="fg-tick" x="50" y="50.0" text-anchor="end">0.16</text>
+<rect class="fg-bar fg-f1" x="47.9" y="295.5" width="20.3" height="0.5" rx="2"><title>0：0.0003</title></rect>
+<rect class="fg-bar fg-f1" x="73.2" y="292.1" width="20.3" height="3.9" rx="2"><title>0.25：0.0025</title></rect>
+<rect class="fg-bar fg-f1" x="98.6" y="279.9" width="20.3" height="16.1" rx="2"><title>0.5：0.0103</title></rect>
+<rect class="fg-bar fg-f1" x="123.9" y="252.5" width="20.3" height="43.5" rx="2"><title>0.75：0.0278</title></rect>
+<rect class="fg-bar fg-f1" x="149.3" y="207.9" width="20.3" height="88.1" rx="2"><title>1：0.0564</title></rect>
+<rect class="fg-bar fg-f1" x="174.7" y="153.6" width="20.3" height="142.4" rx="2"><title>1.25：0.0911</title></rect>
+<rect class="fg-bar fg-f1" x="200.0" y="104.7" width="20.3" height="191.3" rx="2"><title>1.5：0.1224</title></rect>
+<rect class="fg-bar fg-f1" x="225.4" y="76.2" width="20.3" height="219.8" rx="2"><title>1.75：0.1406</title></rect>
+<rect class="fg-bar fg-f1" x="250.8" y="75.7" width="20.3" height="220.3" rx="2"><title>2：0.1410</title></rect>
+<rect class="fg-bar fg-f1" x="276.1" y="100.2" width="20.3" height="195.8" rx="2"><title>2.25：0.1253</title></rect>
+<rect class="fg-bar fg-f1" x="301.5" y="139.7" width="20.3" height="156.3" rx="2"><title>2.5：0.1000</title></rect>
+<rect class="fg-bar fg-f1" x="326.9" y="182.9" width="20.3" height="113.1" rx="2"><title>2.75：0.0724</title></rect>
+<rect class="fg-bar fg-f1" x="352.2" y="221.2" width="20.3" height="74.8" rx="2"><title>3：0.0479</title></rect>
+<rect class="fg-bar fg-f1" x="377.6" y="250.4" width="20.3" height="45.6" rx="2"><title>3.25：0.0292</title></rect>
+<rect class="fg-bar fg-f1" x="402.9" y="270.3" width="20.3" height="25.7" rx="2"><title>3.5：0.0165</title></rect>
+<rect class="fg-bar fg-f1" x="428.3" y="282.5" width="20.3" height="13.5" rx="2"><title>3.75：0.0086</title></rect>
+<rect class="fg-bar fg-f1" x="453.7" y="289.4" width="20.3" height="6.6" rx="2"><title>4：0.0042</title></rect>
+<rect class="fg-bar fg-f1" x="479.0" y="292.9" width="20.3" height="3.1" rx="2"><title>4.25：0.0020</title></rect>
+<rect class="fg-bar fg-f1" x="504.4" y="294.7" width="20.3" height="1.3" rx="2"><title>4.5：0.0008</title></rect>
+<rect class="fg-bar fg-f1" x="529.8" y="295.5" width="20.3" height="0.5" rx="2"><title>4.75：0.0003</title></rect>
+<rect class="fg-bar fg-f1" x="555.1" y="295.8" width="20.3" height="0.2" rx="2"><title>5：0.0001</title></rect>
+<rect class="fg-bar fg-f1" x="580.5" y="295.9" width="20.3" height="0.1" rx="2"><title>5.25：0.0001</title></rect>
+<path class="fg-tail fg-f2" d="M402.9,296.0 L402.9,265.9 L404.7,267.3 L406.5,268.8 L408.3,270.1 L410.0,271.5 L411.8,272.7 L413.6,273.9 L415.4,275.1 L417.1,276.2 L418.9,277.3 L420.7,278.3 L422.5,279.3 L424.3,280.2 L426.0,281.1 L427.8,281.9 L429.6,282.7 L431.4,283.5 L433.1,284.2 L434.9,284.9 L436.7,285.6 L438.5,286.2 L440.2,286.8 L442.0,287.4 L443.8,287.9 L445.6,288.4 L447.3,288.9 L449.1,289.4 L450.9,289.8 L452.7,290.2 L454.4,290.6 L456.2,290.9 L458.0,291.3 L459.8,291.6 L461.5,291.9 L463.3,292.2 L465.1,292.4 L466.9,292.7 L468.6,292.9 L470.4,293.1 L472.2,293.3 L474.0,293.5 L475.7,293.7 L477.5,293.9 L479.3,294.0 L481.1,294.2 L482.8,294.3 L484.6,294.4 L486.4,294.6 L488.2,294.7 L489.9,294.8 L491.7,294.9 L493.5,295.0 L495.3,295.0 L497.0,295.1 L498.8,295.2 L500.6,295.3 L502.4,295.3 L504.1,295.4 L505.9,295.4 L507.7,295.5 L509.5,295.5 L511.2,295.6 L513.0,295.6 L514.8,295.6 L516.6,295.7 L518.3,295.7 L520.1,295.7 L521.9,295.7 L523.7,295.8 L525.5,295.8 L527.2,295.8 L529.0,295.8 L530.8,295.8 L532.6,295.9 L534.3,295.9 L536.1,295.9 L537.9,295.9 L539.7,295.9 L541.4,295.9 L543.2,295.9 L545.0,295.9 L546.8,295.9 L548.5,295.9 L550.3,295.9 L552.1,296.0 L553.9,296.0 L555.6,296.0 L557.4,296.0 L559.2,296.0 L561.0,296.0 L562.7,296.0 L564.5,296.0 L566.3,296.0 L568.1,296.0 L569.8,296.0 L571.6,296.0 L573.4,296.0 L575.2,296.0 L576.9,296.0 L578.7,296.0 L580.5,296.0 L582.3,296.0 L584.0,296.0 L585.8,296.0 L587.6,296.0 L589.4,296.0 L591.1,296.0 L592.9,296.0 L594.7,296.0 L596.5,296.0 L598.2,296.0 L600.0,296.0 L601.8,296.0 L603.6,296.0 L605.3,296.0 L607.1,296.0 L608.9,296.0 L610.7,296.0 L612.4,296.0 L614.2,296.0 L616.0,296.0 L616.0,296.0 Z"/>
+<line class="fg-ref" x1="402.9" y1="192.9" x2="402.9" y2="296"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">0</text>
+<line class="fg-axis" x1="159.5" y1="296" x2="159.5" y2="300"/>
+<text class="fg-tick" x="159.5" y="314" text-anchor="middle">1</text>
+<line class="fg-axis" x1="260.9" y1="296" x2="260.9" y2="300"/>
+<text class="fg-tick" x="260.9" y="314" text-anchor="middle">2</text>
+<line class="fg-axis" x1="362.4" y1="296" x2="362.4" y2="300"/>
+<text class="fg-tick" x="362.4" y="314" text-anchor="middle">3</text>
+<line class="fg-axis" x1="463.8" y1="296" x2="463.8" y2="300"/>
+<text class="fg-tick" x="463.8" y="314" text-anchor="middle">4</text>
+<line class="fg-axis" x1="565.3" y1="296" x2="565.3" y2="300"/>
+<text class="fg-tick" x="565.3" y="314" text-anchor="middle">5</text>
+<path class="fg-line fg-s2" d="M58.0,292.2 L60.3,291.9 L62.6,291.5 L65.0,291.0 L67.3,290.6 L69.6,290.1 L72.0,289.5 L74.3,289.0 L76.6,288.3 L78.9,287.6 L81.2,286.9 L83.6,286.1 L85.9,285.3 L88.2,284.4 L90.6,283.5 L92.9,282.5 L95.2,281.4 L97.5,280.2 L99.8,279.0 L102.2,277.7 L104.5,276.3 L106.8,274.8 L109.2,273.3 L111.5,271.7 L113.8,269.9 L116.1,268.1 L118.5,266.2 L120.8,264.2 L123.1,262.1 L125.4,259.9 L127.8,257.6 L130.1,255.2 L132.4,252.7 L134.7,250.1 L137.1,247.4 L139.4,244.5 L141.7,241.6 L144.0,238.5 L146.3,235.4 L148.7,232.1 L151.0,228.8 L153.3,225.3 L155.7,221.8 L158.0,218.1 L160.3,214.4 L162.6,210.6 L164.9,206.6 L167.3,202.7 L169.6,198.6 L171.9,194.5 L174.2,190.3 L176.6,186.0 L178.9,181.7 L181.2,177.4 L183.6,173.0 L185.9,168.6 L188.2,164.2 L190.5,159.8 L192.8,155.3 L195.2,150.9 L197.5,146.6 L199.8,142.2 L202.2,137.9 L204.5,133.6 L206.8,129.5 L209.1,125.3 L211.4,121.3 L213.8,117.4 L216.1,113.6 L218.4,109.8 L220.8,106.3 L223.1,102.8 L225.4,99.5 L227.7,96.4 L230.1,93.4 L232.4,90.6 L234.7,88.0 L237.0,85.6 L239.3,83.4 L241.7,81.4 L244.0,79.6 L246.3,78.0 L248.7,76.7 L251.0,75.5 L253.3,74.7 L255.6,74.0 L257.9,73.6 L260.3,73.4 L262.6,73.4 L264.9,73.7 L267.2,74.3 L269.6,75.0 L271.9,76.0 L274.2,77.3 L276.6,78.7 L278.9,80.4 L281.2,82.3 L283.5,84.4 L285.8,86.7 L288.2,89.2 L290.5,91.9 L292.8,94.8 L295.1,97.8 L297.5,101.0 L299.8,104.4 L302.1,107.9 L304.4,111.5 L306.8,115.3 L309.1,119.2 L311.4,123.1 L313.8,127.2 L316.1,131.4 L318.4,135.6 L320.7,139.9 L323.1,144.2 L325.4,148.5 L327.7,152.9 L330.0,157.4 L332.3,161.8 L334.7,166.2 L337.0,170.6 L339.3,175.0 L341.6,179.3 L344.0,183.7 L346.3,187.9 L348.6,192.2 L350.9,196.3 L353.3,200.4 L355.6,204.5 L357.9,208.4 L360.2,212.3 L362.6,216.1 L364.9,219.8 L367.2,223.4 L369.6,226.9 L371.9,230.3 L374.2,233.6 L376.5,236.8 L378.9,239.9 L381.2,242.9 L383.5,245.8 L385.8,248.6 L388.1,251.3 L390.5,253.8 L392.8,256.3 L395.1,258.7 L397.4,260.9 L399.8,263.1 L402.1,265.1 L404.4,267.1 L406.8,269.0 L409.1,270.7 L411.4,272.4 L413.7,274.0 L416.1,275.5 L418.4,276.9 L420.7,278.3 L423.0,279.6 L425.4,280.7 L427.7,281.9 L430.0,282.9 L432.3,283.9 L434.6,284.8 L437.0,285.7 L439.3,286.5 L441.6,287.3 L443.9,288.0 L446.3,288.6 L448.6,289.2 L450.9,289.8 L453.2,290.3 L455.6,290.8 L457.9,291.2 L460.2,291.7 L462.6,292.0 L464.9,292.4 L467.2,292.7 L469.5,293.0 L471.9,293.3 L474.2,293.5 L476.5,293.8 L478.8,294.0 L481.1,294.2 L483.5,294.4 L485.8,294.5 L488.1,294.7 L490.4,294.8 L492.8,294.9 L495.1,295.0 L497.4,295.1 L499.8,295.2 L502.1,295.3 L504.4,295.4 L506.7,295.4 L509.1,295.5 L511.4,295.6 L513.7,295.6 L516.0,295.6 L518.3,295.7 L520.7,295.7 L523.0,295.8 L525.3,295.8 L527.6,295.8 L530.0,295.8 L532.3,295.8 L534.6,295.9 L537.0,295.9 L539.3,295.9 L541.6,295.9 L543.9,295.9 L546.2,295.9 L548.6,295.9 L550.9,295.9 L553.2,296.0 L555.5,296.0 L557.9,296.0 L560.2,296.0 L562.5,296.0 L564.9,296.0 L567.2,296.0 L569.5,296.0 L571.8,296.0 L574.1,296.0 L576.5,296.0 L578.8,296.0 L581.1,296.0 L583.4,296.0 L585.8,296.0 L588.1,296.0 L590.4,296.0 L592.8,296.0 L595.1,296.0 L597.4,296.0 L599.7,296.0 L602.0,296.0 L604.4,296.0 L606.7,296.0 L609.0,296.0 L611.4,296.0 L613.7,296.0 L616.0,296.0" data-name="正态近似 N(2, 0.7²)" data-v="0.0024,0.0029,0.0035,0.0041,0.0049,0.0058,0.0068,0.0080,0.0094,0.0109,0.0126,0.0145,0.0167,0.0191,0.0217,0.0246,0.0277,0.0311,0.0348,0.0388,0.0430,0.0475,0.0522,0.0572,0.0623,0.0677,0.0731,0.0787,0.0844,0.0900,0.0956,0.1012,0.1066,0.1118,0.1168,0.1214,0.1257,0.1296,0.1331,0.1361,0.1385,0.1404,0.1417,0.1424,0.1424,0.1419,0.1408,0.1391,0.1368,0.1340,0.1306,0.1268,0.1226,0.1181,0.1132,0.1080,0.1027,0.0972,0.0916,0.0859,0.0803,0.0747,0.0692,0.0638,0.0586,0.0536,0.0488,0.0442,0.0399,0.0359,0.0321,0.0286,0.0254,0.0224,0.0197,0.0173,0.0151,0.0131,0.0113,0.0098,0.0084,0.0071,0.0061,0.0051,0.0043,0.0036,0.0030,0.0025,0.0021,0.0017,0.0014,0.0012,0.0009,0.0008,0.0006,0.0005,0.0004,0.0003,0.0003,0.0002,0.0002,0.0001,0.0001,0.0001,0.0001,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000"/>
+<text class="fg-lab" x="408.9" y="202.2" text-anchor="start">3.4</text>
+<text class="fg-lab" x="413.1" y="92.9" text-anchor="start">蓝柱：精确分布</text>
+<text class="fg-lab" x="413.1" y="108.9" text-anchor="start">单笔贷款：98% 的概率损失为 0</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">400 笔贷款的平均损失</text>
+<text class="fg-tick" x="8" y="34">概率</text>
+</svg>
+<figcaption>图 2　400 笔贷款平均损失的精确分布（蓝柱）与正态近似（橙线）。阴影是平均损失超过 3.4 的部分。</figcaption>
+</figure>
+<p>图 2 显示了中心极限定理的效果：单笔贷款有 98% 的概率损失为 0，分布极度不对称，但 400 笔的平均值已经大致是钟形。同时也能看到近似的不足：蓝柱在右侧略高于曲线，分布仍然有一点右偏，所以正态近似会低估右尾的概率。</p>
+<p>两点提醒：一是定理要求各观测值独立，贷款违约高度相关时平均损失的分布仍然会有厚尾；二是总体越偏、尾部越厚，需要的样本量越大。</p>
+<p><strong>用数字看大数定律和中心极限定理各管什么</strong>：还用这类贷款，改变笔数。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>贷款笔数</th>
+<th>平均损失的标准误</th>
+<th>平均损失约 95% 的可能落在</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100</td>
+<td>1.40</td>
+<td>−0.74～4.74</td>
+</tr>
+<tr>
+<td>400</td>
+<td>0.70</td>
+<td>0.63～3.37</td>
+</tr>
+<tr>
+<td>1600</td>
+<td>0.35</td>
+<td>1.31～2.69</td>
+</tr>
+</tbody>
+</table></div>
+<p>区间取的是均值 2 上下 1.96 个标准误。区间随笔数增加向 2 收拢，这是大数定律；在每一个给定的笔数下，能用正态分布的 1.96 画出这个区间，这是中心极限定理。前者保证“最终会准”，后者告诉我们“现在的误差有多大”。</p>
+<p><strong>近似到底有多准</strong>：上面的问题可以用二项分布精确计算。平均损失超过 3.4，相当于 400 笔里违约 14 笔及以上（13 笔时平均损失是 3.25，14 笔时是 3.5），精确概率是 3.27%，正态近似给出的是 2.28%。量级是对的，但低估了右尾：单笔损失极度右偏，400 笔的平均值仍然带着一点右偏。100 笔时的区间下限是负数，而损失不可能为负，也说明这时正态近似还很粗糙。这是第二点提醒的具体表现：做题时按正态算，用到真实的信用组合上要知道尾部会被低估。</p>
+<h3 id="7-均值比波动率难估计得多">7. 均值比波动率难估计得多</h3>
+<p>设年化波动率为 20%，用 10 年的数据估计年均收益率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mfrac><mrow><mn>20</mn><mi>%</mi></mrow><msqrt><mn>10</mn></msqrt></mfrac><mo>=</mo><mn>6.3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">SE = \frac{20\%}{\sqrt{10}} = 6.3\%</annotation></semantics></math></p>
+<p>如果真实的年均收益率是 8%，估计值落在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi>%</mi><mo>±</mo><mn>12.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">8\% \pm 12.6\%</annotation></semantics></math> 之间都不奇怪，这个估计几乎没有用。改用月度或日度数据也无济于事：观测值多了，但每个观测值的波动相对于均值也更大了，均值的估计精度只取决于数据覆盖的总时间长度。</p>
+<p><strong>用数字验证“换成月度数据也没用”</strong>：同样 10 年，改用 120 个月度收益率。</p>
+<ul>
+<li>月波动率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mi>%</mi><mi>/</mi><msqrt><mn>12</mn></msqrt><mo>=</mo><mn>5.77</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">20\%/\sqrt{12} = 5.77\%</annotation></semantics></math></li>
+<li>月均收益率的标准误：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5.77</mn><mi>%</mi><mi>/</mi><msqrt><mn>120</mn></msqrt><mo>=</mo><mn>0.527</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">5.77\%/\sqrt{120} = 0.527\%</annotation></semantics></math></li>
+<li>年化（乘以 12）：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.527</mn><mi>%</mi><mo>×</mo><mn>12</mn><mo>=</mo><mn>6.3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.527\% \times 12 = 6.3\%</annotation></semantics></math></li>
+</ul>
+<p>和用年度数据算的完全一样。观测值多了 12 倍，标准误按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>12</mn></msqrt><annotation encoding="application/x-tex">\sqrt{12}</annotation></semantics></math> 缩小；但年化时均值要乘以 12，而月波动率只比年波动率小 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>12</mn></msqrt><annotation encoding="application/x-tex">\sqrt{12}</annotation></semantics></math> 倍，一来一去正好抵消。</p>
+<p><strong>波动率为什么不一样</strong>：收益率近似正态时，样本标准差的标准误约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><msqrt><mrow><mn>2</mn><mi>n</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sigma/\sqrt{2n}</annotation></semantics></math>，只取决于观测值的个数。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>数据</th>
+<th>观测值个数</th>
+<th>年化波动率（20%）的标准误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 年的年度数据</td>
+<td>10</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mi>%</mi><mi>/</mi><msqrt><mn>20</mn></msqrt><mo>=</mo><mn>4.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">20\%/\sqrt{20} = 4.5\%</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>10 年的日度数据</td>
+<td>2520</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mi>%</mi><mi>/</mi><msqrt><mn>5040</mn></msqrt><mo>=</mo><mn>0.28</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">20\%/\sqrt{5040} = 0.28\%</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>提高频率就能增加观测值的个数，波动率的估计精度随之提高，均值却不行。</p>
+<p>所以在实务中，波动率和相关性可以用近期的高频数据估计，而预期收益率只能依靠很长的历史或者理论模型。风险模型大多集中在波动率和相关性上，短期内直接把日均收益率假设为 0，原因也在这里。</p>
+<h3 id="8-年化的算例夏普比率">8. 年化的算例：夏普比率</h3>
+<p>夏普比率是超额收益的均值除以标准差。月度超额收益均值 0.8%，标准差 4%：</p>
+<ul>
+<li>月度夏普比率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mi>/</mi><mn>4</mn><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">0.8/4 = 0.2</annotation></semantics></math></li>
+<li>年化：均值乘以 12，标准差乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>12</mn></msqrt><annotation encoding="application/x-tex">\sqrt{12}</annotation></semantics></math>，所以夏普比率乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mi>/</mi><msqrt><mn>12</mn></msqrt><mo>=</mo><msqrt><mn>12</mn></msqrt></mrow><annotation encoding="application/x-tex">12/\sqrt{12} = \sqrt{12}</annotation></semantics></math></li>
+<li>年化夏普比率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.2</mn><mo>×</mo><msqrt><mn>12</mn></msqrt><mo>=</mo><mn>0.69</mn></mrow><annotation encoding="application/x-tex">0.2 \times \sqrt{12} = 0.69</annotation></semantics></math></li>
+</ul>
+<p>夏普比率按时间的平方根缩放，比较不同频率数据算出的夏普比率时必须先统一成年化。</p>
+<h3 id="9-用数字看极端值对各个样本矩的影响">9. 用数字看极端值对各个样本矩的影响</h3>
+<p>核心概念里说高阶矩对极端值敏感、中位数稳健。用例 1 的 5 个月收益率（2%，4%，−1%，3%，7%）看一下，再假设第 6 个月出现了 −15%：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>统计量</th>
+<th>原来的 5 个月</th>
+<th>加入 −15% 之后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>样本均值</td>
+<td>3%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>样本中位数</td>
+<td>3%</td>
+<td>2.5%</td>
+</tr>
+<tr>
+<td>样本标准差</td>
+<td>2.92%</td>
+<td>7.80%</td>
+</tr>
+<tr>
+<td>样本偏度</td>
+<td>0</td>
+<td>−1.36</td>
+</tr>
+<tr>
+<td>样本峰度</td>
+<td>2.22</td>
+<td>3.47</td>
+</tr>
+</tbody>
+</table></div>
+<p>原来 5 个月的偏度恰好是 0：离差是 −1、1、−4、0、4，三次方之后正负相抵。峰度按核心概念里的公式算，四阶中心矩是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>256</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>256</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>5</mn><mo>=</mo><mn>102.8</mn></mrow><annotation encoding="application/x-tex">(1 + 1 + 256 + 0 + 256)/5 = 102.8</annotation></semantics></math>，除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>4</mn></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>34</mn><mi>/</mi><mn>5</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mn>46.24</mn></mrow><annotation encoding="application/x-tex">\hat{\sigma}^4 = (34/5)^2 = 46.24</annotation></semantics></math>，得 2.22。</p>
+<p><strong>怎样读这张表</strong>：一个极端值让均值从 3% 掉到 0，标准差扩大到原来的近 3 倍，偏度从 0 变成明显的负数，中位数只动了 0.5 个百分点。阶数越高，受极端值的影响越大：均值看的是离差的一次方，标准差看平方，偏度和峰度看三次方、四次方。</p>
+<p><strong>两点实务含义</strong>：</p>
+<ul>
+<li>用几十个观测值算出来的偏度和峰度，往往是其中一两个极端值决定的，换一段样本结论可能完全不同，不要过度解读。</li>
+<li>清洗行情数据时，判断某一笔是否异常，用中位数和四分位距做基准比用均值和标准差可靠。后两者自己就会被要找的那个异常值带偏：上表里 −15% 把标准差拉到 7.80%，它离均值反而只有不到 2 个标准差，按“超过 3 个标准差”的规则查不出来。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　样本统计量</strong></p>
+<p>5 个月的收益率：2%，4%，−1%，3%，7%。</p>
+<ul>
+<li>样本均值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>−</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>7</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>5</mn><mo>=</mo><mn>3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(2 + 4 - 1 + 3 + 7)/5 = 3\%</annotation></semantics></math></li>
+<li>离差：−1，1，−4，0，4；离差平方和：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>16</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>16</mn><mo>=</mo><mn>34</mn></mrow><annotation encoding="application/x-tex">1 + 1 + 16 + 0 + 16 = 34</annotation></semantics></math></li>
+<li>样本方差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>34</mn><mi>/</mi><mn>4</mn><mo>=</mo><mn>8.5</mn></mrow><annotation encoding="application/x-tex">34 / 4 = 8.5</annotation></semantics></math>；样本标准差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.915</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2.915\%</annotation></semantics></math></li>
+<li>均值的标准误：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.915</mn><mi>/</mi><msqrt><mn>5</mn></msqrt><mo>=</mo><mn>1.304</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2.915 / \sqrt{5} = 1.304\%</annotation></semantics></math></li>
+<li>中位数：排序为 −1，2，3，4，7，中位数为 3%</li>
+<li>年化：均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>%</mi><mo>×</mo><mn>12</mn><mo>=</mo><mn>36</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">3\% \times 12 = 36\%</annotation></semantics></math>，波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.915</mn><mi>%</mi><mo>×</mo><msqrt><mn>12</mn></msqrt><mo>=</mo><mn>10.10</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2.915\% \times \sqrt{12} = 10.10\%</annotation></semantics></math></li>
+</ul>
+<p><strong>例 2　中心极限定理</strong></p>
+<p>某类贷款的损失率总体标准差为 15%，随机抽取 36 笔。样本平均损失率比总体均值高出 5% 以上的概率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo>=</mo><mfrac><mrow><mn>15</mn><mi>%</mi></mrow><msqrt><mn>36</mn></msqrt></mfrac><mo>=</mo><mn>2.5</mn><mi>%</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>P</mi><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mfrac><mn>5</mn><mn>2.5</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2.28</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">SE = \frac{15\%}{\sqrt{36}} = 2.5\%,\quad P\!\left(Z &gt; \frac{5}{2.5}\right) = P(Z &gt; 2) = 2.28\%</annotation></semantics></math></p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>样本方差除以 n−1，不是 n。计算器上对应的是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>x</mi></msub><annotation encoding="application/x-tex">S_x</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>x</mi></msub><annotation encoding="application/x-tex">\sigma_x</annotation></semantics></math>。</li>
+<li>标准误是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma / \sqrt{n}</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\sigma / n</annotation></semantics></math>，也不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 本身。</li>
+<li>无偏不等于一致。除以 n 的方差估计量有偏但一致。</li>
+<li>CLT 的结论是关于<strong>样本均值</strong>的分布，不是说数据本身会变成正态分布。</li>
+<li>年化时均值乘以期数，标准差乘以期数的平方根。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>s</mi><mn>2</mn></msup><annotation encoding="application/x-tex">s^2</annotation></semantics></math> 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math> 的无偏估计，但 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> 不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 的无偏估计。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 4 个观测值：10，12，8，14。样本方差是：</p>
+<ul>
+<li>A. 5.00</li>
+<li>B. 6.67</li>
+<li>C. 2.58</li>
+<li>D. 20.00</li>
+</ul>
+<p><strong>2.</strong> 某资产月收益率的样本标准差为 4%，基于 64 个月的数据。月平均收益率的标准误是：</p>
+<ul>
+<li>A. 0.0625%</li>
+<li>B. 0.5%</li>
+<li>C. 4%</li>
+<li>D. 32%</li>
+</ul>
+<p><strong>3.</strong> 关于估计量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\hat{\sigma}^2 = \frac{1}{n}\sum(x_i - \bar{x})^2</annotation></semantics></math>，以下哪项正确？</p>
+<ul>
+<li>A. 无偏且一致</li>
+<li>B. 无偏但不一致</li>
+<li>C. 有偏但一致</li>
+<li>D. 有偏且不一致</li>
+</ul>
+<p><strong>4.</strong> 关于中心极限定理，以下哪项正确？</p>
+<ul>
+<li>A. 它要求总体服从正态分布</li>
+<li>B. 它说明样本量足够大时，样本数据本身服从正态分布</li>
+<li>C. 它说明样本量足够大时，样本均值近似服从正态分布</li>
+<li>D. 它说明样本均值随样本量增大收敛到总体均值</li>
+</ul>
+<p><strong>5.</strong> 某股票日收益率的均值为 0.04%，标准差为 1.2%。假设一年有 252 个交易日且收益率独立同分布，年化均值和年化波动率分别最接近：</p>
+<ul>
+<li>A. 10.1%，19.0%</li>
+<li>B. 10.1%，302%</li>
+<li>C. 0.63%，19.0%</li>
+<li>D. 10.1%，1.2%</li>
+</ul>
+<p><strong>6.</strong> 收益率数据中存在少数几个极端的负值。以下哪项最合理？</p>
+<ul>
+<li>A. 样本均值比样本中位数更能代表典型收益</li>
+<li>B. 样本中位数受这些极端值的影响比样本均值小</li>
+<li>C. 样本峰度的估计不受这些极端值影响</li>
+<li>D. 样本均值会高于样本中位数</li>
+</ul>
+<p><strong>7.</strong> 某估计量的偏差为 0.5，方差为 2。它的均方误差（MSE）是：</p>
+<ul>
+<li>A. 2.00</li>
+<li>B. 2.25</li>
+<li>C. 2.50</li>
+<li>D. 6.25</li>
+</ul>
+<p><strong>8.</strong> 要把样本均值的标准误减小到原来的一半，样本量需要变为原来的：</p>
+<ul>
+<li>A. 2 倍</li>
+<li>B. 4 倍</li>
+<li>C. 8 倍</li>
+<li>D. 16 倍</li>
+</ul>
+<p><strong>9.</strong> 某策略的月度夏普比率为 0.2，假设月度超额收益独立同分布。年化夏普比率最接近：</p>
+<ul>
+<li>A. 0.06</li>
+<li>B. 0.20</li>
+<li>C. 0.69</li>
+<li>D. 2.40</li>
+</ul>
+<p><strong>10.</strong> 某类贷款单笔损失的均值为 2，标准差为 14。随机抽取 196 笔相互独立的贷款，平均损失超过 4 的概率最接近：</p>
+<ul>
+<li>A. 0.13%</li>
+<li>B. 2.28%</li>
+<li>C. 15.87%</li>
+<li>D. 44.3%</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> 均值为 11；离差平方和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>9</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">= 1 + 1 + 9 + 9 = 20</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mi>/</mi><mn>3</mn><mo>=</mo><mn>6.67</mn></mrow><annotation encoding="application/x-tex">20 / 3 = 6.67</annotation></semantics></math>。A 是除以 n 的结果，C 是标准差。</p>
+<p><strong>2. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>%</mi><mi>/</mi><msqrt><mn>64</mn></msqrt><mo>=</mo><mn>0.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">4\% / \sqrt{64} = 0.5\%</annotation></semantics></math>。</p>
+<p><strong>3. C。</strong> 期望为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mi>n</mi></mfrac><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\frac{n-1}{n}\sigma^2</annotation></semantics></math>，有偏；n 趋于无穷时偏差消失，一致。</p>
+<p><strong>4. C。</strong> A 错，CLT 不要求总体正态；B 错，结论是关于样本均值的；D 说的是大数定律。</p>
+<p><strong>5. A。</strong> 均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.04</mn><mi>%</mi><mo>×</mo><mn>252</mn><mo>=</mo><mn>10.08</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.04\% \times 252 = 10.08\%</annotation></semantics></math>；波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2</mn><mi>%</mi><mo>×</mo><msqrt><mn>252</mn></msqrt><mo>=</mo><mn>19.05</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.2\% \times \sqrt{252} = 19.05\%</annotation></semantics></math>。</p>
+<p><strong>6. B。</strong> 中位数对极端值稳健。极端负值会把均值拉低到中位数以下，并使峰度估计明显变大。</p>
+<p><strong>7. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>S</mi><mi>E</mi><mo>=</mo><msup><mn>0.5</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>=</mo><mn>2.25</mn></mrow><annotation encoding="application/x-tex">MSE = 0.5^2 + 2 = 2.25</annotation></semantics></math>。C 忘了把偏差平方。</p>
+<p><strong>8. B。</strong> 标准误与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>n</mi></msqrt><annotation encoding="application/x-tex">\sqrt{n}</annotation></semantics></math> 成反比，减半需要 4 倍的样本量。</p>
+<p><strong>9. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.2</mn><mo>×</mo><msqrt><mn>12</mn></msqrt><mo>=</mo><mn>0.69</mn></mrow><annotation encoding="application/x-tex">0.2 \times \sqrt{12} = 0.69</annotation></semantics></math>。D 是直接乘以 12 的结果。</p>
+<p><strong>10. B。</strong> 标准误 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>14</mn><mi>/</mi><msqrt><mn>196</mn></msqrt><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">= 14/\sqrt{196} = 1</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2.28</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P(Z &gt; (4 - 2)/1) = P(Z &gt; 2) = 2.28\%</annotation></semantics></math>。D 是用单笔损失的标准差 14 去算的结果。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa04.html">上一章：QA 4　多元随机变量</a><a class="next" href="qa06.html">下一章：QA 6　假设检验</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

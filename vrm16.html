@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 16　期权的希腊字母（Option Sensitivity Measures: The “Greeks”）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm16.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html" class="current" aria-current="page">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-16-期权的希腊字母option-sensitivity-measures-the-greeks">VRM 16　期权的希腊字母（Option Sensitivity Measures: The “Greeks”）</h1>
+<p>建议用时：3.5 小时（读讲义 120 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>卖出期权后几种简单的应对办法及其缺陷：裸头寸（naked position）、备兑头寸（covered position）、止损策略（stop-loss strategy）。</li>
+<li>delta 的定义，看涨期权、看跌期权、远期和期货的 delta。</li>
+<li>delta 对冲的做法，为什么要动态再平衡，对冲成本从哪里来。</li>
+<li>gamma、vega、theta、rho 的定义、符号，以及随实值程度和期限变化的规律。</li>
+<li>构造 delta-gamma 中性和 delta-gamma-vega 中性的组合。</li>
+<li>delta、gamma、theta 之间的关系。</li>
+<li>组合保险（portfolio insurance）与 1987 年股灾。</li>
+</ol>
+<p>考试重点是各希腊字母的符号（多头还是空头、看涨还是看跌）、平值期权临近到期时 gamma 和 theta 的特点、delta 对冲的数量计算、delta-gamma 中性的解方程题（先用期权调 gamma，再用股票调 delta）。本章默认标的是无股息股票、期权为欧式、利率为连续复利，除非另有说明。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-卖出期权后的三种简单做法">1. 卖出期权后的三种简单做法</h3>
+<p>金融机构向客户卖出期权后，自己就承担了风险。先看三种不用希腊字母的做法：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>做法</th>
+<th>内容</th>
+<th>什么时候好</th>
+<th>什么时候糟</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>裸头寸</td>
+<td>什么都不做</td>
+<td>期权到期时为虚值，白赚权利金</td>
+<td>期权到期时为实值，要按市价买入股票交割，损失没有上限</td>
+</tr>
+<tr>
+<td>备兑头寸</td>
+<td>卖出看涨期权的同时买入等量的股票</td>
+<td>期权被行权，手里正好有股票交割</td>
+<td>股价大跌，股票上的亏损远超权利金</td>
+</tr>
+<tr>
+<td>止损策略</td>
+<td>股价涨过行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 就买入股票，跌破 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 就卖出</td>
+<td>看上去兼顾两头：实值时有股票，虚值时没有</td>
+<td>股价在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 附近反复穿越，每次都高买低卖</td>
+</tr>
+</tbody>
+</table></div>
+<p>三种做法都不能令人满意。本章的主题是更好的办法：用希腊字母度量各种风险，再逐一对冲。</p>
+<h3 id="2-希腊字母一览">2. 希腊字母一览</h3>
+<p>希腊字母（Greeks）是期权（或期权组合）的价值对各个影响因素的敏感度。记组合的价值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Π</mi><annotation encoding="application/x-tex">\Pi</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>定义</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Delta（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math>）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>∂</mi><mi mathvariant="normal">Π</mi></mrow><mrow><mi>∂</mi><mi>S</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\partial \Pi}{\partial S}</annotation></semantics></math></td>
+<td>标的价格变动 1 元，组合价值变动多少</td>
+</tr>
+<tr>
+<td>Gamma（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Γ</mi><annotation encoding="application/x-tex">\Gamma</annotation></semantics></math>）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi mathvariant="normal">Π</mi></mrow><mrow><mi>∂</mi><msup><mi>S</mi><mn>2</mn></msup></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\partial^2 \Pi}{\partial S^2}</annotation></semantics></math></td>
+<td>标的价格变动 1 元，delta 变动多少</td>
+</tr>
+<tr>
+<td>Vega</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>∂</mi><mi mathvariant="normal">Π</mi></mrow><mrow><mi>∂</mi><mi>σ</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\partial \Pi}{\partial \sigma}</annotation></semantics></math></td>
+<td>波动率变动 1 个单位，组合价值变动多少</td>
+</tr>
+<tr>
+<td>Theta（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Θ</mi><annotation encoding="application/x-tex">\Theta</annotation></semantics></math>）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>∂</mi><mi mathvariant="normal">Π</mi></mrow><mrow><mi>∂</mi><mi>t</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\partial \Pi}{\partial t}</annotation></semantics></math></td>
+<td>其他不变，时间过去 1 年，组合价值变动多少</td>
+</tr>
+<tr>
+<td>Rho</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>∂</mi><mi mathvariant="normal">Π</mi></mrow><mrow><mi>∂</mi><mi>r</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\partial \Pi}{\partial r}</annotation></semantics></math></td>
+<td>利率变动 1 个单位，组合价值变动多少</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>组合的希腊字母等于各头寸希腊字母的加权和：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Δ</mi><mi mathvariant="normal">Π</mi></msub><mo>=</mo><msub><mo>∑</mo><mi>i</mi></msub><msub><mi>w</mi><mi>i</mi></msub><msub><mi mathvariant="normal">Δ</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\Delta_\Pi = \sum_i w_i\Delta_i</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mi>i</mi></msub><annotation encoding="application/x-tex">w_i</annotation></semantics></math> 是第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 种资产的数量（空头为负）。gamma、vega、theta、rho 同理。</li>
+<li>某个希腊字母为 0 的组合，称为对该字母“中性”，如 delta 中性（delta neutral）。</li>
+<li>vega 并不是希腊字母表里的字母，只是习惯上这么叫。</li>
+</ul>
+<h3 id="3-delta">3. Delta</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>头寸（多头 1 份）</th>
+<th>无股息</th>
+<th>连续股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>欧式看涨期权</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">e^{-qT}N(d_1)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>欧式看跌期权</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N(d_1) - 1</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup><mrow><mo stretchy="true" form="prefix">[</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">e^{-qT}\left[N(d_1) - 1\right]</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>标的股票</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>远期合约</td>
+<td>1</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-qT}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>期货合约</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{rT}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{(r-q)T}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>看涨期权的 delta 在 0 和 1 之间，看跌期权的 delta 在 −1 和 0 之间。同一行权价和期限下，<strong>看涨 delta − 看跌 delta = 1</strong>（无股息时）。</li>
+<li>深度实值看涨期权 delta 接近 1，深度虚值接近 0，平值略高于 0.5。看跌期权相应为 −1、0 和略高于 −0.5。</li>
+<li>空头的 delta 与多头符号相反。</li>
+<li>期货的 delta 大于远期，是因为期货每日结算，盈亏立刻兑现并可以赚取利息。表中的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 是远期或期货合约自己的期限。</li>
+</ul>
+<p><strong>delta 对冲</strong>：持有的标的数量使组合的 delta 为 0。卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 份看涨期权，需要买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>×</mo><mi mathvariant="normal">Δ</mi></mrow><annotation encoding="application/x-tex">n \times \Delta</annotation></semantics></math> 股股票；买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> 份看跌期权，需要买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>×</mo><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">n \times |\Delta|</annotation></semantics></math> 股股票。delta 随股价和时间不断变化，对冲头寸必须定期调整，叫再平衡（rebalancing）。这种做法叫动态对冲（dynamic hedging）；建立后不再调整的叫静态对冲，也叫“对冲后不管”（hedge-and-forget）。</p>
+<h3 id="4-gamma">4. Gamma</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Γ</mi><mo>=</mo><mfrac><mrow><msup><mi>N</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>N</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>1</mn><msqrt><mrow><mn>2</mn><mi>π</mi></mrow></msqrt></mfrac><msup><mi>e</mi><mrow><mi>−</mi><msup><mi>x</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\Gamma = \frac{N&#39;(d_1)}{S_0\sigma\sqrt{T}},\qquad N&#39;(x) = \frac{1}{\sqrt{2\pi}}e^{-x^2/2}</annotation></semantics></math></p>
+<ul>
+<li>行权价和期限相同的欧式看涨和看跌期权 gamma <strong>相同</strong>。</li>
+<li>期权多头的 gamma 为正，空头为负。股票、远期、期货的 gamma 为 0。</li>
+<li>平值附近 gamma 最大；深度实值和深度虚值时 gamma 接近 0。</li>
+<li>平值期权越临近到期 gamma 越大，到期前一刻趋于无穷。</li>
+<li>gamma 大，说明 delta 变得快，delta 对冲要调整得更频繁，否则误差大。</li>
+</ul>
+<h3 id="5-vega">5. Vega</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">Vega</mtext><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><msqrt><mi>T</mi></msqrt><mspace width="0.167em"></mspace><msup><mi>N</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\text{Vega} = S_0\sqrt{T}\,N&#39;(d_1)</annotation></semantics></math></p>
+<ul>
+<li>看涨和看跌期权的 vega <strong>相同</strong>；多头为正，空头为负。股票、远期、期货的 vega 为 0。</li>
+<li>平值附近 vega 最大。</li>
+<li>期限<strong>越长</strong> vega 越大（与 gamma 相反）。</li>
+<li>公式给出的是波动率变动 1（即 100 个百分点）的影响，除以 100 得到波动率变动 1 个百分点的影响。</li>
+</ul>
+<h3 id="6-theta">6. Theta</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Θ</mi><mtext mathvariant="normal">看涨</mtext></msub><mo>=</mo><mi>−</mi><mfrac><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>N</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mi>σ</mi></mrow><mrow><mn>2</mn><msqrt><mi>T</mi></msqrt></mrow></mfrac><mo>−</mo><mi>r</mi><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><msub><mi mathvariant="normal">Θ</mi><mtext mathvariant="normal">看跌</mtext></msub><mo>=</mo><mi>−</mi><mfrac><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>N</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mi>σ</mi></mrow><mrow><mn>2</mn><msqrt><mi>T</mi></msqrt></mrow></mfrac><mo>+</mo><mi>r</mi><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Theta_{\text{看涨}} = -\frac{S_0N&#39;(d_1)\sigma}{2\sqrt{T}} - rKe^{-rT}N(d_2),\qquad \Theta_{\text{看跌}} = -\frac{S_0N&#39;(d_1)\sigma}{2\sqrt{T}} + rKe^{-rT}N(-d_2)</annotation></semantics></math></p>
+<ul>
+<li>期权多头的 theta <strong>通常为负</strong>：其他条件不变，期权随时间流逝而贬值，叫时间损耗（time decay）。空头的 theta 通常为正。</li>
+<li>平值期权的 theta 绝对值最大，而且越临近到期损耗越快。</li>
+<li>例外：深度实值的欧式看跌期权 theta 可以为正；股息率很高时，深度实值的欧式看涨期权也可以。</li>
+<li>公式给出的是每年的数值，除以 365 得到每个日历日的 theta，除以 252 得到每个交易日的 theta。</li>
+<li>时间的流逝是确定的，不是风险，所以没有人去“对冲 theta”。但 theta 是一个有用的描述性指标，而且与 gamma 密切相关。</li>
+</ul>
+<h3 id="7-rho">7. Rho</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">Rho</mtext><mtext mathvariant="normal">看涨</mtext></msub><mo>=</mo><mi>K</mi><mi>T</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><msub><mtext mathvariant="normal">Rho</mtext><mtext mathvariant="normal">看跌</mtext></msub><mo>=</mo><mi>−</mi><mi>K</mi><mi>T</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\text{Rho}_{\text{看涨}} = KTe^{-rT}N(d_2),\qquad \text{Rho}_{\text{看跌}} = -KTe^{-rT}N(-d_2)</annotation></semantics></math></p>
+<ul>
+<li>看涨期权多头的 rho 为正，看跌期权多头的 rho 为负（利率上升使行权价的现值下降）。</li>
+<li>期限越长、实值程度越深，rho 的绝对值越大。</li>
+<li>除以 100 得到利率变动 1 个百分点的影响。对股票期权，rho 通常是几个希腊字母里影响最小的。</li>
+</ul>
+<h3 id="8-符号汇总">8. 符号汇总</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>头寸</th>
+<th>Delta</th>
+<th>Gamma</th>
+<th>Vega</th>
+<th>Theta</th>
+<th>Rho</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>看涨期权多头</td>
+<td>＋</td>
+<td>＋</td>
+<td>＋</td>
+<td>−</td>
+<td>＋</td>
+</tr>
+<tr>
+<td>看跌期权多头</td>
+<td>−</td>
+<td>＋</td>
+<td>＋</td>
+<td>−（通常）</td>
+<td>−</td>
+</tr>
+<tr>
+<td>看涨期权空头</td>
+<td>−</td>
+<td>−</td>
+<td>−</td>
+<td>＋</td>
+<td>−</td>
+</tr>
+<tr>
+<td>看跌期权空头</td>
+<td>＋</td>
+<td>−</td>
+<td>−</td>
+<td>＋（通常）</td>
+<td>＋</td>
+</tr>
+<tr>
+<td>股票多头</td>
+<td>＋1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>记忆方法：gamma 和 vega 只看“买还是卖”——买期权两者为正，卖期权两者为负；theta 与 gamma 符号相反；delta 和 rho 看“看涨还是看跌”再乘以多空。</p>
+<h3 id="9-构造中性组合">9. 构造中性组合</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>目标</th>
+<th>工具</th>
+<th>做法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>delta 中性</td>
+<td>标的资产（或其远期、期货）</td>
+<td>买卖标的，数量为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msub><mi mathvariant="normal">Δ</mi><mi mathvariant="normal">Π</mi></msub></mrow><annotation encoding="application/x-tex">-\Delta_\Pi</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>gamma 中性</td>
+<td>一种期权</td>
+<td>期权数量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mi>−</mi><msub><mi mathvariant="normal">Γ</mi><mi mathvariant="normal">Π</mi></msub><mi>/</mi><msub><mi mathvariant="normal">Γ</mi><mtext mathvariant="normal">期权</mtext></msub></mrow><annotation encoding="application/x-tex">w = -\Gamma_\Pi/\Gamma_{\text{期权}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>vega 中性</td>
+<td>一种期权</td>
+<td>期权数量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mi>−</mi><msub><mtext mathvariant="normal">Vega</mtext><mi mathvariant="normal">Π</mi></msub><mi>/</mi><msub><mtext mathvariant="normal">Vega</mtext><mtext mathvariant="normal">期权</mtext></msub></mrow><annotation encoding="application/x-tex">w = -\text{Vega}_\Pi/\text{Vega}_{\text{期权}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>gamma 和 vega 同时中性</td>
+<td>两种不同的期权</td>
+<td>解二元一次方程组</td>
+</tr>
+</tbody>
+</table></div>
+<p>标的资产的 gamma 和 vega 都是 0，所以只靠买卖标的改变不了组合的 gamma 和 vega，必须用期权。加入期权后组合的 delta 会变，所以顺序是：<strong>先用期权调 gamma 和 vega，最后用标的把 delta 调回 0。</strong></p>
+<h3 id="10-deltagammatheta-的关系">10. Delta、gamma、theta 的关系</h3>
+<p>任何由同一标的（无股息）的衍生品构成的组合，价值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Π</mi><annotation encoding="application/x-tex">\Pi</annotation></semantics></math> 都满足 BSM 偏微分方程：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>+</mo><mi>r</mi><mi>S</mi><mi mathvariant="normal">Δ</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mi mathvariant="normal">Γ</mi><mo>=</mo><mi>r</mi><mi mathvariant="normal">Π</mi></mrow><annotation encoding="application/x-tex">\Theta + rS\Delta + \frac{1}{2}\sigma^2S^2\Gamma = r\Pi</annotation></semantics></math></p>
+<p>对 delta 中性的组合，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta = 0</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mi mathvariant="normal">Γ</mi><mo>=</mo><mi>r</mi><mi mathvariant="normal">Π</mi></mrow><annotation encoding="application/x-tex">\Theta + \frac{1}{2}\sigma^2S^2\Gamma = r\Pi</annotation></semantics></math></p>
+<p>所以 delta 中性组合的 gamma 为较大的正数时，theta 必为较大的负数，反之亦然。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-贯穿全章的案例">1. 贯穿全章的案例</h3>
+<p>一家银行向客户卖出了 10 万份欧式看涨期权。股票现价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">S_0 = 50</annotation></semantics></math> 元，行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">K = 52</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 4\%</annotation></semantics></math>（连续复利），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>30</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 30\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">T = 0.5</annotation></semantics></math> 年（26 周），无股息。</p>
+<p>用上一章的 BSM 公式：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mn>0.0155</mn></mrow><annotation encoding="application/x-tex">d_1 = 0.0155</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mi>−</mi><mn>0.1967</mn></mrow><annotation encoding="application/x-tex">d_2 = -0.1967</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5062</mn></mrow><annotation encoding="application/x-tex">N(d_1) = 0.5062</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4220</mn></mrow><annotation encoding="application/x-tex">N(d_2) = 0.4220</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.3989</mn></mrow><annotation encoding="application/x-tex">N&#39;(d_1) = 0.3989</annotation></semantics></math>。每份期权的理论价值是 3.797 元，10 万份共约 38.0 万元。假设银行卖了 45 万元，比理论价值多收 7 万元。问题是：怎样把这 7 万元的利润稳稳留住？</p>
+<h3 id="2-裸头寸备兑头寸和止损策略为什么不行">2. 裸头寸、备兑头寸和止损策略为什么不行</h3>
+<p><strong>裸头寸。</strong> 如果到期时股价低于 52 元，银行净赚 45 万元。如果股价涨到 60 元，银行要付出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>60</mn><mo>−</mo><mn>52</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>10</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>=</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">(60 - 52) \times 10 \text{ 万} = 80</annotation></semantics></math> 万元，远超收到的权利金。</p>
+<p><strong>备兑头寸。</strong> 今天花 500 万元买入 10 万股。如果期权被行权，交割没有问题。但如果股价跌到 40 元，股票亏损 100 万元，同样远超权利金。由看跌—看涨平价（金融市场与产品第 13 章），“股票多头＋看涨期权空头”相当于卖出看跌期权，下行风险一点也没少。</p>
+<p><strong>止损策略。</strong> 规则是：股价一涨过 52 元就买入 10 万股，一跌破 52 元就全部卖出。这样到期时如果期权为实值，手里有股票；为虚值，手里没有。表面上看，对冲成本就是期权今天的内在价值（这里是 0），似乎可以白赚全部权利金。问题出在两处：</p>
+<ul>
+<li>买入不可能正好发生在 52 元，而是 52 元多一点；卖出则是 52 元少一点。每穿越一次，就高买低卖一次。股价在 52 元附近来回波动的次数越多，累计损失越大，而穿越次数事先无法预知。</li>
+<li>买卖发生在不同时点，现金流没有折现，也没有计入资金成本。</li>
+</ul>
+<p>模拟结果表明，止损策略的对冲效果很差，即使提高监控频率也不能改善。</p>
+<p>一个好的对冲方案，应当让对冲成本始终接近期权的理论价值 38 万元，波动很小。delta 对冲能做到这一点。</p>
+<h3 id="3-delta-的直观含义和算例">3. Delta 的直观含义和算例</h3>
+<p>案例中看涨期权的 delta 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.506</mn></mrow><annotation encoding="application/x-tex">N(d_1) = 0.506</annotation></semantics></math>。股价上涨 1 元，每份期权大约升值 0.506 元。银行卖出了 10 万份，头寸的 delta 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>100</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.506</mn><mo>=</mo><mi>−</mi><mn>50</mn><mo>,</mo><mn>600</mn></mrow><annotation encoding="application/x-tex">-100{,}000 \times 0.506 = -50{,}600</annotation></semantics></math>：股价涨 1 元，银行大约亏 5.06 万元。买入 50,600 股股票（delta 为 ＋50,600），组合的 delta 就是 0。</p>
+<p>检验一下。股价从 50 元变到 51 元或 49 元（用 BSM 公式重新算期权价格）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>新股价</th>
+<th>期权新价格</th>
+<th>期权空头的盈亏</th>
+<th>50,600 股股票的盈亏</th>
+<th>合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>51 元</td>
+<td>4.322 元</td>
+<td>−52,482 元</td>
+<td>＋50,600 元</td>
+<td>−1,882 元</td>
+</tr>
+<tr>
+<td>49 元</td>
+<td>3.310 元</td>
+<td>＋48,724 元</td>
+<td>−50,600 元</td>
+<td>−1,876 元</td>
+</tr>
+</tbody>
+</table></div>
+<p>未对冲时盈亏是 5 万元上下，对冲后只剩不到 2,000 元，绝大部分风险被消除了。</p>
+<p><strong>delta 为什么会变。</strong> 股价涨到 51.5 元时，期权更接近实值，delta 升到约 0.56；要保持中性，得再买入股票。股价下跌时 delta 下降，要卖出股票。即使股价不动，随着到期日临近，delta 也会变化（实值期权的 delta 趋向 1，虚值的趋向 0）。</p>
+<p><strong>对应的同行权价看跌期权。</strong> delta 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.506</mn><mo>−</mo><mn>1</mn><mo>=</mo><mi>−</mi><mn>0.494</mn></mrow><annotation encoding="application/x-tex">0.506 - 1 = -0.494</annotation></semantics></math>。买入看跌期权的人要<strong>买入</strong>股票来对冲，卖出看跌期权的人要<strong>卖空</strong>股票。</p>
+<h3 id="4-动态对冲的逐周算例">4. 动态对冲的逐周算例</h3>
+<p>假设银行每周再平衡一次。下表是前 5 周的情况（股价路径是假设的；delta 用当时的股价和剩余期限按 BSM 算出；利息按上周累计成本和每周利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mn>0.04</mn><mi>/</mi><mn>52</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>0.077</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{0.04/52} - 1 = 0.077\%</annotation></semantics></math> 计算）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>周</th>
+<th>股价（元）</th>
+<th>Delta</th>
+<th>应持股数</th>
+<th>本周买入股数</th>
+<th>买入成本（元）</th>
+<th>利息（元）</th>
+<th>累计成本（元）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>50.00</td>
+<td>0.506</td>
+<td>50,600</td>
+<td>＋50,600</td>
+<td>＋2,530,000</td>
+<td>—</td>
+<td>2,530,000</td>
+</tr>
+<tr>
+<td>1</td>
+<td>51.50</td>
+<td>0.560</td>
+<td>56,000</td>
+<td>＋5,400</td>
+<td>＋278,100</td>
+<td>1,947</td>
+<td>2,810,047</td>
+</tr>
+<tr>
+<td>2</td>
+<td>50.25</td>
+<td>0.510</td>
+<td>51,000</td>
+<td>−5,000</td>
+<td>−251,250</td>
+<td>2,162</td>
+<td>2,560,959</td>
+</tr>
+<tr>
+<td>3</td>
+<td>52.75</td>
+<td>0.603</td>
+<td>60,300</td>
+<td>＋9,300</td>
+<td>＋490,575</td>
+<td>1,971</td>
+<td>3,053,505</td>
+</tr>
+<tr>
+<td>4</td>
+<td>54.50</td>
+<td>0.665</td>
+<td>66,500</td>
+<td>＋6,200</td>
+<td>＋337,900</td>
+<td>2,350</td>
+<td>3,393,755</td>
+</tr>
+<tr>
+<td>5</td>
+<td>53.00</td>
+<td>0.610</td>
+<td>61,000</td>
+<td>−5,500</td>
+<td>−291,500</td>
+<td>2,612</td>
+<td>3,104,866</td>
+</tr>
+</tbody>
+</table></div>
+<p>读表的要点：</p>
+<ul>
+<li>股价上涨的那几周银行在<strong>买入</strong>股票，股价下跌的那几周在<strong>卖出</strong>。对冲期权空头，永远是“高买低卖”。</li>
+<li>如果期权到期时为实值，delta 最终趋向 1，银行手里正好有 10 万股，按 52 元交割给客户，收到 520 万元，冲抵累计成本。如果到期为虚值，delta 趋向 0，股票已全部卖出。</li>
+<li>两种情况下，对冲的净成本折现到今天，都接近期权的理论价值 38 万元。<strong>期权的价值，本质上就是对冲它的成本</strong>；这个成本来自一路上的“高买低卖”。</li>
+<li>再平衡越频繁，对冲成本越接近理论价值，波动越小。实际中交易成本限制了再平衡的频率。</li>
+</ul>
+<h3 id="5-用期货做-delta-对冲">5. 用期货做 delta 对冲</h3>
+<p>银行也可以用股票期货代替股票。无股息股票的期货价格是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>S</mi><msup><mi>e</mi><mrow><mi>r</mi><msup><mi>T</mi><mo>*</mo></msup></mrow></msup></mrow><annotation encoding="application/x-tex">F = Se^{rT^*}</annotation></semantics></math>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>T</mi><mo>*</mo></msup><annotation encoding="application/x-tex">T^*</annotation></semantics></math> 是期货的期限），股价变动 1 元，期货价格变动 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>r</mi><msup><mi>T</mi><mo>*</mo></msup></mrow></msup><annotation encoding="application/x-tex">e^{rT^*}</annotation></semantics></math> 元，而且每日结算，盈亏当天实现。所以 1 份期货（按 1 股计）的 delta 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>r</mi><msup><mi>T</mi><mo>*</mo></msup></mrow></msup><annotation encoding="application/x-tex">e^{rT^*}</annotation></semantics></math>，需要的期货头寸比股票少：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">期货头寸（按股数计）</mtext><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><msup><mi>T</mi><mo>*</mo></msup></mrow></msup><mo>×</mo><mtext mathvariant="normal">所需的股票头寸</mtext></mrow><annotation encoding="application/x-tex">\text{期货头寸（按股数计）} = e^{-rT^*} \times \text{所需的股票头寸}</annotation></semantics></math></p>
+<p>案例中需要 50,600 股的多头。如果改用 9 个月后到期的期货，需要 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>,</mo><mn>600</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn><mo>×</mo><mn>0.75</mn></mrow></msup><mo>=</mo><mn>49</mn><mo>,</mo><mn>105</mn></mrow><annotation encoding="application/x-tex">50{,}600 \times e^{-0.04 \times 0.75} = 49{,}105</annotation></semantics></math> 股对应的期货多头。有股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> 时，系数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><msup><mi>T</mi><mo>*</mo></msup></mrow></msup><annotation encoding="application/x-tex">e^{-(r-q)T^*}</annotation></semantics></math>。</p>
+<h3 id="6-gammadelta-对冲的误差从哪里来">6. Gamma：delta 对冲的误差从哪里来</h3>
+<p>第 3 节对冲后仍有约 1,880 元的亏损，而且<strong>涨跌都亏</strong>。原因是期权价格与股价的关系是一条曲线，delta 只是切线的斜率。股价变动越大，切线偏离曲线越远。gamma 度量的就是这条曲线的弯曲程度。</p>
+<p>案例中每份期权的 gamma：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Γ</mi><mo>=</mo><mfrac><mrow><msup><mi>N</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow></mfrac><mo>=</mo><mfrac><mn>0.3989</mn><mrow><mn>50</mn><mo>×</mo><mn>0.30</mn><mo>×</mo><mn>0.7071</mn></mrow></mfrac><mo>=</mo><mn>0.0376</mn></mrow><annotation encoding="application/x-tex">\Gamma = \frac{N&#39;(d_1)}{S_0\sigma\sqrt{T}} = \frac{0.3989}{50 \times 0.30 \times 0.7071} = 0.0376</annotation></semantics></math></p>
+<p>股价涨 1 元，delta 从 0.506 升到约 0.544。银行头寸的 gamma 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>100</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.0376</mn><mo>=</mo><mi>−</mi><mn>3</mn><mo>,</mo><mn>761</mn></mrow><annotation encoding="application/x-tex">-100{,}000 \times 0.0376 = -3{,}761</annotation></semantics></math>。</p>
+<p>对一个 delta 中性的组合，短时间内股价变动 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">\Delta S</annotation></semantics></math> 引起的盈亏近似为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi mathvariant="normal">Π</mi><mo>≈</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\Delta\Pi \approx \frac{1}{2}\Gamma(\Delta S)^2</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>股价变动</th>
+<th>公式估计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>3</mn><mo>,</mo><mn>761</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\frac{1}{2} \times (-3{,}761) \times (\Delta S)^2</annotation></semantics></math></th>
+<th>实际（BSM 重新定价）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>＋1 元</td>
+<td>−1,880 元</td>
+<td>−1,882 元</td>
+</tr>
+<tr>
+<td>−1 元</td>
+<td>−1,880 元</td>
+<td>−1,876 元</td>
+</tr>
+<tr>
+<td>＋5 元</td>
+<td>−47,010 元</td>
+<td>−44,738 元</td>
+</tr>
+<tr>
+<td>−5 元</td>
+<td>−47,010 元</td>
+<td>−47,734 元</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>gamma 为负</strong>（卖出期权）：股价无论往哪边动都亏，变动越大亏得越多（与变动的平方成正比）。卖期权的人希望市场风平浪静。</li>
+<li><strong>gamma 为正</strong>（买入期权）：股价无论往哪边动都赚。买期权的人希望市场大幅波动。</li>
+<li>单个期权价格变动的近似式：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>c</mi><mo>≈</mo><mi mathvariant="normal">Δ</mi><mo>×</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\Delta c \approx \Delta \times \Delta S + \frac{1}{2}\Gamma(\Delta S)^2</annotation></semantics></math>。股价涨 5 元时，只用 delta 估计期权升值 2.53 元，加上 gamma 项为 3.00 元，实际是 2.98 元。这与债券的“久期＋凸性”是同一种数学：delta 相当于久期，gamma 相当于凸性。</li>
+</ul>
+<h3 id="7-vegatheta-和-rho-的算例">7. Vega、theta 和 rho 的算例</h3>
+<p>仍然是案例中的看涨期权，每份：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>希腊字母</th>
+<th>计算</th>
+<th>每份的数值</th>
+<th>换算</th>
+<th>银行头寸（卖出 10 万份）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vega</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>×</mo><mn>0.7071</mn><mo>×</mo><mn>0.3989</mn></mrow><annotation encoding="application/x-tex">50 \times 0.7071 \times 0.3989</annotation></semantics></math></td>
+<td>14.10</td>
+<td>波动率升 1 个百分点，期权涨 0.141 元</td>
+<td>波动率升 1 个百分点，亏 14,103 元</td>
+</tr>
+<tr>
+<td>Theta</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mstyle displaystyle="true"><mfrac><mrow><mn>50</mn><mo>×</mo><mn>0.3989</mn><mo>×</mo><mn>0.30</mn></mrow><mrow><mn>2</mn><mo>×</mo><mn>0.7071</mn></mrow></mfrac></mstyle><mo>−</mo><mn>0.04</mn><mo>×</mo><mn>52</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn></mrow></msup><mo>×</mo><mn>0.4220</mn></mrow><annotation encoding="application/x-tex">-\dfrac{50 \times 0.3989 \times 0.30}{2 \times 0.7071} - 0.04 \times 52e^{-0.02} \times 0.4220</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>4.231</mn><mo>−</mo><mn>0.860</mn><mo>=</mo><mi>−</mi><mn>5.091</mn></mrow><annotation encoding="application/x-tex">-4.231 - 0.860 = -5.091</annotation></semantics></math></td>
+<td>每过 1 个日历日，期权跌 0.0139 元</td>
+<td>每天赚 1,395 元</td>
+</tr>
+<tr>
+<td>Rho</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>52</mn><mo>×</mo><mn>0.5</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn></mrow></msup><mo>×</mo><mn>0.4220</mn></mrow><annotation encoding="application/x-tex">52 \times 0.5 \times e^{-0.02} \times 0.4220</annotation></semantics></math></td>
+<td>10.76</td>
+<td>利率升 1 个百分点，期权涨 0.108 元</td>
+<td>利率升 1 个百分点，亏 10,756 元</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Vega。</strong> BSM 模型假设波动率不变，但实际中隐含波动率每天都在变。波动率从 30% 升到 31%，银行什么都没做错，账面上就亏了 1.4 万元。vega 度量的是这种风险。严格地说，在一个假设波动率不变的模型里讨论波动率变动并不自洽，但实务中这样算出的 vega 与更复杂的模型给出的结果很接近，所以被广泛使用。</p>
+<p><strong>Theta。</strong> 银行卖出期权，时间站在它这一边：如果股价和波动率都不变，每天有 1,395 元的时间价值流入。但这不是白赚的，它是对负 gamma 的补偿（见第 10 节）。</p>
+<p><strong>Rho。</strong> 利率上升 1 个百分点才影响 0.108 元，对短期股票期权来说，利率风险远不如股价和波动率的风险重要。</p>
+<p>综合起来，短时间内组合价值的变动可以近似写成：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi mathvariant="normal">Π</mi><mo>≈</mo><mi mathvariant="normal">Δ</mi><mo>×</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>+</mo><mi mathvariant="normal">Θ</mi><mo>×</mo><mi mathvariant="normal">Δ</mi><mi>t</mi><mo>+</mo><mtext mathvariant="normal">Vega</mtext><mo>×</mo><mi mathvariant="normal">Δ</mi><mi>σ</mi><mo>+</mo><mtext mathvariant="normal">Rho</mtext><mo>×</mo><mi mathvariant="normal">Δ</mi><mi>r</mi></mrow><annotation encoding="application/x-tex">\Delta\Pi \approx \Delta \times \Delta S + \frac{1}{2}\Gamma(\Delta S)^2 + \Theta \times \Delta t + \text{Vega} \times \Delta\sigma + \text{Rho} \times \Delta r</annotation></semantics></math></p>
+<h3 id="8-希腊字母随实值程度和期限怎样变化">8. 希腊字母随实值程度和期限怎样变化</h3>
+<p><strong>随实值程度变化。</strong> 行权价 50 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 4\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>30</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 30\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">T = 0.5</annotation></semantics></math> 年，不同股价下每份期权的希腊字母（vega 按波动率变动 1 个百分点计，theta 按每个日历日计）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>股价（元）</th>
+<th>看涨 delta</th>
+<th>看跌 delta</th>
+<th>Gamma</th>
+<th>Vega</th>
+<th>看涨 theta</th>
+<th>看跌 theta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>35</td>
+<td>0.069</td>
+<td>−0.931</td>
+<td>0.018</td>
+<td>0.033</td>
+<td>−0.0030</td>
+<td>＋0.0024</td>
+</tr>
+<tr>
+<td>42</td>
+<td>0.267</td>
+<td>−0.733</td>
+<td>0.037</td>
+<td>0.098</td>
+<td>−0.0091</td>
+<td>−0.0037</td>
+</tr>
+<tr>
+<td>50</td>
+<td>0.579</td>
+<td>−0.421</td>
+<td>0.037</td>
+<td>0.138</td>
+<td>−0.0140</td>
+<td>−0.0087</td>
+</tr>
+<tr>
+<td>58</td>
+<td>0.816</td>
+<td>−0.184</td>
+<td>0.022</td>
+<td>0.109</td>
+<td>−0.0130</td>
+<td>−0.0076</td>
+</tr>
+<tr>
+<td>65</td>
+<td>0.925</td>
+<td>−0.075</td>
+<td>0.010</td>
+<td>0.065</td>
+<td>−0.0101</td>
+<td>−0.0048</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="看涨期权和看跌期权的 delta 随股价的变化" data-plot="58,616,46,296,30,70" data-x="股价|1|" data-y="3|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="290.0" x2="616" y2="290.0"/>
+<text class="fg-tick" x="50" y="294.0" text-anchor="end">-1.0</text>
+<line class="fg-grid" x1="58" y1="230.5" x2="616" y2="230.5"/>
+<text class="fg-tick" x="50" y="234.5" text-anchor="end">-0.5</text>
+<line class="fg-grid" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<text class="fg-tick" x="50" y="175.0" text-anchor="end">0.0</text>
+<line class="fg-grid" x1="58" y1="111.5" x2="616" y2="111.5"/>
+<text class="fg-tick" x="50" y="115.5" text-anchor="end">0.5</text>
+<line class="fg-grid" x1="58" y1="52.0" x2="616" y2="52.0"/>
+<text class="fg-tick" x="50" y="56.0" text-anchor="end">1.0</text>
+<line class="fg-ref" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">30</text>
+<line class="fg-axis" x1="197.5" y1="296" x2="197.5" y2="300"/>
+<text class="fg-tick" x="197.5" y="314" text-anchor="middle">40</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">50</text>
+<line class="fg-axis" x1="476.5" y1="296" x2="476.5" y2="300"/>
+<text class="fg-tick" x="476.5" y="314" text-anchor="middle">60</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">70</text>
+<path class="fg-line fg-s1" d="M58.0,169.4 L60.3,169.3 L62.6,169.1 L65.0,169.0 L67.3,168.9 L69.6,168.8 L72.0,168.6 L74.3,168.5 L76.6,168.3 L78.9,168.1 L81.3,168.0 L83.6,167.8 L85.9,167.6 L88.2,167.4 L90.6,167.2 L92.9,167.0 L95.2,166.8 L97.5,166.6 L99.8,166.3 L102.2,166.1 L104.5,165.8 L106.8,165.6 L109.1,165.3 L111.5,165.0 L113.8,164.7 L116.1,164.4 L118.5,164.1 L120.8,163.8 L123.1,163.4 L125.4,163.1 L127.8,162.8 L130.1,162.4 L132.4,162.0 L134.7,161.6 L137.0,161.2 L139.4,160.8 L141.7,160.4 L144.0,160.0 L146.4,159.6 L148.7,159.1 L151.0,158.7 L153.3,158.2 L155.6,157.7 L158.0,157.3 L160.3,156.8 L162.6,156.3 L164.9,155.7 L167.3,155.2 L169.6,154.7 L171.9,154.1 L174.3,153.6 L176.6,153.0 L178.9,152.4 L181.2,151.9 L183.6,151.3 L185.9,150.7 L188.2,150.0 L190.5,149.4 L192.8,148.8 L195.2,148.2 L197.5,147.5 L199.8,146.9 L202.2,146.2 L204.5,145.5 L206.8,144.9 L209.1,144.2 L211.5,143.5 L213.8,142.8 L216.1,142.1 L218.4,141.4 L220.7,140.7 L223.1,139.9 L225.4,139.2 L227.7,138.5 L230.1,137.7 L232.4,137.0 L234.7,136.2 L237.0,135.5 L239.3,134.7 L241.7,134.0 L244.0,133.2 L246.3,132.4 L248.6,131.6 L251.0,130.9 L253.3,130.1 L255.6,129.3 L258.0,128.5 L260.3,127.7 L262.6,126.9 L264.9,126.1 L267.2,125.3 L269.6,124.6 L271.9,123.8 L274.2,123.0 L276.5,122.2 L278.9,121.4 L281.2,120.6 L283.5,119.8 L285.8,119.0 L288.2,118.2 L290.5,117.4 L292.8,116.6 L295.1,115.8 L297.5,115.0 L299.8,114.2 L302.1,113.4 L304.5,112.7 L306.8,111.9 L309.1,111.1 L311.4,110.3 L313.7,109.6 L316.1,108.8 L318.4,108.0 L320.7,107.3 L323.1,106.5 L325.4,105.7 L327.7,105.0 L330.0,104.2 L332.4,103.5 L334.7,102.8 L337.0,102.0 L339.3,101.3 L341.6,100.6 L344.0,99.9 L346.3,99.1 L348.6,98.4 L350.9,97.7 L353.3,97.0 L355.6,96.3 L357.9,95.6 L360.3,95.0 L362.6,94.3 L364.9,93.6 L367.2,93.0 L369.5,92.3 L371.9,91.7 L374.2,91.0 L376.5,90.4 L378.8,89.7 L381.2,89.1 L383.5,88.5 L385.8,87.9 L388.2,87.3 L390.5,86.7 L392.8,86.1 L395.1,85.5 L397.4,84.9 L399.8,84.3 L402.1,83.8 L404.4,83.2 L406.8,82.7 L409.1,82.1 L411.4,81.6 L413.7,81.0 L416.1,80.5 L418.4,80.0 L420.7,79.5 L423.0,79.0 L425.3,78.5 L427.7,78.0 L430.0,77.5 L432.3,77.0 L434.7,76.6 L437.0,76.1 L439.3,75.6 L441.6,75.2 L444.0,74.7 L446.3,74.3 L448.6,73.9 L450.9,73.4 L453.2,73.0 L455.6,72.6 L457.9,72.2 L460.2,71.8 L462.6,71.4 L464.9,71.0 L467.2,70.6 L469.5,70.3 L471.9,69.9 L474.2,69.5 L476.5,69.2 L478.8,68.8 L481.1,68.5 L483.5,68.1 L485.8,67.8 L488.1,67.5 L490.4,67.1 L492.8,66.8 L495.1,66.5 L497.4,66.2 L499.8,65.9 L502.1,65.6 L504.4,65.3 L506.7,65.0 L509.1,64.8 L511.4,64.5 L513.7,64.2 L516.0,63.9 L518.3,63.7 L520.7,63.4 L523.0,63.2 L525.3,62.9 L527.6,62.7 L530.0,62.5 L532.3,62.2 L534.6,62.0 L537.0,61.8 L539.3,61.6 L541.6,61.3 L543.9,61.1 L546.2,60.9 L548.6,60.7 L550.9,60.5 L553.2,60.3 L555.5,60.1 L557.9,59.9 L560.2,59.8 L562.5,59.6 L564.9,59.4 L567.2,59.2 L569.5,59.1 L571.8,58.9 L574.1,58.7 L576.5,58.6 L578.8,58.4 L581.1,58.3 L583.4,58.1 L585.8,58.0 L588.1,57.8 L590.4,57.7 L592.8,57.6 L595.1,57.4 L597.4,57.3 L599.7,57.2 L602.0,57.1 L604.4,56.9 L606.7,56.8 L609.0,56.7 L611.3,56.6 L613.7,56.5 L616.0,56.4" data-name="看涨期权的 delta" data-v="0.014,0.016,0.018,0.020,0.023,0.025,0.028,0.032,0.035,0.039,0.044,0.048,0.053,0.058,0.063,0.069,0.075,0.082,0.089,0.096,0.104,0.111,0.120,0.128,0.137,0.146,0.156,0.166,0.176,0.186,0.197,0.208,0.220,0.231,0.243,0.255,0.267,0.280,0.292,0.305,0.318,0.331,0.344,0.357,0.370,0.383,0.397,0.410,0.424,0.437,0.450,0.464,0.477,0.490,0.503,0.516,0.529,0.542,0.555,0.567,0.579,0.592,0.604,0.616,0.627,0.639,0.650,0.661,0.672,0.683,0.693,0.703,0.713,0.723,0.733,0.742,0.751,0.760,0.769,0.777,0.785,0.793,0.801,0.809,0.816,0.823,0.830,0.837,0.843,0.849,0.855,0.861,0.867,0.872,0.878,0.883,0.888,0.892,0.897,0.901,0.906,0.910,0.914,0.918,0.921,0.925,0.928,0.931,0.934,0.937,0.940,0.943,0.946,0.948,0.951,0.953,0.955,0.957,0.959,0.961,0.963"/>
+<path class="fg-line fg-s2" d="M58.0,288.4 L60.3,288.3 L62.6,288.2 L65.0,288.1 L67.3,287.9 L69.6,287.8 L72.0,287.7 L74.3,287.5 L76.6,287.4 L78.9,287.2 L81.3,287.0 L83.6,286.8 L85.9,286.7 L88.2,286.5 L90.6,286.3 L92.9,286.0 L95.2,285.8 L97.5,285.6 L99.8,285.4 L102.2,285.1 L104.5,284.9 L106.8,284.6 L109.1,284.3 L111.5,284.0 L113.8,283.8 L116.1,283.5 L118.5,283.1 L120.8,282.8 L123.1,282.5 L125.4,282.1 L127.8,281.8 L130.1,281.4 L132.4,281.1 L134.7,280.7 L137.0,280.3 L139.4,279.9 L141.7,279.5 L144.0,279.1 L146.4,278.6 L148.7,278.2 L151.0,277.7 L153.3,277.3 L155.6,276.8 L158.0,276.3 L160.3,275.8 L162.6,275.3 L164.9,274.8 L167.3,274.3 L169.6,273.7 L171.9,273.2 L174.3,272.6 L176.6,272.1 L178.9,271.5 L181.2,270.9 L183.6,270.3 L185.9,269.7 L188.2,269.1 L190.5,268.5 L192.8,267.8 L195.2,267.2 L197.5,266.6 L199.8,265.9 L202.2,265.3 L204.5,264.6 L206.8,263.9 L209.1,263.2 L211.5,262.5 L213.8,261.8 L216.1,261.1 L218.4,260.4 L220.7,259.7 L223.1,259.0 L225.4,258.2 L227.7,257.5 L230.1,256.8 L232.4,256.0 L234.7,255.3 L237.0,254.5 L239.3,253.8 L241.7,253.0 L244.0,252.2 L246.3,251.5 L248.6,250.7 L251.0,249.9 L253.3,249.1 L255.6,248.3 L258.0,247.6 L260.3,246.8 L262.6,246.0 L264.9,245.2 L267.2,244.4 L269.6,243.6 L271.9,242.8 L274.2,242.0 L276.5,241.2 L278.9,240.4 L281.2,239.6 L283.5,238.8 L285.8,238.0 L288.2,237.2 L290.5,236.4 L292.8,235.6 L295.1,234.9 L297.5,234.1 L299.8,233.3 L302.1,232.5 L304.5,231.7 L306.8,230.9 L309.1,230.1 L311.4,229.4 L313.7,228.6 L316.1,227.8 L318.4,227.1 L320.7,226.3 L323.1,225.5 L325.4,224.8 L327.7,224.0 L330.0,223.3 L332.4,222.5 L334.7,221.8 L337.0,221.1 L339.3,220.3 L341.6,219.6 L344.0,218.9 L346.3,218.2 L348.6,217.5 L350.9,216.8 L353.3,216.1 L355.6,215.4 L357.9,214.7 L360.3,214.0 L362.6,213.3 L364.9,212.7 L367.2,212.0 L369.5,211.4 L371.9,210.7 L374.2,210.1 L376.5,209.4 L378.8,208.8 L381.2,208.2 L383.5,207.5 L385.8,206.9 L388.2,206.3 L390.5,205.7 L392.8,205.1 L395.1,204.5 L397.4,204.0 L399.8,203.4 L402.1,202.8 L404.4,202.3 L406.8,201.7 L409.1,201.2 L411.4,200.6 L413.7,200.1 L416.1,199.6 L418.4,199.0 L420.7,198.5 L423.0,198.0 L425.3,197.5 L427.7,197.0 L430.0,196.6 L432.3,196.1 L434.7,195.6 L437.0,195.1 L439.3,194.7 L441.6,194.2 L444.0,193.8 L446.3,193.3 L448.6,192.9 L450.9,192.5 L453.2,192.1 L455.6,191.7 L457.9,191.2 L460.2,190.8 L462.6,190.5 L464.9,190.1 L467.2,189.7 L469.5,189.3 L471.9,188.9 L474.2,188.6 L476.5,188.2 L478.8,187.9 L481.1,187.5 L483.5,187.2 L485.8,186.8 L488.1,186.5 L490.4,186.2 L492.8,185.9 L495.1,185.6 L497.4,185.3 L499.8,185.0 L502.1,184.7 L504.4,184.4 L506.7,184.1 L509.1,183.8 L511.4,183.5 L513.7,183.3 L516.0,183.0 L518.3,182.7 L520.7,182.5 L523.0,182.2 L525.3,182.0 L527.6,181.7 L530.0,181.5 L532.3,181.3 L534.6,181.0 L537.0,180.8 L539.3,180.6 L541.6,180.4 L543.9,180.2 L546.2,180.0 L548.6,179.8 L550.9,179.6 L553.2,179.4 L555.5,179.2 L557.9,179.0 L560.2,178.8 L562.5,178.6 L564.9,178.5 L567.2,178.3 L569.5,178.1 L571.8,178.0 L574.1,177.8 L576.5,177.6 L578.8,177.5 L581.1,177.3 L583.4,177.2 L585.8,177.0 L588.1,176.9 L590.4,176.8 L592.8,176.6 L595.1,176.5 L597.4,176.4 L599.7,176.2 L602.0,176.1 L604.4,176.0 L606.7,175.9 L609.0,175.7 L611.3,175.6 L613.7,175.5 L616.0,175.4" data-name="看跌期权的 delta" data-v="-0.986,-0.984,-0.982,-0.980,-0.977,-0.975,-0.972,-0.968,-0.965,-0.961,-0.956,-0.952,-0.947,-0.942,-0.937,-0.931,-0.925,-0.918,-0.911,-0.904,-0.896,-0.889,-0.880,-0.872,-0.863,-0.854,-0.844,-0.834,-0.824,-0.814,-0.803,-0.792,-0.780,-0.769,-0.757,-0.745,-0.733,-0.720,-0.708,-0.695,-0.682,-0.669,-0.656,-0.643,-0.630,-0.617,-0.603,-0.590,-0.576,-0.563,-0.550,-0.536,-0.523,-0.510,-0.497,-0.484,-0.471,-0.458,-0.445,-0.433,-0.421,-0.408,-0.396,-0.384,-0.373,-0.361,-0.350,-0.339,-0.328,-0.317,-0.307,-0.297,-0.287,-0.277,-0.267,-0.258,-0.249,-0.240,-0.231,-0.223,-0.215,-0.207,-0.199,-0.191,-0.184,-0.177,-0.170,-0.163,-0.157,-0.151,-0.145,-0.139,-0.133,-0.128,-0.122,-0.117,-0.112,-0.108,-0.103,-0.099,-0.094,-0.090,-0.086,-0.082,-0.079,-0.075,-0.072,-0.069,-0.066,-0.063,-0.060,-0.057,-0.054,-0.052,-0.049,-0.047,-0.045,-0.043,-0.041,-0.039,-0.037"/>
+<circle class="fg-dot fg-f1" cx="337.0" cy="102.1" r="5"><title>平值：0.579</title></circle>
+<text class="fg-lab" x="327.0" y="94.1" text-anchor="end">平值：0.579</text>
+<circle class="fg-dot fg-f2" cx="337.0" cy="221.1" r="5"><title>平值：−0.421</title></circle>
+<text class="fg-lab" x="347.0" y="237.1" text-anchor="start">平值：−0.421</text>
+<text class="fg-lab" x="609.0" y="135.3" text-anchor="end">股价越高，看涨期权的 delta 越接近 1</text>
+<text class="fg-lab" x="65.0" y="206.7" text-anchor="start">股价越低，看跌期权的 delta 越接近 −1</text>
+<line class="fg-line fg-s1" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">看涨期权的 delta</text>
+<line class="fg-line fg-s2" x1="204" y1="12" x2="222" y2="12"/>
+<text class="fg-lab" x="228" y="16">看跌期权的 delta</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">股价（行权价 50 元）</text>
+<text class="fg-tick" x="8" y="34">Delta</text>
+</svg>
+<figcaption>图 1　上表参数下（行权价 50 元，剩余 6 个月），看涨期权和看跌期权的 delta 随股价的变化。两条线形状相同，上下相差 1。把鼠标移到图上可以读出各股价下的 delta。</figcaption>
+</figure>
+<ul>
+<li>delta 随股价上升单调增加，在平值附近变化最快，所以 gamma 在平值附近最大。</li>
+<li>vega 和 theta 的绝对值也在平值附近最大。平值期权的时间价值最多，可损耗的也最多。</li>
+<li>股价 35 元时，看跌期权深度实值，theta 为正：欧式看跌期权不能提前行权，时间过去意味着离拿到行权价更近了一步，期权反而升值。这正是金融市场与产品第 13 章里“深度实值欧式看跌期权的价格可以低于内在价值”的另一面。</li>
+</ul>
+<p><strong>随期限变化。</strong> 平值期权（股价和行权价都是 50 元），其他参数同上：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>剩余期限</th>
+<th>看涨 delta</th>
+<th>Gamma</th>
+<th>Vega</th>
+<th>看涨 theta（每天）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 年</td>
+<td>0.612</td>
+<td>0.026</td>
+<td>0.192</td>
+<td>−0.0105</td>
+</tr>
+<tr>
+<td>6 个月</td>
+<td>0.579</td>
+<td>0.037</td>
+<td>0.138</td>
+<td>−0.0140</td>
+</tr>
+<tr>
+<td>3 个月</td>
+<td>0.556</td>
+<td>0.053</td>
+<td>0.099</td>
+<td>−0.0189</td>
+</tr>
+<tr>
+<td>1 个月</td>
+<td>0.533</td>
+<td>0.092</td>
+<td>0.057</td>
+<td>−0.0310</td>
+</tr>
+<tr>
+<td>1 周</td>
+<td>0.516</td>
+<td>0.192</td>
+<td>0.028</td>
+<td>−0.0618</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="gamma 随股价的变化，剩余 6 个月和剩余 1 个月两种情形" data-plot="58,616,46,296,30,70" data-x="股价|1|" data-y="4|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0.00</text>
+<line class="fg-grid" x1="58" y1="250.5" x2="616" y2="250.5"/>
+<text class="fg-tick" x="50" y="254.5" text-anchor="end">0.02</text>
+<line class="fg-grid" x1="58" y1="205.1" x2="616" y2="205.1"/>
+<text class="fg-tick" x="50" y="209.1" text-anchor="end">0.04</text>
+<line class="fg-grid" x1="58" y1="159.6" x2="616" y2="159.6"/>
+<text class="fg-tick" x="50" y="163.6" text-anchor="end">0.06</text>
+<line class="fg-grid" x1="58" y1="114.2" x2="616" y2="114.2"/>
+<text class="fg-tick" x="50" y="118.2" text-anchor="end">0.08</text>
+<line class="fg-grid" x1="58" y1="68.7" x2="616" y2="68.7"/>
+<text class="fg-tick" x="50" y="72.7" text-anchor="end">0.10</text>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">30</text>
+<line class="fg-axis" x1="197.5" y1="296" x2="197.5" y2="300"/>
+<text class="fg-tick" x="197.5" y="314" text-anchor="middle">40</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">50</text>
+<line class="fg-axis" x1="476.5" y1="296" x2="476.5" y2="300"/>
+<text class="fg-tick" x="476.5" y="314" text-anchor="middle">60</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">70</text>
+<path class="fg-line fg-s2" d="M58.0,296.0 L60.3,296.0 L62.6,296.0 L65.0,296.0 L67.3,296.0 L69.6,296.0 L72.0,296.0 L74.3,296.0 L76.6,296.0 L78.9,296.0 L81.3,296.0 L83.6,296.0 L85.9,296.0 L88.2,296.0 L90.6,296.0 L92.9,296.0 L95.2,296.0 L97.5,296.0 L99.8,296.0 L102.2,296.0 L104.5,296.0 L106.8,296.0 L109.1,296.0 L111.5,296.0 L113.8,296.0 L116.1,296.0 L118.5,296.0 L120.8,296.0 L123.1,295.9 L125.4,295.9 L127.8,295.9 L130.1,295.9 L132.4,295.9 L134.7,295.8 L137.0,295.8 L139.4,295.8 L141.7,295.7 L144.0,295.6 L146.4,295.6 L148.7,295.5 L151.0,295.4 L153.3,295.3 L155.6,295.1 L158.0,294.9 L160.3,294.8 L162.6,294.5 L164.9,294.3 L167.3,294.0 L169.6,293.7 L171.9,293.3 L174.3,292.8 L176.6,292.3 L178.9,291.8 L181.2,291.2 L183.6,290.5 L185.9,289.7 L188.2,288.8 L190.5,287.9 L192.8,286.8 L195.2,285.6 L197.5,284.4 L199.8,282.9 L202.2,281.4 L204.5,279.7 L206.8,277.9 L209.1,275.9 L211.5,273.8 L213.8,271.5 L216.1,269.0 L218.4,266.4 L220.7,263.6 L223.1,260.6 L225.4,257.4 L227.7,254.0 L230.1,250.5 L232.4,246.8 L234.7,242.9 L237.0,238.8 L239.3,234.6 L241.7,230.2 L244.0,225.6 L246.3,220.9 L248.6,216.1 L251.0,211.1 L253.3,206.0 L255.6,200.8 L258.0,195.5 L260.3,190.1 L262.6,184.7 L264.9,179.3 L267.2,173.8 L269.6,168.3 L271.9,162.9 L274.2,157.4 L276.5,152.1 L278.9,146.8 L281.2,141.6 L283.5,136.5 L285.8,131.6 L288.2,126.8 L290.5,122.2 L292.8,117.8 L295.1,113.6 L297.5,109.7 L299.8,106.0 L302.1,102.5 L304.5,99.3 L306.8,96.4 L309.1,93.8 L311.4,91.5 L313.7,89.5 L316.1,87.9 L318.4,86.5 L320.7,85.5 L323.1,84.8 L325.4,84.4 L327.7,84.3 L330.0,84.6 L332.4,85.2 L334.7,86.1 L337.0,87.3 L339.3,88.8 L341.6,90.6 L344.0,92.7 L346.3,95.0 L348.6,97.6 L350.9,100.4 L353.3,103.4 L355.6,106.7 L357.9,110.1 L360.3,113.7 L362.6,117.5 L364.9,121.5 L367.2,125.6 L369.5,129.8 L371.9,134.1 L374.2,138.4 L376.5,142.9 L378.8,147.4 L381.2,152.0 L383.5,156.6 L385.8,161.2 L388.2,165.8 L390.5,170.4 L392.8,174.9 L395.1,179.5 L397.4,184.0 L399.8,188.4 L402.1,192.8 L404.4,197.1 L406.8,201.4 L409.1,205.5 L411.4,209.6 L413.7,213.6 L416.1,217.5 L418.4,221.2 L420.7,224.9 L423.0,228.4 L425.3,231.9 L427.7,235.2 L430.0,238.4 L432.3,241.5 L434.7,244.5 L437.0,247.4 L439.3,250.1 L441.6,252.8 L444.0,255.3 L446.3,257.7 L448.6,260.0 L450.9,262.2 L453.2,264.3 L455.6,266.3 L457.9,268.2 L460.2,269.9 L462.6,271.6 L464.9,273.3 L467.2,274.8 L469.5,276.2 L471.9,277.6 L474.2,278.8 L476.5,280.0 L478.8,281.2 L481.1,282.2 L483.5,283.2 L485.8,284.2 L488.1,285.0 L490.4,285.8 L492.8,286.6 L495.1,287.3 L497.4,288.0 L499.8,288.6 L502.1,289.2 L504.4,289.7 L506.7,290.2 L509.1,290.7 L511.4,291.1 L513.7,291.5 L516.0,291.9 L518.3,292.2 L520.7,292.5 L523.0,292.8 L525.3,293.1 L527.6,293.3 L530.0,293.6 L532.3,293.8 L534.6,294.0 L537.0,294.1 L539.3,294.3 L541.6,294.5 L543.9,294.6 L546.2,294.7 L548.6,294.8 L550.9,294.9 L553.2,295.0 L555.5,295.1 L557.9,295.2 L560.2,295.3 L562.5,295.4 L564.9,295.4 L567.2,295.5 L569.5,295.5 L571.8,295.6 L574.1,295.6 L576.5,295.6 L578.8,295.7 L581.1,295.7 L583.4,295.7 L585.8,295.8 L588.1,295.8 L590.4,295.8 L592.8,295.8 L595.1,295.8 L597.4,295.9 L599.7,295.9 L602.0,295.9 L604.4,295.9 L606.7,295.9 L609.0,295.9 L611.3,295.9 L613.7,295.9 L616.0,295.9" data-name="剩余 1 个月" data-v="0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0001,0.0001,0.0001,0.0002,0.0003,0.0004,0.0005,0.0008,0.0010,0.0014,0.0018,0.0024,0.0032,0.0040,0.0051,0.0064,0.0080,0.0098,0.0119,0.0143,0.0170,0.0200,0.0234,0.0270,0.0310,0.0352,0.0396,0.0442,0.0490,0.0538,0.0586,0.0633,0.0679,0.0723,0.0765,0.0802,0.0836,0.0865,0.0890,0.0908,0.0922,0.0929,0.0931,0.0927,0.0918,0.0904,0.0884,0.0861,0.0833,0.0802,0.0768,0.0731,0.0693,0.0654,0.0614,0.0573,0.0533,0.0493,0.0454,0.0416,0.0380,0.0346,0.0313,0.0282,0.0253,0.0227,0.0202,0.0179,0.0158,0.0140,0.0123,0.0107,0.0093,0.0081,0.0070,0.0061,0.0052,0.0045,0.0038,0.0033,0.0028,0.0023,0.0020,0.0017,0.0014,0.0012,0.0010,0.0008,0.0007,0.0006,0.0005,0.0004,0.0003,0.0003,0.0002,0.0002,0.0001,0.0001,0.0001,0.0001,0.0001,0.0000,0.0000,0.0000,0.0000"/>
+<path class="fg-line fg-s1" d="M58.0,283.5 L60.3,282.9 L62.6,282.2 L65.0,281.5 L67.3,280.8 L69.6,280.0 L72.0,279.2 L74.3,278.5 L76.6,277.6 L78.9,276.8 L81.3,275.9 L83.6,275.1 L85.9,274.2 L88.2,273.3 L90.6,272.3 L92.9,271.4 L95.2,270.4 L97.5,269.4 L99.8,268.4 L102.2,267.4 L104.5,266.3 L106.8,265.3 L109.1,264.2 L111.5,263.1 L113.8,262.0 L116.1,260.9 L118.5,259.8 L120.8,258.7 L123.1,257.5 L125.4,256.4 L127.8,255.2 L130.1,254.1 L132.4,252.9 L134.7,251.7 L137.0,250.5 L139.4,249.3 L141.7,248.2 L144.0,247.0 L146.4,245.8 L148.7,244.6 L151.0,243.4 L153.3,242.2 L155.6,241.1 L158.0,239.9 L160.3,238.7 L162.6,237.6 L164.9,236.4 L167.3,235.3 L169.6,234.1 L171.9,233.0 L174.3,231.9 L176.6,230.8 L178.9,229.7 L181.2,228.6 L183.6,227.6 L185.9,226.6 L188.2,225.5 L190.5,224.5 L192.8,223.6 L195.2,222.6 L197.5,221.6 L199.8,220.7 L202.2,219.8 L204.5,218.9 L206.8,218.1 L209.1,217.2 L211.5,216.4 L213.8,215.7 L216.1,214.9 L218.4,214.2 L220.7,213.4 L223.1,212.8 L225.4,212.1 L227.7,211.5 L230.1,210.9 L232.4,210.3 L234.7,209.8 L237.0,209.2 L239.3,208.8 L241.7,208.3 L244.0,207.9 L246.3,207.5 L248.6,207.1 L251.0,206.7 L253.3,206.4 L255.6,206.1 L258.0,205.9 L260.3,205.6 L262.6,205.4 L264.9,205.2 L267.2,205.1 L269.6,205.0 L271.9,204.9 L274.2,204.8 L276.5,204.8 L278.9,204.8 L281.2,204.8 L283.5,204.8 L285.8,204.9 L288.2,205.0 L290.5,205.1 L292.8,205.3 L295.1,205.4 L297.5,205.6 L299.8,205.9 L302.1,206.1 L304.5,206.4 L306.8,206.6 L309.1,207.0 L311.4,207.3 L313.7,207.6 L316.1,208.0 L318.4,208.4 L320.7,208.8 L323.1,209.3 L325.4,209.7 L327.7,210.2 L330.0,210.7 L332.4,211.2 L334.7,211.7 L337.0,212.2 L339.3,212.8 L341.6,213.3 L344.0,213.9 L346.3,214.5 L348.6,215.1 L350.9,215.7 L353.3,216.4 L355.6,217.0 L357.9,217.7 L360.3,218.3 L362.6,219.0 L364.9,219.7 L367.2,220.4 L369.5,221.1 L371.9,221.8 L374.2,222.5 L376.5,223.2 L378.8,224.0 L381.2,224.7 L383.5,225.4 L385.8,226.2 L388.2,226.9 L390.5,227.7 L392.8,228.5 L395.1,229.2 L397.4,230.0 L399.8,230.8 L402.1,231.5 L404.4,232.3 L406.8,233.1 L409.1,233.8 L411.4,234.6 L413.7,235.4 L416.1,236.2 L418.4,236.9 L420.7,237.7 L423.0,238.5 L425.3,239.3 L427.7,240.0 L430.0,240.8 L432.3,241.6 L434.7,242.3 L437.0,243.1 L439.3,243.9 L441.6,244.6 L444.0,245.4 L446.3,246.1 L448.6,246.8 L450.9,247.6 L453.2,248.3 L455.6,249.1 L457.9,249.8 L460.2,250.5 L462.6,251.2 L464.9,251.9 L467.2,252.6 L469.5,253.3 L471.9,254.0 L474.2,254.7 L476.5,255.4 L478.8,256.0 L481.1,256.7 L483.5,257.4 L485.8,258.0 L488.1,258.7 L490.4,259.3 L492.8,260.0 L495.1,260.6 L497.4,261.2 L499.8,261.8 L502.1,262.4 L504.4,263.0 L506.7,263.6 L509.1,264.2 L511.4,264.8 L513.7,265.3 L516.0,265.9 L518.3,266.5 L520.7,267.0 L523.0,267.6 L525.3,268.1 L527.6,268.6 L530.0,269.1 L532.3,269.7 L534.6,270.2 L537.0,270.7 L539.3,271.2 L541.6,271.6 L543.9,272.1 L546.2,272.6 L548.6,273.1 L550.9,273.5 L553.2,274.0 L555.5,274.4 L557.9,274.8 L560.2,275.3 L562.5,275.7 L564.9,276.1 L567.2,276.5 L569.5,276.9 L571.8,277.3 L574.1,277.7 L576.5,278.1 L578.8,278.4 L581.1,278.8 L583.4,279.2 L585.8,279.5 L588.1,279.9 L590.4,280.2 L592.8,280.6 L595.1,280.9 L597.4,281.2 L599.7,281.5 L602.0,281.9 L604.4,282.2 L606.7,282.5 L609.0,282.8 L611.3,283.1 L613.7,283.3 L616.0,283.6" data-name="剩余 6 个月" data-v="0.0055,0.0061,0.0067,0.0074,0.0081,0.0088,0.0096,0.0104,0.0113,0.0121,0.0131,0.0140,0.0149,0.0159,0.0169,0.0179,0.0190,0.0200,0.0211,0.0221,0.0231,0.0242,0.0252,0.0262,0.0272,0.0282,0.0292,0.0301,0.0310,0.0319,0.0327,0.0335,0.0343,0.0350,0.0357,0.0363,0.0369,0.0375,0.0379,0.0384,0.0388,0.0391,0.0394,0.0397,0.0399,0.0400,0.0401,0.0401,0.0401,0.0401,0.0400,0.0398,0.0397,0.0394,0.0392,0.0389,0.0385,0.0382,0.0378,0.0373,0.0369,0.0364,0.0359,0.0353,0.0348,0.0342,0.0336,0.0330,0.0323,0.0317,0.0310,0.0304,0.0297,0.0290,0.0284,0.0277,0.0270,0.0263,0.0256,0.0250,0.0243,0.0236,0.0229,0.0223,0.0216,0.0210,0.0203,0.0197,0.0191,0.0185,0.0179,0.0173,0.0167,0.0161,0.0156,0.0150,0.0145,0.0140,0.0135,0.0130,0.0125,0.0120,0.0116,0.0111,0.0107,0.0103,0.0099,0.0095,0.0091,0.0088,0.0084,0.0081,0.0077,0.0074,0.0071,0.0068,0.0065,0.0062,0.0060,0.0057,0.0054"/>
+<text class="fg-lab" x="371.9" y="80.1" text-anchor="start">临近到期：平值附近又高又尖</text>
+<text class="fg-lab" x="455.6" y="182.4" text-anchor="start">期限较长：较矮，分布较宽</text>
+<line class="fg-line fg-s2" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">剩余 1 个月</text>
+<line class="fg-line fg-s1" x1="172" y1="12" x2="190" y2="12"/>
+<text class="fg-lab" x="196" y="16">剩余 6 个月</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">股价（行权价 50 元）</text>
+<text class="fg-tick" x="8" y="34">Gamma</text>
+</svg>
+<figcaption>图 2　gamma 随股价的变化：剩余 6 个月（蓝线）和剩余 1 个月（橙线）。临近到期时，gamma 集中在行权价附近，又高又尖。</figcaption>
+</figure>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="vega 随股价的变化，剩余 6 个月和剩余 1 个月两种情形" data-plot="58,616,46,296,30,70" data-x="股价|1|" data-y="4|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0.00</text>
+<line class="fg-grid" x1="58" y1="233.5" x2="616" y2="233.5"/>
+<text class="fg-tick" x="50" y="237.5" text-anchor="end">0.04</text>
+<line class="fg-grid" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<text class="fg-tick" x="50" y="175.0" text-anchor="end">0.08</text>
+<line class="fg-grid" x1="58" y1="108.5" x2="616" y2="108.5"/>
+<text class="fg-tick" x="50" y="112.5" text-anchor="end">0.12</text>
+<line class="fg-grid" x1="58" y1="46.0" x2="616" y2="46.0"/>
+<text class="fg-tick" x="50" y="50.0" text-anchor="end">0.16</text>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">30</text>
+<line class="fg-axis" x1="197.5" y1="296" x2="197.5" y2="300"/>
+<text class="fg-tick" x="197.5" y="314" text-anchor="middle">40</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">50</text>
+<line class="fg-axis" x1="476.5" y1="296" x2="476.5" y2="300"/>
+<text class="fg-tick" x="476.5" y="314" text-anchor="middle">60</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">70</text>
+<path class="fg-line fg-s1" d="M58.0,284.4 L60.3,283.7 L62.6,282.9 L65.0,282.1 L67.3,281.2 L69.6,280.3 L72.0,279.4 L74.3,278.4 L76.6,277.4 L78.9,276.4 L81.3,275.3 L83.6,274.1 L85.9,273.0 L88.2,271.7 L90.6,270.5 L92.9,269.2 L95.2,267.8 L97.5,266.4 L99.8,265.0 L102.2,263.5 L104.5,262.0 L106.8,260.4 L109.1,258.8 L111.5,257.2 L113.8,255.5 L116.1,253.8 L118.5,252.0 L120.8,250.2 L123.1,248.3 L125.4,246.4 L127.8,244.5 L130.1,242.5 L132.4,240.5 L134.7,238.4 L137.0,236.3 L139.4,234.2 L141.7,232.1 L144.0,229.9 L146.4,227.6 L148.7,225.4 L151.0,223.1 L153.3,220.8 L155.6,218.4 L158.0,216.1 L160.3,213.7 L162.6,211.2 L164.9,208.8 L167.3,206.3 L169.6,203.9 L171.9,201.4 L174.3,198.9 L176.6,196.3 L178.9,193.8 L181.2,191.3 L183.6,188.7 L185.9,186.1 L188.2,183.6 L190.5,181.0 L192.8,178.4 L195.2,175.9 L197.5,173.3 L199.8,170.7 L202.2,168.2 L204.5,165.6 L206.8,163.1 L209.1,160.6 L211.5,158.1 L213.8,155.6 L216.1,153.1 L218.4,150.6 L220.7,148.2 L223.1,145.8 L225.4,143.4 L227.7,141.0 L230.1,138.7 L232.4,136.4 L234.7,134.1 L237.0,131.8 L239.3,129.6 L241.7,127.5 L244.0,125.3 L246.3,123.2 L248.6,121.1 L251.0,119.1 L253.3,117.1 L255.6,115.2 L258.0,113.3 L260.3,111.4 L262.6,109.6 L264.9,107.9 L267.2,106.2 L269.6,104.5 L271.9,102.9 L274.2,101.3 L276.5,99.8 L278.9,98.4 L281.2,97.0 L283.5,95.6 L285.8,94.3 L288.2,93.1 L290.5,91.9 L292.8,90.8 L295.1,89.7 L297.5,88.7 L299.8,87.7 L302.1,86.8 L304.5,86.0 L306.8,85.2 L309.1,84.4 L311.4,83.8 L313.7,83.1 L316.1,82.6 L318.4,82.1 L320.7,81.6 L323.1,81.2 L325.4,80.9 L327.7,80.6 L330.0,80.4 L332.4,80.2 L334.7,80.1 L337.0,80.0 L339.3,80.0 L341.6,80.0 L344.0,80.1 L346.3,80.3 L348.6,80.4 L350.9,80.7 L353.3,81.0 L355.6,81.3 L357.9,81.7 L360.3,82.2 L362.6,82.7 L364.9,83.2 L367.2,83.8 L369.5,84.4 L371.9,85.1 L374.2,85.8 L376.5,86.5 L378.8,87.3 L381.2,88.1 L383.5,89.0 L385.8,89.9 L388.2,90.9 L390.5,91.9 L392.8,92.9 L395.1,93.9 L397.4,95.0 L399.8,96.1 L402.1,97.3 L404.4,98.5 L406.8,99.7 L409.1,100.9 L411.4,102.2 L413.7,103.5 L416.1,104.8 L418.4,106.2 L420.7,107.5 L423.0,108.9 L425.3,110.3 L427.7,111.8 L430.0,113.2 L432.3,114.7 L434.7,116.2 L437.0,117.7 L439.3,119.2 L441.6,120.8 L444.0,122.3 L446.3,123.9 L448.6,125.5 L450.9,127.1 L453.2,128.7 L455.6,130.3 L457.9,131.9 L460.2,133.6 L462.6,135.2 L464.9,136.9 L467.2,138.5 L469.5,140.2 L471.9,141.8 L474.2,143.5 L476.5,145.2 L478.8,146.9 L481.1,148.5 L483.5,150.2 L485.8,151.9 L488.1,153.6 L490.4,155.2 L492.8,156.9 L495.1,158.6 L497.4,160.3 L499.8,161.9 L502.1,163.6 L504.4,165.3 L506.7,166.9 L509.1,168.6 L511.4,170.2 L513.7,171.9 L516.0,173.5 L518.3,175.1 L520.7,176.8 L523.0,178.4 L525.3,180.0 L527.6,181.6 L530.0,183.2 L532.3,184.7 L534.6,186.3 L537.0,187.9 L539.3,189.4 L541.6,190.9 L543.9,192.5 L546.2,194.0 L548.6,195.5 L550.9,197.0 L553.2,198.5 L555.5,199.9 L557.9,201.4 L560.2,202.8 L562.5,204.3 L564.9,205.7 L567.2,207.1 L569.5,208.5 L571.8,209.9 L574.1,211.2 L576.5,212.6 L578.8,213.9 L581.1,215.3 L583.4,216.6 L585.8,217.9 L588.1,219.1 L590.4,220.4 L592.8,221.7 L595.1,222.9 L597.4,224.1 L599.7,225.4 L602.0,226.6 L604.4,227.7 L606.7,228.9 L609.0,230.1 L611.3,231.2 L613.7,232.3 L616.0,233.4" data-name="剩余 6 个月" data-v="0.0074,0.0084,0.0095,0.0106,0.0119,0.0133,0.0147,0.0163,0.0180,0.0198,0.0218,0.0238,0.0259,0.0282,0.0305,0.0330,0.0355,0.0382,0.0409,0.0438,0.0467,0.0496,0.0527,0.0558,0.0590,0.0622,0.0654,0.0687,0.0719,0.0752,0.0785,0.0818,0.0850,0.0883,0.0915,0.0946,0.0977,0.1007,0.1036,0.1065,0.1092,0.1119,0.1145,0.1169,0.1193,0.1215,0.1236,0.1255,0.1274,0.1291,0.1306,0.1320,0.1333,0.1344,0.1354,0.1362,0.1369,0.1375,0.1379,0.1381,0.1382,0.1382,0.1381,0.1378,0.1374,0.1369,0.1362,0.1354,0.1345,0.1336,0.1325,0.1313,0.1300,0.1286,0.1272,0.1256,0.1240,0.1224,0.1206,0.1188,0.1170,0.1151,0.1131,0.1111,0.1091,0.1071,0.1050,0.1029,0.1008,0.0987,0.0965,0.0944,0.0922,0.0901,0.0879,0.0858,0.0837,0.0815,0.0794,0.0774,0.0753,0.0732,0.0712,0.0692,0.0672,0.0653,0.0634,0.0615,0.0596,0.0578,0.0560,0.0542,0.0525,0.0508,0.0492,0.0476,0.0460,0.0444,0.0429,0.0415,0.0400"/>
+<path class="fg-line fg-s2" d="M58.0,296.0 L60.3,296.0 L62.6,296.0 L65.0,296.0 L67.3,296.0 L69.6,296.0 L72.0,296.0 L74.3,296.0 L76.6,296.0 L78.9,296.0 L81.3,296.0 L83.6,296.0 L85.9,296.0 L88.2,296.0 L90.6,296.0 L92.9,296.0 L95.2,296.0 L97.5,296.0 L99.8,296.0 L102.2,296.0 L104.5,296.0 L106.8,296.0 L109.1,296.0 L111.5,296.0 L113.8,296.0 L116.1,296.0 L118.5,296.0 L120.8,296.0 L123.1,296.0 L125.4,296.0 L127.8,296.0 L130.1,296.0 L132.4,296.0 L134.7,296.0 L137.0,296.0 L139.4,295.9 L141.7,295.9 L144.0,295.9 L146.4,295.9 L148.7,295.9 L151.0,295.9 L153.3,295.8 L155.6,295.8 L158.0,295.7 L160.3,295.7 L162.6,295.6 L164.9,295.6 L167.3,295.5 L169.6,295.4 L171.9,295.3 L174.3,295.2 L176.6,295.1 L178.9,294.9 L181.2,294.7 L183.6,294.6 L185.9,294.3 L188.2,294.1 L190.5,293.8 L192.8,293.5 L195.2,293.2 L197.5,292.8 L199.8,292.4 L202.2,291.9 L204.5,291.4 L206.8,290.9 L209.1,290.2 L211.5,289.6 L213.8,288.9 L216.1,288.1 L218.4,287.2 L220.7,286.3 L223.1,285.3 L225.4,284.3 L227.7,283.2 L230.1,282.0 L232.4,280.7 L234.7,279.4 L237.0,278.0 L239.3,276.5 L241.7,274.9 L244.0,273.3 L246.3,271.6 L248.6,269.8 L251.0,268.0 L253.3,266.0 L255.6,264.1 L258.0,262.0 L260.3,260.0 L262.6,257.8 L264.9,255.7 L267.2,253.5 L269.6,251.2 L271.9,249.0 L274.2,246.7 L276.5,244.4 L278.9,242.1 L281.2,239.9 L283.5,237.6 L285.8,235.3 L288.2,233.1 L290.5,231.0 L292.8,228.8 L295.1,226.8 L297.5,224.8 L299.8,222.8 L302.1,221.0 L304.5,219.2 L306.8,217.5 L309.1,215.9 L311.4,214.5 L313.7,213.1 L316.1,211.8 L318.4,210.7 L320.7,209.7 L323.1,208.8 L325.4,208.1 L327.7,207.5 L330.0,207.0 L332.4,206.6 L334.7,206.4 L337.0,206.3 L339.3,206.4 L341.6,206.6 L344.0,206.9 L346.3,207.3 L348.6,207.9 L350.9,208.5 L353.3,209.3 L355.6,210.2 L357.9,211.3 L360.3,212.4 L362.6,213.6 L364.9,214.9 L367.2,216.3 L369.5,217.7 L371.9,219.3 L374.2,220.9 L376.5,222.5 L378.8,224.3 L381.2,226.0 L383.5,227.8 L385.8,229.7 L388.2,231.5 L390.5,233.4 L392.8,235.3 L395.1,237.2 L397.4,239.2 L399.8,241.1 L402.1,243.0 L404.4,244.9 L406.8,246.8 L409.1,248.7 L411.4,250.5 L413.7,252.4 L416.1,254.2 L418.4,255.9 L420.7,257.7 L423.0,259.4 L425.3,261.0 L427.7,262.6 L430.0,264.2 L432.3,265.8 L434.7,267.2 L437.0,268.7 L439.3,270.1 L441.6,271.4 L444.0,272.7 L446.3,274.0 L448.6,275.2 L450.9,276.3 L453.2,277.4 L455.6,278.5 L457.9,279.5 L460.2,280.5 L462.6,281.4 L464.9,282.3 L467.2,283.2 L469.5,284.0 L471.9,284.7 L474.2,285.4 L476.5,286.1 L478.8,286.8 L481.1,287.4 L483.5,288.0 L485.8,288.5 L488.1,289.0 L490.4,289.5 L492.8,290.0 L495.1,290.4 L497.4,290.8 L499.8,291.2 L502.1,291.5 L504.4,291.8 L506.7,292.2 L509.1,292.4 L511.4,292.7 L513.7,293.0 L516.0,293.2 L518.3,293.4 L520.7,293.6 L523.0,293.8 L525.3,294.0 L527.6,294.1 L530.0,294.3 L532.3,294.4 L534.6,294.6 L537.0,294.7 L539.3,294.8 L541.6,294.9 L543.9,295.0 L546.2,295.1 L548.6,295.2 L550.9,295.2 L553.2,295.3 L555.5,295.4 L557.9,295.4 L560.2,295.5 L562.5,295.5 L564.9,295.6 L567.2,295.6 L569.5,295.6 L571.8,295.7 L574.1,295.7 L576.5,295.7 L578.8,295.8 L581.1,295.8 L583.4,295.8 L585.8,295.8 L588.1,295.8 L590.4,295.8 L592.8,295.9 L595.1,295.9 L597.4,295.9 L599.7,295.9 L602.0,295.9 L604.4,295.9 L606.7,295.9 L609.0,295.9 L611.3,295.9 L613.7,295.9 L616.0,296.0" data-name="剩余 1 个月" data-v="0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0001,0.0001,0.0001,0.0002,0.0003,0.0004,0.0005,0.0007,0.0009,0.0012,0.0016,0.0021,0.0026,0.0033,0.0041,0.0051,0.0062,0.0075,0.0090,0.0106,0.0125,0.0145,0.0168,0.0192,0.0217,0.0244,0.0272,0.0301,0.0330,0.0359,0.0388,0.0416,0.0443,0.0468,0.0492,0.0512,0.0531,0.0546,0.0558,0.0567,0.0572,0.0574,0.0572,0.0568,0.0560,0.0549,0.0535,0.0519,0.0501,0.0481,0.0459,0.0436,0.0413,0.0388,0.0364,0.0339,0.0315,0.0291,0.0268,0.0245,0.0224,0.0203,0.0184,0.0166,0.0149,0.0133,0.0119,0.0105,0.0093,0.0082,0.0072,0.0063,0.0055,0.0048,0.0042,0.0036,0.0031,0.0027,0.0023,0.0019,0.0017,0.0014,0.0012,0.0010,0.0008,0.0007,0.0006,0.0005,0.0004,0.0003,0.0003,0.0002,0.0002,0.0002,0.0001,0.0001,0.0001,0.0001,0.0001,0.0000,0.0000,0.0000"/>
+<text class="fg-lab" x="420.7" y="64.8" text-anchor="start">期限越长，vega 越大</text>
+<text class="fg-lab" x="72.0" y="64.8" text-anchor="start">临近到期：vega 很小，</text>
+<text class="fg-lab" x="72.0" y="80.8" text-anchor="start">只有平值附近才有</text>
+<line class="fg-line fg-s1" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">剩余 6 个月</text>
+<line class="fg-line fg-s2" x1="172" y1="12" x2="190" y2="12"/>
+<text class="fg-lab" x="196" y="16">剩余 1 个月</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">股价（行权价 50 元）</text>
+<text class="fg-tick" x="8" y="34">Vega（波动率变动 1 个百分点，元）</text>
+</svg>
+<figcaption>图 3　vega 随股价的变化：剩余 6 个月（蓝线）和剩余 1 个月（橙线）。期限越长 vega 越大，与 gamma 正好相反。</figcaption>
+</figure>
+<p>图 2 和图 3 放在一起看，就是下面三条结论的图形。gamma 是图 1 中 delta 曲线的斜率，所以它在 delta 变化最快的平值附近最大（6 个月期的峰值在 46 元左右，略低于行权价）。临近到期时，平值期权的 delta 在 0 和 1 之间变化得极快，gamma 的峰又高又尖；同时期权的时间价值所剩无几，波动率再怎么变，价格也变不了多少，所以 vega 很小。</p>
+<ul>
+<li>平值期权越临近到期，<strong>gamma 越大，theta 越负，vega 越小</strong>。</li>
+<li>临近到期的平值期权是最难对冲的：股价稍微一动，delta 就在 0 和 1 之间剧烈摆动。</li>
+<li>长期期权对波动率敏感（vega 大），短期期权对股价的变动敏感（gamma 大）。这也是 gamma 和 vega 不能用同一种期权同时对冲干净的原因。</li>
+</ul>
+<h3 id="9-构造-delta-gamma-中性和-delta-gamma-vega-中性组合">9. 构造 delta-gamma 中性和 delta-gamma-vega 中性组合</h3>
+<p><strong>算例一：delta-gamma 中性。</strong> 某组合已经 delta 中性，gamma 为 −3,000。市场上有一种可交易的期权，每份 delta 为 0.62，gamma 为 1.5。</p>
+<ul>
+<li>第一步，用期权把 gamma 调到 0：需要买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mrow><mn>3</mn><mo>,</mo><mn>000</mn></mrow><mn>1.5</mn></mfrac></mstyle><mo>=</mo><mn>2</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">\dfrac{3{,}000}{1.5} = 2{,}000</annotation></semantics></math> 份期权。</li>
+<li>第二步，看 delta 变成多少：新增 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.62</mn><mo>=</mo><mi>+</mi><mn>1</mn><mo>,</mo><mn>240</mn></mrow><annotation encoding="application/x-tex">2{,}000 \times 0.62 = +1{,}240</annotation></semantics></math>。</li>
+<li>第三步，用股票把 delta 调回 0：卖出 1,240 股股票。</li>
+</ul>
+<p>股票的 gamma 为 0，所以第三步不会破坏第一步的结果。</p>
+<p><strong>算例二：delta-gamma-vega 中性。</strong> 某组合 delta 中性，gamma 为 −6,000，vega 为 −12,000。有两种可交易的期权：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Delta</th>
+<th>Gamma</th>
+<th>Vega</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>期权 A</td>
+<td>0.55</td>
+<td>1.0</td>
+<td>1.5</td>
+</tr>
+<tr>
+<td>期权 B</td>
+<td>0.40</td>
+<td>0.5</td>
+<td>2.0</td>
+</tr>
+</tbody>
+</table></div>
+<p>设买入 A 期权 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mi>A</mi></msub><annotation encoding="application/x-tex">w_A</annotation></semantics></math> 份、B 期权 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mi>B</mi></msub><annotation encoding="application/x-tex">w_B</annotation></semantics></math> 份。要求 gamma 和 vega 同时为 0：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>6</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>1.0</mn><mspace width="0.167em"></mspace><msub><mi>w</mi><mi>A</mi></msub><mo>+</mo><mn>0.5</mn><mspace width="0.167em"></mspace><msub><mi>w</mi><mi>B</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-6{,}000 + 1.0\,w_A + 0.5\,w_B = 0</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>12</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>1.5</mn><mspace width="0.167em"></mspace><msub><mi>w</mi><mi>A</mi></msub><mo>+</mo><mn>2.0</mn><mspace width="0.167em"></mspace><msub><mi>w</mi><mi>B</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-12{,}000 + 1.5\,w_A + 2.0\,w_B = 0</annotation></semantics></math></p>
+<p>由第一式，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>A</mi></msub><mo>=</mo><mn>6</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>0.5</mn><mspace width="0.167em"></mspace><msub><mi>w</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">w_A = 6{,}000 - 0.5\,w_B</annotation></semantics></math>。代入第二式：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>12</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>9</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>0.75</mn><mspace width="0.167em"></mspace><msub><mi>w</mi><mi>B</mi></msub><mo>+</mo><mn>2.0</mn><mspace width="0.167em"></mspace><msub><mi>w</mi><mi>B</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-12{,}000 + 9{,}000 - 0.75\,w_B + 2.0\,w_B = 0</annotation></semantics></math>，得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>B</mi></msub><mo>=</mo><mn>2</mn><mo>,</mo><mn>400</mn></mrow><annotation encoding="application/x-tex">w_B = 2{,}400</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>A</mi></msub><mo>=</mo><mn>4</mn><mo>,</mo><mn>800</mn></mrow><annotation encoding="application/x-tex">w_A = 4{,}800</annotation></semantics></math>。</p>
+<p>检验：gamma 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>6</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>4</mn><mo>,</mo><mn>800</mn><mo>+</mo><mn>1</mn><mo>,</mo><mn>200</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-6{,}000 + 4{,}800 + 1{,}200 = 0</annotation></semantics></math>；vega 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>12</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>7</mn><mo>,</mo><mn>200</mn><mo>+</mo><mn>4</mn><mo>,</mo><mn>800</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-12{,}000 + 7{,}200 + 4{,}800 = 0</annotation></semantics></math>。</p>
+<p>此时 delta 变为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>,</mo><mn>800</mn><mo>×</mo><mn>0.55</mn><mo>+</mo><mn>2</mn><mo>,</mo><mn>400</mn><mo>×</mo><mn>0.40</mn><mo>=</mo><mn>3</mn><mo>,</mo><mn>600</mn></mrow><annotation encoding="application/x-tex">4{,}800 \times 0.55 + 2{,}400 \times 0.40 = 3{,}600</annotation></semantics></math>，再卖出 3,600 股股票，组合就同时对 delta、gamma、vega 中性。</p>
+<p><strong>为什么只用一种期权不行。</strong> 如果只用期权 A 把 gamma 调到 0，需要 6,000 份，这时 vega 变成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>12</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>9</mn><mo>,</mo><mn>000</mn><mo>=</mo><mi>−</mi><mn>3</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">-12{,}000 + 9{,}000 = -3{,}000</annotation></semantics></math>，并不为 0。一种工具只能满足一个条件；要同时满足 gamma 和 vega 两个条件，需要两种期权，再加上标的资产满足 delta 的条件。</p>
+<h3 id="10-theta-与-gamma-的关系">10. Theta 与 gamma 的关系</h3>
+<p>用案例中的看涨期权验证 BSM 偏微分方程（单份期权，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Π</mi><mo>=</mo><mi>c</mi><mo>=</mo><mn>3.797</mn></mrow><annotation encoding="application/x-tex">\Pi = c = 3.797</annotation></semantics></math> 元）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>+</mo><mi>r</mi><mi>S</mi><mi mathvariant="normal">Δ</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mi mathvariant="normal">Γ</mi><mo>=</mo><mi>−</mi><mn>5.091</mn><mo>+</mo><mn>0.04</mn><mo>×</mo><mn>50</mn><mo>×</mo><mn>0.5062</mn><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>0.09</mn><mo>×</mo><mn>2</mn><mo>,</mo><mn>500</mn><mo>×</mo><mn>0.0376</mn><mo>=</mo><mi>−</mi><mn>5.091</mn><mo>+</mo><mn>1.012</mn><mo>+</mo><mn>4.231</mn><mo>=</mo><mn>0.152</mn></mrow><annotation encoding="application/x-tex">\Theta + rS\Delta + \frac{1}{2}\sigma^2S^2\Gamma = -5.091 + 0.04 \times 50 \times 0.5062 + \frac{1}{2} \times 0.09 \times 2{,}500 \times 0.0376 = -5.091 + 1.012 + 4.231 = 0.152</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mi mathvariant="normal">Π</mi><mo>=</mo><mn>0.04</mn><mo>×</mo><mn>3.797</mn><mo>=</mo><mn>0.152</mn></mrow><annotation encoding="application/x-tex">r\Pi = 0.04 \times 3.797 = 0.152</annotation></semantics></math></p>
+<p>两边相等。</p>
+<p>这个方程的含义可以这样理解。对 delta 中性的组合，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mi mathvariant="normal">Γ</mi><mo>=</mo><mi>r</mi><mi mathvariant="normal">Π</mi></mrow><annotation encoding="application/x-tex">\Theta + \frac{1}{2}\sigma^2S^2\Gamma = r\Pi</annotation></semantics></math>。右边通常是个小数目，所以左边两项大致抵消：</p>
+<ul>
+<li><strong>买入期权并做 delta 对冲</strong>（gamma 为正）：股价一波动就赚钱（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{1}{2}\Gamma(\Delta S)^2 &gt; 0</annotation></semantics></math>），代价是每天损失时间价值（theta 为负）。</li>
+<li><strong>卖出期权并做 delta 对冲</strong>（gamma 为负）：每天收进时间价值，代价是股价一波动就亏钱。</li>
+</ul>
+<p>如果实际波动率正好等于定价用的波动率，两者平均而言相互抵消，对冲后的组合只赚无风险利率，这正是 BSM 定价的出发点。如果实际波动率高于定价时用的隐含波动率，gamma 为正的一方赚钱；反之 gamma 为负的一方赚钱。所以说期权交易员交易的是波动率。</p>
+<p>数字例子：一个 delta 中性组合，股价 100 元，波动率 20%，gamma 为 500，组合价值接近 0。则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>≈</mo><mi>−</mi><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>0.04</mn><mo>×</mo><mn>10</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>500</mn><mo>=</mo><mi>−</mi><mn>100</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">\Theta \approx -\frac{1}{2} \times 0.04 \times 10{,}000 \times 500 = -100{,}000</annotation></semantics></math> 元/年，即每个日历日大约损耗 274 元。</p>
+<h3 id="11-组合保险与-1987-年股灾">11. 组合保险与 1987 年股灾</h3>
+<p><strong>合成看跌期权。</strong> 基金经理担心股市下跌，想给股票组合买保险，最直接的办法是买入指数看跌期权。但市场上的期权可能期限不合适、流动性不足或者太贵。另一种办法是自己“制造”一份看跌期权：既然看跌期权可以用 delta 股标的来复制，那就直接按看跌期权的 delta 调整持股。这种做法叫组合保险。</p>
+<p>算例：1 亿元的股票组合（与指数同步，指数现在记为 100），希望 6 个月后价值不低于 9,500 万元，相当于需要一份行权价 95、期限 6 个月的看跌期权。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 4\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 20\%</annotation></semantics></math>，忽略股息。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指数水平</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math></th>
+<th>看跌期权 delta</th>
+<th>应卖出的股票占原组合的比例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100</td>
+<td>0.717</td>
+<td>−0.283</td>
+<td>28.3%</td>
+</tr>
+<tr>
+<td>95</td>
+<td>0.584</td>
+<td>−0.416</td>
+<td>41.6%</td>
+</tr>
+<tr>
+<td>90</td>
+<td>0.432</td>
+<td>−0.568</td>
+<td>56.8%</td>
+</tr>
+</tbody>
+</table></div>
+<p>开始时卖出 28.3% 的股票，换成无风险资产。市场下跌，卖出更多；市场回升，再买回来。实际操作中通常不卖股票，而是卖空股指期货，交易成本更低。</p>
+<p><strong>问题在哪里。</strong> 合成看跌期权相当于持有正的 gamma，却不付权利金，代价是必须“跌了卖、涨了买”。它依赖两个前提：市场连续变动，可以随时按接近模型的价格成交；自己的交易不影响市场价格。</p>
+<p><strong>1987 年 10 月 19 日。</strong> 当时采用组合保险的资产规模已达数百亿美元。此前一周股市已经明显下跌，按模型，组合保险者必须大量卖出股票或股指期货。10 月 19 日（星期一）抛盘集中涌出，道琼斯指数一天下跌超过 20%。期货市场被卖单压垮，期货价格大幅低于现货；许多组合保险者根本无法按模型要求的数量成交，实际损失远超“保险”承诺的下限。</p>
+<p>教训：</p>
+<ul>
+<li>当许多市场参与者采用同一种策略时，策略本身会改变市场。个体看来合理的“下跌时卖出”，汇总起来形成正反馈，加速下跌。</li>
+<li>动态对冲依赖流动性，而流动性恰恰在最需要的时候消失。合成的期权不等于真正的期权。</li>
+<li>股灾之后，股票期权的隐含波动率出现明显的偏斜：低行权价的看跌期权变贵，反映市场对暴跌的担心（上一章第 12 节）。</li>
+</ul>
+<h3 id="12-实务中怎样管理希腊字母">12. 实务中怎样管理希腊字母</h3>
+<ul>
+<li>交易台通常每天至少把 delta 调到中性或接近中性一次。gamma 和 vega 的调整需要交易期权，成本高，很难每天归零，一般是设限额，接近或超过限额时再处理。</li>
+<li>希腊字母按标的资产汇总。一个交易台有成百上千笔期权，逐笔对冲成本极高；汇总后许多头寸相互抵消，只需对冲净额。这是大型做市商的规模优势。</li>
+<li>新卖出一笔接近平值的期权时，gamma 和 vega 都不大，容易管理。随着到期日临近，如果股价恰好在行权价附近，gamma 会急剧增大，这是交易员最头疼的局面。</li>
+<li>希腊字母是“小变动”下的局部近似。市场大幅跳空时，这些线性和二次近似都会失效，所以还要配合情景分析和压力测试。</li>
+<li>与在险价值的联系：用 delta 把期权头寸折算成等量的标的头寸来计算在险价值，叫 delta-normal 方法；再加上 gamma 项修正，就是 delta-gamma 方法。期权是非线性产品，只用 delta 会低估或高估风险。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　delta 对冲及再平衡</strong></p>
+<p>交易员卖出了 2,000 份看涨期权，每份对应 1 股，delta 为 0.40。</p>
+<ul>
+<li>头寸的 delta：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.40</mn><mo>=</mo><mi>−</mi><mn>800</mn></mrow><annotation encoding="application/x-tex">-2{,}000 \times 0.40 = -800</annotation></semantics></math>。买入 800 股股票，实现 delta 中性。</li>
+<li>几天后股价上涨，期权的 delta 升到 0.55。头寸的 delta 变为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.55</mn><mo>+</mo><mn>800</mn><mo>=</mo><mi>−</mi><mn>300</mn></mrow><annotation encoding="application/x-tex">-2{,}000 \times 0.55 + 800 = -300</annotation></semantics></math>。需要再买入 300 股。</li>
+<li>如果他卖出的是 delta 为 −0.40 的看跌期权，头寸的 delta 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mo>,</mo><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.40</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>+</mi><mn>800</mn></mrow><annotation encoding="application/x-tex">-2{,}000 \times (-0.40) = +800</annotation></semantics></math>，对冲方向相反，要卖空 800 股。</li>
+</ul>
+<p><strong>例 2　用 delta 和 gamma 估计期权价格的变动</strong></p>
+<p>某看涨期权价格 6.00 元，delta 为 0.60，gamma 为 0.04。股价上涨 2 元。</p>
+<ul>
+<li>只用 delta：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.60</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>1.20</mn></mrow><annotation encoding="application/x-tex">0.60 \times 2 = 1.20</annotation></semantics></math> 元，估计新价格 7.20 元。</li>
+<li>加上 gamma：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.20</mn><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>0.04</mn><mo>×</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>1.28</mn></mrow><annotation encoding="application/x-tex">1.20 + \frac{1}{2} \times 0.04 \times 2^2 = 1.28</annotation></semantics></math> 元，估计新价格 7.28 元。</li>
+<li>新的 delta 约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.60</mn><mo>+</mo><mn>0.04</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>0.68</mn></mrow><annotation encoding="application/x-tex">0.60 + 0.04 \times 2 = 0.68</annotation></semantics></math>。</li>
+</ul>
+<p>如果股价下跌 2 元：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1.20</mn><mo>+</mo><mn>0.08</mn><mo>=</mo><mi>−</mi><mn>1.12</mn></mrow><annotation encoding="application/x-tex">-1.20 + 0.08 = -1.12</annotation></semantics></math> 元，新价格约 4.88 元。期权多头涨的时候比 delta 预计的赚得多，跌的时候比 delta 预计的亏得少，这就是正 gamma 的好处。</p>
+<p><strong>例 3　delta-gamma 中性（初始 delta 不为 0）</strong></p>
+<p>某组合的 delta 为 ＋500，gamma 为 −2,400。可交易的看涨期权每份 delta 为 0.50，gamma 为 0.6。</p>
+<ul>
+<li>gamma：买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>,</mo><mn>400</mn><mi>/</mi><mn>0.6</mn><mo>=</mo><mn>4</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">2{,}400/0.6 = 4{,}000</annotation></semantics></math> 份期权。</li>
+<li>新的 delta：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mo>+</mo><mn>4</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.50</mn><mo>=</mo><mn>2</mn><mo>,</mo><mn>500</mn></mrow><annotation encoding="application/x-tex">500 + 4{,}000 \times 0.50 = 2{,}500</annotation></semantics></math>。</li>
+<li>卖出 2,500 股股票，组合 delta 和 gamma 都为 0。</li>
+</ul>
+<p><strong>例 4　由 gamma 推断 theta</strong></p>
+<p>某 delta 中性组合价值为 0，标的股价 50 元，波动率 40%，组合的 gamma 为 −200。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>=</mo><mi>r</mi><mi mathvariant="normal">Π</mi><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mi mathvariant="normal">Γ</mi><mo>=</mo><mn>0</mn><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>0.16</mn><mo>×</mo><mn>2</mn><mo>,</mo><mn>500</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>200</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>+</mi><mn>40</mn><mo>,</mo><mn>000</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元/年</mtext></mrow></mrow><annotation encoding="application/x-tex">\Theta = r\Pi - \frac{1}{2}\sigma^2S^2\Gamma = 0 - \frac{1}{2} \times 0.16 \times 2{,}500 \times (-200) = +40{,}000 \text{ 元/年}</annotation></semantics></math></p>
+<p>每个日历日约 110 元。gamma 为负，theta 为正：这个组合靠时间流逝赚钱，怕股价大幅波动。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>gamma 和 vega 的符号只取决于买卖方向：买入期权（不论看涨还是看跌）两者为正，卖出为负。不要因为“看跌”就写成负号。</li>
+<li>同一行权价和期限的看涨和看跌期权，gamma 相同、vega 相同，delta 相差 1，theta 和 rho 不同。</li>
+<li>标的股票的 gamma 和 vega 为 0。对冲 gamma 和 vega 必须用期权；做完之后 delta 会变，要再用股票调整。顺序不能反。</li>
+<li>平值期权临近到期时 gamma 最大、theta 最负，但 vega 很小。vega 随期限增加而增大。</li>
+<li>期权多头的 theta 通常为负，但深度实值的欧式看跌期权可以为正。题目问“总是”“一定”时要小心。</li>
+<li>对冲卖出的看涨期权是买入股票，而且股价涨了要再买、跌了要卖，是“高买低卖”；delta 对冲不是一次性的。</li>
+<li>期货的 delta 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{rT}</annotation></semantics></math> 而不是 1，用期货对冲所需的数量比用股票少，要乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-rT}</annotation></semantics></math>。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某交易员卖出了 500 手看涨期权，每手对应 100 股股票，期权的 delta 为 0.60。要使头寸 delta 中性，交易员应：</p>
+<ul>
+<li>A. 卖空 30,000 股股票</li>
+<li>B. 买入 20,000 股股票</li>
+<li>C. 买入 30,000 股股票</li>
+<li>D. 买入 50,000 股股票</li>
+</ul>
+<p><strong>2.</strong> 某无股息股票的欧式看涨期权的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.65</mn></mrow><annotation encoding="application/x-tex">N(d_1) = 0.65</annotation></semantics></math>。行权价和到期日相同的欧式看跌期权的 delta 为：</p>
+<ul>
+<li>A. −0.35</li>
+<li>B. −0.65</li>
+<li>C. 0.35</li>
+<li>D. 0.65</li>
+</ul>
+<p><strong>3.</strong> 投资者买入一份接近平值的欧式看跌期权。该头寸的 delta、gamma、vega 的符号依次为：</p>
+<ul>
+<li>A. 负、负、负</li>
+<li>B. 负、负、正</li>
+<li>C. 正、正、正</li>
+<li>D. 负、正、正</li>
+</ul>
+<p><strong>4.</strong> 其他条件相同，以下哪种期权的 gamma 最大？</p>
+<ul>
+<li>A. 深度实值、1 年后到期的看涨期权</li>
+<li>B. 平值、1 周后到期的看涨期权</li>
+<li>C. 平值、1 年后到期的看跌期权</li>
+<li>D. 深度虚值、1 周后到期的看跌期权</li>
+</ul>
+<p><strong>5.</strong> 某组合 delta 中性，gamma 为 −4,000。可交易的看涨期权每份 delta 为 0.45，gamma 为 0.8。要使组合同时 delta 中性和 gamma 中性，应：</p>
+<ul>
+<li>A. 买入 5,000 份期权，卖出 2,250 股股票</li>
+<li>B. 买入 5,000 份期权，买入 2,250 股股票</li>
+<li>C. 卖出 5,000 份期权，买入 2,250 股股票</li>
+<li>D. 买入 3,200 份期权，卖出 1,440 股股票</li>
+</ul>
+<p><strong>6.</strong> 关于 vega，以下哪项说法正确？</p>
+<ul>
+<li>A. 看涨期权多头的 vega 为正，看跌期权多头的 vega 为负</li>
+<li>B. 临近到期的平值期权 vega 最大</li>
+<li>C. 其他条件相同，期限较长的平值期权 vega 较大</li>
+<li>D. 持有标的股票可以对冲组合的 vega</li>
+</ul>
+<p><strong>7.</strong> 某交易员持有一个 delta 中性的组合，gamma 为很大的正数，组合价值很小。以下哪项说法最准确？</p>
+<ul>
+<li>A. 无论股价如何变动，组合都不受影响</li>
+<li>B. 组合的 theta 为很大的正数，时间流逝对其有利</li>
+<li>C. 股价大幅变动时组合亏损，时间流逝对其有利</li>
+<li>D. 组合的 theta 为很大的负数；股价大幅变动时组合盈利</li>
+</ul>
+<p><strong>8.</strong> 关于用止损策略对冲卖出的看涨期权，以下哪项说法正确？</p>
+<ul>
+<li>A. 它使头寸在任何时候都 delta 中性</li>
+<li>B. 股价在行权价附近反复波动时，会不断高买低卖，对冲成本不确定</li>
+<li>C. 它的对冲成本恒等于期权的初始内在价值</li>
+<li>D. 只要足够频繁地监控股价，它的效果就与 delta 对冲相同</li>
+</ul>
+<p><strong>9.</strong> 某 delta 中性的组合 gamma 为 −2,000。标的股价在很短时间内下跌 3 元，波动率不变。组合价值的变动最接近：</p>
+<ul>
+<li>A. ＋9,000 元</li>
+<li>B. −3,000 元</li>
+<li>C. −9,000 元</li>
+<li>D. −18,000 元</li>
+</ul>
+<p><strong>10.</strong> 某交易员需要建立相当于 20,000 股无股息股票多头的 delta 头寸，打算改用 1 年后到期的该股票期货。无风险利率为 5%（连续复利）。按股数计，应买入的期货头寸最接近：</p>
+<ul>
+<li>A. 19,025 股</li>
+<li>B. 20,000 股</li>
+<li>C. 21,025 股</li>
+<li>D. 19,048 股</li>
+</ul>
+<p><strong>11.</strong> 关于组合保险和 1987 年 10 月的股灾，以下哪项说法正确？</p>
+<ul>
+<li>A. 组合保险要求在市场下跌时买入股票，因而起到了稳定市场的作用</li>
+<li>B. 组合保险通过买入交易所的看跌期权实现，股灾中这些期权无法行权</li>
+<li>C. 组合保险相当于卖出看跌期权，股灾中因被行权而亏损</li>
+<li>D. 组合保险通过动态交易合成看跌期权，要求在下跌时卖出；大量同向抛售加剧了下跌，对冲也无法按模型执行</li>
+</ul>
+<p><strong>12.</strong> 某组合 delta 中性，vega 为 −4,000。可交易的期权每份 vega 为 2.0，delta 为 0.5。要使组合同时 vega 中性和 delta 中性，应：</p>
+<ul>
+<li>A. 卖出 2,000 份期权，买入 1,000 股股票</li>
+<li>B. 买入 2,000 份期权，卖出 1,000 股股票</li>
+<li>C. 买入 2,000 份期权，买入 1,000 股股票</li>
+<li>D. 买入 8,000 份期权，卖出 4,000 股股票</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 期权对应 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>50</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">500 \times 100 = 50{,}000</annotation></semantics></math> 股，头寸 delta 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>50</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.60</mn><mo>=</mo><mi>−</mi><mn>30</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">-50{,}000 \times 0.60 = -30{,}000</annotation></semantics></math>，需买入 30,000 股。A 方向反了（那是对冲看涨期权多头的做法）；D 是备兑头寸，按 1:1 买入，没有用 delta；B 用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>0.60</mn></mrow><annotation encoding="application/x-tex">1 - 0.60</annotation></semantics></math>。</p>
+<p><strong>2. A。</strong> 看跌期权的 delta 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>1</mn><mo>=</mo><mn>0.65</mn><mo>−</mo><mn>1</mn><mo>=</mo><mi>−</mi><mn>0.35</mn></mrow><annotation encoding="application/x-tex">N(d_1) - 1 = 0.65 - 1 = -0.35</annotation></semantics></math>。B 只改了符号；看涨与看跌的 delta 相差 1，而不是互为相反数。</p>
+<p><strong>3. D。</strong> 看跌期权多头 delta 为负；只要是买入期权，gamma 和 vega 都为正。B 是把“看跌”误当成 gamma 为负的理由；A 是看涨期权空头的符号。</p>
+<p><strong>4. B。</strong> 平值且临近到期的期权 gamma 最大，看涨和看跌相同。深度实值和深度虚值的期权 delta 分别稳定在接近 ±1 和 0，gamma 接近 0（A、D）；期限长的平值期权 gamma 较小（C）。</p>
+<p><strong>5. A。</strong> 需要增加 4,000 的 gamma：买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>0.8</mn><mo>=</mo><mn>5</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">4{,}000/0.8 = 5{,}000</annotation></semantics></math> 份期权。delta 增加 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.45</mn><mo>=</mo><mn>2</mn><mo>,</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">5{,}000 \times 0.45 = 2{,}250</annotation></semantics></math>，卖出 2,250 股股票调回 0。B 的股票方向反了；C 卖出期权会使 gamma 更负；D 把 gamma 乘上了 0.8 而不是除以 0.8。</p>
+<p><strong>6. C。</strong> vega 等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msqrt><mi>T</mi></msqrt><msup><mi>N</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_0\sqrt{T}N&#39;(d_1)</annotation></semantics></math>，随期限增加而增大。A 错：看涨和看跌期权多头的 vega 都为正。B 说的是 gamma，临近到期时 vega 很小。D 错：股票的 vega 为 0。</p>
+<p><strong>7. D。</strong> 由 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Θ</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mi>σ</mi><mn>2</mn></msup><msup><mi>S</mi><mn>2</mn></msup><mi mathvariant="normal">Γ</mi><mo>=</mo><mi>r</mi><mi mathvariant="normal">Π</mi></mrow><annotation encoding="application/x-tex">\Theta + \frac{1}{2}\sigma^2S^2\Gamma = r\Pi</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Π</mi><annotation encoding="application/x-tex">\Pi</annotation></semantics></math> 很小时 gamma 为大的正数则 theta 为大的负数。正 gamma 使组合在股价大幅变动时盈利（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{1}{2}\Gamma(\Delta S)^2 &gt; 0</annotation></semantics></math>），代价是时间损耗。C 描述的是负 gamma 的组合；A 忽略了 delta 中性只对小变动有效。</p>
+<p><strong>8. B。</strong> 止损策略在行权价附近的每次穿越都以略高于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 的价格买入、略低于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 的价格卖出，穿越次数不可预知，成本波动很大。A 错：它的持股不是 0 就是全额，不是 delta 的数量。C 是它表面上的“优点”，忽略了买卖价差和现金流的时间价值。D 错：提高监控频率也不能使其效果趋近 delta 对冲。</p>
+<p><strong>9. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi mathvariant="normal">Π</mi><mo>≈</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo>,</mo><mn>000</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>9</mn><mo>=</mo><mi>−</mi><mn>9</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">\Delta\Pi \approx \frac{1}{2}\Gamma(\Delta S)^2 = \frac{1}{2} \times (-2{,}000) \times 9 = -9{,}000</annotation></semantics></math> 元。负 gamma 的组合涨跌都亏，A 的符号错了；D 漏了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>1</mn><mn>2</mn></mfrac><annotation encoding="application/x-tex">\frac{1}{2}</annotation></semantics></math>；B 用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi mathvariant="normal">Γ</mi><mo>×</mo><mo stretchy="false" form="prefix">|</mo><mi mathvariant="normal">Δ</mi><mi>S</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">\frac{1}{2}\Gamma \times |\Delta S|</annotation></semantics></math>，没有平方。</p>
+<p><strong>10. A。</strong> 期货的 delta 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{rT}</annotation></semantics></math>，所需期货头寸为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mo>,</mo><mn>000</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn><mo>×</mo><mn>1</mn></mrow></msup><mo>=</mo><mn>19</mn><mo>,</mo><mn>025</mn></mrow><annotation encoding="application/x-tex">20{,}000 \times e^{-0.05 \times 1} = 19{,}025</annotation></semantics></math> 股。B 把期货的 delta 当成了 1；C 乘了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{rT}</annotation></semantics></math>，方向反了；D 用了按年复利折现 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>1.05</mn></mrow><annotation encoding="application/x-tex">20{,}000/1.05</annotation></semantics></math>。</p>
+<p><strong>11. D。</strong> 组合保险按看跌期权的 delta 动态调整，市场下跌时卖出股票或股指期货。1987 年 10 月 19 日大量同向卖盘使市场流动性枯竭，许多组合保险者无法成交，策略失效。A 的方向反了；B、C 混淆了“合成”期权与真实期权。</p>
+<p><strong>12. B。</strong> 需要增加 4,000 的 vega：买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>,</mo><mn>000</mn><mi>/</mi><mn>2.0</mn><mo>=</mo><mn>2</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">4{,}000/2.0 = 2{,}000</annotation></semantics></math> 份期权。delta 增加 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">2{,}000 \times 0.5 = 1{,}000</annotation></semantics></math>，卖出 1,000 股股票。A 的期权方向反了；C 的股票方向反了；D 把 vega 乘上了 2.0。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm15.html">上一章：VRM 15　BSM模型</a><a class="next" href="frm01.html">下一章：FRM 1　风险管理的基本要素</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 15　BSM 模型（The Black-Scholes-Merton Model）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm15.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html" class="current" aria-current="page">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-15-bsm-模型the-black-scholes-merton-model">VRM 15　BSM 模型（The Black-Scholes-Merton Model）</h1>
+<p>建议用时：3.5 小时（读讲义 120 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>股价的对数正态（lognormal）假设：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\ln S_T</annotation></semantics></math> 服从什么分布，怎样算股价的置信区间。</li>
+<li>期望收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>、连续复利收益率的期望 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\mu - \sigma^2/2</annotation></semantics></math> 和波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 的含义，波动率的估计与年化。</li>
+<li>BSM 模型的假设。</li>
+<li>欧式看涨和看跌期权的 BSM 定价公式，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>2</mn></msub><annotation encoding="application/x-tex">d_2</annotation></semantics></math> 的计算，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 的含义。</li>
+<li>有股息时的处理：已知现金股息、连续股息率（Merton 公式）。</li>
+<li>外汇期权和期货期权（Black 模型）的公式。</li>
+<li>认股权证（warrant）的稀释效应。</li>
+<li>隐含波动率（implied volatility）。</li>
+<li>有股息的美式看涨期权的提前行权与 Black 近似。</li>
+</ol>
+<p>考试重点是套公式算 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>2</mn></msub><annotation encoding="application/x-tex">d_2</annotation></semantics></math> 和期权价格（题目会给出需要的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>⋅</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(\cdot)</annotation></semantics></math> 数值或正态分布表）、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 的含义、股息的处理、隐含波动率的概念。公式多，但都是同一个公式的变形，抓住“把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 换成什么”这条线索就不会乱。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-股价的对数正态假设">1. 股价的对数正态假设</h3>
+<p>BSM 模型假设：在很短的一段时间内，股票的收益率服从正态分布，各段时间的收益率相互独立。由此可以推出，未来某一时刻股价的<strong>对数</strong>服从正态分布：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mi>T</mi></msub><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi mathvariant="normal">ln</mi><msub><mi>S</mi><mn>0</mn></msub><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>μ</mi><mo>−</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi><mo>,</mo><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><msup><mi>σ</mi><mn>2</mn></msup><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\ln S_T \sim N\left(\ln S_0 + \left(\mu - \frac{\sigma^2}{2}\right)T,\ \ \sigma^2 T\right)</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>符号</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math></td>
+<td>股票的年期望收益率</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math></td>
+<td>股票的年波动率（volatility）</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>m</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>v</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(m,\ v)</annotation></semantics></math></td>
+<td>均值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>、<strong>方差</strong>为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> 的正态分布；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\ln S_T</annotation></semantics></math> 的标准差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma\sqrt{T}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>对数服从正态分布的变量叫对数正态变量。它只取正值，分布向右偏：股价最低跌到 0，上涨却没有上限。</p>
+<p>股价本身的期望和方差：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>μ</mi><mi>T</mi></mrow></msup><mo>,</mo><mspace width="2.0em"></mspace><mtext mathvariant="normal">Var</mtext><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msubsup><mi>S</mi><mn>0</mn><mn>2</mn></msubsup><msup><mi>e</mi><mrow><mn>2</mn><mi>μ</mi><mi>T</mi></mrow></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>e</mi><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>T</mi></mrow></msup><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">E(S_T) = S_0 e^{\mu T},\qquad \text{Var}(S_T) = S_0^2 e^{2\mu T}\left(e^{\sigma^2 T} - 1\right)</annotation></semantics></math></p>
+<h3 id="2-收益率的分布">2. 收益率的分布</h3>
+<p>从 0 到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 实现的连续复利年化收益率记作 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>，即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>x</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_T = S_0 e^{xT}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><mi>T</mi></mfrac></mstyle><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mstyle displaystyle="true"><mfrac><msub><mi>S</mi><mi>T</mi></msub><msub><mi>S</mi><mn>0</mn></msub></mfrac></mstyle></mrow><annotation encoding="application/x-tex">x = \dfrac{1}{T}\ln\dfrac{S_T}{S_0}</annotation></semantics></math>。由上面的假设：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>μ</mi><mo>−</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo>,</mo><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mi>T</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">x \sim N\left(\mu - \frac{\sigma^2}{2},\ \ \frac{\sigma^2}{T}\right)</annotation></semantics></math></p>
+<ul>
+<li>连续复利收益率的期望是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\mu - \sigma^2/2</annotation></semantics></math>，<strong>小于</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>。</li>
+<li>期限 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 越长，年化收益率的标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma/\sqrt{T}</annotation></semantics></math> 越小：长期平均收益率比短期的更确定。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>两种“期望收益率”</th>
+<th>公式</th>
+<th>对应的平均方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>很短时间内收益率的期望（年化）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math></td>
+<td>算术平均</td>
+</tr>
+<tr>
+<td>较长期间内连续复利收益率的期望</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\mu - \sigma^2/2</annotation></semantics></math></td>
+<td>几何平均</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-波动率">3. 波动率</h3>
+<p>波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 是股票一年的连续复利收益率的标准差。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math> 时间内收益率的标准差约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><msqrt><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sigma\sqrt{\Delta t}</annotation></semantics></math>。</p>
+<p>用历史数据估计：</p>
+<ol type="1">
+<li>取等间隔的价格序列，算对数收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>i</mi></msub><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>i</mi></msub><mi>/</mi><msub><mi>S</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">u_i = \ln(S_i/S_{i-1})</annotation></semantics></math>。</li>
+<li>算 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>u</mi><mi>i</mi></msub><annotation encoding="application/x-tex">u_i</annotation></semantics></math> 的样本标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>。</li>
+<li>年化：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mo>=</mo><mi>s</mi><mo>×</mo><msqrt><mtext mathvariant="normal">一年的期数</mtext></msqrt></mrow><annotation encoding="application/x-tex">\hat{\sigma} = s \times \sqrt{\text{一年的期数}}</annotation></semantics></math>。日数据乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>252</mn></msqrt><annotation encoding="application/x-tex">\sqrt{252}</annotation></semantics></math>，周数据乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>52</mn></msqrt><annotation encoding="application/x-tex">\sqrt{52}</annotation></semantics></math>，月数据乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>12</mn></msqrt><annotation encoding="application/x-tex">\sqrt{12}</annotation></semantics></math>。</li>
+</ol>
+<p>日数据用交易日（一年约 252 天）而不用日历日，因为波动主要发生在开市交易的时候。</p>
+<h3 id="4-bsm-模型的假设">4. BSM 模型的假设</h3>
+<ol type="1">
+<li>股价服从对数正态分布，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 为常数。</li>
+<li>无风险利率为常数，各期限相同。</li>
+<li>期权有效期内股票不付股息（后面会放宽）。</li>
+<li>没有交易成本和税，证券可以无限细分。</li>
+<li>可以卖空，并可自由使用卖空所得资金。</li>
+<li>证券交易是连续的，股价不会跳跃。</li>
+<li>不存在无风险套利机会。</li>
+<li>期权是欧式的。</li>
+</ol>
+<h3 id="5-bsm-定价公式">5. BSM 定价公式</h3>
+<p>无股息股票的欧式看涨期权 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> 和欧式看跌期权 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">c = S_0 N(d_1) - Ke^{-rT}N(d_2)</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p = Ke^{-rT}N(-d_2) - S_0 N(-d_1)</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi></mrow><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><msub><mi>d</mi><mn>1</mn></msub><mo>−</mo><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">d_1 = \frac{\ln(S_0/K) + \left(r + \sigma^2/2\right)T}{\sigma\sqrt{T}},\qquad d_2 = d_1 - \sigma\sqrt{T}</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(x)</annotation></semantics></math> 是标准正态分布的累积分布函数，即标准正态变量小于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> 的概率。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(-x) = 1 - N(x)</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 是连续复利的无风险利率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 以年为单位，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 是年波动率。</li>
+<li>公式里有五个输入：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>。<strong>没有</strong>期望收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>。</li>
+<li>无股息股票的美式看涨期权不应提前行权（金融市场与产品第 13 章），所以它的价格也用这个公式。美式看跌期权没有解析公式，用二叉树。</li>
+</ul>
+<h3 id="6-nd_1-和-nd_2-的含义">6. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 的含义</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>量</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math></td>
+<td>风险中性世界里看涨期权到期被行权（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &gt; K</annotation></semantics></math>）的概率</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(-d_2)</annotation></semantics></math></td>
+<td>风险中性世界里看跌期权到期被行权的概率</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math></td>
+<td>看涨期权的 delta：股价变动 1 元时期权价格的变动</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>1</mn><mo>=</mo><mi>−</mi><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1) - 1 = -N(-d_1)</annotation></semantics></math></td>
+<td>看跌期权的 delta</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Ke^{-rT}N(d_2)</annotation></semantics></math></td>
+<td>行权时支付的行权价的期望现值</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_0N(d_1)</annotation></semantics></math></td>
+<td>行权时得到的股票的期望现值</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-有股息的股票">7. 有股息的股票</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>股息形式</th>
+<th>处理方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>已知金额的现金股息</td>
+<td>把期内所有股息按无风险利率折现，从股价中扣除：用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>D</mi></mrow><annotation encoding="application/x-tex">S_0 - D</annotation></semantics></math> 代替 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> 是除息日在期权有效期内的股息的现值），其余不变</td>
+</tr>
+<tr>
+<td>连续股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math></td>
+<td>用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0e^{-qT}</annotation></semantics></math> 代替 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math>（Merton 公式）</td>
+</tr>
+</tbody>
+</table></div>
+<p>Merton 公式写出来是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><mi>p</mi><mo>=</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">c = S_0e^{-qT}N(d_1) - Ke^{-rT}N(d_2),\qquad p = Ke^{-rT}N(-d_2) - S_0e^{-qT}N(-d_1)</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi></mrow><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><msub><mi>d</mi><mn>1</mn></msub><mo>−</mo><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">d_1 = \frac{\ln(S_0/K) + \left(r - q + \sigma^2/2\right)T}{\sigma\sqrt{T}},\qquad d_2 = d_1 - \sigma\sqrt{T}</annotation></semantics></math></p>
+<h3 id="8-外汇期权和期货期权">8. 外汇期权和期货期权</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>标的</th>
+<th>相当于</th>
+<th>看涨期权公式</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>股票指数（股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>）</td>
+<td>Merton 公式</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_0e^{-qT}N(d_1) - Ke^{-rT}N(d_2)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\ln(S_0/K) + (r - q + \sigma^2/2)T}{\sigma\sqrt{T}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>外汇（外币利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>f</mi></msub><annotation encoding="application/x-tex">r_f</annotation></semantics></math>）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><msub><mi>r</mi><mi>f</mi></msub></mrow><annotation encoding="application/x-tex">q = r_f</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>r</mi><mi>f</mi></msub><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_0e^{-r_fT}N(d_1) - Ke^{-rT}N(d_2)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><msub><mi>r</mi><mi>f</mi></msub><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\ln(S_0/K) + (r - r_f + \sigma^2/2)T}{\sigma\sqrt{T}}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>期货（期货价格 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mn>0</mn></msub><annotation encoding="application/x-tex">F_0</annotation></semantics></math>）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">q = r</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>F</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>K</mi><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">e^{-rT}\left[F_0N(d_1) - KN(d_2)\right]</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>F</mi><mn>0</mn></msub><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>T</mi><mi>/</mi><mn>2</mn></mrow><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{\ln(F_0/K) + \sigma^2T/2}{\sigma\sqrt{T}}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>各行都有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><msub><mi>d</mi><mn>1</mn></msub><mo>−</mo><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">d_2 = d_1 - \sigma\sqrt{T}</annotation></semantics></math>。期货期权的公式叫 Black 模型（Black's model），对应的看跌期权为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mrow><mo stretchy="true" form="prefix">[</mo><mi>K</mi><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>F</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">p = e^{-rT}\left[KN(-d_2) - F_0N(-d_1)\right]</annotation></semantics></math>。外汇期权里 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 是 1 单位外币的本币价格，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 是汇率的波动率。</p>
+<h3 id="9-认股权证">9. 认股权证</h3>
+<p>认股权证是公司自己发行的看涨期权。持有人行权时，公司<strong>增发新股</strong>，原股东的权益被稀释（dilution）。交易所交易的普通看涨期权行权时交割的是已有的股票，没有稀释。</p>
+<p>设公司有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> 股流通股，发行 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> 份认股权证，每份可认购 1 股。每份认股权证的价值是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>N</mi><mrow><mi>N</mi><mo>+</mo><mi>M</mi></mrow></mfrac><mo>×</mo><mtext mathvariant="normal">条款相同的普通看涨期权的价值</mtext></mrow><annotation encoding="application/x-tex">\frac{N}{N + M} \times \text{条款相同的普通看涨期权的价值}</annotation></semantics></math></p>
+<p>员工股票期权的稀释效应同理。</p>
+<h3 id="10-隐含波动率">10. 隐含波动率</h3>
+<p>五个输入里，只有波动率不能直接观察到。把期权的市场价格代入 BSM 公式，反过来解出的波动率叫隐含波动率。</p>
+<ul>
+<li>公式无法直接反解，要用试错或迭代求解。</li>
+<li>期权价格随波动率单调上升，所以一个价格只对应一个隐含波动率。</li>
+<li>历史波动率是“向后看”的，隐含波动率是“向前看”的，反映市场对未来波动的看法。</li>
+<li>VIX 指数是由标普 500 指数期权价格算出的 30 天隐含波动率，常被称为“恐慌指数”。</li>
+</ul>
+<h3 id="11-美式看涨期权与-black-近似">11. 美式看涨期权与 Black 近似</h3>
+<p>有股息时，美式看涨期权只可能在除息日前一刻提前行权。Black 近似（Black's approximation）的做法：</p>
+<ol type="1">
+<li>算一份到期日为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 的欧式看涨期权（股价扣除全部股息的现值）。</li>
+<li>算一份在最后一个除息日前一刻到期的欧式看涨期权（股价只扣除在这之前的股息的现值）。</li>
+<li>取两者中较大的，作为美式看涨期权的近似价格。</li>
+</ol>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-从二叉树到-bsm">1. 从二叉树到 BSM</h3>
+<p>上一章的二叉树把期权期限切成若干步，每步股价乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> 或 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>。步数越来越多、步长越来越短时，到期股价是许许多多小的随机倍数相乘的结果，它的对数是许多小随机数<strong>相加</strong>。数量分析里的中心极限定理说，大量独立随机数之和近似服从正态分布。所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\ln S_T</annotation></semantics></math> 趋于正态分布，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>T</mi></msub><annotation encoding="application/x-tex">S_T</annotation></semantics></math> 趋于对数正态分布，二叉树价格趋于 BSM 价格。</p>
+<p>BSM 模型的定价逻辑与二叉树完全相同：用 delta 股股票对冲 1 份期权，组合在极短时间内无风险，只能赚无风险利率。区别只是对冲要连续调整。费雪·布莱克、迈伦·斯科尔斯和罗伯特·默顿在 1973 年发表了这一结果，斯科尔斯和默顿因此获得 1997 年的诺贝尔经济学奖。</p>
+<h3 id="2-对数正态分布的算例">2. 对数正态分布的算例</h3>
+<p>股票现价 50 元，期望收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>12</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\mu = 12\%</annotation></semantics></math>，波动率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>30</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 30\%</annotation></semantics></math>。求 1 年后股价的分布和 95% 置信区间。</p>
+<p><strong>第一步：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\ln S_T</annotation></semantics></math> 的均值和标准差。</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">均值</mtext><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>50</mn><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.12</mn><mo>−</mo><mfrac><msup><mn>0.30</mn><mn>2</mn></msup><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>×</mo><mn>1</mn><mo>=</mo><mn>3.912</mn><mo>+</mo><mn>0.075</mn><mo>=</mo><mn>3.987</mn><mo>,</mo><mspace width="2.0em"></mspace><mtext mathvariant="normal">标准差</mtext><mo>=</mo><mn>0.30</mn><mo>×</mo><msqrt><mn>1</mn></msqrt><mo>=</mo><mn>0.30</mn></mrow><annotation encoding="application/x-tex">\text{均值} = \ln 50 + \left(0.12 - \frac{0.30^2}{2}\right) \times 1 = 3.912 + 0.075 = 3.987,\qquad \text{标准差} = 0.30 \times \sqrt{1} = 0.30</annotation></semantics></math></p>
+<p><strong>第二步：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\ln S_T</annotation></semantics></math> 的 95% 区间。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.987</mn><mo>±</mo><mn>1.96</mn><mo>×</mo><mn>0.30</mn></mrow><annotation encoding="application/x-tex">3.987 \pm 1.96 \times 0.30</annotation></semantics></math>，即 3.399～4.575。</p>
+<p><strong>第三步：取指数还原成股价。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>3.399</mn></msup><mo>=</mo><mn>29.93</mn></mrow><annotation encoding="application/x-tex">e^{3.399} = 29.93</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>4.575</mn></msup><mo>=</mo><mn>97.03</mn></mrow><annotation encoding="application/x-tex">e^{4.575} = 97.03</annotation></semantics></math> 元。</p>
+<p>所以 1 年后股价有 95% 的概率落在 29.93 元和 97.03 元之间。几个相关的数：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>量</th>
+<th>计算</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>期望股价</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><msup><mi>e</mi><mn>0.12</mn></msup></mrow><annotation encoding="application/x-tex">50e^{0.12}</annotation></semantics></math></td>
+<td>56.37 元</td>
+</tr>
+<tr>
+<td>股价的中位数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mn>3.987</mn></msup><annotation encoding="application/x-tex">e^{3.987}</annotation></semantics></math></td>
+<td>53.89 元</td>
+</tr>
+<tr>
+<td>股价的标准差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>56.37</mn><mo>×</mo><msqrt><mrow><msup><mi>e</mi><mn>0.09</mn></msup><mo>−</mo><mn>1</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">56.37 \times \sqrt{e^{0.09} - 1}</annotation></semantics></math></td>
+<td>17.30 元</td>
+</tr>
+</tbody>
+</table></div>
+<p>区间不以 50 元或 56.37 元为中心对称，上方比下方宽得多；期望值高于中位数。这都是右偏分布的特征。</p>
+<h3 id="3-为什么连续复利收益率的期望比-mu-小">3. 为什么连续复利收益率的期望比 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 小</h3>
+<p>看一个极端的例子：股票第一年涨 50%，第二年跌 50%。</p>
+<ul>
+<li>两年收益率的算术平均是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>50</mn><mi>%</mi><mo>−</mo><mn>50</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(50\% - 50\%)/2 = 0</annotation></semantics></math>。</li>
+<li>但 100 元先变成 150 元，再变成 75 元，实际亏了 25%，年化（几何平均）收益率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>0.75</mn></msqrt><mo>−</mo><mn>1</mn><mo>=</mo><mi>−</mi><mn>13.4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sqrt{0.75} - 1 = -13.4\%</annotation></semantics></math>。</li>
+</ul>
+<p>波动越大，几何平均比算术平均低得越多。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 对应算术平均，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\mu - \sigma^2/2</annotation></semantics></math> 对应长期实现的连续复利收益率，两者差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma^2/2</annotation></semantics></math>。上例中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>12</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\mu = 12\%</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>30</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 30\%</annotation></semantics></math>，长期来看投资者预期实现的连续复利收益率只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mi>%</mi><mo>−</mo><mn>4.5</mn><mi>%</mi><mo>=</mo><mn>7.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">12\% - 4.5\% = 7.5\%</annotation></semantics></math>。</p>
+<p>这两个数并不矛盾：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>μ</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">E(S_T) = S_0e^{\mu T}</annotation></semantics></math> 仍然成立，只是对数正态分布右偏，少数特别高的结果把期望值拉到了中位数之上。</p>
+<h3 id="4-波动率的估计算例">4. 波动率的估计算例</h3>
+<p>某股票过去 60 个交易日的日对数收益率的样本标准差是 1.2%。年化波动率为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mo>=</mo><mn>1.2</mn><mi>%</mi><mo>×</mo><msqrt><mn>252</mn></msqrt><mo>=</mo><mn>19.05</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\hat{\sigma} = 1.2\% \times \sqrt{252} = 19.05\%</annotation></semantics></math></p>
+<p>反过来，年波动率 30% 的股票，一天的收益率标准差约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mi>%</mi><mi>/</mi><msqrt><mn>252</mn></msqrt><mo>=</mo><mn>1.89</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">30\%/\sqrt{252} = 1.89\%</annotation></semantics></math>，一周约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mi>%</mi><mi>/</mi><msqrt><mn>52</mn></msqrt><mo>=</mo><mn>4.16</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">30\%/\sqrt{52} = 4.16\%</annotation></semantics></math>。这就是时间的平方根法则，前提是各期收益率相互独立。</p>
+<h3 id="5-bsm-公式的完整算例">5. BSM 公式的完整算例</h3>
+<p>股票现价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">S_0 = 52</annotation></semantics></math> 元，行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">K = 50</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 5\%</annotation></semantics></math>（连续复利），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>25</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 25\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">T = 0.5</annotation></semantics></math> 年，无股息。</p>
+<p><strong>第一步：算 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>2</mn></msub><annotation encoding="application/x-tex">d_2</annotation></semantics></math>。</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mfrac><mn>52</mn><mn>50</mn></mfrac><mo>=</mo><mn>0.03922</mn><mo>,</mo><mspace width="2.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo>+</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>+</mo><mn>0.03125</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>0.04063</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>σ</mi><msqrt><mi>T</mi></msqrt><mo>=</mo><mn>0.25</mn><mo>×</mo><mn>0.7071</mn><mo>=</mo><mn>0.17678</mn></mrow><annotation encoding="application/x-tex">\ln\frac{52}{50} = 0.03922,\qquad \left(r + \frac{\sigma^2}{2}\right)T = (0.05 + 0.03125) \times 0.5 = 0.04063,\qquad \sigma\sqrt{T} = 0.25 \times 0.7071 = 0.17678</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>0.03922</mn><mo>+</mo><mn>0.04063</mn></mrow><mn>0.17678</mn></mfrac><mo>=</mo><mn>0.4517</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mn>0.4517</mn><mo>−</mo><mn>0.1768</mn><mo>=</mo><mn>0.2749</mn></mrow><annotation encoding="application/x-tex">d_1 = \frac{0.03922 + 0.04063}{0.17678} = 0.4517,\qquad d_2 = 0.4517 - 0.1768 = 0.2749</annotation></semantics></math></p>
+<p><strong>第二步：查 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>⋅</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(\cdot)</annotation></semantics></math>。</strong> 考试用的计算器没有正态分布函数，题目会直接给出数值或附正态分布表。这里：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.4517</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6742</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.2749</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6083</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.4517</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.3258</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.2749</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.3917</mn></mrow><annotation encoding="application/x-tex">N(0.4517) = 0.6742,\qquad N(0.2749) = 0.6083,\qquad N(-0.4517) = 0.3258,\qquad N(-0.2749) = 0.3917</annotation></semantics></math></p>
+<p><strong>第三步：行权价的现值。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>50</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.025</mn></mrow></msup><mo>=</mo><mn>48.765</mn></mrow><annotation encoding="application/x-tex">Ke^{-rT} = 50e^{-0.025} = 48.765</annotation></semantics></math> 元。</p>
+<p><strong>第四步：代入。</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>52</mn><mo>×</mo><mn>0.6742</mn><mo>−</mo><mn>48.765</mn><mo>×</mo><mn>0.6083</mn><mo>=</mo><mn>35.058</mn><mo>−</mo><mn>29.664</mn><mo>=</mo><mn>5.39</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">c = 52 \times 0.6742 - 48.765 \times 0.6083 = 35.058 - 29.664 = 5.39 \text{ 元}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>48.765</mn><mo>×</mo><mn>0.3917</mn><mo>−</mo><mn>52</mn><mo>×</mo><mn>0.3258</mn><mo>=</mo><mn>19.101</mn><mo>−</mo><mn>16.942</mn><mo>=</mo><mn>2.16</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">p = 48.765 \times 0.3917 - 52 \times 0.3258 = 19.101 - 16.942 = 2.16 \text{ 元}</annotation></semantics></math></p>
+<p>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>⋅</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(\cdot)</annotation></semantics></math> 保留更多位小数时，看涨期权价格为 5.40 元。四位小数的查表值会带来 1 分钱左右的误差，考试选项之间的差距会比这大。）</p>
+<p><strong>第五步：检查。</strong></p>
+<ul>
+<li>看跌—看涨平价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>−</mo><mi>p</mi><mo>=</mo><mn>5.39</mn><mo>−</mo><mn>2.16</mn><mo>=</mo><mn>3.23</mn></mrow><annotation encoding="application/x-tex">c - p = 5.39 - 2.16 = 3.23</annotation></semantics></math> 元；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>52</mn><mo>−</mo><mn>48.765</mn><mo>=</mo><mn>3.235</mn></mrow><annotation encoding="application/x-tex">S_0 - Ke^{-rT} = 52 - 48.765 = 3.235</annotation></semantics></math> 元。一致。实际做题时，算出看涨期权后用平价求看跌期权更快。</li>
+<li>下界：金融市场与产品第 13 章给出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>≥</mo><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>3.235</mn></mrow><annotation encoding="application/x-tex">c \geq S_0 - Ke^{-rT} = 3.235</annotation></semantics></math> 元，5.39 元满足。</li>
+<li>看涨期权的内在价值是 2 元，时间价值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5.39</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>3.39</mn></mrow><annotation encoding="application/x-tex">5.39 - 2 = 3.39</annotation></semantics></math> 元。</li>
+</ul>
+<h3 id="6-公式是怎么来的nd_2-和-nd_1">6. 公式是怎么来的：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math></h3>
+<p>风险中性定价说，期权价格是风险中性世界里到期收益的期望，再按无风险利率折现：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi mathvariant="normal">max</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">c = e^{-rT}E\left[\max(S_T - K,\ 0)\right]</annotation></semantics></math></p>
+<p>在风险中性世界里股票的期望收益率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>，所以把第 1 节分布里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\ln S_T</annotation></semantics></math> 的均值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mn>0</mn></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow><annotation encoding="application/x-tex">\ln S_0 + (r - \sigma^2/2)T</annotation></semantics></math>，标准差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma\sqrt{T}</annotation></semantics></math>。</p>
+<p><strong>行权的概率。</strong> 看涨期权被行权的条件是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &gt; K</annotation></semantics></math>，即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>K</mi></mrow><annotation encoding="application/x-tex">\ln S_T &gt; \ln K</annotation></semantics></math>。把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\ln S_T</annotation></semantics></math> 标准化：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>K</mi><mo>−</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(S_T &gt; K) = P\left(Z &gt; \frac{\ln K - \ln S_0 - (r - \sigma^2/2)T}{\sigma\sqrt{T}}\right) = N\left(\frac{\ln(S_0/K) + (r - \sigma^2/2)T}{\sigma\sqrt{T}}\right) = N(d_2)</annotation></semantics></math></p>
+<p>最后一步用到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><msub><mi>d</mi><mn>1</mn></msub><mo>−</mo><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">d_2 = d_1 - \sigma\sqrt{T}</annotation></semantics></math>，它的分子正好是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow><annotation encoding="application/x-tex">\ln(S_0/K) + (r - \sigma^2/2)T</annotation></semantics></math>。所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 是风险中性世界里的行权概率。</p>
+<p><strong>两项的含义。</strong> 看涨期权的收益可以拆成两部分：行权时付出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>，得到价值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>T</mi></msub><annotation encoding="application/x-tex">S_T</annotation></semantics></math> 的股票。</p>
+<ul>
+<li>付出部分：行权概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math>，期望支出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">KN(d_2)</annotation></semantics></math>，现值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Ke^{-rT}N(d_2)</annotation></semantics></math>。</li>
+<li>得到部分：“行权时才得到的股票”的期望现值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_0N(d_1)</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math> 比 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 大，因为行权恰恰发生在股价高的时候，得到的股票平均而言比无条件的期望值更值钱。</li>
+</ul>
+<p>两部分相减就是 BSM 公式。它还可以读成一个复制策略：<strong>持有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math> 股股票，借入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Ke^{-rT}N(d_2)</annotation></semantics></math> 的资金。</strong> 这与二叉树里“<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math> 股股票加借款”是同一个结构，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math> 就是 delta。</p>
+<p><strong>风险中性概率不是真实概率。</strong> 上例中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.608</mn></mrow><annotation encoding="application/x-tex">N(d_2) = 0.608</annotation></semantics></math>。如果股票真实的期望收益率是 12%，把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>2</mn></msub><annotation encoding="application/x-tex">d_2</annotation></semantics></math> 里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>，得到真实世界里的行权概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.4729</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.682</mn></mrow><annotation encoding="application/x-tex">N(0.4729) = 0.682</annotation></semantics></math>。真实概率更高，因为股票的真实期望收益率高于无风险利率。考试问“<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 是什么”，答案必须带“风险中性”几个字。</p>
+<h3 id="7-期望收益率为什么不出现">7. 期望收益率为什么不出现</h3>
+<p>公式里没有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>，原因与二叉树里没有真实概率一样：期权是相对于股票定价的，投资者对股票前景的看法和风险偏好已经包含在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 里。两个投资者对股票未来涨跌的看法可以完全不同，只要对波动率的看法一致，就会认同同一个期权价格。</p>
+<p>这也说明了波动率的特殊地位。五个输入里，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 是已知的，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 可以从市场上读到，只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 需要估计。交易期权在很大程度上就是在交易对波动率的看法。</p>
+<h3 id="8-极端情形下公式是否合理">8. 极端情形下公式是否合理</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情形</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>2</mn></msub><annotation encoding="application/x-tex">d_2</annotation></semantics></math></th>
+<th>看涨期权价格趋于</th>
+<th>解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 远大于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math></td>
+<td>都很大，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>⋅</mi><mo stretchy="false" form="postfix">)</mo><mo>→</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N(\cdot) \to 1</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0 - Ke^{-rT}</annotation></semantics></math></td>
+<td>几乎必定行权，相当于交割价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 的远期合约多头</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 远小于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math></td>
+<td>都很小，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>⋅</mi><mo stretchy="false" form="postfix">)</mo><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">N(\cdot) \to 0</annotation></semantics></math></td>
+<td>0</td>
+<td>几乎不可能行权</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sigma \to 0</annotation></semantics></math></td>
+<td>同号且绝对值很大</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(S_0 - Ke^{-rT},\ 0)</annotation></semantics></math></td>
+<td>股票变成无风险资产，按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 增长到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0e^{rT}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">T \to 0</annotation></semantics></math></td>
+<td>同上</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(S_0 - K,\ 0)</annotation></semantics></math></td>
+<td>到期时的内在价值</td>
+</tr>
+</tbody>
+</table></div>
+<p>这些结果与金融市场与产品第 13 章的上下界吻合。</p>
+<h3 id="9-已知现金股息的算例">9. 已知现金股息的算例</h3>
+<p>沿用第 5 节的股票（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">S_0 = 52</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">K = 50</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 5\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>25</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 25\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">T = 0.5</annotation></semantics></math> 年），但股票将在 2 个月后和 5 个月后各付 1 元股息。</p>
+<p><strong>思路。</strong> 股价可以看成两部分之和：期内股息的现值（确定的，拿不到期权持有人手里），以及其余的风险部分。欧式期权到期时面对的只是风险部分，所以用风险部分的现值代替 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math>。</p>
+<p><strong>第一步：股息现值。</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>1</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn><mo>×</mo><mn>2</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>+</mo><mn>1</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn><mo>×</mo><mn>5</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>=</mo><mn>0.9917</mn><mo>+</mo><mn>0.9794</mn><mo>=</mo><mn>1.971</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">D = 1 \times e^{-0.05 \times 2/12} + 1 \times e^{-0.05 \times 5/12} = 0.9917 + 0.9794 = 1.971 \text{ 元}</annotation></semantics></math></p>
+<p><strong>第二步：调整后的股价。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>D</mi><mo>=</mo><mn>52</mn><mo>−</mo><mn>1.971</mn><mo>=</mo><mn>50.029</mn></mrow><annotation encoding="application/x-tex">S_0 - D = 52 - 1.971 = 50.029</annotation></semantics></math> 元。</p>
+<p><strong>第三步：套公式。</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>50.029</mn><mi>/</mi><mn>50</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>0.04063</mn></mrow><mn>0.17678</mn></mfrac><mo>=</mo><mfrac><mrow><mn>0.00058</mn><mo>+</mo><mn>0.04063</mn></mrow><mn>0.17678</mn></mfrac><mo>=</mo><mn>0.2331</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mn>0.2331</mn><mo>−</mo><mn>0.1768</mn><mo>=</mo><mn>0.0563</mn></mrow><annotation encoding="application/x-tex">d_1 = \frac{\ln(50.029/50) + 0.04063}{0.17678} = \frac{0.00058 + 0.04063}{0.17678} = 0.2331,\qquad d_2 = 0.2331 - 0.1768 = 0.0563</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.2331</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5922</mn></mrow><annotation encoding="application/x-tex">N(0.2331) = 0.5922</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.0563</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5225</mn></mrow><annotation encoding="application/x-tex">N(0.0563) = 0.5225</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>50.029</mn><mo>×</mo><mn>0.5922</mn><mo>−</mo><mn>48.765</mn><mo>×</mo><mn>0.5225</mn><mo>=</mo><mn>29.627</mn><mo>−</mo><mn>25.480</mn><mo>=</mo><mn>4.15</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">c = 50.029 \times 0.5922 - 48.765 \times 0.5225 = 29.627 - 25.480 = 4.15 \text{ 元}</annotation></semantics></math></p>
+<p>股息使看涨期权从 5.39 元降到 4.15 元。看跌期权则升值（用有股息的平价公式：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mi>c</mi><mo>+</mo><mi>D</mi><mo>+</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>4.147</mn><mo>+</mo><mn>1.971</mn><mo>+</mo><mn>48.765</mn><mo>−</mo><mn>52</mn><mo>=</mo><mn>2.88</mn></mrow><annotation encoding="application/x-tex">p = c + D + Ke^{-rT} - S_0 = 4.147 + 1.971 + 48.765 - 52 = 2.88</annotation></semantics></math> 元）。只有除息日落在期权有效期内的股息才扣除；期权到期之后的股息与期权无关。</p>
+<h3 id="10-merton-公式外汇期权和-black-模型的算例">10. Merton 公式、外汇期权和 Black 模型的算例</h3>
+<p><strong>为什么是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0e^{-qT}</annotation></semantics></math>。</strong> 股票按股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> 连续付息，今天的 1 股如果不把股息再投资，到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 时的价值相当于无股息情形下的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-qT}</annotation></semantics></math> 股。期权持有人拿不到股息，所以他面对的“有效股价”是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0e^{-qT}</annotation></semantics></math>。把 BSM 公式里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 全部换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0e^{-qT}</annotation></semantics></math>（包括 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math> 里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">ln</mi><annotation encoding="application/x-tex">\ln</annotation></semantics></math> 项，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>q</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\ln(S_0e^{-qT}/K) = \ln(S_0/K) - qT</annotation></semantics></math>），就得到 Merton 公式。</p>
+<p><strong>算例一：股票指数期权。</strong> 指数 4,000 点，行权价 4,100 点，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 5\%</annotation></semantics></math>，股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">q = 2\%</annotation></semantics></math>（均为连续复利），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 20\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">T = 0.25</annotation></semantics></math> 年。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>4000</mn><mi>/</mi><mn>4100</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>−</mo><mn>0.02</mn><mo>+</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.25</mn></mrow><mrow><mn>0.20</mn><mo>×</mo><mn>0.5</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>−</mi><mn>0.02469</mn><mo>+</mo><mn>0.0125</mn></mrow><mn>0.10</mn></mfrac><mo>=</mo><mi>−</mi><mn>0.1219</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mi>−</mi><mn>0.2219</mn></mrow><annotation encoding="application/x-tex">d_1 = \frac{\ln(4000/4100) + (0.05 - 0.02 + 0.02) \times 0.25}{0.20 \times 0.5} = \frac{-0.02469 + 0.0125}{0.10} = -0.1219,\qquad d_2 = -0.2219</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.1219</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4515</mn></mrow><annotation encoding="application/x-tex">N(-0.1219) = 0.4515</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.2219</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4122</mn></mrow><annotation encoding="application/x-tex">N(-0.2219) = 0.4122</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>4000</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.005</mn></mrow></msup><mo>=</mo><mn>3</mn><mo>,</mo><mn>980.05</mn></mrow><annotation encoding="application/x-tex">S_0e^{-qT} = 4000e^{-0.005} = 3{,}980.05</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>4100</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.0125</mn></mrow></msup><mo>=</mo><mn>4</mn><mo>,</mo><mn>049.07</mn></mrow><annotation encoding="application/x-tex">Ke^{-rT} = 4100e^{-0.0125} = 4{,}049.07</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>3</mn><mo>,</mo><mn>980.05</mn><mo>×</mo><mn>0.4515</mn><mo>−</mo><mn>4</mn><mo>,</mo><mn>049.07</mn><mo>×</mo><mn>0.4122</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>796.99</mn><mo>−</mo><mn>1</mn><mo>,</mo><mn>669.03</mn><mo>≈</mo><mn>128</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 点</mtext></mrow></mrow><annotation encoding="application/x-tex">c = 3{,}980.05 \times 0.4515 - 4{,}049.07 \times 0.4122 = 1{,}796.99 - 1{,}669.03 \approx 128 \text{ 点}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>4</mn><mo>,</mo><mn>049.07</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.4122</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>3</mn><mo>,</mo><mn>980.05</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.4515</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><mo>,</mo><mn>380.04</mn><mo>−</mo><mn>2</mn><mo>,</mo><mn>183.06</mn><mo>≈</mo><mn>197</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 点</mtext></mrow></mrow><annotation encoding="application/x-tex">p = 4{,}049.07 \times (1 - 0.4122) - 3{,}980.05 \times (1 - 0.4515) = 2{,}380.04 - 2{,}183.06 \approx 197 \text{ 点}</annotation></semantics></math></p>
+<p><strong>算例二：外汇期权。</strong> 欧元兑美元汇率 1.10 美元，行权价 1.12 美元，美元利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 4\%</annotation></semantics></math>，欧元利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>f</mi></msub><mo>=</mo><mn>2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r_f = 2\%</annotation></semantics></math>，汇率波动率 10%，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">T = 0.5</annotation></semantics></math> 年。持有欧元能赚欧元利息，外币利率的作用与股息率相同。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1.10</mn><mi>/</mi><mn>1.12</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>0.04</mn><mo>−</mo><mn>0.02</mn><mo>+</mo><mn>0.005</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.5</mn></mrow><mrow><mn>0.10</mn><mo>×</mo><msqrt><mn>0.5</mn></msqrt></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>−</mi><mn>0.01802</mn><mo>+</mo><mn>0.0125</mn></mrow><mn>0.07071</mn></mfrac><mo>=</mo><mi>−</mi><mn>0.0780</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mi>−</mi><mn>0.1488</mn></mrow><annotation encoding="application/x-tex">d_1 = \frac{\ln(1.10/1.12) + (0.04 - 0.02 + 0.005) \times 0.5}{0.10 \times \sqrt{0.5}} = \frac{-0.01802 + 0.0125}{0.07071} = -0.0780,\qquad d_2 = -0.1488</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.0780</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4689</mn></mrow><annotation encoding="application/x-tex">N(-0.0780) = 0.4689</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.1488</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4409</mn></mrow><annotation encoding="application/x-tex">N(-0.1488) = 0.4409</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>1.10</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.01</mn></mrow></msup><mo>×</mo><mn>0.4689</mn><mo>−</mo><mn>1.12</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn></mrow></msup><mo>×</mo><mn>0.4409</mn><mo>=</mo><mn>1.08905</mn><mo>×</mo><mn>0.4689</mn><mo>−</mo><mn>1.09782</mn><mo>×</mo><mn>0.4409</mn><mo>=</mo><mn>0.0266</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 美元</mtext></mrow></mrow><annotation encoding="application/x-tex">c = 1.10e^{-0.01} \times 0.4689 - 1.12e^{-0.02} \times 0.4409 = 1.08905 \times 0.4689 - 1.09782 \times 0.4409 = 0.0266 \text{ 美元}</annotation></semantics></math></p>
+<p>即买入 1 欧元的看涨期权值 2.66 美分。</p>
+<p><strong>算例三：期货期权（Black 模型）。</strong> 期货价格 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">F_0 = 80</annotation></semantics></math> 元，行权价 78 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 5\%</annotation></semantics></math>，期货价格的波动率 30%，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">T = 0.25</annotation></semantics></math> 年。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>80</mn><mi>/</mi><mn>78</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msup><mn>0.30</mn><mn>2</mn></msup><mo>×</mo><mn>0.25</mn><mi>/</mi><mn>2</mn></mrow><mrow><mn>0.30</mn><mo>×</mo><mn>0.5</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.02532</mn><mo>+</mo><mn>0.01125</mn></mrow><mn>0.15</mn></mfrac><mo>=</mo><mn>0.2438</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mn>0.0938</mn></mrow><annotation encoding="application/x-tex">d_1 = \frac{\ln(80/78) + 0.30^2 \times 0.25/2}{0.30 \times 0.5} = \frac{0.02532 + 0.01125}{0.15} = 0.2438,\qquad d_2 = 0.0938</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.2438</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5963</mn></mrow><annotation encoding="application/x-tex">N(0.2438) = 0.5963</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.0938</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5374</mn></mrow><annotation encoding="application/x-tex">N(0.0938) = 0.5374</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>0.98758</mn></mrow><annotation encoding="application/x-tex">e^{-rT} = 0.98758</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>0.98758</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>80</mn><mo>×</mo><mn>0.5963</mn><mo>−</mo><mn>78</mn><mo>×</mo><mn>0.5374</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.98758</mn><mo>×</mo><mn>5.787</mn><mo>=</mo><mn>5.72</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">c = 0.98758 \times (80 \times 0.5963 - 78 \times 0.5374) = 0.98758 \times 5.787 = 5.72 \text{ 元}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.98758</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>78</mn><mo>×</mo><mn>0.4626</mn><mo>−</mo><mn>80</mn><mo>×</mo><mn>0.4037</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.98758</mn><mo>×</mo><mn>3.787</mn><mo>=</mo><mn>3.74</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">p = 0.98758 \times (78 \times 0.4626 - 80 \times 0.4037) = 0.98758 \times 3.787 = 3.74 \text{ 元}</annotation></semantics></math></p>
+<p>期货期权的平价关系是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>−</mo><mi>p</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>F</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">c - p = e^{-rT}(F_0 - K)</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5.72</mn><mo>−</mo><mn>3.74</mn><mo>=</mo><mn>1.98</mn></mrow><annotation encoding="application/x-tex">5.72 - 3.74 = 1.98</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.98758</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>1.98</mn></mrow><annotation encoding="application/x-tex">0.98758 \times 2 = 1.98</annotation></semantics></math> 元。</p>
+<p>Black 模型的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math> 里没有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>。原因与上一章期货二叉树的增长因子为 1 相同：期货价格在风险中性世界里的期望增长率为 0，相当于“股息率等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>”的资产，代入 Merton 公式即得。Black 模型的好处是不必知道标的资产的收益率或持有成本，这些信息都已包含在期货价格里。实务中利率上限、债券期权等也常用它报价。</p>
+<h3 id="11-认股权证的稀释">11. 认股权证的稀释</h3>
+<p>公司有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">N = 100</annotation></semantics></math> 万股流通股，计划发行 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">M = 20</annotation></semantics></math> 万份认股权证，每份可按行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 认购 1 股。条款相同的普通看涨期权按 BSM 算出的价值是 6 元。</p>
+<p><strong>为什么要乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mo>+</mo><mi>M</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N/(N+M)</annotation></semantics></math>。</strong> 假设到期时公司股票（不考虑认股权证时）值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>T</mi></msub><annotation encoding="application/x-tex">S_T</annotation></semantics></math>，认股权证全部行权。公司收到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>K</mi></mrow><annotation encoding="application/x-tex">MK</annotation></semantics></math> 的现金，股数变成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>+</mo><mi>M</mi></mrow><annotation encoding="application/x-tex">N + M</annotation></semantics></math>，行权后每股价值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mi>N</mi><msub><mi>S</mi><mi>T</mi></msub><mo>+</mo><mi>M</mi><mi>K</mi></mrow><mrow><mi>N</mi><mo>+</mo><mi>M</mi></mrow></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{NS_T + MK}{N + M}</annotation></semantics></math>。每份认股权证的收益是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>N</mi><msub><mi>S</mi><mi>T</mi></msub><mo>+</mo><mi>M</mi><mi>K</mi></mrow><mrow><mi>N</mi><mo>+</mo><mi>M</mi></mrow></mfrac><mo>−</mo><mi>K</mi><mo>=</mo><mfrac><mi>N</mi><mrow><mi>N</mi><mo>+</mo><mi>M</mi></mrow></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\frac{NS_T + MK}{N + M} - K = \frac{N}{N + M}\left(S_T - K\right)</annotation></semantics></math></p>
+<p>正好是普通看涨期权收益的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mo>+</mo><mi>M</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N/(N+M)</annotation></semantics></math> 倍。</p>
+<p><strong>计算。</strong> 每份认股权证的价值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mn>100</mn><mrow><mn>100</mn><mo>+</mo><mn>20</mn></mrow></mfrac></mstyle><mo>×</mo><mn>6</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\dfrac{100}{100 + 20} \times 6 = 5</annotation></semantics></math> 元，发行这批认股权证给现有股东带来的总成本是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万</mtext></mrow><mo>×</mo><mn>5</mn><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">20 \text{ 万} \times 5 = 100</annotation></semantics></math> 万元。如果市场有效，这个成本在发行计划公布时就会反映到股价里，股价随之下跌。</p>
+<h3 id="12-隐含波动率的算例">12. 隐含波动率的算例</h3>
+<p>第 5 节的看涨期权（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">S_0 = 52</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">K = 50</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 5\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">T = 0.5</annotation></semantics></math>）在市场上的价格是 5.70 元。隐含波动率是多少？</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>试用的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math></th>
+<th>BSM 价格（元）</th>
+<th>与 5.70 元比较</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25%</td>
+<td>5.40</td>
+<td>偏低，应提高波动率</td>
+</tr>
+<tr>
+<td>30%</td>
+<td>6.07</td>
+<td>偏高</td>
+</tr>
+<tr>
+<td>27%</td>
+<td>5.66</td>
+<td>偏低</td>
+</tr>
+<tr>
+<td>28%</td>
+<td>5.80</td>
+<td>偏高</td>
+</tr>
+<tr>
+<td>27.3%</td>
+<td>5.70</td>
+<td>吻合</td>
+</tr>
+</tbody>
+</table></div>
+<p>隐含波动率约为 27.3%。</p>
+<p>几点认识：</p>
+<ul>
+<li>交易员常常直接用隐含波动率给期权报价，因为它比价格本身更稳定，也便于比较不同行权价、不同期限的期权。</li>
+<li>如果 BSM 的假设完全成立，同一标的、同一期限、不同行权价的期权应当有相同的隐含波动率。实际上并非如此：股票期权低行权价的隐含波动率通常更高，画成曲线叫波动率微笑或波动率偏斜（volatility smile / skew）。这说明市场认为的股价分布比对数正态分布有更厚的尾部，尤其是左尾。这种现象在 1987 年股灾之后变得明显。</li>
+<li>深度实值和深度虚值期权的价格对波动率不敏感，由它们反推出的隐含波动率不可靠。</li>
+</ul>
+<h3 id="13-美式期权与-black-近似的算例">13. 美式期权与 Black 近似的算例</h3>
+<p>先回顾金融市场与产品第 13 章的结论：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期权</th>
+<th>无股息</th>
+<th>有股息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美式看涨</td>
+<td>不提前行权，直接用 BSM 公式</td>
+<td>可能在除息日前一刻行权，用 Black 近似或二叉树</td>
+</tr>
+<tr>
+<td>美式看跌</td>
+<td>可能提前行权，用二叉树</td>
+<td>可能提前行权，用二叉树</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>算例。</strong> 股票现价 50 元，美式看涨期权行权价 48 元，6 个月后到期，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 5\%</annotation></semantics></math>（连续复利），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>30</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 30\%</annotation></semantics></math>。股票在 4 个月后除息，股息 2 元。</p>
+<p><strong>先判断有没有可能提前行权。</strong> 除息日距到期 2 个月，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>48</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn><mo>×</mo><mn>2</mn><mi>/</mi><mn>12</mn></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.40</mn></mrow><annotation encoding="application/x-tex">K\left(1 - e^{-r\Delta t}\right) = 48 \times \left(1 - e^{-0.05 \times 2/12}\right) = 0.40</annotation></semantics></math> 元。股息 2 元远大于 0.40 元，在除息日前一刻行权可能是最优的。</p>
+<p><strong>期权甲：6 个月后到期的欧式期权。</strong> 股息现值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn><mo>×</mo><mn>4</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>=</mo><mn>1.967</mn></mrow><annotation encoding="application/x-tex">2e^{-0.05 \times 4/12} = 1.967</annotation></semantics></math> 元，调整后股价 48.033 元。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>48.033</mn><mi>/</mi><mn>48</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>+</mo><mn>0.045</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.5</mn></mrow><mrow><mn>0.30</mn><mo>×</mo><msqrt><mn>0.5</mn></msqrt></mrow></mfrac><mo>=</mo><mn>0.2272</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mn>0.0150</mn></mrow><annotation encoding="application/x-tex">d_1 = \frac{\ln(48.033/48) + (0.05 + 0.045) \times 0.5}{0.30 \times \sqrt{0.5}} = 0.2272,\qquad d_2 = 0.0150</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.2272</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5899</mn></mrow><annotation encoding="application/x-tex">N(0.2272) = 0.5899</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.0150</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5060</mn></mrow><annotation encoding="application/x-tex">N(0.0150) = 0.5060</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>48</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.025</mn></mrow></msup><mo>=</mo><mn>46.815</mn></mrow><annotation encoding="application/x-tex">Ke^{-rT} = 48e^{-0.025} = 46.815</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mtext mathvariant="normal">甲</mtext></msub><mo>=</mo><mn>48.033</mn><mo>×</mo><mn>0.5899</mn><mo>−</mo><mn>46.815</mn><mo>×</mo><mn>0.5060</mn><mo>=</mo><mn>4.65</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">c_{\text{甲}} = 48.033 \times 0.5899 - 46.815 \times 0.5060 = 4.65 \text{ 元}</annotation></semantics></math></p>
+<p><strong>期权乙：4 个月后（除息前一刻）到期的欧式期权。</strong> 到期前没有除息，股价不用调整，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">T = 1/3</annotation></semantics></math> 年。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>50</mn><mi>/</mi><mn>48</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>+</mo><mn>0.045</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>3</mn></mrow><mrow><mn>0.30</mn><mo>×</mo><msqrt><mrow><mn>1</mn><mi>/</mi><mn>3</mn></mrow></msqrt></mrow></mfrac><mo>=</mo><mn>0.4185</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mn>0.2453</mn></mrow><annotation encoding="application/x-tex">d_1 = \frac{\ln(50/48) + (0.05 + 0.045)/3}{0.30 \times \sqrt{1/3}} = 0.4185,\qquad d_2 = 0.2453</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.4185</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6622</mn></mrow><annotation encoding="application/x-tex">N(0.4185) = 0.6622</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.2453</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5969</mn></mrow><annotation encoding="application/x-tex">N(0.2453) = 0.5969</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>48</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn><mi>/</mi><mn>3</mn></mrow></msup><mo>=</mo><mn>47.207</mn></mrow><annotation encoding="application/x-tex">Ke^{-rT} = 48e^{-0.05/3} = 47.207</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mtext mathvariant="normal">乙</mtext></msub><mo>=</mo><mn>50</mn><mo>×</mo><mn>0.6622</mn><mo>−</mo><mn>47.207</mn><mo>×</mo><mn>0.5969</mn><mo>=</mo><mn>4.93</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">c_{\text{乙}} = 50 \times 0.6622 - 47.207 \times 0.5969 = 4.93 \text{ 元}</annotation></semantics></math></p>
+<p><strong>Black 近似。</strong> 美式看涨期权的价格约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>4.65</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>4.93</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4.93</mn></mrow><annotation encoding="application/x-tex">\max(4.65,\ 4.93) = 4.93</annotation></semantics></math> 元。</p>
+<p>这个近似相当于让持有人<strong>今天</strong>就决定“持有到期”还是“在除息前行权”，而真正的美式期权持有人可以等到除息日前看到股价再决定，所以 Black 近似略微低估了美式期权的价值。</p>
+<h3 id="14-模型的局限与实务联系">14. 模型的局限与实务联系</h3>
+<ul>
+<li><strong>波动率不是常数。</strong> 波动率会随时间变化，并有聚集现象（数量分析第 12 章）。波动率微笑的存在说明市场并不相信对数正态假设。</li>
+<li><strong>股价会跳跃，交易不连续。</strong> 重大消息会让股价瞬间跳空，对冲来不及调整。BSM 低估了极端行情的概率，深度虚值期权按模型算出来的价格往往偏低。</li>
+<li><strong>交易成本。</strong> 连续对冲在现实中做不到，调整越频繁成本越高。</li>
+<li><strong>仍然不可或缺。</strong> 尽管有这些问题，BSM 仍是期权市场的通用语言：报价用隐含波动率，风险管理用下一章的希腊字母，它们都以 BSM 公式为基础。</li>
+<li><strong>与信用风险的联系。</strong> 把公司资产看作标的、债务面值看作行权价，股权就是公司资产的看涨期权，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(-d_2)</annotation></semantics></math> 对应风险中性的违约概率。这是 Merton 信用模型的思路。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　股价的置信区间</strong></p>
+<p>股票现价 40 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>15</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\mu = 15\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 20\%</annotation></semantics></math>。求 6 个月后股价的 95% 置信区间。</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\ln S_T</annotation></semantics></math> 的均值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>40</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>0.15</mn><mo>−</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>3.689</mn><mo>+</mo><mn>0.065</mn><mo>=</mo><mn>3.754</mn></mrow><annotation encoding="application/x-tex">\ln 40 + (0.15 - 0.02) \times 0.5 = 3.689 + 0.065 = 3.754</annotation></semantics></math>。</li>
+<li>标准差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.20</mn><mo>×</mo><msqrt><mn>0.5</mn></msqrt><mo>=</mo><mn>0.1414</mn></mrow><annotation encoding="application/x-tex">0.20 \times \sqrt{0.5} = 0.1414</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\ln S_T</annotation></semantics></math> 的区间：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.7539</mn><mo>±</mo><mn>1.96</mn><mo>×</mo><mn>0.1414</mn></mrow><annotation encoding="application/x-tex">3.7539 \pm 1.96 \times 0.1414</annotation></semantics></math>，即 3.4767～4.0311。</li>
+<li>股价区间：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>3.4767</mn></msup><mo>=</mo><mn>32.35</mn></mrow><annotation encoding="application/x-tex">e^{3.4767} = 32.35</annotation></semantics></math> 元到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>4.0311</mn></msup><mo>=</mo><mn>56.32</mn></mrow><annotation encoding="application/x-tex">e^{4.0311} = 56.32</annotation></semantics></math> 元。</li>
+</ul>
+<p><strong>例 2　平值期权的 BSM 价格</strong></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mi>K</mi><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">S_0 = K = 30</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 6\%</annotation></semantics></math>（连续复利），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 20\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">T = 0.5</annotation></semantics></math> 年，无股息。</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt><mo>=</mo><mn>0.1414</mn></mrow><annotation encoding="application/x-tex">\sigma\sqrt{T} = 0.1414</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>0</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>0.06</mn><mo>+</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.5</mn></mrow><mn>0.1414</mn></mfrac></mstyle><mo>=</mo><mn>0.2828</mn></mrow><annotation encoding="application/x-tex">d_1 = \dfrac{0 + (0.06 + 0.02) \times 0.5}{0.1414} = 0.2828</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mn>0.1414</mn></mrow><annotation encoding="application/x-tex">d_2 = 0.1414</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.2828</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6114</mn></mrow><annotation encoding="application/x-tex">N(0.2828) = 0.6114</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.1414</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5562</mn></mrow><annotation encoding="application/x-tex">N(0.1414) = 0.5562</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>30</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.03</mn></mrow></msup><mo>=</mo><mn>29.113</mn></mrow><annotation encoding="application/x-tex">Ke^{-rT} = 30e^{-0.03} = 29.113</annotation></semantics></math> 元。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>30</mn><mo>×</mo><mn>0.6114</mn><mo>−</mo><mn>29.113</mn><mo>×</mo><mn>0.5562</mn><mo>=</mo><mn>18.342</mn><mo>−</mo><mn>16.193</mn><mo>=</mo><mn>2.15</mn></mrow><annotation encoding="application/x-tex">c = 30 \times 0.6114 - 29.113 \times 0.5562 = 18.342 - 16.193 = 2.15</annotation></semantics></math> 元。</li>
+<li>由平价，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mi>c</mi><mo>+</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>2.15</mn><mo>+</mo><mn>29.113</mn><mo>−</mo><mn>30</mn><mo>=</mo><mn>1.26</mn></mrow><annotation encoding="application/x-tex">p = c + Ke^{-rT} - S_0 = 2.15 + 29.113 - 30 = 1.26</annotation></semantics></math> 元。</li>
+</ul>
+<p>平值时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ln(S_0/K) = 0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math> 仍为正，看涨期权的 delta 略大于 0.5，看涨比看跌贵。</p>
+<p><strong>例 3　用 Black 模型求期货看跌期权</strong></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mi>K</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">F_0 = K = 100</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 6\%</annotation></semantics></math>（连续复利），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>25</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = 25\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">T = 0.5</annotation></semantics></math> 年。</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt><mo>=</mo><mn>0.1768</mn></mrow><annotation encoding="application/x-tex">\sigma\sqrt{T} = 0.1768</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>0</mn><mo>+</mo><mn>0.0625</mn><mo>×</mo><mn>0.5</mn><mi>/</mi><mn>2</mn></mrow><mn>0.1768</mn></mfrac></mstyle><mo>=</mo><mn>0.0884</mn></mrow><annotation encoding="application/x-tex">d_1 = \dfrac{0 + 0.0625 \times 0.5/2}{0.1768} = 0.0884</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><mi>−</mi><mn>0.0884</mn></mrow><annotation encoding="application/x-tex">d_2 = -0.0884</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0.0884</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5352</mn></mrow><annotation encoding="application/x-tex">N(0.0884) = 0.5352</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.0884</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4648</mn></mrow><annotation encoding="application/x-tex">N(-0.0884) = 0.4648</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.03</mn></mrow></msup><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mo>×</mo><mn>0.5352</mn><mo>−</mo><mn>100</mn><mo>×</mo><mn>0.4648</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.97045</mn><mo>×</mo><mn>7.04</mn><mo>=</mo><mn>6.83</mn></mrow><annotation encoding="application/x-tex">p = e^{-0.03} \times (100 \times 0.5352 - 100 \times 0.4648) = 0.97045 \times 7.04 = 6.83</annotation></semantics></math> 元。</li>
+</ul>
+<p>行权价等于期货价格时，由 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>−</mo><mi>p</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>F</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c - p = e^{-rT}(F_0 - K) = 0</annotation></semantics></math>，看涨和看跌期权价格相等，都是 6.83 元。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 是<strong>风险中性</strong>世界里看涨期权被行权的概率，不是真实概率；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math> 是 delta，不是行权概率。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math> 的分子是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow><annotation encoding="application/x-tex">\ln(S_0/K) + (r + \sigma^2/2)T</annotation></semantics></math>，是<strong>加</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma^2/2</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><mo>=</mo><msub><mi>d</mi><mn>1</mn></msub><mo>−</mo><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">d_2 = d_1 - \sigma\sqrt{T}</annotation></semantics></math>，其分子里是减 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma^2/2</annotation></semantics></math>。分母是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma\sqrt{T}</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\sigma T</annotation></semantics></math>。</li>
+<li>BSM 公式里没有股票的期望收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 只在算真实世界里股价的分布时使用。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">\ln S_T</annotation></semantics></math> 的均值里是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\mu - \sigma^2/2</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>；但 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>μ</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">E(S_T) = S_0e^{\mu T}</annotation></semantics></math>。</li>
+<li>已知现金股息：从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 里扣除的是股息的<strong>现值</strong>，而且只扣除除息日在期权有效期内的股息。连续股息率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0e^{-qT}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math> 里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>−</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">r - q</annotation></semantics></math>，但行权价仍用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-rT}</annotation></semantics></math> 折现。</li>
+<li>Black 模型里 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math> 没有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>，整个方括号外面乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-rT}</annotation></semantics></math>。不要把期货价格当成现货价格直接代入股票的公式。</li>
+<li>日波动率年化乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>252</mn></msqrt><annotation encoding="application/x-tex">\sqrt{252}</annotation></semantics></math>，不是乘 252。认股权证的价值要乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mo>+</mo><mi>M</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N/(N+M)</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mo>+</mo><mi>M</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">M/(N+M)</annotation></semantics></math>。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某股票的期望收益率为 10%，波动率为 20%（均为年化）。按对数正态假设，该股票在较长期间内实现的连续复利年收益率的期望值最接近：</p>
+<ul>
+<li>A. 12%</li>
+<li>B. 10%</li>
+<li>C. 8%</li>
+<li>D. 6%</li>
+</ul>
+<p><strong>2.</strong> 以下哪一项<strong>不是</strong> BSM 模型的假设？</p>
+<ul>
+<li>A. 股票的期望收益率等于无风险利率</li>
+<li>B. 股价服从对数正态分布，波动率为常数</li>
+<li>C. 没有交易成本和税，可以卖空</li>
+<li>D. 证券连续交易，无风险利率为常数</li>
+</ul>
+<p><strong>3.</strong> 某无股息股票现价 60 元，行权价 65 元，无风险利率为 4%（连续复利），波动率为 30%，期限 9 个月。已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>60</mn><mi>/</mi><mn>65</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>0.08004</mn></mrow><annotation encoding="application/x-tex">\ln(60/65) = -0.08004</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>0.75</mn></msqrt><mo>=</mo><mn>0.8660</mn></mrow><annotation encoding="application/x-tex">\sqrt{0.75} = 0.8660</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math> 最接近：</p>
+<ul>
+<li>A. −0.3225</li>
+<li>B. −0.0627</li>
+<li>C. −0.0724</li>
+<li>D. −0.1926</li>
+</ul>
+<p><strong>4.</strong> 某无股息股票现价 30 元。行权价 30 元、6 个月后到期的欧式看涨期权，无风险利率为 6%（连续复利），已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6114</mn></mrow><annotation encoding="application/x-tex">N(d_1) = 0.6114</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5562</mn></mrow><annotation encoding="application/x-tex">N(d_2) = 0.5562</annotation></semantics></math>。该期权的 BSM 价格最接近：</p>
+<ul>
+<li>A. 0.54 元</li>
+<li>B. 1.65 元</li>
+<li>C. 2.15 元</li>
+<li>D. 1.26 元</li>
+</ul>
+<p><strong>5.</strong> 某无股息股票现价 45 元。行权价 50 元、1 年后到期的欧式看跌期权，无风险利率为 3%（连续复利），已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4839</mn></mrow><annotation encoding="application/x-tex">N(d_1) = 0.4839</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.3482</mn></mrow><annotation encoding="application/x-tex">N(d_2) = 0.3482</annotation></semantics></math>。该期权的 BSM 价格最接近：</p>
+<ul>
+<li>A. 4.88 元</li>
+<li>B. 5.00 元</li>
+<li>C. 9.37 元</li>
+<li>D. 8.40 元</li>
+</ul>
+<p><strong>6.</strong> 在 BSM 公式中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 表示：</p>
+<ul>
+<li>A. 看涨期权的 delta</li>
+<li>B. 风险中性世界里看涨期权到期时被行权的概率</li>
+<li>C. 真实世界里看涨期权到期时处于实值的概率</li>
+<li>D. 行权时所得股票的期望现值与当前股价之比</li>
+</ul>
+<p><strong>7.</strong> 某股票现价 80 元，将在 3 个月后支付 2 元股息，无风险利率为 6%（连续复利）。用 BSM 公式给 6 个月后到期的欧式期权定价时，代入公式的股价最接近：</p>
+<ul>
+<li>A. 78.03 元</li>
+<li>B. 78.00 元</li>
+<li>C. 78.09 元</li>
+<li>D. 76.81 元</li>
+</ul>
+<p><strong>8.</strong> 用 Merton 公式给外汇期权定价时，以下哪项处理正确？</p>
+<ul>
+<li>A. 把本币利率当作股息率，用外币利率给行权价折现</li>
+<li>B. 外汇不付股息，直接用无股息股票的 BSM 公式</li>
+<li>C. 把即期汇率换成期货价格，并去掉折现因子</li>
+<li>D. 把外币无风险利率当作股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>，行权价仍用本币利率折现</li>
+</ul>
+<p><strong>9.</strong> 某期货合约的价格为 100 元。行权价 100 元、6 个月后到期的欧式期货看涨期权，无风险利率为 6%（连续复利），已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5352</mn></mrow><annotation encoding="application/x-tex">N(d_1) = 0.5352</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.4648</mn></mrow><annotation encoding="application/x-tex">N(d_2) = 0.4648</annotation></semantics></math>。按 Black 模型，该期权的价格最接近：</p>
+<ul>
+<li>A. 6.83 元</li>
+<li>B. 7.04 元</li>
+<li>C. 8.41 元</li>
+<li>D. 3.42 元</li>
+</ul>
+<p><strong>10.</strong> 某公司有 400 万股流通股，拟发行 100 万份认股权证，每份可认购 1 股。条款相同的普通看涨期权的 BSM 价值为 10 元。每份认股权证的价值最接近：</p>
+<ul>
+<li>A. 2.00 元</li>
+<li>B. 10.00 元</li>
+<li>C. 8.00 元</li>
+<li>D. 12.50 元</li>
+</ul>
+<p><strong>11.</strong> 关于隐含波动率，以下哪项说法正确？</p>
+<ul>
+<li>A. 它是用标的资产历史收益率的标准差年化得到的</li>
+<li>B. 把 BSM 公式变形后可以直接解出隐含波动率的解析式</li>
+<li>C. 同一标的不同行权价的期权，隐含波动率必然相同</li>
+<li>D. 它是使 BSM 价格等于期权市场价格的波动率，需用迭代法求解</li>
+</ul>
+<p><strong>12.</strong> 某股票日对数收益率的标准差为 1.5%。假设一年有 252 个交易日且各日收益率相互独立，该股票的年化波动率最接近：</p>
+<ul>
+<li>A. 5.2%</li>
+<li>B. 23.8%</li>
+<li>C. 28.7%</li>
+<li>D. 378%</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 连续复利收益率的期望为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>−</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn><mo>=</mo><mn>10</mn><mi>%</mi><mo>−</mo><mn>0.04</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\mu - \sigma^2/2 = 10\% - 0.04/2 = 8\%</annotation></semantics></math>。B 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 本身，对应很短时间内收益率的期望（算术平均）；A 把符号弄反了；D 减去了整个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>。</p>
+<p><strong>2. A。</strong> BSM 模型并不假设股票的期望收益率等于无风险利率，它对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 没有任何限制，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 只是不出现在公式里。风险中性定价是一种计算技巧，不是对真实世界的假设。B、C、D 都是模型的假设。</p>
+<p><strong>3. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>−</mi><mn>0.08004</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>0.04</mn><mo>+</mo><mn>0.045</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.75</mn></mrow><mrow><mn>0.30</mn><mo>×</mo><mn>0.8660</mn></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>−</mi><mn>0.08004</mn><mo>+</mo><mn>0.06375</mn></mrow><mn>0.2598</mn></mfrac></mstyle><mo>=</mo><mi>−</mi><mn>0.0627</mn></mrow><annotation encoding="application/x-tex">d_1 = \dfrac{-0.08004 + (0.04 + 0.045) \times 0.75}{0.30 \times 0.8660} = \dfrac{-0.08004 + 0.06375}{0.2598} = -0.0627</annotation></semantics></math>。A 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>2</mn></msub><annotation encoding="application/x-tex">d_2</annotation></semantics></math>（分子里减了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma^2/2</annotation></semantics></math>）；D 漏掉了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma^2/2</annotation></semantics></math>；C 的分母用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\sigma T</annotation></semantics></math> 而不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma\sqrt{T}</annotation></semantics></math>。</p>
+<p><strong>4. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>30</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.03</mn></mrow></msup><mo>=</mo><mn>29.113</mn></mrow><annotation encoding="application/x-tex">Ke^{-rT} = 30e^{-0.03} = 29.113</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>30</mn><mo>×</mo><mn>0.6114</mn><mo>−</mo><mn>29.113</mn><mo>×</mo><mn>0.5562</mn><mo>=</mo><mn>18.342</mn><mo>−</mo><mn>16.193</mn><mo>=</mo><mn>2.15</mn></mrow><annotation encoding="application/x-tex">c = 30 \times 0.6114 - 29.113 \times 0.5562 = 18.342 - 16.193 = 2.15</annotation></semantics></math> 元。B 没有对行权价折现；D 是对应看跌期权的价格；A 把两项都乘了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math>。</p>
+<p><strong>5. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5161</mn></mrow><annotation encoding="application/x-tex">N(-d_1) = 0.5161</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6518</mn></mrow><annotation encoding="application/x-tex">N(-d_2) = 0.6518</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>50</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.03</mn></mrow></msup><mo>=</mo><mn>48.522</mn></mrow><annotation encoding="application/x-tex">Ke^{-rT} = 50e^{-0.03} = 48.522</annotation></semantics></math> 元。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>48.522</mn><mo>×</mo><mn>0.6518</mn><mo>−</mo><mn>45</mn><mo>×</mo><mn>0.5161</mn><mo>=</mo><mn>31.627</mn><mo>−</mo><mn>23.225</mn><mo>=</mo><mn>8.40</mn></mrow><annotation encoding="application/x-tex">p = 48.522 \times 0.6518 - 45 \times 0.5161 = 31.627 - 23.225 = 8.40</annotation></semantics></math> 元。A 是看涨期权的价格；C 没有对行权价折现；B 是内在价值，欧式看跌期权的价格可以低于或高于它，要按公式算。</p>
+<p><strong>6. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 是风险中性世界里 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &gt; K</annotation></semantics></math> 的概率。A 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math>；C 错在“真实世界”，真实概率要把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>2</mn></msub><annotation encoding="application/x-tex">d_2</annotation></semantics></math> 里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>；D 描述的也是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math>。</p>
+<p><strong>7. A。</strong> 股息现值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.06</mn><mo>×</mo><mn>0.25</mn></mrow></msup><mo>=</mo><mn>1.970</mn></mrow><annotation encoding="application/x-tex">2e^{-0.06 \times 0.25} = 1.970</annotation></semantics></math> 元，调整后股价为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80</mn><mo>−</mo><mn>1.970</mn><mo>=</mo><mn>78.03</mn></mrow><annotation encoding="application/x-tex">80 - 1.970 = 78.03</annotation></semantics></math> 元。B 没有对股息折现；C 按 9 个月折现；D 把股价也折现了。</p>
+<p><strong>8. D。</strong> 持有外币可以赚取外币利息，作用相当于连续股息率，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><msub><mi>r</mi><mi>f</mi></msub></mrow><annotation encoding="application/x-tex">q = r_f</annotation></semantics></math>；期权以本币计价，行权价按本币利率折现。A 把两个利率弄反了；C 描述的接近 Black 模型，但 Black 模型也保留折现因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-rT}</annotation></semantics></math>。</p>
+<p><strong>9. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.06</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>100</mn><mo>×</mo><mn>0.5352</mn><mo>−</mo><mn>100</mn><mo>×</mo><mn>0.4648</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.97045</mn><mo>×</mo><mn>7.04</mn><mo>=</mo><mn>6.83</mn></mrow><annotation encoding="application/x-tex">c = e^{-0.06 \times 0.5} \times (100 \times 0.5352 - 100 \times 0.4648) = 0.97045 \times 7.04 = 6.83</annotation></semantics></math> 元。B 漏了折现因子；C 把期货价格当成股价套用了股票公式（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>0.5352</mn><mo>−</mo><mn>97.045</mn><mo>×</mo><mn>0.4648</mn></mrow><annotation encoding="application/x-tex">100 \times 0.5352 - 97.045 \times 0.4648</annotation></semantics></math>）。</p>
+<p><strong>10. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><mi>N</mi><mrow><mi>N</mi><mo>+</mo><mi>M</mi></mrow></mfrac></mstyle><mo>×</mo><mn>10</mn><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>400</mn><mn>500</mn></mfrac></mstyle><mo>×</mo><mn>10</mn><mo>=</mo><mn>8.00</mn></mrow><annotation encoding="application/x-tex">\dfrac{N}{N + M} \times 10 = \dfrac{400}{500} \times 10 = 8.00</annotation></semantics></math> 元。B 忽略了稀释；A 用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mo>+</mo><mi>M</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">M/(N+M)</annotation></semantics></math>；D 用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mo>+</mo><mi>M</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">(N+M)/N</annotation></semantics></math>。</p>
+<p><strong>11. D。</strong> 隐含波动率由市场价格反推，无解析式，只能数值求解。A 说的是历史波动率；C 与波动率微笑的事实不符。</p>
+<p><strong>12. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mi>%</mi><mo>×</mo><msqrt><mn>252</mn></msqrt><mo>=</mo><mn>23.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.5\% \times \sqrt{252} = 23.8\%</annotation></semantics></math>。D 乘了 252 而不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>252</mn></msqrt><annotation encoding="application/x-tex">\sqrt{252}</annotation></semantics></math>；C 用了 365 天；A 用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>12</mn></msqrt><annotation encoding="application/x-tex">\sqrt{12}</annotation></semantics></math>，那是月数据的年化方法。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm14.html">上一章：VRM 14　二叉树</a><a class="next" href="vrm16.html">下一章：VRM 16　期权的希腊字母</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

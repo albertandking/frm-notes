@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRM 6　套利定价理论与多因子模型（The Arbitrage Pricing Theory and Multifactor Models of Risk and Return）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="frm06.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html" class="current" aria-current="page">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="frm-6-套利定价理论与多因子模型the-arbitrage-pricing-theory-and-multifactor-models-of-risk-and-return">FRM 6　套利定价理论与多因子模型（The Arbitrage Pricing Theory and Multifactor Models of Risk and Return）</h1>
+<p>建议用时：3 小时（读讲义 100 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>写出单因子和多因子模型的公式，区分期望收益、因子的意外变动和特有收益三部分。</li>
+<li>用多因子模型计算资产的实际收益。</li>
+<li>解释套利定价理论（arbitrage pricing theory，APT）的思想和假设，用它计算期望收益。</li>
+<li>理解充分分散的组合（well-diversified portfolio）为什么只剩因子风险，无套利为什么意味着期望收益与因子贝塔成线性关系。</li>
+<li>构造对冲组合，消除对一个或多个因子的暴露。</li>
+<li>说明 Fama-French 三因子模型及其扩展中各因子的含义，并计算期望收益。</li>
+<li>比较 APT 与 CAPM。</li>
+</ol>
+<p>考试重点是三类计算：给出因子的预期值和实际值求实际收益（只有意外部分起作用）；给出因子贝塔和因子风险溢价求期望收益；对冲因子暴露需要买卖多少。概念题常考 APT 的假设比 CAPM 少在哪里、SMB 和 HML 的含义。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-因子模型解释实际收益">1. 因子模型：解释实际收益</h3>
+<p>因子模型（factor model）把资产的实际收益拆成三部分。单因子形式：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msub><mi>β</mi><mi>i</mi></msub><mi>F</mi><mo>+</mo><msub><mi>e</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">R_i = E(R_i) + \beta_i F + e_i</annotation></semantics></math></p>
+<p>多因子形式（multifactor model），有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 个因子：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msub><mi>β</mi><mrow><mi>i</mi><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">[</mo><msub><mi>I</mi><mn>1</mn></msub><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>I</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>+</mo><msub><mi>β</mi><mrow><mi>i</mi><mn>2</mn></mrow></msub><mo stretchy="false" form="prefix">[</mo><msub><mi>I</mi><mn>2</mn></msub><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>I</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>+</mo><mi>⋯</mi><mo>+</mo><msub><mi>β</mi><mrow><mi>i</mi><mi>K</mi></mrow></msub><mo stretchy="false" form="prefix">[</mo><msub><mi>I</mi><mi>K</mi></msub><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>I</mi><mi>K</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>+</mo><msub><mi>e</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">R_i = E(R_i) + \beta_{i1}[I_1 - E(I_1)] + \beta_{i2}[I_2 - E(I_2)] + \cdots + \beta_{iK}[I_K - E(I_K)] + e_i</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>符号</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E(R_i)</annotation></semantics></math></td>
+<td>期初对资产 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 收益的预期</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>I</mi><mi>k</mi></msub><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>I</mi><mi>k</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">I_k - E(I_k)</annotation></semantics></math></td>
+<td>因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> 的意外变动（surprise）：实际值减去事先的预期值，期望为 0</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mrow><mi>i</mi><mi>k</mi></mrow></msub><annotation encoding="application/x-tex">\beta_{ik}</annotation></semantics></math></td>
+<td>因子贝塔（factor beta），也叫因子暴露（exposure）、因子载荷（loading）、因子敏感度：因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> 意外变动 1 个单位时资产收益的变动</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>e</mi><mi>i</mi></msub><annotation encoding="application/x-tex">e_i</annotation></semantics></math></td>
+<td>公司特有收益（firm-specific return），期望为 0，与各因子不相关，不同公司之间也互不相关</td>
+</tr>
+</tbody>
+</table></div>
+<p>关键点：已经被预期到的因子变动早已反映在价格和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E(R_i)</annotation></semantics></math> 里，只有意外的部分才会使实际收益偏离期望收益。市场预期 GDP 增长 3%，实际公布 3%，股价不会因此变动。</p>
+<p>因子贝塔通过多元回归估计（数量分析第 8 章讲过）：用资产的历史收益对各因子的历史数值回归，斜率就是因子贝塔。</p>
+<h3 id="2-因子的类型">2. 因子的类型</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>例子</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>宏观经济因子</td>
+<td>GDP 增长、通胀、利率、信用利差、油价的意外变动</td>
+<td>Chen、Roll 和 Ross 的早期研究用的是工业产出、预期通胀变化、非预期通胀、信用利差、期限利差</td>
+</tr>
+<tr>
+<td>基本面（风格）因子</td>
+<td>市值、账面市值比、盈利能力、动量</td>
+<td>Fama-French 模型属于这一类</td>
+</tr>
+<tr>
+<td>统计因子</td>
+<td>用主成分分析从收益率数据里提取</td>
+<td>解释力强，但经济含义不清楚</td>
+</tr>
+</tbody>
+</table></div>
+<p>APT 本身不规定有几个因子、是哪些因子，这要靠实证研究来确定。</p>
+<h3 id="3-充分分散的组合">3. 充分分散的组合</h3>
+<p>组合的因子贝塔是各资产因子贝塔的加权平均，组合的特有收益是各资产特有收益的加权和。由于各资产的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>e</mi><mi>i</mi></msub><annotation encoding="application/x-tex">e_i</annotation></semantics></math> 互不相关，资产数量足够多、每只权重足够小时，组合的特有风险趋于 0。这样的组合叫充分分散的组合，它的实际收益只取决于因子：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>P</mi></msub><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msub><mi>β</mi><mrow><mi>P</mi><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">[</mo><msub><mi>I</mi><mn>1</mn></msub><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>I</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>+</mo><mi>⋯</mi><mo>+</mo><msub><mi>β</mi><mrow><mi>P</mi><mi>K</mi></mrow></msub><mo stretchy="false" form="prefix">[</mo><msub><mi>I</mi><mi>K</mi></msub><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>I</mi><mi>K</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">R_P = E(R_P) + \beta_{P1}[I_1 - E(I_1)] + \cdots + \beta_{PK}[I_K - E(I_K)]</annotation></semantics></math></p>
+<p>对单个资产（单因子情形），方差可以分解为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>i</mi><mn>2</mn></msubsup><mo>=</mo><msubsup><mi>β</mi><mi>i</mi><mn>2</mn></msubsup><msubsup><mi>σ</mi><mi>F</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><msub><mi>e</mi><mi>i</mi></msub><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sigma_i^2 = \beta_i^2\sigma_F^2 + \sigma_{e_i}^2</annotation></semantics></math></p>
+<p>第一项是因子（系统性）风险，第二项是特有风险。第一项占总方差的比例就是回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>。</p>
+<h3 id="4-套利定价理论解释期望收益">4. 套利定价理论：解释期望收益</h3>
+<p>因子模型说的是实际收益为什么偏离期望，没有说期望收益应该是多少。APT 由罗斯（Stephen Ross）在 1976 年提出，回答的是后一个问题：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>R</mi><mi>f</mi></msub><mo>+</mo><msub><mi>β</mi><mrow><mi>i</mi><mn>1</mn></mrow></msub><msub><mi>λ</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mrow><mi>i</mi><mn>2</mn></mrow></msub><msub><mi>λ</mi><mn>2</mn></msub><mo>+</mo><mi>⋯</mi><mo>+</mo><msub><mi>β</mi><mrow><mi>i</mi><mi>K</mi></mrow></msub><msub><mi>λ</mi><mi>K</mi></msub></mrow><annotation encoding="application/x-tex">E(R_i) = R_f + \beta_{i1}\lambda_1 + \beta_{i2}\lambda_2 + \cdots + \beta_{iK}\lambda_K</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mi>k</mi></msub><annotation encoding="application/x-tex">\lambda_k</annotation></semantics></math> 是因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> 的风险溢价（factor risk premium）：对因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> 的贝塔为 1、对其他因子的贝塔为 0 的组合，其期望收益超出无风险利率的部分。这种组合叫纯因子组合（pure factor portfolio），也叫因子组合。</p>
+<p>APT 的假设只有三条：</p>
+<ol type="1">
+<li>资产收益可以用因子模型描述。</li>
+<li>资产数量足够多，可以构造出充分分散的组合，把特有风险消除掉。</li>
+<li>市场上不存在套利机会（no arbitrage）；一旦出现，投资者会迅速利用，使它消失。</li>
+</ol>
+<p>套利（arbitrage）在这里指：不投入自有资金、不承担风险，却能获得正的收益。一价定律（law of one price）是它的基础：风险完全相同的两个组合必须有相同的期望收益。</p>
+<h3 id="5-对冲因子暴露">5. 对冲因子暴露</h3>
+<p>多因子模型的一个直接用途是有选择地对冲。组合对因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> 的贝塔为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mrow><mi>P</mi><mi>k</mi></mrow></msub><annotation encoding="application/x-tex">\beta_{Pk}</annotation></semantics></math>，要消除这项暴露，就卖空相当于组合市值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mrow><mi>P</mi><mi>k</mi></mrow></msub><annotation encoding="application/x-tex">\beta_{Pk}</annotation></semantics></math> 倍的因子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> 纯因子组合（贝塔为负时则买入）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>做法</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对冲掉全部因子</td>
+<td>组合对所有因子的贝塔为 0，期望收益等于无风险利率（充分分散时）</td>
+</tr>
+<tr>
+<td>只对冲部分因子</td>
+<td>保留想要的暴露，继续赚对应的风险溢价；被对冲因子的风险和溢价一并消失</td>
+</tr>
+</tbody>
+</table></div>
+<p>对冲不是免费的：消除一个因子的风险，也就放弃了这个因子的风险溢价。</p>
+<h3 id="6-fama-french-三因子模型及扩展">6. Fama-French 三因子模型及扩展</h3>
+<p>Fama 和 French 发现 CAPM 解释不了两种现象：小市值股票的长期收益高于大市值股票；高账面市值比（book-to-market，即价值股）的股票收益高于低账面市值比的股票（成长股）。他们在市场因子之外加了两个因子：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub><mo>=</mo><msub><mi>β</mi><mrow><mi>i</mi><mo>,</mo><mi>M</mi></mrow></msub><mo stretchy="false" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">]</mo><mo>+</mo><msub><mi>β</mi><mrow><mi>i</mi><mo>,</mo><mi>S</mi><mi>M</mi><mi>B</mi></mrow></msub><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mi>M</mi><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msub><mi>β</mi><mrow><mi>i</mi><mo>,</mo><mi>H</mi><mi>M</mi><mi>L</mi></mrow></msub><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mi>H</mi><mi>M</mi><mi>L</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E(R_i) - R_f = \beta_{i,M}[E(R_M) - R_f] + \beta_{i,SMB}\,E(SMB) + \beta_{i,HML}\,E(HML)</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>因子</th>
+<th>全称</th>
+<th>构造方法</th>
+<th>贝塔为正说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>市场</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>M</mi></msub><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub></mrow><annotation encoding="application/x-tex">R_M - R_f</annotation></semantics></math></td>
+<td>市场指数收益减无风险利率</td>
+<td>随大盘同向波动</td>
+</tr>
+<tr>
+<td>SMB</td>
+<td>small minus big</td>
+<td>小市值股票组合的收益减大市值股票组合的收益</td>
+<td>偏小盘风格</td>
+</tr>
+<tr>
+<td>HML</td>
+<td>high minus low</td>
+<td>高账面市值比股票组合的收益减低账面市值比股票组合的收益</td>
+<td>偏价值风格；为负则偏成长风格</td>
+</tr>
+</tbody>
+</table></div>
+<p>扩展：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>新增因子</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Carhart 四因子</td>
+<td>动量（momentum）</td>
+<td>过去一年涨得多的股票减去跌得多的股票</td>
+</tr>
+<tr>
+<td>Fama-French 五因子</td>
+<td>RMW（robust minus weak）</td>
+<td>盈利能力强的公司减盈利能力弱的公司</td>
+</tr>
+<tr>
+<td></td>
+<td>CMA（conservative minus aggressive）</td>
+<td>投资保守的公司减投资激进的公司</td>
+</tr>
+</tbody>
+</table></div>
+<p>SMB、HML 这类因子本身就是“买一组、卖空另一组”的零投资组合的收益，所以它们的期望值直接就是因子风险溢价，不用再减无风险利率。</p>
+<h3 id="7-apt-与-capm-的比较">7. APT 与 CAPM 的比较</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>CAPM</th>
+<th>APT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>推导依据</td>
+<td>投资者的均值—方差最优化加市场均衡</td>
+<td>无套利</td>
+</tr>
+<tr>
+<td>因子个数</td>
+<td>一个：市场组合</td>
+<td>多个，具体是什么由实证决定</td>
+</tr>
+<tr>
+<td>是否需要市场组合</td>
+<td>需要，且必须是包含所有资产的真实市场组合</td>
+<td>不需要</td>
+</tr>
+<tr>
+<td>对投资者和收益分布的假设</td>
+<td>同质预期、同一无风险利率借贷等，假设多</td>
+<td>假设少，不要求收益服从正态分布，不要求所有人持有相同组合</td>
+</tr>
+<tr>
+<td>适用范围</td>
+<td>对所有资产逐一成立</td>
+<td>对充分分散的组合严格成立，对单个资产近似成立</td>
+</tr>
+<tr>
+<td>主要弱点</td>
+<td>假设不现实，市场组合不可观测</td>
+<td>没有说明因子是什么、有几个</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果只有一个因子而且这个因子就是市场组合的收益，APT 的公式与 CAPM 相同。可以把 CAPM 看成 APT 的一个特例，但两者的理论基础不同。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么一个贝塔不够">1. 为什么一个贝塔不够</h3>
+<p>CAPM 把所有系统性风险压缩成一个数字。两只贝塔都是 1 的股票，一只是航空公司，一只是石油公司：油价意外上涨时，前者下跌，后者上涨。只看市场贝塔，这两只股票的风险“一样”；实际上它们对油价的暴露正好相反。</p>
+<p>风险管理者关心的恰恰是这种区别。银行的组合对利率、信用利差、汇率、股市各有多大暴露？哪一项该对冲、哪一项该保留？这些问题单因子模型回答不了。多因子模型把收益拆到各个风险来源上，是后面学习风险因子映射、压力测试和业绩归因的基础。</p>
+<h3 id="2-完整算例用因子模型拆解实际收益">2. 完整算例：用因子模型拆解实际收益</h3>
+<p>某股票期初的期望收益为 10%。它对 GDP 增长因子的贝塔为 1.5，对通胀因子的贝塔为 −0.8。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>期初市场预期</th>
+<th>实际公布</th>
+<th>意外变动</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GDP 增长</td>
+<td>3.0%</td>
+<td>2.0%</td>
+<td>−1.0%</td>
+</tr>
+<tr>
+<td>通胀</td>
+<td>2.0%</td>
+<td>3.5%</td>
+<td>+1.5%</td>
+</tr>
+</tbody>
+</table></div>
+<p>同期公司赢了一场专利诉讼，带来 +1.0% 的特有收益。</p>
+<ol type="1">
+<li>GDP 的影响 = 1.5 × (−1.0%) = −1.5%</li>
+<li>通胀的影响 = −0.8 × (+1.5%) = −1.2%</li>
+<li>实际收益 = 10% − 1.5% − 1.2% + 1.0% = 8.3%</li>
+</ol>
+<p>常见错误是把因子的实际值直接乘贝塔（1.5 × 2.0% − 0.8 × 3.5%）。GDP 增长 2% 本身不是坏事，坏的是它比预期的 3% 低。这也解释了一个常见现象：公司公布盈利增长 20%，股价却下跌，因为市场原本预期 30%。</p>
+<h3 id="3-完整算例分散化之后还剩什么">3. 完整算例：分散化之后还剩什么</h3>
+<p>单因子模型下，某股票的因子贝塔为 1.2，因子的标准差为 15%，特有收益的标准差为 20%。</p>
+<ol type="1">
+<li>因子风险的方差 = 1.2² × 0.15² = 0.0324</li>
+<li>特有风险的方差 = 0.20² = 0.04</li>
+<li>总方差 = 0.0724，标准差 = 26.9%</li>
+<li>因子风险占比（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>）= 0.0324 / 0.0724 = 44.8%</li>
+</ol>
+<p>这只股票一半以上的波动来自公司自身。现在把 100 只这样的股票等权重组合，各自的特有收益互不相关：</p>
+<ol type="1">
+<li>组合的因子贝塔仍是 1.2，因子风险的标准差 = 1.2 × 15% = 18%</li>
+<li>组合特有风险的方差 = 100 × (1/100)² × 0.04 = 0.0004，标准差 = 2%</li>
+<li>组合总标准差 = √(0.0324 + 0.0004) = 18.11%</li>
+</ol>
+<p>特有风险的标准差按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>e</mi></msub><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sigma_e/\sqrt{n}</annotation></semantics></math> 缩小，100 只股票时从 20% 降到 2%；因子风险一点没少。充分分散的组合，风险几乎全部来自因子。上一章用“相关系数”说明了系统性风险分散不掉，这里用因子模型给出了同一个结论的另一种写法：股票之间之所以相关，是因为它们暴露于共同的因子。</p>
+<p>因子模型的另一个实际好处是减少要估计的参数。1000 只股票的协方差矩阵有 1000 × 1001 / 2 = 500500 个不同的元素；用 5 因子模型只需要 5000 个因子贝塔、15 个因子的方差和协方差、1000 个特有方差，共 6015 个。大型组合的风险系统都是这样搭建的。</p>
+<h3 id="4-无套利为什么推出线性关系">4. 无套利为什么推出线性关系</h3>
+<p>先看单因子的情形。无风险利率 3%。A 和 B 都是充分分散的组合（没有特有风险）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>组合</th>
+<th>因子贝塔</th>
+<th>期望收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>1.0</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>B</td>
+<td>0.5</td>
+<td>6%</td>
+</tr>
+</tbody>
+</table></div>
+<p>用 A 和无风险资产各一半，可以复制出一个贝塔为 0.5 的组合 C：期望收益 = 0.5 × 10% + 0.5 × 3% = 6.5%。C 和 B 的贝塔相同，又都没有特有风险，所以无论因子怎么变动，两者实际收益的波动部分完全相同，但 C 的期望收益高 0.5%。</p>
+<p>套利操作（以 100 万元为例）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>头寸</th>
+<th>金额</th>
+<th>因子贝塔的贡献</th>
+<th>期望收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>买入 A</td>
+<td>+50 万</td>
+<td>+0.5</td>
+<td>+5.0 万</td>
+</tr>
+<tr>
+<td>买入无风险资产</td>
+<td>+50 万</td>
+<td>0</td>
+<td>+1.5 万</td>
+</tr>
+<tr>
+<td>卖空 B</td>
+<td>−100 万</td>
+<td>−0.5</td>
+<td>−6.0 万</td>
+</tr>
+<tr>
+<td>合计</td>
+<td>0</td>
+<td>0</td>
+<td>+0.5 万</td>
+</tr>
+</tbody>
+</table></div>
+<p>净投入为 0，因子暴露为 0，没有特有风险，却稳赚 0.5 万元。套利者会不断放大这笔交易：卖空 B 使 B 的价格下跌、期望收益上升，直到 B 的期望收益升到 6.5%。</p>
+<p>推广开来：贝塔为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 的充分分散组合，都可以用“<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 份 A 加 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">1-\beta</annotation></semantics></math> 份无风险资产”复制，所以它的期望收益必须是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>f</mi></msub><mo>+</mo><mi>β</mi><mo stretchy="false" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>A</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">R_f + \beta[E(R_A) - R_f]</annotation></semantics></math>。所有充分分散的组合都落在一条直线上，斜率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>10</mn><mi>%</mi><mo>−</mo><mn>3</mn><mi>%</mi><mo>=</mo><mn>7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\lambda = 10\% - 3\% = 7\%</annotation></semantics></math> 就是因子风险溢价。多个因子时，同样的复制论证对每个因子各做一遍，就得到 APT 的公式。</p>
+<p>这里的“套利”有一个前提：组合必须充分分散。对单只股票，特有风险没有消除，买低估的、卖高估的并不是无风险的。所以 APT 允许个别资产偏离定价线，只是不允许大量资产系统性地偏离。</p>
+<h3 id="5-完整算例纯因子组合与-apt-期望收益">5. 完整算例：纯因子组合与 APT 期望收益</h3>
+<p>两因子模型，无风险利率 3%，因子 1 的风险溢价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>λ</mi><mn>1</mn></msub><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\lambda_1 = 5\%</annotation></semantics></math>，因子 2 的风险溢价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>λ</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\lambda_2 = 2\%</annotation></semantics></math>。</p>
+<p>组合 P 的因子贝塔为 1.2 和 0.5：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>P</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3</mn><mi>%</mi><mo>+</mo><mn>1.2</mn><mo>×</mo><mn>5</mn><mi>%</mi><mo>+</mo><mn>0.5</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>=</mo><mn>10</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">E(R_P) = 3\% + 1.2 \times 5\% + 0.5 \times 2\% = 10\%</annotation></semantics></math></p>
+<p>纯因子组合从哪里来？市场上不一定有现成的，但可以用已有的充分分散组合配出来。假设有两个组合：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>组合</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\beta_1</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\beta_2</annotation></semantics></math></th>
+<th>期望收益（按 APT）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>1.0</td>
+<td>0.5</td>
+<td>3% + 5% + 1% = 9%</td>
+</tr>
+<tr>
+<td>B</td>
+<td>0.4</td>
+<td>1.0</td>
+<td>3% + 2% + 2% = 7%</td>
+</tr>
+</tbody>
+</table></div>
+<p>要配出因子 1 的纯因子组合（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\beta_1 = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta_2 = 0</annotation></semantics></math>），设 A、B 的权重为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mi>A</mi></msub><annotation encoding="application/x-tex">w_A</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mi>B</mi></msub><annotation encoding="application/x-tex">w_B</annotation></semantics></math>，其余投无风险资产：</p>
+<ol type="1">
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\beta_2</annotation></semantics></math> 为 0：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><msub><mi>w</mi><mi>A</mi></msub><mo>+</mo><mn>1.0</mn><msub><mi>w</mi><mi>B</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0.5w_A + 1.0w_B = 0</annotation></semantics></math>，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>B</mi></msub><mo>=</mo><mi>−</mi><mn>0.5</mn><msub><mi>w</mi><mi>A</mi></msub></mrow><annotation encoding="application/x-tex">w_B = -0.5w_A</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\beta_1</annotation></semantics></math> 为 1：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.0</mn><msub><mi>w</mi><mi>A</mi></msub><mo>+</mo><mn>0.4</mn><msub><mi>w</mi><mi>B</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1.0w_A + 0.4w_B = 1</annotation></semantics></math>，代入得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><msub><mi>w</mi><mi>A</mi></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0.8w_A = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>A</mi></msub><mo>=</mo><mn>1.25</mn></mrow><annotation encoding="application/x-tex">w_A = 1.25</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>B</mi></msub><mo>=</mo><mi>−</mi><mn>0.625</mn></mrow><annotation encoding="application/x-tex">w_B = -0.625</annotation></semantics></math>。</li>
+<li>无风险资产的权重 = 1 − 1.25 + 0.625 = 0.375。</li>
+<li>期望收益 = 1.25 × 9% − 0.625 × 7% + 0.375 × 3% = 8%，正好是 3% + <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\lambda_1</annotation></semantics></math>。</li>
+</ol>
+<h3 id="6-完整算例对冲因子暴露">6. 完整算例：对冲因子暴露</h3>
+<p>某基金市值 1 亿元，充分分散，对因子 1（股票市场）的贝塔为 0.8，对因子 2（利率）的贝塔为 1.4。沿用上面的参数：无风险利率 3%，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>λ</mi><mn>1</mn></msub><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\lambda_1 = 5\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>λ</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\lambda_2 = 2\%</annotation></semantics></math>。纯因子组合 F1 的期望收益为 8%，F2 为 5%。</p>
+<p>对冲前：期望收益 = 3% + 0.8 × 5% + 1.4 × 2% = 9.8%。</p>
+<p>方案一，对冲全部因子：</p>
+<ol type="1">
+<li>卖空 0.8 亿元的 F1，卖空 1.4 亿元的 F2，卖空所得 2.2 亿元投入无风险资产。</li>
+<li>因子贝塔：0.8 − 0.8 = 0，1.4 − 1.4 = 0。</li>
+<li>期望收益（万元）= 10000 × 9.8% − 8000 × 8% − 14000 × 5% + 22000 × 3% = 980 − 640 − 700 + 660 = 300，即 3%，等于无风险利率。</li>
+</ol>
+<p>方案二，基金经理认为自己擅长选股，不想承担利率风险，只对冲因子 2：</p>
+<ol type="1">
+<li>卖空 1.4 亿元的 F2，所得投入无风险资产。</li>
+<li>因子贝塔变为 0.8 和 0。</li>
+<li>期望收益（万元）= 980 − 700 + 420 = 700，即 7%，等于 3% + 0.8 × 5%。</li>
+</ol>
+<p>期望收益从 9.8% 降到 7%，少掉的 2.8% 正是 1.4 × <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>λ</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\lambda_2</annotation></semantics></math>。风险管理的决策在这里很具体：利率风险的溢价值不值得为它承担波动？认为不值得就对冲掉。实务中纯因子组合的角色通常由期货和互换来担当，例如用股指期货对冲市场因子，用国债期货或利率互换对冲利率因子。</p>
+<h3 id="7-fama-french-模型算例和解读">7. Fama-French 模型：算例和解读</h3>
+<p>无风险利率 3%，市场风险溢价 6%，SMB 的期望值 2%，HML 的期望值 3%。某基金的三个贝塔分别为 1.1、0.4、−0.3。</p>
+<ol type="1">
+<li>市场因子的贡献 = 1.1 × 6% = 6.6%</li>
+<li>SMB 的贡献 = 0.4 × 2% = 0.8%</li>
+<li>HML 的贡献 = −0.3 × 3% = −0.9%</li>
+<li>期望收益 = 3% + 6.6% + 0.8% − 0.9% = 9.5%</li>
+</ol>
+<p>如果只用 CAPM，期望收益 = 3% + 1.1 × 6% = 9.6%。这只基金偏小盘（SMB 贝塔为正）、偏成长（HML 贝塔为负），两种风格的溢价一正一负，大致抵消。</p>
+<p>这个模型对业绩评价的影响很大。假设该基金实际取得了 11% 的收益：按 CAPM 算阿尔法是 1.4%，按三因子模型算是 1.5%，差别不大。换一只小盘价值基金，SMB 和 HML 贝塔都是 0.5，市场贝塔 1.0：CAPM 要求 9%，三因子模型要求 3% + 6% + 1% + 1.5% = 11.5%。如果它实际收益 11%，按 CAPM 看有 2% 的阿尔法，按三因子模型看阿尔法是 −0.5%。经理并没有选股能力，只是承担了小盘和价值风格的风险，而这种暴露用指数产品就能低成本获得。</p>
+<p>为什么小盘股和价值股有溢价，有两派解释。一派认为它们代表真实的风险（小公司和困境公司在经济衰退时更容易出问题），溢价是风险补偿；另一派认为是投资者行为偏差造成的定价错误。APT 的框架本身不回答这个问题。</p>
+<h3 id="8-因子暴露的风险管理案例">8. 因子暴露的风险管理案例</h3>
+<p>2007 年 8 月的“量化危机”。许多量化股票基金用相似的因子（价值、动量等）选股，做多一批股票、做空另一批，持仓高度重合。8 月初，某些基金因为其他业务的损失被迫减仓，买回空头、卖出多头，推动这些因子的收益在几天内出现了按历史分布看几乎不可能的大幅反向波动，其他基金的风控限额被触发后跟着减仓，损失进一步扩大。几天之内，一些知名基金亏损超过 20%。</p>
+<p>教训有两条。第一，因子的风险溢价是对承担风险的补偿，不是免费的午餐，因子收益会有剧烈回撤。第二，模型里“特有风险互不相关、可以分散”的假设在大家都持有相似组合时会失效：拥挤（crowding）本身成了一个没有被模型包含的共同因子。</p>
+<p>这与 1998 年长期资本管理公司（LTCM）的情形类似：模型认为相互独立的多笔收敛交易，在流动性危机里因为“持有人相同”而一起亏损。用因子模型做风险管理时，要经常问一句：有没有模型之外的共同因子。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　实际收益</strong></p>
+<p>某股票期望收益 8%，对利率因子的贝塔为 −2.0，对油价因子的贝塔为 0.3。市场预期利率不变，实际上升了 0.5 个百分点；预期油价上涨 5%，实际上涨 15%。特有收益为 0。</p>
+<ul>
+<li>利率的意外变动 +0.5%，贡献 = −2.0 × 0.5% = −1.0%</li>
+<li>油价的意外变动 +10%，贡献 = 0.3 × 10% = +3.0%</li>
+<li>实际收益 = 8% − 1.0% + 3.0% = 10.0%</li>
+</ul>
+<p><strong>例 2　识别套利机会</strong></p>
+<p>单因子模型，无风险利率 4%。充分分散的组合 A 贝塔 1.2、期望收益 13%；充分分散的组合 B 贝塔 0.6、期望收益 9%。</p>
+<ul>
+<li>由 A 得到因子风险溢价 = (13% − 4%) / 1.2 = 7.5%</li>
+<li>贝塔 0.6 的组合应得 4% + 0.6 × 7.5% = 8.5%，B 给出 9%，偏高，即 B 的价格偏低。</li>
+<li>套利：买入 100 的 B；卖空 50 的 A，并借入 50 的无风险资金。净投入 0，贝塔 = 0.6 − 0.5 × 1.2 = 0。</li>
+<li>期望利润 = 100 × 9% − 50 × 13% − 50 × 4% = 9 − 6.5 − 2 = 0.5</li>
+</ul>
+<p><strong>例 3　用非纯因子组合对冲</strong></p>
+<p>组合 P 的两个因子贝塔为 0.8 和 1.4。可用的对冲工具是组合 A（贝塔 1.0 和 0.5）和组合 B（贝塔 0.4 和 1.0）。设每 1 元 P 需要卖空 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>A</mi></msub><annotation encoding="application/x-tex">x_A</annotation></semantics></math> 元 A 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>B</mi></msub><annotation encoding="application/x-tex">x_B</annotation></semantics></math> 元 B。</p>
+<ul>
+<li>因子 1：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.0</mn><msub><mi>x</mi><mi>A</mi></msub><mo>+</mo><mn>0.4</mn><msub><mi>x</mi><mi>B</mi></msub><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">1.0x_A + 0.4x_B = 0.8</annotation></semantics></math></li>
+<li>因子 2：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><msub><mi>x</mi><mi>A</mi></msub><mo>+</mo><mn>1.0</mn><msub><mi>x</mi><mi>B</mi></msub><mo>=</mo><mn>1.4</mn></mrow><annotation encoding="application/x-tex">0.5x_A + 1.0x_B = 1.4</annotation></semantics></math></li>
+<li>由第一式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>A</mi></msub><mo>=</mo><mn>0.8</mn><mo>−</mo><mn>0.4</mn><msub><mi>x</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">x_A = 0.8 - 0.4x_B</annotation></semantics></math>，代入第二式：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.4</mn><mo>−</mo><mn>0.2</mn><msub><mi>x</mi><mi>B</mi></msub><mo>+</mo><msub><mi>x</mi><mi>B</mi></msub><mo>=</mo><mn>1.4</mn></mrow><annotation encoding="application/x-tex">0.4 - 0.2x_B + x_B = 1.4</annotation></semantics></math>，得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>B</mi></msub><mo>=</mo><mn>1.25</mn></mrow><annotation encoding="application/x-tex">x_B = 1.25</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>A</mi></msub><mo>=</mo><mn>0.3</mn></mrow><annotation encoding="application/x-tex">x_A = 0.3</annotation></semantics></math>。</li>
+<li>验证：因子 1 为 0.3 + 0.4 × 1.25 = 0.8；因子 2 为 0.5 × 0.3 + 1.25 = 1.4。</li>
+</ul>
+<p><strong>例 4　三因子模型</strong></p>
+<p>无风险利率 2%，市场风险溢价 7%，SMB 期望值 3%，HML 期望值 4%。某股票的市场贝塔 0.9，SMB 贝塔 −0.2，HML 贝塔 0.5。</p>
+<ul>
+<li>期望收益 = 2% + 0.9 × 7% − 0.2 × 3% + 0.5 × 4% = 2% + 6.3% − 0.6% + 2.0% = 9.7%</li>
+</ul>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>因子模型里乘贝塔的是因子的意外变动（实际值减预期值），不是因子的实际值。被预期到的变动已经包含在期望收益里。</li>
+<li>因子模型解释实际收益，APT 解释期望收益。前者有特有收益项 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>e</mi><mi>i</mi></msub><annotation encoding="application/x-tex">e_i</annotation></semantics></math>，后者没有。</li>
+<li>APT 公式里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 是因子风险溢价，已经是超出无风险利率的部分；最后别忘了加上 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>f</mi></msub><annotation encoding="application/x-tex">R_f</annotation></semantics></math>。</li>
+<li>APT 不要求存在市场组合，不要求投资者只按均值和方差决策，也不规定因子是什么。</li>
+<li>APT 的无套利论证针对充分分散的组合。单个资产有特有风险，偏离定价线不构成无风险套利。</li>
+<li>对冲掉一个因子的同时也放弃了它的风险溢价；全部因子都对冲掉，期望收益只剩无风险利率。</li>
+<li>SMB 是“小减大”，HML 是“高账面市值比减低账面市值比”，即“价值减成长”。HML 贝塔为负表示偏成长风格。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某股票的期望收益为 9%，对 GDP 因子的贝塔为 1.2，对通胀因子的贝塔为 −0.5。市场原先预期 GDP 增长 3%、通胀 2%，实际 GDP 增长 4%、通胀 4%。公司特有收益为 −0.5%。该股票的实际收益为：</p>
+<ul>
+<li>A. 9.2%</li>
+<li>B. 8.7%</li>
+<li>C. 10.7%</li>
+<li>D. 11.3%</li>
+</ul>
+<p><strong>2.</strong> 两因子 APT 模型中，无风险利率为 2%，因子 1 的风险溢价为 6%，因子 2 的风险溢价为 2%。某充分分散的组合对两个因子的贝塔分别为 0.9 和 1.5，其期望收益为：</p>
+<ul>
+<li>A. 8.4%</li>
+<li>B. 12.8%</li>
+<li>C. 10.4%</li>
+<li>D. 12.4%</li>
+</ul>
+<p><strong>3.</strong> 以下哪项不是套利定价理论的假设？</p>
+<ul>
+<li>A. 资产收益可以用因子模型描述</li>
+<li>B. 存在足够多的资产，可以把特有风险分散掉</li>
+<li>C. 市场上不存在持续的套利机会</li>
+<li>D. 所有投资者都持有市场组合，并且对收益的预期相同</li>
+</ul>
+<p><strong>4.</strong> 单因子模型下，无风险利率为 3%。充分分散的组合 X 贝塔为 1.0、期望收益为 11%；充分分散的组合 Y 贝塔为 0.5、期望收益为 6%。以下哪种做法可以获得无风险套利利润？</p>
+<ul>
+<li>A. 买入 50 的 X 和 50 的无风险资产，卖空 100 的 Y</li>
+<li>B. 买入 100 的 Y，卖空 50 的 X，并借入 50 的无风险资金</li>
+<li>C. 买入 100 的 X，卖空 100 的 Y</li>
+<li>D. 不存在套利机会</li>
+</ul>
+<p><strong>5.</strong> 400 只股票等权重组成一个组合，每只股票特有收益的标准差都是 30%，且互不相关。该组合特有风险的标准差为：</p>
+<ul>
+<li>A. 1.5%</li>
+<li>B. 0.075%</li>
+<li>C. 15%</li>
+<li>D. 30%</li>
+</ul>
+<p><strong>6.</strong> 某组合市值 5000 万元，对因子 1 的贝塔为 1.2，对因子 2 的贝塔为 −0.4。要用纯因子组合把两个因子的暴露都降为 0，应当：</p>
+<ul>
+<li>A. 卖空 6000 万元因子 1 组合，卖空 2000 万元因子 2 组合</li>
+<li>B. 买入 6000 万元因子 1 组合，卖空 2000 万元因子 2 组合</li>
+<li>C. 卖空 6000 万元因子 1 组合，买入 2000 万元因子 2 组合</li>
+<li>D. 卖空 1200 万元因子 1 组合，买入 400 万元因子 2 组合</li>
+</ul>
+<p><strong>7.</strong> 无风险利率 3%，因子 1 的风险溢价 4%，因子 2 的风险溢价 5%。某充分分散的组合对两个因子的贝塔分别为 1.5 和 0.6。基金经理用纯因子组合对冲掉因子 1 的全部暴露、保留因子 2 的暴露后，组合的期望收益为：</p>
+<ul>
+<li>A. 3.0%</li>
+<li>B. 6.0%</li>
+<li>C. 9.0%</li>
+<li>D. 12.0%</li>
+</ul>
+<p><strong>8.</strong> 无风险利率 2%，市场风险溢价 6%，SMB 的期望值 3%，HML 的期望值 4%。某基金的市场贝塔为 1.0，SMB 贝塔为 0.5，HML 贝塔为 −0.25。按 Fama-French 三因子模型，其期望收益为：</p>
+<ul>
+<li>A. 6.5%</li>
+<li>B. 8.0%</li>
+<li>C. 10.5%</li>
+<li>D. 8.5%</li>
+</ul>
+<p><strong>9.</strong> 某基金对 SMB 的贝塔为 −0.3，对 HML 的贝塔为 0.6。该基金的风格最可能是：</p>
+<ul>
+<li>A. 大盘价值</li>
+<li>B. 大盘成长</li>
+<li>C. 小盘价值</li>
+<li>D. 小盘成长</li>
+</ul>
+<p><strong>10.</strong> 关于 APT 与 CAPM，以下哪项正确？</p>
+<ul>
+<li>A. APT 明确规定了因子的个数和种类，CAPM 没有</li>
+<li>B. APT 要求能够观测到包含所有资产的市场组合</li>
+<li>C. APT 以无套利为基础，所需假设比 CAPM 少</li>
+<li>D. APT 对每一个单独的资产都严格成立，CAPM 只对充分分散的组合成立</li>
+</ul>
+<p><strong>11.</strong> 单因子模型下，某股票的因子贝塔为 0.8，因子的标准差为 20%，特有收益的标准差为 12%。因子风险占该股票总方差的比例为：</p>
+<ul>
+<li>A. 36%</li>
+<li>B. 64%</li>
+<li>C. 57%</li>
+<li>D. 80%</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> GDP 的意外变动为 +1%，通胀的意外变动为 +2%。实际收益 = 9% + 1.2 × 1% − 0.5 × 2% − 0.5% = 8.7%。A 漏了特有收益；C 把通胀贝塔的符号弄反了；D 用因子的实际值 4% 和 4% 代替了意外变动。</p>
+<p><strong>2. C。</strong> 2% + 0.9 × 6% + 1.5 × 2% = 10.4%。A 漏了无风险利率；D 多加了一次无风险利率；B 把两个贝塔与两个风险溢价配反了（2% + 0.9 × 2% + 1.5 × 6%）。</p>
+<p><strong>3. D。</strong> 这是 CAPM 的内容。APT 只需要因子模型、充分分散和无套利三条假设，不涉及市场组合和同质预期。</p>
+<p><strong>4. A。</strong> 由 X 得因子风险溢价 8%，贝塔 0.5 的组合应得 3% + 0.5 × 8% = 7%，而 Y 只有 6%，Y 的价格偏高，应卖空 Y。买入“50 的 X 加 50 的无风险资产”（贝塔 0.5，期望收益 7%）并卖空 100 的 Y，净投入为 0，贝塔为 0，期望利润 = 5.5 + 1.5 − 6 = 1。B 方向相反，会稳亏 1；C 的贝塔为 0.5，没有消除因子风险。</p>
+<p><strong>5. A。</strong> 特有风险的方差 = 400 × (1/400)² × 0.09 = 0.000225，标准差 = 30% / √400 = 1.5%。B 除以了 400 而不是 √400。</p>
+<p><strong>6. C。</strong> 需要卖空的金额 = 贝塔 × 组合市值。因子 1：1.2 × 5000 = 6000 万元，卖空。因子 2 的贝塔为负，要买入 0.4 × 5000 = 2000 万元才能抵消。A 没有注意负贝塔要反向操作；D 的金额算错了。</p>
+<p><strong>7. B。</strong> 对冲后因子 1 的贝塔为 0，期望收益 = 3% + 0.6 × 5% = 6.0%。A 是两个因子都对冲掉的结果；D 是对冲前的 3% + 6% + 3%；C 是只对冲了因子 2 的结果。</p>
+<p><strong>8. D。</strong> 2% + 1.0 × 6% + 0.5 × 3% − 0.25 × 4% = 8.5%。B 是只用 CAPM 的结果；C 把 HML 的贡献当成了正数；A 漏了无风险利率。</p>
+<p><strong>9. A。</strong> SMB 贝塔为负说明收益与大盘股同向，HML 贝塔为正说明偏向高账面市值比的价值股。</p>
+<p><strong>10. C。</strong> A 错在 APT 不规定因子是什么；B 错在需要市场组合的是 CAPM；D 把两者说反了，APT 对充分分散的组合严格成立，对单个资产只是近似。</p>
+<p><strong>11. B。</strong> 因子风险的方差 = 0.8² × 0.2² = 0.0256，特有方差 = 0.0144，总方差 = 0.04，占比 = 0.0256 / 0.04 = 64%。D 用标准差之比 16% / 20% 代替了方差之比；C 是 16 / (16 + 12)；A 是特有风险的占比。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="frm05.html">上一章：FRM 5　现代投资组合理论与CAPM</a><a class="next" href="frm07.html">下一章：FRM 7　有效风险数据加总与风险报告原则</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 6　中央清算（Central Clearing）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp06.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html" class="current" aria-current="page">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-6-中央清算central-clearing">FMP 6　中央清算（Central Clearing）</h1>
+<p>建议用时：2.75 小时（读讲义 105 分钟，做题 60 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>说明中央对手方（central counterparty，CCP）的运作机制：合约更替、净额结算、保证金、违约基金、违约处置。</li>
+<li>掌握 CCP 的损失分摊顺序（违约瀑布）。</li>
+<li>说出场外衍生品集中清算的优点和缺点。</li>
+<li>比较集中清算和双边市场的保证金要求，说明保证金怎样降低风险。</li>
+<li>比较双边净额与通过合约更替实现的多边净额。</li>
+<li>评价集中清算对整个金融市场的影响。</li>
+<li>识别 CCP 面临的各类风险。</li>
+<li>区分清算会员和非会员面临的风险。</li>
+</ol>
+<p>考试重点是合约更替（novation）的含义、违约瀑布的顺序和计算、集中清算的利弊（特别是“风险没有消失，只是集中和转化了”）、CCP 自身的风险、会员与非会员的区别。本章几乎全是概念题，但要会算多边净额和损失分摊。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：场外衍生品原来由交易双方各自面对对方，一家倒下会牵连一串对手。这一章讲的办法是在所有交易中间放一个中央对手方（CCP），并回答由此带来的四个问题。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CCP 怎样站到每笔交易的中间</td>
+<td>合约更替（第 2 节）；与双边清算的对比见第 1 节</td>
+</tr>
+<tr>
+<td>会员违约了，CCP 靠什么不倒</td>
+<td>保证金、违约基金和违约处置（第 3 节），损失的分摊顺序（第 4 节），保证金的比较（第 7 节）</td>
+</tr>
+<tr>
+<td>这样做值不值</td>
+<td>适合清算的产品（第 5 节），优点和缺点（第 6 节）</td>
+</tr>
+<tr>
+<td>风险最后落在谁身上</td>
+<td>CCP 自身的风险（第 8 节），会员与客户的区别（第 9 节）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="1-从双边清算到集中清算">1. 从双边清算到集中清算</h3>
+<p>清算（clearing）指交易达成之后、最终结算之前的全部处理过程：确认交易、计算和收付保证金、管理对手方风险、处理违约。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>双边清算</th>
+<th>集中清算</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对手方</td>
+<td>交易的另一方</td>
+<td>CCP</td>
+</tr>
+<tr>
+<td>信用风险</td>
+<td>各自评估和承担对方的风险</td>
+<td>都只面对 CCP</td>
+</tr>
+<tr>
+<td>净额</td>
+<td>双边：只能在同一对手方的交易之间抵消</td>
+<td>多边：与所有对手方的交易一起抵消</td>
+</tr>
+<tr>
+<td>保证金规则</td>
+<td>双方协商</td>
+<td>CCP 统一规定</td>
+</tr>
+<tr>
+<td>违约处置</td>
+<td>各个对手方各自平仓，互相争抢</td>
+<td>CCP 统一处置</td>
+</tr>
+<tr>
+<td>损失承担</td>
+<td>违约方的各个对手自己承担</td>
+<td>按违约瀑布，由违约方、CCP 和其他会员依次承担</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：六行的差别都来自第一行，对手从“交易的另一方”换成了 CCP。双边清算像一群人两两之间各记各的账、各讨各的债；集中清算像大家都只和同一个账房结算，规则和赖账的处理都由账房统一负责。</p>
+<p>下面是推行集中清算的背景，详见“深入理解”第 1 节。</p>
+<p>2007～2009 年危机之后，二十国集团在 2009 年达成共识，各国相继立法（如美国的《多德—弗兰克法》和欧盟的《欧洲市场基础设施监管条例》），核心要求是：</p>
+<ul>
+<li>标准化的场外衍生品必须通过 CCP 清算。</li>
+<li>标准化合约要在交易所或电子交易平台上交易。</li>
+<li>所有场外衍生品交易要向交易数据库报告。</li>
+<li>不通过 CCP 清算的交易要满足更高的资本要求和保证金要求。</li>
+</ul>
+<h3 id="2-合约更替">2. 合约更替</h3>
+<p>合约更替（novation）：A 和 B 达成一笔交易后，原合约被两份新合约取代，一份在 A 与 CCP 之间，一份在 CCP 与 B 之间。CCP 成为“每个买方的卖方、每个卖方的买方”。</p>
+<ul>
+<li>合约更替后，A 与 B 之间不再有任何法律关系。</li>
+<li>CCP 的账面是配平的（matched book）：它对 A 的头寸与对 B 的头寸正好相反，只要没有会员违约，CCP 不受市场价格变动的影响。</li>
+<li>CCP 承担的是会员违约时的风险：违约会员的头寸没人接手了，CCP 的账面不再配平，暴露在市场风险之下，直到把这些头寸处理掉。</li>
+</ul>
+<p><strong>它在回答什么</strong>：A 原来要担心 B 到期能不能履约，更替之后只需要担心 CCP。</p>
+<p><strong>小例子</strong>：A 向 B 买入一份合约，更替后变成 A 从 CCP 买入、CCP 从 B 买入。价格涨了 1，CCP 应付给 A 1，应从 B 收到 1，自己不赚不赔。如果 B 这时违约，CCP 仍然要付给 A 1，收不回来的部分就成了 CCP 的损失。三家银行做合约更替和多边净额的完整算例，见“深入理解”第 2 节和例 1。</p>
+<h3 id="3-ccp-的运作">3. CCP 的运作</h3>
+<p><strong>它在回答什么</strong>：CCP 替所有人承担了对手违约的风险，它自己靠三样东西防守。变动保证金把已经发生的盈亏每天结清，不让欠款累积；初始保证金防的是会员违约后、头寸处理完之前，价格继续朝不利方向走；违约基金防的是初始保证金也不够用的极端情形。</p>
+<p><strong>会员</strong>　只有清算会员才能直接在 CCP 清算。会员要满足资本、运营能力等准入条件，并向违约基金缴款。</p>
+<p><strong>保证金</strong></p>
+<ul>
+<li>变动保证金：每天（必要时在日内）按市值变动收付，通常用现金。</li>
+<li>初始保证金：覆盖会员违约后平仓期间的潜在损失，按很高的置信水平（如 99%）和假定的平仓期计算。</li>
+</ul>
+<p><strong>违约基金</strong>（default fund，也叫保证基金）　全体会员缴纳的共同资金池。违约会员的损失超过它自己缴纳的资源时，用其他会员的份额弥补。这叫损失共担（loss mutualization）。</p>
+<p><strong>违约处置</strong>　会员违约（典型的触发事件是没有按时缴纳保证金）后，CCP 要尽快让账面重新配平：</p>
+<ol type="1">
+<li>宣布违约，接管违约会员的头寸。</li>
+<li>用市场交易对冲这些头寸的主要风险。</li>
+<li>把头寸拍卖（auction）给其他会员。</li>
+<li>把违约会员的客户头寸和保证金转移（porting）到其他会员名下。</li>
+<li>用违约瀑布中的资源弥补处置过程中的损失。</li>
+</ol>
+<p>拍卖中会员为什么愿意认真报价，见“深入理解”第 5 节。</p>
+<h3 id="4-违约瀑布">4. 违约瀑布</h3>
+<p>违约瀑布（default waterfall）规定了损失由谁、按什么顺序承担：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>资源</th>
+<th>谁出的钱</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>违约会员的初始保证金</td>
+<td>违约方</td>
+</tr>
+<tr>
+<td>2</td>
+<td>违约会员缴纳的违约基金</td>
+<td>违约方</td>
+</tr>
+<tr>
+<td>3</td>
+<td>CCP 自己的一部分资本（“风险共担”，skin in the game）</td>
+<td>CCP</td>
+</tr>
+<tr>
+<td>4</td>
+<td>其他会员缴纳的违约基金</td>
+<td>未违约的会员</td>
+</tr>
+<tr>
+<td>5</td>
+<td>向未违约会员追加摊派（通常有上限）</td>
+<td>未违约的会员</td>
+</tr>
+<tr>
+<td>6</td>
+<td>CCP 的剩余资本；其他恢复手段；最终 CCP 倒闭</td>
+<td>CCP 及全体参与者</td>
+</tr>
+</tbody>
+</table></div>
+<p>设计原则是“违约者先付”（defaulter pays）：先用光违约方自己的资源，再动用别人的。绝大多数情况下，前两层就够了。</p>
+<p>未违约会员的初始保证金不用于弥补别人的违约损失，只有违约基金是共担的。</p>
+<p><strong>怎么读这张表</strong>：从上往下，先是违约方自己的钱（第 1、2 层），然后是 CCP 的钱（第 3 层），最后才是其他会员的钱（第 4、5 层），上一层用光了才轮到下一层。</p>
+<p><strong>小例子</strong>：损失 100。违约方的初始保证金 70、违约基金份额 10，共吸收 80；CCP 的资本 5，还剩 15；其他会员的违约基金共 50，被用掉 15，占 30%。完整算例见“深入理解”第 4 节和例 2，CCP 的资本为什么排在其他会员前面也在那里说明。</p>
+<h3 id="5-什么样的产品适合集中清算">5. 什么样的产品适合集中清算</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>条件</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标准化</td>
+<td>法律条款和经济条款统一，才能合并净额、批量处理</td>
+</tr>
+<tr>
+<td>流动性好</td>
+<td>有连续可靠的价格，才能每天盯市；违约时才能迅速平仓或拍卖</td>
+</tr>
+<tr>
+<td>不太复杂</td>
+<td>有公认的估值模型，才能计算保证金</td>
+</tr>
+</tbody>
+</table></div>
+<p>利率互换和指数类信用违约互换是集中清算的主力。结构复杂、交易稀少的定制产品仍然留在双边市场。</p>
+<p><strong>怎么读这张表</strong>：三个条件各对应 CCP 的一项日常工作，依次是合并净额、每天盯市和违约后平仓、计算保证金。哪一项做不了，这类产品就进不了 CCP。</p>
+<h3 id="6-集中清算的优点和缺点">6. 集中清算的优点和缺点</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>优点</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多边净额</td>
+<td>降低总敞口，节省保证金；平掉头寸变得容易，只需与任何人做一笔反向交易</td>
+</tr>
+<tr>
+<td>损失共担</td>
+<td>一家机构违约的损失由全体会员分摊，不会集中砸在少数对手方身上</td>
+</tr>
+<tr>
+<td>透明度</td>
+<td>CCP 掌握所有会员的头寸，监管者能看到风险集中在哪里</td>
+</tr>
+<tr>
+<td>违约处置有序</td>
+<td>由 CCP 统一对冲和拍卖，避免各个对手方同时抛售</td>
+</tr>
+<tr>
+<td>法律和操作效率</td>
+<td>保证金、净额、结算的规则统一，流程集中</td>
+</tr>
+<tr>
+<td>流动性</td>
+<td>标准化加上净额结算，提高了市场流动性</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>缺点</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>道德风险</td>
+<td>会员面对的是 CCP，不再有动力监督交易对手的信用</td>
+</tr>
+<tr>
+<td>逆向选择</td>
+<td>会员比 CCP 更了解产品的风险，会把 CCP 低估了风险（保证金定得偏低）的交易送去清算</td>
+</tr>
+<tr>
+<td>市场割裂（bifurcation）</td>
+<td>一部分产品清算、一部分不清算，原本可以在双边关系里互相抵消的头寸被拆开</td>
+</tr>
+<tr>
+<td>顺周期性（procyclicality）</td>
+<td>市场动荡时 CCP 提高保证金和折扣率，加剧流动性紧张</td>
+</tr>
+<tr>
+<td>风险集中</td>
+<td>CCP 成为“大而不能倒”的节点，它一旦出事就是系统性事件</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这两张表</strong>：优点和缺点都来自“集中”。头寸集中到一处，才能多边净额、才看得清全貌、才能统一处置；也因为集中，会员不再互相监督，风险压在一个节点上。</p>
+<p>两个容易混的缺点：道德风险说的是清算之后会员的行为变了，不再监督对手；逆向选择说的是清算之前会员挑着送，专送 CCP 保证金定低了的交易。市场割裂的算例见“深入理解”第 3 节，顺周期性见第 6 节，对整个金融体系的影响见第 8 节。</p>
+<h3 id="7-保证金集中清算与双边市场的比较">7. 保证金：集中清算与双边市场的比较</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>集中清算</th>
+<th>双边市场（危机后适用未清算保证金规则的交易）</th>
+<th>双边市场（危机前）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>变动保证金</td>
+<td>每日甚至日内，现金</td>
+<td>每日</td>
+<td>视协议而定，常有起点金额</td>
+</tr>
+<tr>
+<td>初始保证金</td>
+<td>会员向 CCP 缴纳</td>
+<td>双方互相缴纳，存放在第三方，不得挪用</td>
+<td>通常没有</td>
+</tr>
+<tr>
+<td>初始保证金的计算</td>
+<td>CCP 的模型，平仓期较短（对场外互换通常假定 5 天左右）</td>
+<td>标准表格或经批准的模型，平仓期更长（通常假定 10 天）</td>
+<td>—</td>
+</tr>
+<tr>
+<td>违约基金</td>
+<td>有</td>
+<td>没有</td>
+<td>没有</td>
+</tr>
+</tbody>
+</table></div>
+<p>未清算交易的初始保证金有意定得更高，一是因为定制产品更难平仓，二是为了鼓励把交易送去集中清算。</p>
+<p>保证金怎样降低风险：变动保证金使当前敞口保持在零附近；初始保证金为违约后平仓期间的潜在敞口提供缓冲。代价是占用大量高质量的流动资产。</p>
+<p><strong>怎么读这张表</strong>：从右往左，保证金的要求一列比一列严。平仓期指违约后把头寸处理掉需要的天数，天数越长，期间价格可能走得越远，初始保证金就越高。数量上的比较见“深入理解”第 6 节和例 3。</p>
+<h3 id="8-ccp-面临的风险">8. CCP 面临的风险</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风险</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>违约风险</td>
+<td>会员违约，且损失超过其保证金和违约基金份额。伴随的问题：多家会员同时或接连违约、拍卖失败、其他会员退出、声誉受损</td>
+</tr>
+<tr>
+<td>模型风险</td>
+<td>计算保证金的模型低估了风险，尤其是场外产品没有连续的市场价格，估值和保证金都依赖模型</td>
+</tr>
+<tr>
+<td>流动性风险</td>
+<td>CCP 每天收付大量现金；会员违约时仍要按时向盈利的会员付款，而收到的抵押品可能无法立即变现</td>
+</tr>
+<tr>
+<td>投资风险</td>
+<td>CCP 把收到的保证金拿去投资，可能遭受损失</td>
+</tr>
+<tr>
+<td>操作风险</td>
+<td>系统故障、欺诈。业务高度集中，一个故障影响整个市场</td>
+</tr>
+<tr>
+<td>法律风险</td>
+<td>净额、保证金隔离等安排在某些法域可能不被法院支持</td>
+</tr>
+<tr>
+<td>结算和托管风险</td>
+<td>结算银行或托管机构出问题</td>
+</tr>
+<tr>
+<td>错向风险（wrong-way risk）</td>
+<td>会员的违约概率与它的头寸亏损同时上升，或它交来的抵押品在它违约时同时贬值</td>
+</tr>
+<tr>
+<td>其他</td>
+<td>外汇风险、主权风险（持有的国债贬值或违约）、对其他 CCP 和金融机构的关联风险</td>
+</tr>
+</tbody>
+</table></div>
+<p>与违约无关的损失（投资损失、操作事故、欺诈等）称为非违约损失，通常由 CCP 自己的资本承担。</p>
+<p><strong>怎么读这张表</strong>：九行可以分成两类看。违约、模型、流动性和错向风险在会员违约时一起显现，损失走第 4 节的违约瀑布；投资、操作、法律、结算和托管风险与会员违约无关。错向风险的一个例子：会员交来的抵押品是与它自己关系密切的公司发行的债券，它出事时，抵押品也跟着贬值。CCP 失败的历史案例见“深入理解”第 7 节。</p>
+<h3 id="9-清算会员与非会员">9. 清算会员与非会员</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>清算会员</th>
+<th>非会员（客户）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>与 CCP 的关系</td>
+<td>直接清算</td>
+<td>通过清算会员间接清算（客户清算，client clearing）</td>
+</tr>
+<tr>
+<td>保证金</td>
+<td>向 CCP 缴纳</td>
+<td>向清算会员缴纳，会员可能要求得比 CCP 更多</td>
+</tr>
+<tr>
+<td>违约基金</td>
+<td>必须缴纳</td>
+<td>不缴纳</td>
+</tr>
+<tr>
+<td>承担的风险</td>
+<td>其他会员违约时的损失共担（违约基金被动用、被追加摊派）；参与拍卖的义务；CCP 本身失败的风险</td>
+<td>自己的清算会员违约的风险；保证金被挪用或混同的风险；头寸能否顺利转移的风险</td>
+</tr>
+<tr>
+<td>保护措施</td>
+<td>违约者先付的瀑布顺序、摊派上限</td>
+<td>保证金隔离（segregation）、头寸可转移（portability）</td>
+</tr>
+</tbody>
+</table></div>
+<p>客户不直接分担其他会员违约的损失，但会通过清算会员收取的费用间接承担成本。</p>
+<p><strong>它在回答什么</strong>：大多数机构不是清算会员，要通过会员进入 CCP，就像投资者通过券商进入交易所。会员担心别的会员出事连累自己，客户担心自己的会员出事连累自己。客户的保证金放在哪种账户里、保护程度有什么差别，见“深入理解”第 9 节。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么要推行集中清算">1. 为什么要推行集中清算</h3>
+<p>2008 年 9 月的两件事说明了问题所在。</p>
+<p>雷曼兄弟破产时，它在场外市场有数十万笔衍生品交易，分散在几千个对手方之间。每个对手方都要自己终止合约、估算损失、重新建仓，并在破产程序里排队索赔，这个过程拖了很多年。更严重的是市场上的恐慌：没有人知道别的机构对雷曼有多大的敞口，于是谁也不敢借钱给谁。</p>
+<p>美国国际集团卖出了巨额的信用保护，却几乎没有交初始抵押品，因为它的评级很高。没有任何一个对手方或监管者看得到它头寸的全貌。</p>
+<p>监管者的结论是：双边市场不透明、保证金不足、机构之间环环相扣，一家倒下就可能引发连锁违约，这就是系统性风险（systemic risk）。而同一时期，交易所的期货市场和已经在 CCP 清算的那部分利率互换运转正常，雷曼在 CCP 的头寸在保证金的覆盖下被顺利处置。于是改革的方向定为把尽可能多的场外衍生品送进 CCP。</p>
+<p>要理解的关键是：CCP 没有让对手方风险消失。它做了三件事：</p>
+<ul>
+<li>把分散的双边信用风险集中到自己身上；</li>
+<li>用保证金把信用风险转化为流动性风险（会员不再担心对手违约，但随时要准备好现金交保证金）；</li>
+<li>用违约基金把极端损失在会员之间分摊。</li>
+</ul>
+<h3 id="2-完整算例合约更替和多边净额">2. 完整算例：合约更替和多边净额</h3>
+<p>三家银行之间各有一组交易，当前的市场价值如下（百万美元）：</p>
+<ul>
+<li>B 欠 A 20</li>
+<li>C 欠 B 15</li>
+<li>A 欠 C 5</li>
+</ul>
+<p><strong>双边清算</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>对谁有敞口</th>
+<th>金额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>B</td>
+<td>20</td>
+</tr>
+<tr>
+<td>B</td>
+<td>C</td>
+<td>15</td>
+</tr>
+<tr>
+<td>C</td>
+<td>A</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<p>三家的敞口合计 40。每一对之间只有一个方向的债务，双边净额无法降低敞口。</p>
+<p><strong>集中清算</strong>　合约更替后，每家只对 CCP 有一个净头寸：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>应收</th>
+<th>应付</th>
+<th>对 CCP 的净头寸</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>20</td>
+<td>5</td>
+<td>+15</td>
+</tr>
+<tr>
+<td>B</td>
+<td>15</td>
+<td>20</td>
+<td>−5</td>
+</tr>
+<tr>
+<td>C</td>
+<td>5</td>
+<td>15</td>
+<td>−10</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>A 对 CCP 的敞口是 15，比原来对 B 的 20 小。</li>
+<li>B 和 C 是净欠 CCP 的一方，没有敞口。</li>
+<li>CCP 对 B 的敞口是 5，对 C 的敞口是 10，由保证金覆盖。</li>
+<li>会员的敞口合计从 40 降到 15。</li>
+</ul>
+<p>多边净额的好处还体现在平仓上。双边市场里，A 想了结与 B 的交易，要么找 B 协商终止，要么找 C 做一笔反向交易，后一种做法让 A 同时有了两笔合约、两个对手方的风险。在 CCP 清算时，A 与任何人做一笔反向交易，两笔就在 CCP 那里抵消了。</p>
+<h3 id="3-多边净额不一定总是更好">3. 多边净额不一定总是更好</h3>
+<p>CCP 的多边净额只在它清算的产品范围内有效。把一类产品搬到 CCP，会拆散原来双边关系里跨产品的净额。</p>
+<p>算例：A 和 B 之间有两笔交易，都在同一份净额结算协议之下。</p>
+<ul>
+<li>利率互换：对 A 的价值为 +10</li>
+<li>一笔不能清算的定制期权：对 A 的价值为 −8</li>
+</ul>
+<p>双边净额下，A 对 B 的敞口是 10 − 8 = 2，B 对 A 没有敞口。</p>
+<p>现在利率互换必须送到 CCP 清算，定制期权仍留在双边市场：</p>
+<ul>
+<li>A 对 CCP 有 10 的敞口（假设 A 在 CCP 没有其他可以抵消的头寸）。</li>
+<li>B 对 A 有 8 的敞口（期权）。</li>
+<li>总敞口从 2 上升到 18。</li>
+</ul>
+<p>一般的结论是：集中清算能否降低总敞口，取决于多边净额带来的好处是否大于失去跨产品双边净额的损失。会员越多、清算的产品范围越广，CCP 的净额效果越好。如果每类产品各有一家 CCP，净额效果被进一步拆散。这就是“市场割裂”的含义。</p>
+<h3 id="4-完整算例违约瀑布">4. 完整算例：违约瀑布</h3>
+<p>某 CCP 有 11 家会员。会员甲违约，CCP 处置其头寸后的损失为 1.5 亿美元。可用资源（亿美元）：</p>
+<ul>
+<li>甲的初始保证金：0.8</li>
+<li>甲缴纳的违约基金：0.2</li>
+<li>CCP 投入的自有资本（第一层）：0.1</li>
+<li>其余 10 家会员的违约基金：每家 0.2，共 2.0</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>资源</th>
+<th>可用</th>
+<th>动用</th>
+<th>剩余损失</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1.50</td>
+</tr>
+<tr>
+<td>1</td>
+<td>甲的初始保证金</td>
+<td>0.80</td>
+<td>0.80</td>
+<td>0.70</td>
+</tr>
+<tr>
+<td>2</td>
+<td>甲的违约基金份额</td>
+<td>0.20</td>
+<td>0.20</td>
+<td>0.50</td>
+</tr>
+<tr>
+<td>3</td>
+<td>CCP 的自有资本</td>
+<td>0.10</td>
+<td>0.10</td>
+<td>0.40</td>
+</tr>
+<tr>
+<td>4</td>
+<td>其他会员的违约基金</td>
+<td>2.00</td>
+<td>0.40</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>10 家未违约会员共分担 0.4 亿美元，每家 0.04 亿美元，占各自违约基金份额的 20%。之后 CCP 会要求会员把违约基金补足。</p>
+<p>如果损失是 3.5 亿美元：前三层吸收 1.1，其他会员的违约基金 2.0 全部用光，还剩 0.4。这时进入更后面的层级：向会员追加摊派；如果仍然不够，CCP 的规则里可能有削减应付给盈利会员的变动保证金（variation margin gains haircutting）、强制终止部分合约（tear-up）等恢复手段；最后才是 CCP 倒闭。</p>
+<p>几点理解：</p>
+<ul>
+<li>CCP 自有资本排在其他会员的违约基金之前，是为了让 CCP 有动力把保证金定得足够高、把风险管好。</li>
+<li>违约基金的规模通常按“最大的一家或两家会员在极端但可能的市场情形下违约”来设定。</li>
+<li>会员对 CCP 的敞口不只是交出去的保证金，还包括违约基金份额和可能被追加的摊派。</li>
+</ul>
+<h3 id="5-拍卖和会员的激励">5. 拍卖和会员的激励</h3>
+<p>处置违约会员的头寸时，CCP 通常会组织拍卖，由未违约的会员报价接手。</p>
+<p>拍卖价格越差，CCP 的损失越大，越可能吃到其他会员的违约基金。所以会员有动力认真报价：出一个合理的价格接下头寸，好过让违约基金被动用。有些 CCP 还规定，拍卖中不报价或报价最差的会员，其违约基金份额最先被动用，以此鼓励积极参与。</p>
+<p>但在极端的市场环境下，所有会员都在收缩风险，可能没有人愿意接手大额头寸，拍卖失败。这是 CCP 面临的最危险的情形之一。</p>
+<h3 id="6-保证金的数量比较和顺周期性">6. 保证金的数量比较和顺周期性</h3>
+<p>某会员持有 1 亿美元的头寸，价值的日波动率为 1%。用正态分布、99% 置信水平（分位数 2.33）估算初始保证金：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情形</th>
+<th>计算</th>
+<th>初始保证金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>集中清算，平仓期 5 天</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.33</mn><mo>×</mo><mn>1</mn><mi>%</mi><mo>×</mo><msqrt><mn>5</mn></msqrt><mo>×</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2.33 \times 1\% \times \sqrt{5} \times 1</annotation></semantics></math> 亿</td>
+<td>约 521 万美元</td>
+</tr>
+<tr>
+<td>未清算的双边交易，平仓期 10 天</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.33</mn><mo>×</mo><mn>1</mn><mi>%</mi><mo>×</mo><msqrt><mn>10</mn></msqrt><mo>×</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2.33 \times 1\% \times \sqrt{10} \times 1</annotation></semantics></math> 亿</td>
+<td>约 737 万美元</td>
+</tr>
+<tr>
+<td>集中清算，波动率升至 2%</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.33</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>×</mo><msqrt><mn>5</mn></msqrt><mo>×</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">2.33 \times 2\% \times \sqrt{5} \times 1</annotation></semantics></math> 亿</td>
+<td>约 1042 万美元</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>平仓期从 5 天变为 10 天，保证金是原来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>1.41</mn></mrow><annotation encoding="application/x-tex">\sqrt{2} = 1.41</annotation></semantics></math> 倍。</li>
+<li>波动率翻倍，保证金翻倍。在危机中，会员要在几天内多拿出几百万美元的现金或高质量证券。所有会员同时面对这个要求时，大家一起抛售资产筹集现金，价格进一步下跌、波动率进一步上升。这就是顺周期性。</li>
+</ul>
+<p>缓解的办法包括：平时就把保证金定得保守一些，计算时纳入历史上的压力时期，限制保证金上调的速度。</p>
+<p>信用风险转化为流动性风险，这句话可以这样理解：没有保证金时，对手违约才有损失，是信用风险；有了每日保证金，对手违约的损失很小，但自己每天都可能被要求立即拿出大笔现金，拿不出来自己就成了违约方，这是流动性风险。</p>
+<h3 id="7-ccp-也会失败历史案例">7. CCP 也会失败：历史案例</h3>
+<p>CCP 失败很罕见，但发生过。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>CCP</th>
+<th>经过</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1974 年</td>
+<td>巴黎的一家商品清算所</td>
+<td>白糖期货价格暴跌，一家持有巨额头寸的会员无力追加保证金。此前价格波动加大时，清算所没有相应提高保证金</td>
+</tr>
+<tr>
+<td>1983 年</td>
+<td>吉隆坡商品清算所</td>
+<td>棕榈油期货出现逼仓，价格崩跌后多家经纪商违约</td>
+</tr>
+<tr>
+<td>1987 年</td>
+<td>香港期货保证公司</td>
+<td>10 月全球股灾，恒生指数期货的多头大面积违约，交易所停市数日，最后由政府和银行出资救助</td>
+</tr>
+</tbody>
+</table></div>
+<p>2018 年还有一次险情：北欧一家清算所的一名个人会员在电力期货的价差头寸上巨亏，损失超过他的保证金，吃掉了其他会员违约基金的相当一部分（一亿欧元左右）。</p>
+<p>共同的教训：</p>
+<ul>
+<li>保证金必须随波动率及时调整，不能因为怕得罪会员而拖延。</li>
+<li>要盯住单个会员的头寸集中度。头寸相对于市场容量过大时，按正常平仓期算出的保证金是不够的。</li>
+<li>违约基金和 CCP 自有资本的规模要经得起压力测试。</li>
+</ul>
+<h3 id="8-集中清算对整个金融体系的影响">8. 集中清算对整个金融体系的影响</h3>
+<p><strong>好的方面</strong></p>
+<ul>
+<li>机构之间的关联从一张密密麻麻的网，变成以 CCP 为中心的星形结构，简单、透明。</li>
+<li>一家机构违约的冲击由保证金和违约基金吸收，不容易引发连锁违约。</li>
+</ul>
+<p><strong>需要警惕的方面</strong></p>
+<ul>
+<li>系统性风险没有消失，而是集中到少数几家 CCP 身上。全球大部分利率互换在同一家 CCP 清算，它如果失败，后果比任何一家银行倒闭都严重。CCP 成了新的“大而不能倒”的机构。</li>
+<li>大型银行同时是多家 CCP 的会员。一家大银行违约，会同时冲击多家 CCP；一家 CCP 出事，也会通过损失共担同时冲击所有主要银行。</li>
+<li>整个体系对高质量抵押品的需求大幅增加，机构的流动性管理压力更大。</li>
+<li>损失共担意味着稳健的会员要为冒进的会员兜底，这与存款保险的道德风险是同一类问题。</li>
+</ul>
+<p>因此监管者对 CCP 提出了专门的要求：资本、保证金模型、违约基金规模、压力测试，以及万一失败时的恢复和处置计划。</p>
+<h3 id="9-客户的保证金放在哪里">9. 客户的保证金放在哪里</h3>
+<p>非会员通过清算会员清算时，保证金先交给会员，再由会员交给 CCP。客户最担心的是：清算会员倒闭时，自己的保证金和头寸怎么办。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>账户类型</th>
+<th>做法</th>
+<th>对客户的保护</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>综合账户（omnibus account）</td>
+<td>同一会员的多个客户的头寸和保证金合在一起</td>
+<td>较弱：一个客户违约造成的亏空可能由同一账户里的其他客户承担；成本低</td>
+</tr>
+<tr>
+<td>单独隔离账户（individually segregated account）</td>
+<td>每个客户的头寸和保证金单独记录、单独保管</td>
+<td>强：不受会员和其他客户违约的影响；成本高</td>
+</tr>
+</tbody>
+</table></div>
+<p>隔离做得好，可转移性才有保障：清算会员违约时，客户的头寸和保证金能整体搬到另一家会员名下，不必被强行平仓。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　多边净额</strong></p>
+<p>三家机构在某 CCP 清算。合约更替之前的双边市值为：乙欠甲 30，丙欠乙 25，甲欠丙 10。</p>
+<ul>
+<li>甲的净头寸：+30 − 10 = +20</li>
+<li>乙的净头寸：−30 + 25 = −5</li>
+<li>丙的净头寸：−25 + 10 = −15</li>
+<li>三者之和为零，CCP 的账面配平。甲对 CCP 的敞口为 20，小于原来对乙的 30。</li>
+</ul>
+<p><strong>例 2　违约瀑布</strong></p>
+<p>会员违约造成损失 1.2 亿美元。违约会员的初始保证金为 0.6 亿美元，违约基金份额为 0.15 亿美元；CCP 第一层自有资本为 0.05 亿美元；其余 8 家会员的违约基金共 1.6 亿美元，各家相等。</p>
+<ul>
+<li>前三层吸收：0.6 + 0.15 + 0.05 = 0.8 亿美元</li>
+<li>其余会员分担：1.2 − 0.8 = 0.4 亿美元，每家 0.05 亿美元，占各自份额（0.2 亿美元）的 25%</li>
+</ul>
+<p><strong>例 3　初始保证金</strong></p>
+<p>头寸价值 2 亿美元，日波动率 1.5%，平仓期 5 天，99% 置信水平：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.33</mn><mo>×</mo><mn>1.5</mn><mi>%</mi><mo>×</mo><msqrt><mn>5</mn></msqrt><mo>×</mo><mn>2</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 亿</mtext></mrow><mo>≈</mo><mn>1563</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万美元</mtext></mrow></mrow><annotation encoding="application/x-tex">2.33 \times 1.5\% \times \sqrt{5} \times 2 \text{ 亿} \approx 1563 \text{ 万美元}</annotation></semantics></math></p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>CCP 没有消除对手方风险，它把风险集中到自己身上，并把信用风险转化为流动性风险。“集中清算消除了系统性风险”是错的。</li>
+<li>违约瀑布的顺序：先违约方的初始保证金，再违约方的违约基金份额，然后是 CCP 的一部分自有资本，之后才是其他会员的违约基金。未违约会员的初始保证金不用来弥补他人的违约损失。</li>
+<li>合约更替之后，原交易双方之间不再有合约关系，各自只面对 CCP。</li>
+<li>CCP 在正常情况下账面配平，不承担市场风险；只有会员违约后、头寸处置完之前才承担。</li>
+<li>道德风险（会员不再监督对手）和逆向选择（会员把 CCP 定价偏低的风险送去清算）要分清。</li>
+<li>多边净额不一定降低总敞口：把一部分产品搬到 CCP，会破坏原来跨产品的双边净额。</li>
+<li>非会员不缴违约基金、不直接参与损失共担，但面临其清算会员违约的风险。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 关于合约更替，以下哪项正确？</p>
+<ul>
+<li>A. CCP 为原交易双方的合约提供担保，原合约继续有效</li>
+<li>B. 原合约被两份新合约取代，CCP 分别成为买方的卖方和卖方的买方</li>
+<li>C. 合约更替后 CCP 持有净多头头寸，承担市场风险</li>
+<li>D. 合约更替只在会员违约后发生</li>
+</ul>
+<p><strong>2.</strong> 三家机构之间的双边市值为：乙欠甲 40，丙欠乙 35，甲欠丙 15。全部交易经合约更替由 CCP 清算后，甲对 CCP 的敞口是：</p>
+<ul>
+<li>A. 15</li>
+<li>B. 25</li>
+<li>C. 40</li>
+<li>D. 55</li>
+</ul>
+<p><strong>3.</strong> 某 CCP 的一家会员违约，损失为 2.0 亿美元。违约会员的初始保证金为 1.1 亿美元，违约基金份额为 0.3 亿美元；CCP 第一层自有资本为 0.2 亿美元；其余 10 家会员的违约基金共 3.0 亿美元，各家相等。每家未违约会员承担的损失是：</p>
+<ul>
+<li>A. 0</li>
+<li>B. 0.04 亿美元</li>
+<li>C. 0.06 亿美元</li>
+<li>D. 0.20 亿美元</li>
+</ul>
+<p><strong>4.</strong> 在典型的违约瀑布中，以下资源被动用的先后顺序是：</p>
+<ul>
+<li>A. 违约会员的初始保证金 — 违约会员的违约基金份额 — CCP 的一部分自有资本 — 其他会员的违约基金</li>
+<li>B. 违约会员的初始保证金 — 其他会员的违约基金 — 违约会员的违约基金份额 — CCP 的自有资本</li>
+<li>C. CCP 的自有资本 — 违约会员的初始保证金 — 违约会员的违约基金份额 — 其他会员的违约基金</li>
+<li>D. 违约会员的初始保证金 — 其他会员的初始保证金 — 违约会员的违约基金份额 — 其他会员的违约基金</li>
+</ul>
+<p><strong>5.</strong> 关于场外衍生品集中清算的影响，以下哪项正确？</p>
+<ul>
+<li>A. 集中清算消除了对手方风险，因此消除了系统性风险</li>
+<li>B. 集中清算把对手方风险集中到 CCP，并在很大程度上把信用风险转化为流动性风险</li>
+<li>C. 集中清算后会员不再需要缴纳保证金</li>
+<li>D. 集中清算使市场透明度下降</li>
+</ul>
+<p><strong>6.</strong> 甲和乙之间有两笔交易并签有净额结算协议：利率互换对甲的价值为 +25，一笔定制的外汇期权对甲的价值为 −18。现在利率互换改由 CCP 清算（甲在 CCP 没有其他头寸），外汇期权仍为双边交易。甲的敞口从多少变为多少？</p>
+<ul>
+<li>A. 从 7 变为 7</li>
+<li>B. 从 7 变为 25</li>
+<li>C. 从 25 变为 7</li>
+<li>D. 从 43 变为 25</li>
+</ul>
+<p><strong>7.</strong> 某会员在 CCP 持有价值 2 亿美元的头寸，日波动率为 1.5%。CCP 按 99% 置信水平（分位数 2.33）、5 天平仓期计算初始保证金，结果最接近：</p>
+<ul>
+<li>A. 671 万美元</li>
+<li>B. 699 万美元</li>
+<li>C. 1563 万美元</li>
+<li>D. 3495 万美元</li>
+</ul>
+<p><strong>8.</strong> 会员比 CCP 更了解某些产品的风险，于是倾向于把 CCP 保证金定得偏低的交易送去清算，把定得偏高的留在双边市场。这属于：</p>
+<ul>
+<li>A. 道德风险</li>
+<li>B. 逆向选择</li>
+<li>C. 顺周期性</li>
+<li>D. 错向风险</li>
+</ul>
+<p><strong>9.</strong> 关于清算会员和非会员，以下哪项正确？</p>
+<ul>
+<li>A. 非会员必须向 CCP 的违约基金缴款</li>
+<li>B. 非会员通过清算会员清算，面临该清算会员违约的风险</li>
+<li>C. 清算会员不承担其他会员违约带来的损失</li>
+<li>D. 非会员直接与 CCP 签订合约并缴纳保证金</li>
+</ul>
+<p><strong>10.</strong> 以下哪种产品最适合由 CCP 集中清算？</p>
+<ul>
+<li>A. 条款高度定制、几乎没有二级市场的奇异期权</li>
+<li>B. 期限和条款标准、交易活跃的普通利率互换</li>
+<li>C. 只有一家交易商能够估值的结构化产品</li>
+<li>D. 双方约定不交换抵押品的长期定制远期</li>
+</ul>
+<p><strong>11.</strong> 市场剧烈波动时，CCP 提高初始保证金要求，会员被迫出售资产筹集现金，进一步压低价格。这一现象称为：</p>
+<ul>
+<li>A. 损失共担</li>
+<li>B. 市场割裂</li>
+<li>C. 顺周期性</li>
+<li>D. 合约更替</li>
+</ul>
+<p><strong>12.</strong> 以下哪项属于 CCP 面临的流动性风险？</p>
+<ul>
+<li>A. 保证金模型低估了某类产品的尾部风险</li>
+<li>B. 会员违约后，CCP 必须按时向盈利的会员支付变动保证金，而手中的抵押品无法立即变现</li>
+<li>C. 某法域的法院不承认 CCP 的净额结算安排</li>
+<li>D. 清算系统因故障停止运行</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> 合约更替是用两份新合约取代原合约，原双方之间不再有法律关系，所以 A 错。CCP 的账面是配平的，不持有净头寸，C 错。合约更替在交易进入清算时就发生，D 错。</p>
+<p><strong>2. B。</strong> 甲应收 40、应付 15，净头寸 +25。C 是双边清算下甲对乙的敞口；D 把两个数相加了。</p>
+<p><strong>3. B。</strong> 前三层吸收 1.1 + 0.3 + 0.2 = 1.6 亿美元，剩余 0.4 亿美元由 10 家会员分担，每家 0.04 亿美元。C 是漏掉了 CCP 自有资本这一层（0.6 / 10）。</p>
+<p><strong>4. A。</strong> 违约者先付，然后是 CCP 的一部分资本，再是其他会员的违约基金。D 错在未违约会员的初始保证金不用于弥补他人的损失。</p>
+<p><strong>5. B。</strong> 风险被集中和转化了，没有消失；CCP 自身成为系统重要性机构。C、D 与事实相反。</p>
+<p><strong>6. B。</strong> 原来双边净额下甲的敞口为 25 − 18 = 7。互换移到 CCP 后，甲对 CCP 的敞口为 25，而期权对甲的价值为负，甲在期权上没有敞口（乙对甲有 18 的敞口）。跨产品净额被拆散，甲的敞口从 7 升到 25。</p>
+<p><strong>7. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.33</mn><mo>×</mo><mn>1.5</mn><mi>%</mi><mo>×</mo><msqrt><mn>5</mn></msqrt><mo>×</mo><mn>2</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 亿</mtext></mrow><mo>=</mo><mn>1563</mn></mrow><annotation encoding="application/x-tex">2.33 \times 1.5\% \times \sqrt{5} \times 2 \text{ 亿} = 1563</annotation></semantics></math> 万美元。B 只算了 1 天；A 漏了 2.33；D 直接乘以 5，没有开平方。</p>
+<p><strong>8. B。</strong> 利用信息优势挑选交易送去清算是逆向选择。道德风险指的是会员因为面对 CCP 而不再监督交易对手。</p>
+<p><strong>9. B。</strong> 非会员不缴违约基金、不直接面对 CCP，A、D 错。清算会员通过违约基金承担损失共担，C 错。</p>
+<p><strong>10. B。</strong> 集中清算要求标准化、流动性好、估值不太复杂。其他三项都是不适合清算的特征。</p>
+<p><strong>11. C。</strong> 保证金要求在市场紧张时上升，放大了市场的波动，这是顺周期性。</p>
+<p><strong>12. B。</strong> 需要按时付款却无法及时取得现金，是流动性风险。A 是模型风险，C 是法律风险，D 是操作风险。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp05.html">上一章：FMP 5　交易所与场外市场</a><a class="next" href="fmp07.html">下一章：FMP 7　期货市场</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

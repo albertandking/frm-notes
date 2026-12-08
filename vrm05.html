@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 5　国家风险（Country Risk: Determinants, Measures, and Implications）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm05.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html" class="current" aria-current="page">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-5-国家风险country-risk-determinants-measures-and-implications">VRM 5　国家风险（Country Risk: Determinants, Measures, and Implications）</h1>
+<p>建议用时：2.5 小时（读讲义 90 分钟，做题 60 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>国家风险的四个来源：经济增长周期、政治风险、法律制度、经济结构，以及每个来源影响投资者的机制。</li>
+<li>综合国家风险评分的作用和局限。</li>
+<li>主权违约（sovereign default）的两种类型：外币债违约与本币债违约，各自发生的原因。</li>
+<li>主权违约对违约国的后果。</li>
+<li>影响主权违约风险的因素，主权评级的流程、本币评级与外币评级的区别。</li>
+<li>主权评级受到的批评。</li>
+<li>主权信用利差（sovereign default spread）和主权 CDS 利差的含义、计算、优缺点，与评级的比较。</li>
+</ol>
+<p>考试重点是概念辨析：民主与威权体制下政治风险的差别、外币债与本币债违约的原因、违约的后果、评级的缺陷、利差相对评级的优缺点。计算只有利差的简单加减和由利差反推违约概率。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-什么是国家风险">1. 什么是国家风险</h3>
+<p><strong>国家风险</strong>（country risk）是指在某个国家投资或经营时，由该国整体的经济、政治、法律环境带来的风险。它不针对某一家公司，而是这个国家里所有的借款人和投资项目共同承担的。</p>
+<p>同样一座工厂，建在政局稳定、法治健全的国家和建在政权频繁更迭的国家，现金流的不确定性完全不同。跨国银行放贷、基金配置海外资产、企业对外直接投资，都要先回答“这个国家本身有多大风险”。</p>
+<p>国家风险与<strong>主权风险</strong>（sovereign risk）不是一回事：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>国家风险</th>
+<th>主权风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>关注对象</td>
+<td>在该国的全部投资和经营活动</td>
+<td>该国政府作为借款人</td>
+</tr>
+<tr>
+<td>核心问题</td>
+<td>环境会不会损害投资回报</td>
+<td>政府会不会不偿还债务</td>
+</tr>
+<tr>
+<td>关系</td>
+<td>范围更宽</td>
+<td>是国家风险的一个组成部分</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-国家风险的四个来源">2. 国家风险的四个来源</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>来源</th>
+<th>核心含义</th>
+<th>风险较高的情形</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>经济增长周期</td>
+<td>国家处在成长早期还是成熟期</td>
+<td>早期成长阶段的经济体，对全球冲击更敏感</td>
+</tr>
+<tr>
+<td>政治风险</td>
+<td>政策的连续性、腐败、暴力、征收</td>
+<td>政策突变、腐败严重、冲突频发、可能国有化</td>
+</tr>
+<tr>
+<td>法律制度</td>
+<td>产权保护和合同执行</td>
+<td>产权保护弱，诉讼耗时长、结果不可预测</td>
+</tr>
+<tr>
+<td>经济结构</td>
+<td>经济对单一商品或行业的依赖</td>
+<td>出口和财政收入集中在一两种大宗商品上</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>政治风险</strong>又分四个方面：</p>
+<ul>
+<li><strong>政策的连续性</strong>。民主国家的政策随选举经常调整，但每次变化幅度有限、有迹可循，是<strong>连续的</strong>风险。威权国家的政策平时很稳定，一旦政权更迭，变化往往剧烈且难以预料，是<strong>不连续的</strong>风险。不连续的风险更难对冲和分散。</li>
+<li><strong>腐败</strong>（corruption）。企业为了拿许可、过审批而被迫支付的费用相当于一种隐性税收，而且金额不确定、没有法律保障。</li>
+<li><strong>暴力</strong>。战争、内乱、恐怖袭击既带来直接的财产损失，也推高保险和安保成本。</li>
+<li><strong>国有化与征收</strong>（nationalization / expropriation）。政府以低于公允价值的补偿甚至无偿收走外资企业的资产。自然资源行业最常见。</li>
+</ul>
+<h3 id="3-综合国家风险评分">3. 综合国家风险评分</h3>
+<p>一些机构把上述各方面打分汇总成一个综合分数，例如政治风险服务集团（PRS）的评分从政治、金融、经济三个维度打分，还有《欧洲货币》《经济学人》的评分和世界银行的治理指标。</p>
+<p>这些评分的局限：</p>
+<ul>
+<li>各家的方法和量表不同，彼此不能直接比较。</li>
+<li>评分面向的是政策制定者和宏观研究者，未必反映企业和投资者关心的风险。</li>
+<li>它们更适合排序，不适合当作风险的度量：80 分的国家比 40 分的国家安全，但不能说“安全一倍”。</li>
+</ul>
+<h3 id="4-主权违约的两种类型">4. 主权违约的两种类型</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>外币债违约</th>
+<th>本币债违约</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>债务计价</td>
+<td>美元、欧元等外国货币</td>
+<td>本国货币</td>
+</tr>
+<tr>
+<td>违约的直接原因</td>
+<td>政府拿不到足够的外汇，也印不出外币</td>
+<td>政府选择不还，而不是印钞偿还</td>
+</tr>
+<tr>
+<td>历史上的频率</td>
+<td>更常见</td>
+<td>较少，但并不罕见</td>
+</tr>
+<tr>
+<td>典型例子</td>
+<td>20 世纪 80 年代的拉美国家、2001 年阿根廷</td>
+<td>1998 年俄罗斯、1990 年巴西</td>
+</tr>
+</tbody>
+</table></div>
+<p>政府能印本国货币，所以外币债比本币债更容易违约。但本币债仍然会违约，原因有三：</p>
+<ol type="1">
+<li><strong>货币与黄金挂钩</strong>。金本位时代，政府发行货币受黄金储备约束，不能随意印钞。</li>
+<li><strong>使用共同货币</strong>。欧元区成员国没有独立的货币发行权，欧元债对它们来说相当于外币债。2012 年希腊的债务重组就是这种情况。</li>
+<li><strong>权衡通胀与违约的代价</strong>。靠印钞还债会引发高通胀和货币贬值，损害整个经济。当通胀的代价超过违约的代价时，政府会选择违约。</li>
+</ol>
+<h3 id="5-主权违约的后果">5. 主权违约的后果</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>后果</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>经济增长下降</td>
+<td>研究估计违约使实际 GDP 增速下降约 0.5～2 个百分点，影响集中在违约后的头一两年</td>
+</tr>
+<tr>
+<td>评级下调、融资成本上升</td>
+<td>违约后评级更低、借款利率更高，这种影响会随时间逐渐消退</td>
+</tr>
+<tr>
+<td>贸易报复</td>
+<td>债权国可能采取贸易限制，研究估计双边贸易额下降约 8%，影响可持续十多年</td>
+</tr>
+<tr>
+<td>银行体系变脆弱</td>
+<td>本国银行大量持有本国国债，违约后发生银行业危机的概率明显上升</td>
+</tr>
+<tr>
+<td>政局动荡</td>
+<td>违约后领导人下台、政府更迭的概率上升</td>
+</tr>
+</tbody>
+</table></div>
+<p>主权违约与公司违约的一个根本区别：债权人不能像清算公司那样接管一个国家的资产，法律追索手段非常有限。所以主权违约通常以债务重组收场：延长期限、降低票息、削减本金（haircut）。政府肯还债，主要是为了避免上表这些后果，而不是因为法律强制。</p>
+<h3 id="6-影响主权违约风险的因素">6. 影响主权违约风险的因素</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>因素</th>
+<th>影响方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>债务负担</td>
+<td>政府债务与 GDP 的比率越高，违约风险越大</td>
+</tr>
+<tr>
+<td>养老金和社会保障承诺</td>
+<td>这类隐性负债越重，可用于偿债的财力越少</td>
+</tr>
+<tr>
+<td>税收水平</td>
+<td>财政收入占 GDP 的比重越高，偿债能力越强</td>
+</tr>
+<tr>
+<td>收入的稳定性</td>
+<td>经济多元化的国家收入稳定；依赖单一商品的国家收入大起大落</td>
+</tr>
+<tr>
+<td>政治风险</td>
+<td>违约会让领导人付出政治代价；领导人受到的约束越少，越可能选择违约</td>
+</tr>
+<tr>
+<td>其他实体的隐性支持</td>
+<td>市场若相信有外部力量兜底（如货币联盟中的强国），会低估风险</td>
+</tr>
+</tbody>
+</table></div>
+<p>债务与 GDP 的比率不是唯一的标准。有的国家债务比率超过 200% 而从未违约，有的国家比率不到 50% 就违约了。差别在于债务的币种、持有人结构、收入的稳定性和制度的可信度。</p>
+<h3 id="7-主权评级">7. 主权评级</h3>
+<p>标普、穆迪、惠誉对各国政府评级，使用与公司评级相同的符号（AAA 到 D，BBB− 及以上为投资级）。</p>
+<ul>
+<li><strong>流程</strong>：分析师收集数据并与政府官员会谈，提出评级建议，由评级委员会投票决定；评级公布前，被评国家有机会提出异议并补充信息。</li>
+<li><strong>本币评级与外币评级</strong>：同一个国家有两个评级。本币评级通常<strong>不低于</strong>外币评级，因为政府能印本币、能对本国居民征税。</li>
+<li><strong>主权上限</strong>（sovereign ceiling）：一国企业的评级通常不超过该国的主权评级，因为政府陷入困境时可能实施外汇管制、提高税负，拖累所有企业。这不是硬性规定，偶有例外。</li>
+<li><strong>评级考虑的方面</strong>：政治与制度、经济结构与增长前景、财政状况、对外收支与外汇储备、货币政策的灵活性。</li>
+</ul>
+<p><strong>对主权评级的批评</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>批评</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>偏乐观</td>
+<td>评级整体偏高；评级机构的收入来自被评对象，存在利益冲突（主权评级中这一点比公司评级弱）</td>
+</tr>
+<tr>
+<td>羊群效应</td>
+<td>一家机构调整评级后，其他机构往往跟随，三家的评级并不独立</td>
+</tr>
+<tr>
+<td>反应太慢</td>
+<td>评级调整常常滞后于市场，危机爆发后才下调</td>
+</tr>
+<tr>
+<td>过度反应、恶性循环</td>
+<td>危机中一次下调好几档，推高融资成本，使违约更可能发生</td>
+</tr>
+<tr>
+<td>评级失败</td>
+<td>多次在危机前给出投资级评级</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="8-主权信用利差">8. 主权信用利差</h3>
+<p><strong>主权信用利差</strong>是一国政府发行的美元（或其他硬通货）债券的收益率与同期限美国国债（或其他无风险债券）收益率之差：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">主权信用利差</mtext><mo>=</mo><msub><mi>y</mi><mtext mathvariant="normal">该国美元债</mtext></msub><mo>−</mo><msub><mi>y</mi><mtext mathvariant="normal">美国国债</mtext></msub></mrow><annotation encoding="application/x-tex">\text{主权信用利差} = y_{\text{该国美元债}} - y_{\text{美国国债}}</annotation></semantics></math></p>
+<p>两只债券都以美元计价，差别只在发行人的信用，所以利差衡量的是市场对违约风险的定价。必须用<strong>同一币种</strong>的债券比较：用本币债的收益率减美国国债收益率，差额里混入了预期通胀和汇率变动。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>主权评级</th>
+<th>主权信用利差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源</td>
+<td>评级机构的判断</td>
+<td>债券市场的交易价格</td>
+</tr>
+<tr>
+<td>更新频率</td>
+<td>低，几个月到几年调整一次</td>
+<td>实时</td>
+</tr>
+<tr>
+<td>精细程度</td>
+<td>20 多个档次，同档国家不再区分</td>
+<td>连续数值，同评级国家的利差也不同</td>
+</tr>
+<tr>
+<td>稳定性</td>
+<td>稳定</td>
+<td>波动大，会受市场情绪和流动性影响</td>
+</tr>
+<tr>
+<td>覆盖面</td>
+<td>广，多数国家都有评级</td>
+<td>只有发行了美元（硬通货）债券的国家才有</td>
+</tr>
+<tr>
+<td>对变化的反应</td>
+<td>滞后</td>
+<td>通常领先于评级调整</td>
+</tr>
+</tbody>
+</table></div>
+<p>两者高度相关：评级越低，利差越大。利差的优势是及时和精细，代价是噪声多。</p>
+<h3 id="9-主权-cds-利差">9. 主权 CDS 利差</h3>
+<p><strong>信用违约互换</strong>（credit default swap，CDS）的买方定期向卖方支付费用，换取主权违约时的赔付。年费率就是 CDS 利差，以基点报价。它是另一个由市场给出的违约风险度量。</p>
+<ul>
+<li>优点：实时更新；不要求该国有流动性好的美元债券；可以直接与其他国家比较。</li>
+<li>缺点：CDS 卖方自己可能违约（对手方风险）；部分国家的合约交易清淡，报价不可靠；危机时各国利差一起飙升，反映的是市场恐慌而不只是各国自身的风险。</li>
+</ul>
+<p>由利差粗略反推违约概率：若违约时的回收率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">RR</annotation></semantics></math>，每年的违约概率（风险率）约为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>≈</mo><mfrac><mi>s</mi><mrow><mn>1</mn><mo>−</mo><mi>R</mi><mi>R</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\lambda \approx \frac{s}{1 - RR}</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> 为利差。道理是：投资者每年多拿的利差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>，要正好补偿每年的预期损失 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>R</mi><mi>R</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\lambda \times (1 - RR)</annotation></semantics></math>。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么风险管理要单独研究国家风险">1. 为什么风险管理要单独研究国家风险</h3>
+<p>对一家公司放贷，可以分析它的财务报表。但公司所在的国家出了问题，再好的报表也没有用：</p>
+<ul>
+<li>政府实施外汇管制，公司有钱也换不成美元还给外国银行。这叫转移风险（transfer risk）。</li>
+<li>本币大幅贬值，公司的美元债务按本币计算翻了一倍，原本健康的公司也被拖垮。</li>
+<li>政府违约后银行体系瘫痪，公司借不到周转资金。</li>
+</ul>
+<p>所以国际银行除了给每个借款人设限额，还要给每个国家设<strong>国家限额</strong>（country limit）：对一国所有借款人的敞口合计不得超过某个数额。国家风险的分析结果直接决定这个限额的大小，也决定在该国的贷款要多收多少利差。</p>
+<p>国家风险的另一个特点是难以分散。一国之内的各笔贷款同时受到国家层面冲击的影响，相关性很高；危机又常在国与国之间传染，1997 年从泰国开始的货币危机几个月内波及印尼、韩国、马来西亚，1998 年俄罗斯违约后新兴市场的利差普遍飙升。</p>
+<h3 id="2-经济增长周期为什么成长早期的国家风险更高">2. 经济增长周期：为什么成长早期的国家风险更高</h3>
+<p>可以把国家比作公司。初创公司增长快，但收入基础窄、抗冲击能力弱；成熟公司增长慢，但稳定。</p>
+<p>处在成长早期的经济体同样如此：</p>
+<ul>
+<li>国内市场小，增长依赖出口和外来资本，全球需求一降或资本一撤，冲击被放大。</li>
+<li>金融体系浅，企业和政府更多借外币债，货币贬值时偿债负担陡增。</li>
+<li>制度和政策工具不成熟，应对冲击的手段少。</li>
+</ul>
+<p>全球衰退时，成熟经济体的产出下降幅度有限，新兴经济体的波动通常更大。所以即使两个国家的治理水平相同，处在成长早期的那个对全球经济周期的敏感度更高，投资者要求的风险补偿也更高。</p>
+<h3 id="3-政治风险连续与不连续">3. 政治风险：连续与不连续</h3>
+<p>比较两个国家：</p>
+<ul>
+<li>甲国每四年大选，税率、监管政策随执政党更替小幅调整。企业每年都面对一些政策变化，但能预期、能逐步适应。</li>
+<li>乙国由同一个政府执政三十年，政策一贯。某一年政权突然更迭，新政府宣布将外资矿山收归国有。</li>
+</ul>
+<p>甲国的风险像每天都有的小幅价格波动，乙国的风险像平时没有波动、偶尔发生一次的跳跃。平均来看两者的风险大小未必有高下，但性质不同：</p>
+<ul>
+<li>连续的风险可以用历史数据度量，可以逐步调整头寸。</li>
+<li>不连续的风险在平静时期的数据里看不到，发生时又来不及反应。VRM 8 讲压力测试时会看到，这类风险正是 VaR 等统计方法的盲区。</li>
+</ul>
+<p>所以不能因为威权国家多年政策稳定就认定它政治风险低。</p>
+<p><strong>腐败的机制</strong>。假设一个项目的税前利润为 100，法定税率 25%，税后利润 75。如果还要拿出相当于利润 15% 的钱去打点各个环节，实际留下的只有 60，相当于税率变成了 40%。而且这 15% 得不到任何法律保障，换一批官员可能要再付一次。腐败既降低了预期回报，又增加了回报的不确定性。</p>
+<h3 id="4-法律制度与经济结构">4. 法律制度与经济结构</h3>
+<p><strong>法律制度</strong>的关键是两点：产权是否受保护，合同纠纷能否及时、公正地解决。后者常被忽视：一个国家的法律条文可能很完善，但如果一场商业诉讼要拖上很多年，法律保护就名存实亡。对贷款人来说，这直接决定了违约后能收回多少（违约损失率见 VRM 6）：抵押品能否顺利处置，决定回收率是 70% 还是 20%。</p>
+<p><strong>经济结构</strong>的关键是集中度。假设某国 80% 的出口收入和 60% 的财政收入来自石油。油价从每桶 100 美元跌到 50 美元：</p>
+<ul>
+<li>出口收入减少约四成（80% × 50%），外汇储备迅速消耗，货币面临贬值压力。</li>
+<li>财政收入减少约三成（60% × 50%），政府要么削减支出，要么增发债务。</li>
+<li>整个经济同时收缩，没有其他行业可以缓冲。</li>
+</ul>
+<p>这样的国家可以通过发展其他产业来降低风险，但多元化意味着把资源从最有比较优势的行业移走，短期内要牺牲增长。这是降低集中度的代价，也是许多资源国迟迟没有摆脱依赖的原因。</p>
+<h3 id="5-外币债为什么容易违约一个数字例子">5. 外币债为什么容易违约：一个数字例子</h3>
+<p>某国政府有 100 亿美元的外币债务，年利率 6%，每年付息 6 亿美元。当前汇率为 1 美元兑 10 单位本币，每年利息折合本币 60 亿。政府年财政收入为本币 1,000 亿，利息占 6%。</p>
+<p>现在该国货币贬值一半，汇率变成 1 美元兑 20 单位本币：</p>
+<ul>
+<li>利息仍是 6 亿美元，但折合本币变成 120 亿，占财政收入的 12%。</li>
+<li>债务本金折合本币从 1,000 亿变成 2,000 亿。</li>
+<li>政府的税收是本币，印出来的也是本币，印得越多货币越贬值，换到的美元反而越少。</li>
+</ul>
+<p>货币贬值往往正是在经济困难、资本外逃时发生的，这时财政收入也在下降。债务负担上升和偿债能力下降同时出现，这就是外币债违约的典型路径。许多发展中国家在国际市场上难以用本币借到长期债务，只能借外币，这使它们格外容易陷入这种局面。</p>
+<p><strong>历史案例</strong>。1982 年 8 月，墨西哥宣布无力偿还外债。此前十年，拉美各国大量借入美元浮动利率贷款；20 世纪 80 年代初美国大幅加息，美元走强，大宗商品价格下跌，这些国家的偿债成本激增而出口收入萎缩。墨西哥之后，巴西、阿根廷等十多个国家相继重组债务，拉美经历了“失去的十年”。2001 年底，阿根廷在货币与美元挂钩的制度下陷入多年衰退后宣布对近千亿美元外债违约，是当时规模最大的主权违约。</p>
+<h3 id="6-本币债为什么也会违约印钞的代价">6. 本币债为什么也会违约：印钞的代价</h3>
+<p>政府欠本币债务 100，可以印 100 的钞票还掉。但货币供应增加会推高物价。假设因此物价上涨 20%：</p>
+<ul>
+<li>债权人名义上收回了 100，实际购买力只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mi>/</mi><mn>1.2</mn><mo>=</mo><mn>83.3</mn></mrow><annotation encoding="application/x-tex">100/1.2 = 83.3</annotation></semantics></math>，相当于损失了 16.7%。</li>
+<li>全国所有持有本币、领固定工资和养老金的人都承受同样的购买力损失。</li>
+<li>通胀预期一旦形成，之后政府再借钱要付出高得多的利率，货币对外贬值，进口品涨价。</li>
+</ul>
+<p>印钞实质上是用通胀向全体国民征税来还债。违约则是让债权人直接承担损失。两种做法都有代价，政府会比较：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>印钞偿还</th>
+<th>直接违约</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>谁承担损失</td>
+<td>所有持有本币资产的人</td>
+<td>国债持有人</td>
+</tr>
+<tr>
+<td>对物价和汇率</td>
+<td>高通胀、贬值</td>
+<td>冲击相对较小</td>
+</tr>
+<tr>
+<td>对声誉</td>
+<td>名义上没有违约，但货币信用受损</td>
+<td>评级下调，融资受限</td>
+</tr>
+</tbody>
+</table></div>
+<p>当债务的大部分由外国投资者持有，而通胀会重创本国居民时，违约反而可能是政治上更容易的选择。</p>
+<p><strong>历史案例</strong>。1998 年 8 月，俄罗斯宣布重组以卢布计价的短期国债，同时让卢布贬值。这次违约让市场震惊，因为人们普遍认为政府不会在自己能印的货币上违约。大量持有俄罗斯国债并做了相关套利交易的对冲基金损失惨重，间接引发了长期资本管理公司（LTCM）的危机。2012 年，希腊进行了当时史上规模最大的主权债务重组，私人债权人持有的债券面值被削减一半以上。希腊的债务以欧元计价，但希腊不能自行发行欧元，处境与欠外币债的国家相同。</p>
+<h3 id="7-债务是否可持续一个简单的算术">7. 债务是否可持续：一个简单的算术</h3>
+<p>判断债务负担时，除了看债务与 GDP 的比率，还要看这个比率会往哪个方向走。设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> 为债务与 GDP 的比率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 为债务的平均利率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math> 为名义 GDP 增长率。如果政府的基本收支（不含利息）正好平衡，一年后：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>1</mn></msub><mo>=</mo><msub><mi>d</mi><mn>0</mn></msub><mo>×</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mi>r</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>g</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">d_1 = d_0 \times \frac{1 + r}{1 + g}</annotation></semantics></math></p>
+<p>利率高于增长率时，比率会自动上升。要让比率保持不变，每年需要的基本盈余（占 GDP 的比例）为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">所需基本盈余</mtext><mo>=</mo><msub><mi>d</mi><mn>0</mn></msub><mo>×</mo><mfrac><mrow><mi>r</mi><mo>−</mo><mi>g</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>g</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{所需基本盈余} = d_0 \times \frac{r - g}{1 + g}</annotation></semantics></math></p>
+<p><strong>算例</strong>。两个国家的名义增长率都是 2%。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>债务/GDP</th>
+<th>平均利率</th>
+<th>稳定债务比率所需的基本盈余</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>甲国</td>
+<td>60%</td>
+<td>3%</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.60</mn><mo>×</mo><mn>0.01</mn><mi>/</mi><mn>1.02</mn><mo>=</mo><mn>0.59</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.60 \times 0.01/1.02 = 0.59\%</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>乙国</td>
+<td>100%</td>
+<td>7%</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.00</mn><mo>×</mo><mn>0.05</mn><mi>/</mi><mn>1.02</mn><mo>=</mo><mn>4.90</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.00 \times 0.05/1.02 = 4.90\%</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>乙国每年要从财政中挤出相当于 GDP 4.9% 的盈余，仅仅是为了不让债务比率继续上升。如果做不到，一年后比率变成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.00</mn><mo>×</mo><mn>1.07</mn><mi>/</mi><mn>1.02</mn><mo>=</mo><mn>104.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.00 \times 1.07/1.02 = 104.9\%</annotation></semantics></math>。</p>
+<p>这里有一个自我强化的机制：市场担心违约，要求更高的利率；利率升高，债务更难维持，违约的可能性真的上升；市场更加担心。评级下调会加速这个循环，这正是评级“过度反应”受到批评的原因。</p>
+<p>再看利息对财政的挤压。某国债务为 GDP 的 80%，财政收入为 GDP 的 20%：</p>
+<ul>
+<li>平均利率 5% 时，利息支出为 GDP 的 4%，占财政收入的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>%</mi><mi>/</mi><mn>20</mn><mi>%</mi><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">4\%/20\% = 20\%</annotation></semantics></math>。</li>
+<li>平均利率升到 10% 时，利息支出为 GDP 的 8%，占财政收入的 40%。</li>
+</ul>
+<p>同样的债务规模，税收能力不同，偿债压力差别很大。这就是“税收水平”被列为违约风险因素的原因。</p>
+<h3 id="8-违约后果的机制">8. 违约后果的机制</h3>
+<p>五种后果并不是孤立的，它们相互传导：</p>
+<ol type="1">
+<li>政府违约，国债价格暴跌。</li>
+<li>本国银行持有大量国债，资产缩水，资本不足，储户挤兑。银行业危机出现。</li>
+<li>银行收缩信贷，企业借不到钱，投资和消费下降。经济衰退。</li>
+<li>评级下调，企业受主权上限牵连，海外融资成本上升甚至中断。</li>
+<li>债权国限制贸易信贷和贸易往来，出口受阻。</li>
+<li>失业和通胀上升，民众不满，政府下台。</li>
+</ol>
+<p>贸易报复的量级可以估算：若违约国与主要债权国之间每年的双边贸易额为 500 亿美元，下降 8% 就是每年损失 40 亿美元的贸易，并持续多年。</p>
+<p>需要注意量级的表述。研究发现违约对融资成本的影响会随时间消退，资本市场的“记性”并不长，违约国往往几年后就能重新借到钱。这也解释了为什么历史上有些国家反复违约。</p>
+<h3 id="9-由利差反推违约概率的算例">9. 由利差反推违约概率的算例</h3>
+<p>某新兴市场国家的 10 年期美元债收益率为 6.5%，同期限美国国债收益率为 4.0%。</p>
+<p><strong>第一步，利差</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.5</mn><mi>%</mi><mo>−</mo><mn>4.0</mn><mi>%</mi><mo>=</mo><mn>2.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6.5\% - 4.0\% = 2.5\%</annotation></semantics></math>，即 250 个基点。</p>
+<p><strong>第二步，隐含的年违约概率</strong>。假设违约时回收率为 40%，损失率为 60%：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>≈</mo><mfrac><mn>0.025</mn><mn>0.60</mn></mfrac><mo>=</mo><mn>4.17</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\lambda \approx \frac{0.025}{0.60} = 4.17\%</annotation></semantics></math></p>
+<p><strong>换一个国家</strong>。某国 5 年期主权 CDS 利差为 300 个基点，回收率假设 40%：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>≈</mo><mfrac><mn>0.03</mn><mn>0.60</mn></mfrac><mo>=</mo><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\lambda \approx \frac{0.03}{0.60} = 5\%</annotation></semantics></math></p>
+<p>5 年内的累积违约概率（风险率恒定时，用数量分析中指数分布的结论）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn><mo>×</mo><mn>5</mn></mrow></msup><mo>=</mo><mn>22.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - e^{-0.05 \times 5} = 22.1\%</annotation></semantics></math></p>
+<p>这样算出的是<strong>风险中性</strong>违约概率，它包含了投资者对承担风险所要求的补偿，通常高于历史上实际观察到的违约频率。把它直接当作“真实的违约可能性”会高估风险。</p>
+<p>反过来，如果估计某国每年的违约概率为 2%，损失率为 60%，仅补偿预期损失所需的利差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>%</mi><mo>×</mo><mn>60</mn><mi>%</mi><mo>=</mo><mn>1.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2\% \times 60\% = 1.2\%</annotation></semantics></math>。市场利差若明显高于这个数，高出的部分就是风险溢价和流动性溢价。</p>
+<h3 id="10-评级为什么总是慢半拍">10. 评级为什么总是慢半拍</h3>
+<p>评级机构追求评级的稳定：评级频繁上下调整会让使用者无所适从，许多投资规则又直接与评级挂钩（例如只能持有投资级债券）。所以评级机构倾向于等到趋势明确后才行动。这带来两个问题：</p>
+<ul>
+<li><strong>滞后</strong>。1997 年亚洲金融危机前，泰国、韩国等国都是投资级评级；危机爆发后的几个月内，评级被连降多档。评级没有起到预警作用。</li>
+<li><strong>顺周期</strong>。评级一旦跌破投资级，按规定只能持有投资级债券的机构被迫抛售，价格进一步下跌，政府的融资成本上升，财政状况恶化，又招致进一步下调。</li>
+</ul>
+<p>市场利差的问题正相反：反应快，但经常反应过度。2011 年 8 月标普把美国的评级从 AAA 下调到 AA+，美国国债的收益率不升反降，说明市场并不总是认同评级机构的判断。</p>
+<p>实务中三种度量一起用：评级提供稳定的、覆盖面广的基准；利差和 CDS 提供及时的市场信号；两者明显背离时，是需要深入分析的提示。</p>
+<h3 id="11-与其他章节的联系">11. 与其他章节的联系</h3>
+<ul>
+<li><strong>VRM 4（评级）</strong>：主权评级使用与公司评级相同的符号体系，对评级的批评也有相通之处。</li>
+<li><strong>VRM 6（信用风险度量）</strong>：国家风险是贷款组合中违约相关性的重要来源，同一国家的借款人共同受一个因子影响。</li>
+<li><strong>VRM 8（压力测试）</strong>：主权违约、货币危机是常用的压力情景。</li>
+<li><strong>FMP（外汇）</strong>：货币贬值是外币债务违约的导火索，利率平价解释了高风险国家的利率为什么高。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　主权信用利差</strong></p>
+<p>某国政府发行的 5 年期美元债券收益率为 8.2%，5 年期本币债券收益率为 11.5%，5 年期美国国债收益率为 4.2%。求该国的主权信用利差。</p>
+<p>用同一币种的债券比较：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8.2</mn><mi>%</mi><mo>−</mo><mn>4.2</mn><mi>%</mi><mo>=</mo><mn>4.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">8.2\% - 4.2\% = 4.0\%</annotation></semantics></math></p>
+<p>本币债收益率与美国国债收益率之差 7.3% 不是信用利差，其中包含了两种货币的预期通胀差和汇率风险。</p>
+<p><strong>例 2　由 CDS 利差估计违约概率</strong></p>
+<p>某国 3 年期主权 CDS 利差为 450 个基点，假设回收率为 25%。估计年违约概率和 3 年累积违约概率。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>≈</mo><mfrac><mn>0.045</mn><mrow><mn>1</mn><mo>−</mo><mn>0.25</mn></mrow></mfrac><mo>=</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\lambda \approx \frac{0.045}{1 - 0.25} = 6\%</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.06</mn><mo>×</mo><mn>3</mn></mrow></msup><mo>=</mo><mn>16.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - e^{-0.06 \times 3} = 16.5\%</annotation></semantics></math></p>
+<p>如果按“每年 6%、各年独立”离散计算，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>0.94</mn><mn>3</mn></msup><mo>=</mo><mn>16.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - 0.94^3 = 16.9\%</annotation></semantics></math>，结果相近。</p>
+<p><strong>例 3　判断违约类型和原因</strong></p>
+<p>某国是一个货币联盟的成员，政府债务全部以联盟的共同货币计价。该国财政恶化，最终对债务进行了重组。</p>
+<p>债务名义上以该国使用的货币计价，但该国没有货币发行权，无法通过印钞偿债。这属于“使用共同货币”导致的违约，性质上与外币债违约相同。如果该国拥有独立货币，它还有印钞这条路，但要承受通胀的代价。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>威权国家的政治风险不是“更低”，而是“不连续”：平时稳定，一旦变化就很剧烈。民主国家是连续的小幅变化。</li>
+<li>本币债也会违约。三个原因：货币与黄金挂钩、使用共同货币、通胀的代价高于违约的代价。</li>
+<li>本币评级通常<strong>不低于</strong>外币评级，不要记反。</li>
+<li>计算主权信用利差必须用同币种的债券，不能用本币债收益率减美国国债收益率。</li>
+<li>评级的缺点是反应<strong>慢</strong>，利差的缺点是波动<strong>大</strong>。把“波动大、噪声多”归到评级头上是常见的干扰项。</li>
+<li>由利差反推违约概率要<strong>除以</strong>损失率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>R</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">1 - RR</annotation></semantics></math>，不是乘以，也不是除以回收率。</li>
+<li>综合风险评分适合排序，分数之间的比例没有意义。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 关于经济增长周期与国家风险，以下哪项正确？</p>
+<ul>
+<li>A. 成熟经济体增长慢，所以国家风险高于处在成长早期的经济体</li>
+<li>B. 处在成长早期的经济体对全球经济冲击更敏感，国家风险通常更高</li>
+<li>C. 国家风险只取决于政治制度，与经济发展阶段无关</li>
+<li>D. 全球衰退时，新兴经济体的产出波动通常小于成熟经济体</li>
+</ul>
+<p><strong>2.</strong> 比较民主国家与威权国家的政治风险，以下哪项最准确？</p>
+<ul>
+<li>A. 威权国家政策稳定，因此政治风险总是更低</li>
+<li>B. 民主国家的政策风险是不连续的，威权国家的政策风险是连续的</li>
+<li>C. 两类国家的政治风险性质相同，只是大小不同</li>
+<li>D. 民主国家的政策变化频繁但幅度有限，威权国家平时稳定但变化一旦发生往往剧烈</li>
+</ul>
+<p><strong>3.</strong> 某国政府发行的 10 年期美元债券收益率为 7.2%，10 年期本币债券收益率为 9.5%，10 年期美国国债收益率为 4.1%。该国的主权信用利差是：</p>
+<ul>
+<li>A. 3.1%</li>
+<li>B. 5.4%</li>
+<li>C. 2.3%</li>
+<li>D. 7.2%</li>
+</ul>
+<p><strong>4.</strong> 某国 5 年期主权 CDS 利差为 450 个基点，假设违约时的回收率为 25%。隐含的年违约概率最接近：</p>
+<ul>
+<li>A. 3.4%</li>
+<li>B. 4.5%</li>
+<li>C. 6.0%</li>
+<li>D. 18.0%</li>
+</ul>
+<p><strong>5.</strong> 关于外币债违约与本币债违约，以下哪项正确？</p>
+<ul>
+<li>A. 政府可以印钞，所以本币债从未发生过违约</li>
+<li>B. 外币债违约更常见，因为政府无法发行外国货币来偿债</li>
+<li>C. 本币债违约比外币债违约更常见</li>
+<li>D. 使用共同货币的国家可以通过印钞避免违约</li>
+</ul>
+<p><strong>6.</strong> 某国的违约风险率恒定为每年 6%。该国在 3 年内违约的累积概率最接近：</p>
+<ul>
+<li>A. 16.5%</li>
+<li>B. 18.0%</li>
+<li>C. 6.0%</li>
+<li>D. 83.5%</li>
+</ul>
+<p><strong>7.</strong> 以下哪项<strong>不是</strong>对主权评级的常见批评？</p>
+<ul>
+<li>A. 评级机构之间存在羊群效应，评级并不独立</li>
+<li>B. 评级调整滞后于市场，危机爆发后才下调</li>
+<li>C. 危机中下调幅度过大，可能形成恶性循环</li>
+<li>D. 评级变动过于频繁，波动比债券市场的利差还大</li>
+</ul>
+<p><strong>8.</strong> 以下哪项最不可能是主权违约的后果？</p>
+<ul>
+<li>A. 违约后的一两年内实际 GDP 增速下降</li>
+<li>B. 本国发生银行业危机的概率上升</li>
+<li>C. 与债权国的双边贸易额上升</li>
+<li>D. 领导人下台的概率上升</li>
+</ul>
+<p><strong>9.</strong> 与主权评级相比，主权信用利差的特点是：</p>
+<ul>
+<li>A. 随市场实时变动，通常领先于评级调整，但波动更大</li>
+<li>B. 更稳定，但对新信息的反应更慢</li>
+<li>C. 覆盖的国家更多，没有发行美元债券的国家也有利差</li>
+<li>D. 只能把国家分成二十多个档次，同档之内无法区分</li>
+</ul>
+<p><strong>10.</strong> 某国政府债务为 GDP 的 120%，债务的平均利率为 5%，财政收入为 GDP 的 25%。利息支出占财政收入的比例是：</p>
+<ul>
+<li>A. 6.0%</li>
+<li>B. 20.8%</li>
+<li>C. 30.0%</li>
+<li>D. 24.0%</li>
+</ul>
+<p><strong>11.</strong> 一国政府对以本国所使用的货币计价的债务违约。以下哪种情形<strong>最不能</strong>解释这一选择？</p>
+<ul>
+<li>A. 该国货币与黄金挂钩，货币发行受黄金储备约束</li>
+<li>B. 该国是货币联盟的成员，没有独立的货币发行权</li>
+<li>C. 该国拥有独立的浮动汇率货币，且通胀对本国经济的代价很小</li>
+<li>D. 该国政府判断靠印钞偿债引发的通胀代价高于违约的代价</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> 成长早期的经济体市场小、依赖外部需求和外来资本、制度和政策工具不成熟，全球冲击对它们的影响被放大。A 把增长慢等同于风险高，方向反了。D 与事实相反：全球衰退时新兴经济体的波动通常更大。</p>
+<p><strong>2. D。</strong> 民主国家是连续的风险，变化频繁但幅度有限；威权国家是不连续的风险，变化少但剧烈、难以预测。B 把两者说反了。A 是最常见的误解：平时稳定不等于风险低。</p>
+<p><strong>3. A。</strong> 用同币种的债券：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7.2</mn><mi>%</mi><mo>−</mo><mn>4.1</mn><mi>%</mi><mo>=</mo><mn>3.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">7.2\% - 4.1\% = 3.1\%</annotation></semantics></math>。B 用了本币债收益率减美国国债收益率，混入了通胀和汇率因素；C 是本币债与美元债的收益率之差，反映的是货币因素而不是信用。</p>
+<p><strong>4. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>≈</mo><mn>0.045</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.25</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>6.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\lambda \approx 0.045/(1 - 0.25) = 6.0\%</annotation></semantics></math>。A 是乘以损失率（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.5</mn><mi>%</mi><mo>×</mo><mn>0.75</mn></mrow><annotation encoding="application/x-tex">4.5\% \times 0.75</annotation></semantics></math>）；B 没有考虑回收率，相当于假设违约后全部损失；D 是除以回收率而不是损失率。</p>
+<p><strong>5. B。</strong> 政府能印本币但印不出外币，外币债违约更常见。A 错：1998 年俄罗斯、1990 年巴西都对本币债违约。D 错：使用共同货币的国家恰恰没有印钞权。</p>
+<p><strong>6. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.06</mn><mo>×</mo><mn>3</mn></mrow></msup><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.8353</mn><mo>=</mo><mn>16.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - e^{-0.06 \times 3} = 1 - 0.8353 = 16.5\%</annotation></semantics></math>。B 是简单的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">3 \times 6\%</annotation></semantics></math>，忽略了只有存活到下一年才可能在下一年违约；D 是 3 年的存活概率。</p>
+<p><strong>7. D。</strong> 评级受批评的是变动太少、反应太慢，而不是变动频繁。波动大、噪声多是市场利差的缺点。A、B、C 都是对评级的常见批评。</p>
+<p><strong>8. C。</strong> 违约后债权国可能采取贸易报复，双边贸易额是下降而不是上升，研究估计降幅约 8% 且持续多年。A、B、D 都是有实证支持的后果。</p>
+<p><strong>9. A。</strong> 利差由市场交易决定，实时变动，往往先于评级调整，但也受情绪和流动性影响而波动大。B 描述的是评级。C 错：只有发行了美元（硬通货）债券的国家才能算利差，覆盖面反而比评级窄。D 描述的也是评级。</p>
+<p><strong>10. D。</strong> 利息支出为 GDP 的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>120</mn><mi>%</mi><mo>×</mo><mn>5</mn><mi>%</mi><mo>=</mo><mn>6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">120\% \times 5\% = 6\%</annotation></semantics></math>，占财政收入的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>%</mi><mi>/</mi><mn>25</mn><mi>%</mi><mo>=</mo><mn>24</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6\%/25\% = 24\%</annotation></semantics></math>。A 是利息占 GDP 的比例，没有再除以财政收入；C 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>120</mn><mi>%</mi><mo>×</mo><mn>25</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">120\% \times 25\%</annotation></semantics></math>，把两个比率直接相乘，没有意义。</p>
+<p><strong>11. C。</strong> 有独立货币、通胀代价又很小的国家，印钞偿债几乎没有成本，最没有理由选择违约。A、B 是政府无法印钞的两种情形；D 是能印钞但不愿印的情形。这三种正是本币债违约的三个原因。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm04.html">上一章：VRM 4　外部与内部信用评级</a><a class="next" href="vrm06.html">下一章：VRM 6　信用风险的度量</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 7　线性回归（Linear Regression）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa07.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html" class="current" aria-current="page">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-7-线性回归linear-regression">QA 7　线性回归（Linear Regression）</h1>
+<p>建议用时：3.5 小时（读讲义 120 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>理解一元线性回归模型的组成，以及“线性”指的是什么。</li>
+<li>用普通最小二乘法（OLS）计算斜率和截距。</li>
+<li>掌握 OLS 的假设。</li>
+<li>解释 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>。</li>
+<li>对回归系数做 t 检验，构造置信区间。</li>
+<li>理解虚拟变量（dummy variable）。</li>
+</ol>
+<p>考试重点是斜率的计算（协方差除以方差）、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 与相关系数的关系、系数的 t 检验。金融里的贝塔和最优套期保值比率都是回归斜率。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：这一章只做一件事，用一条直线概括两个变量之间的平均关系，再判断这条线靠不靠得住。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>这条线怎么写</td>
+<td>模型（第 1 节）</td>
+</tr>
+<tr>
+<td>怎样从数据里找出这条线</td>
+<td>OLS 估计（第 2 节）</td>
+</tr>
+<tr>
+<td>什么条件下找出的线可信</td>
+<td>OLS 的假设（第 3 节）</td>
+</tr>
+<tr>
+<td>这条线解释了多少波动</td>
+<td>拟合优度（第 4 节）</td>
+</tr>
+<tr>
+<td>斜率会不会只是偶然</td>
+<td>系数的检验（第 5 节）</td>
+</tr>
+<tr>
+<td>解释变量只有“是”和“否”怎么办</td>
+<td>虚拟变量（第 6 节）</td>
+</tr>
+</tbody>
+</table></div>
+<p>第 7 节是这条线在金融里最常见的两个用法。</p>
+<h3 id="1-模型">1. 模型</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>i</mi></msub><mo>=</mo><mi>α</mi><mo>+</mo><mi>β</mi><msub><mi>X</mi><mi>i</mi></msub><mo>+</mo><msub><mi>ε</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">Y_i = \alpha + \beta X_i + \varepsilon_i</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>符号</th>
+<th>名称</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math></td>
+<td>被解释变量（dependent variable）</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math></td>
+<td>解释变量（explanatory variable）</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math></td>
+<td>截距（intercept）</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math></td>
+<td>斜率（slope）：X 变动 1 个单位时 Y 的平均变动</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math></td>
+<td>误差项（error term）：模型没解释的部分</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这个公式</strong>：Y 被拆成两部分，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">\alpha + \beta X</annotation></semantics></math> 是能由 X 说明的部分，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> 是其余的部分。例如用股票月收益对市场月收益做回归，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\alpha = 0.1\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">\beta = 1.5</annotation></semantics></math>：市场涨 2% 的月份，股票平均涨 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.1</mn><mi>%</mi><mo>+</mo><mn>1.5</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>=</mo><mn>3.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.1\% + 1.5 \times 2\% = 3.1\%</annotation></semantics></math>；某个月市场涨 2% 而股票实际涨了 4%，多出来的 0.9% 就是这个月的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>。</p>
+<p>“线性”是指对<strong>参数</strong>线性，不要求对变量线性。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>α</mi><mo>+</mo><mi>β</mi><msup><mi>X</mi><mn>2</mn></msup><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">Y = \alpha + \beta X^2 + \varepsilon</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>Y</mi><mo>=</mo><mi>α</mi><mo>+</mo><mi>β</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>X</mi><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">\ln Y = \alpha + \beta \ln X + \varepsilon</annotation></semantics></math> 都可以用 OLS 估计；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>α</mi><msup><mi>X</mi><mi>β</mi></msup><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">Y = \alpha X^{\beta} + \varepsilon</annotation></semantics></math> 不行。</p>
+<p>取对数后斜率怎么解释，见“深入理解”第 9 节。</p>
+<h3 id="2-ols-估计">2. OLS 估计</h3>
+<p>OLS 选择使残差平方和最小的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>α</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat{\alpha}</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>β</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat{\beta}</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>=</mo><msub><mi>ρ</mi><mrow><mi>X</mi><mi>Y</mi></mrow></msub><mspace width="0.167em"></mspace><mfrac><msub><mi>σ</mi><mi>Y</mi></msub><msub><mi>σ</mi><mi>X</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\hat{\beta} = \frac{\mathrm{Cov}(X, Y)}{\mathrm{Var}(X)} = \rho_{XY}\,\frac{\sigma_Y}{\sigma_X}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>α</mi><mo accent="true">̂</mo></mover><mo>=</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo>−</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mspace width="0.167em"></mspace><mover><mi>X</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\hat{\alpha} = \bar{Y} - \hat{\beta}\,\bar{X}</annotation></semantics></math></p>
+<p><strong>它在回答什么</strong>：穿过一堆散点可以画出很多条直线，选哪一条。OLS 的标准是：各点到直线的竖直距离（残差）平方之后加起来最小。</p>
+<p><strong>怎么读这两个公式</strong>：斜率的分子是协方差，衡量 X 和 Y 一起变动了多少；分母是 X 的方差，衡量 X 自己变动了多少；两者相除就是“X 每变动 1 个单位，Y 平均跟着变动多少”。截距的公式保证直线经过均值点。</p>
+<p><strong>小例子</strong>：协方差为 6，X 的方差为 4，斜率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>/</mi><mn>4</mn><mo>=</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">6/4 = 1.5</annotation></semantics></math>。X 的均值是 2，Y 的均值是 5，截距是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>−</mo><mn>1.5</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">5 - 1.5 \times 2 = 2</annotation></semantics></math>。公式的推导见“深入理解”第 2 节，从原始数据一步步算到检验的完整算例见第 4 节。</p>
+<ul>
+<li>回归线一定经过点 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>,</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(\bar{X}, \bar{Y})</annotation></semantics></math>。</li>
+<li>残差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>ε</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo>=</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>α</mi><mo accent="true">̂</mo></mover><mo>−</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><msub><mi>X</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\hat{\varepsilon}_i = Y_i - \hat{\alpha} - \hat{\beta} X_i</annotation></semantics></math>，残差之和为 0，且与 X 不相关。</li>
+</ul>
+<h3 id="3-ols-的假设">3. OLS 的假设</h3>
+<ol type="1">
+<li>误差项的条件均值为 0：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>ε</mi><mo>∣</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">E[\varepsilon \mid X] = 0</annotation></semantics></math>。这是最关键的一条，违反时估计量有偏。</li>
+<li>样本观测值独立同分布。</li>
+<li>不太可能出现极端的异常值（X 和 Y 的四阶矩有限）。</li>
+<li>X 有变化，即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X) &gt; 0</annotation></semantics></math>。</li>
+<li>同方差（homoskedasticity）：误差项的方差不随 X 变化。</li>
+</ol>
+<p>满足这些假设时，OLS 估计量无偏、一致，大样本下近似服从正态分布。注意假设里<strong>不要求</strong> X、Y 或误差项服从正态分布。</p>
+<p><strong>怎样理解第 1 条</strong>：误差项装的是所有没放进模型的因素。这一条要求这些因素不随 X 系统性地变化，否则它们的影响会被算到 X 头上。最常见的违反情形是遗漏变量，见 <a href="qa09.html">QA 9</a>。</p>
+<h3 id="4-拟合优度">4. 拟合优度</h3>
+<p><strong>它在回答什么</strong>：直线找到了，它有多大用处。不知道 X 时，只能用均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>Y</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar{Y}</annotation></semantics></math> 去猜每个 Y，猜错的平方和是 TSS；用上回归线之后，猜错的平方和降到 RSS。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 就是误差减少的比例。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munder><munder><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><mo accent="true">⏟</mo></munder><mrow><mi>T</mi><mi>S</mi><mi>S</mi></mrow></munder><mo>=</mo><munder><munder><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><mo accent="true">⏟</mo></munder><mrow><mi>E</mi><mi>S</mi><mi>S</mi></mrow></munder><mo>+</mo><munder><munder><mrow><mo>∑</mo><msubsup><mover><mi>ε</mi><mo accent="true">̂</mo></mover><mi>i</mi><mn>2</mn></msubsup></mrow><mo accent="true">⏟</mo></munder><mrow><mi>R</mi><mi>S</mi><mi>S</mi></mrow></munder></mrow><annotation encoding="application/x-tex">\underbrace{\sum (Y_i - \bar{Y})^2}_{TSS} = \underbrace{\sum (\hat{Y}_i - \bar{Y})^2}_{ESS} + \underbrace{\sum \hat{\varepsilon}_i^2}_{RSS}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mi>E</mi><mi>S</mi><mi>S</mi></mrow><mrow><mi>T</mi><mi>S</mi><mi>S</mi></mrow></mfrac><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>R</mi><mi>S</mi><mi>S</mi></mrow><mrow><mi>T</mi><mi>S</mi><mi>S</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">R^2 = \frac{ESS}{TSS} = 1 - \frac{RSS}{TSS}</annotation></semantics></math></p>
+<ul>
+<li>TSS 是总平方和，ESS 是回归解释的平方和，RSS 是残差平方和。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 是 Y 的波动中被模型解释的比例，取值在 0 和 1 之间。</li>
+<li>一元回归中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msubsup><mi>ρ</mi><mrow><mi>X</mi><mi>Y</mi></mrow><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">R^2 = \rho_{XY}^2</annotation></semantics></math>。</li>
+<li>回归标准误（standard error of regression）：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi>R</mi><mi>S</mi><mi>S</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{RSS/(n-2)}</annotation></semantics></math>，衡量残差的典型大小。</li>
+</ul>
+<p><strong>小例子</strong>：38 个观测值，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mi>S</mi><mi>S</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">TSS = 100</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>S</mi><mi>S</mi><mo>=</mo><mn>36</mn></mrow><annotation encoding="application/x-tex">RSS = 36</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>S</mi><mi>S</mi><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">ESS = 64</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.64</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.64</annotation></semantics></math>，X 和 Y 的相关系数的绝对值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>0.64</mn></msqrt><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">\sqrt{0.64} = 0.8</annotation></semantics></math>；回归标准误是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>36</mn><mi>/</mi><mn>36</mn></mrow></msqrt><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt{36/36} = 1</annotation></semantics></math>，即各点离直线的典型距离是 1 个单位。平方和为什么能这样拆、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 的常见误读，见“深入理解”第 6 节。</p>
+<h3 id="5-系数的检验">5. 系数的检验</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>−</mo><msub><mi>β</mi><mn>0</mn></msub></mrow><mrow><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">t = \frac{\hat{\beta} - \beta_0}{SE(\hat{\beta})}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：斜率是用样本算的，换一批样本会得到另一个数。检验的结构和 <a href="qa06.html">QA 6</a> 的均值检验相同，只是把样本均值换成了斜率估计值。</p>
+<p><strong>小例子</strong>：大样本，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">\hat{\beta} = 0.9</annotation></semantics></math>，标准误 0.3。检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta = 0</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0.9</mn><mi>/</mi><mn>0.3</mn><mo>=</mo><mn>3.0</mn></mrow><annotation encoding="application/x-tex">t = 0.9/0.3 = 3.0</annotation></semantics></math>，拒绝。检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\beta = 1</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.9</mn><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.3</mn><mo>=</mo><mi>−</mi><mn>0.33</mn></mrow><annotation encoding="application/x-tex">t = (0.9 - 1)/0.3 = -0.33</annotation></semantics></math>，不能拒绝。95% 置信区间是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.9</mn><mo>±</mo><mn>1.96</mn><mo>×</mo><mn>0.3</mn><mo>=</mo><mo stretchy="false" form="prefix">[</mo><mn>0.312</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>1.488</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">0.9 \pm 1.96 \times 0.3 = [0.312,\ 1.488]</annotation></semantics></math>，不含 0 而包含 1，结论一致。标准误怎么算，见“深入理解”第 5 节。</p>
+<ul>
+<li>最常见的是检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><mi>β</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_0: \beta = 0</annotation></semantics></math>，即 X 对 Y 是否有解释力，这时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mi>/</mi><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">t = \hat{\beta} / SE(\hat{\beta})</annotation></semantics></math>。</li>
+<li>置信区间：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>±</mo><mi>c</mi><mo>×</mo><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\hat{\beta} \pm c \times SE(\hat{\beta})</annotation></semantics></math>。</li>
+<li>小样本用自由度为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n-2</annotation></semantics></math> 的 t 分布，大样本用正态临界值。</li>
+<li>斜率的标准误在以下情况更小：样本量更大、X 的波动更大、残差的波动更小。</li>
+</ul>
+<h3 id="6-虚拟变量">6. 虚拟变量</h3>
+<p>取值只有 0 和 1 的解释变量。在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>α</mi><mo>+</mo><mi>β</mi><mi>D</mi><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">Y = \alpha + \beta D + \varepsilon</annotation></semantics></math> 中：</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 0</annotation></semantics></math> 组的均值。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 是两组均值之差，对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 的 t 检验就是两组均值之差的检验。</li>
+</ul>
+<p><strong>小例子</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D = 1</annotation></semantics></math> 表示公告日。非公告日的平均成交量是 100 万股，公告日是 130 万股，回归结果就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">\alpha = 100</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">\beta = 30</annotation></semantics></math>。用 OLS 公式验算的例子见“深入理解”第 11 节。</p>
+<h3 id="7-金融应用">7. 金融应用</h3>
+<p><strong>CAPM 贝塔</strong>：用资产的超额收益对市场的超额收益做回归。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>i</mi></msub><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub><mo>=</mo><mi>α</mi><mo>+</mo><mi>β</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>R</mi><mi>m</mi></msub><mo>−</mo><msub><mi>R</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">R_i - R_f = \alpha + \beta (R_m - R_f) + \varepsilon</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 衡量系统性风险；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 是风险调整后的超额收益，CAPM 成立时应为 0。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 是总风险中系统性风险所占的比例。</li>
+</ul>
+<p>风险怎样按贝塔拆成两部分，见“深入理解”第 7 节。</p>
+<p><strong>最小方差套期保值比率</strong>：用现货价格变动对期货价格变动做回归，斜率就是最优套保比率。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><mfrac><msub><mi>σ</mi><mi>S</mi></msub><msub><mi>σ</mi><mi>F</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">h^* = \rho\,\frac{\sigma_S}{\sigma_F}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：它就是第 2 节斜率公式的第二种写法，现货是 Y，期货是 X。算例见“深入理解”第 8 节。</p>
+<p>这个公式在金融市场与产品那门课里会再次出现。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-回归在回答什么问题">1. 回归在回答什么问题</h3>
+<p>回归用一条直线概括两个变量之间的平均关系：X 每变动 1 个单位，Y 平均变动多少。金融里大量的问题都是这个形式：</p>
+<ul>
+<li>市场涨 1%，这只股票平均涨多少（贝塔）。</li>
+<li>期货价格变动 1 元，现货价格平均变动多少（套期保值比率）。</li>
+<li>利率上升 1 个基点，债券组合价值平均变动多少（久期的经验估计）。</li>
+</ul>
+<p>回归给出的不只是斜率，还有两样东西：这个关系解释了多少波动（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>），以及斜率估计得有多准（标准误）。</p>
+<h3 id="2-最小二乘是怎么找到这条线的">2. “最小二乘”是怎么找到这条线的</h3>
+<p>对每个数据点，直线给出一个预测值，实际值与预测值之差叫残差。OLS 选择让所有残差的平方和最小的那条线。</p>
+<p>用平方有两个原因：正负残差不会相互抵消；大的偏离受到更重的惩罚。副作用是 OLS 对异常值敏感，一个极端的数据点可以明显拉动整条线。</p>
+<p>把残差平方和对截距和斜率分别求导并令其为 0，得到两个条件：</p>
+<ol type="1">
+<li>残差之和为 0，所以直线一定经过 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>,</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(\bar{X}, \bar{Y})</annotation></semantics></math>。</li>
+<li>残差与 X 不相关，也就是 X 里能用来解释 Y 的线性信息已经被用完了。</li>
+</ol>
+<p>由这两个条件解出的就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\hat{\beta} = \mathrm{Cov}(X, Y)/\mathrm{Var}(X)</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>α</mi><mo accent="true">̂</mo></mover><mo>=</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo>−</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mover><mi>X</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\hat{\alpha} = \bar{Y} - \hat{\beta}\bar{X}</annotation></semantics></math>。</p>
+<p><strong>把这一步推导写出来</strong>：记残差平方和为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mi>a</mi><mo>−</mo><mi>b</mi><msub><mi>X</mi><mi>i</mi></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">S = \sum (Y_i - a - bX_i)^2</annotation></semantics></math>，要选 a 和 b 使它最小。</p>
+<p>对 a 求导并令其为 0：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>∂</mi><mi>S</mi></mrow><mrow><mi>∂</mi><mi>a</mi></mrow></mfrac><mo>=</mo><mi>−</mi><mn>2</mn><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mi>a</mi><mo>−</mo><mi>b</mi><msub><mi>X</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mo>∑</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>=</mo><mi>n</mi><mi>a</mi><mo>+</mo><mi>b</mi><mo>∑</mo><msub><mi>X</mi><mi>i</mi></msub><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>a</mi><mo>=</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo>−</mo><mi>b</mi><mover><mi>X</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">\frac{\partial S}{\partial a} = -2\sum (Y_i - a - bX_i) = 0 \quad\Rightarrow\quad \sum Y_i = na + b\sum X_i \quad\Rightarrow\quad a = \bar{Y} - b\bar{X}</annotation></semantics></math></p>
+<p>括号里就是残差，所以这个条件说的是“残差之和为 0”。</p>
+<p>对 b 求导并令其为 0：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>∂</mi><mi>S</mi></mrow><mrow><mi>∂</mi><mi>b</mi></mrow></mfrac><mo>=</mo><mi>−</mi><mn>2</mn><mo>∑</mo><msub><mi>X</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mi>a</mi><mo>−</mo><mi>b</mi><msub><mi>X</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{\partial S}{\partial b} = -2\sum X_i\,(Y_i - a - bX_i) = 0</annotation></semantics></math></p>
+<p>这个条件说的是“残差与 X 的乘积之和为 0”。把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo>−</mo><mi>b</mi><mover><mi>X</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">a = \bar{Y} - b\bar{X}</annotation></semantics></math> 代进去，残差变成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>b</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(Y_i - \bar{Y}) - b(X_i - \bar{X})</annotation></semantics></math>；又因为残差之和为 0，把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>i</mi></msub><annotation encoding="application/x-tex">X_i</annotation></semantics></math> 换成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">X_i - \bar{X}</annotation></semantics></math> 等式仍然成立，于是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mrow><mo stretchy="true" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>b</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>0</mn><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>b</mi><mo>=</mo><mfrac><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\sum (X_i - \bar{X})\left[(Y_i - \bar{Y}) - b\,(X_i - \bar{X})\right] = 0 \quad\Rightarrow\quad b = \frac{\sum (X_i - \bar{X})(Y_i - \bar{Y})}{\sum (X_i - \bar{X})^2}</annotation></semantics></math></p>
+<p>分子、分母同除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - 1</annotation></semantics></math>，分子是样本协方差，分母是 X 的样本方差。</p>
+<p><strong>怎样理解“协方差除以方差”</strong>：协方差衡量 X 和 Y 一起变动了多少，但它的大小依赖 X 自身的波动幅度。除以 X 的方差，就把它换算成“X 每变动 1 个单位，Y 跟着变动多少”。分母是 X 的方差而不是 Y 的方差，因为斜率的单位是“每单位 X 对应多少 Y”。</p>
+<h3 id="3-斜率和相关系数的关系">3. 斜率和相关系数的关系</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mi>ρ</mi><mspace width="0.167em"></mspace><mfrac><msub><mi>σ</mi><mi>Y</mi></msub><msub><mi>σ</mi><mi>X</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\hat{\beta} = \rho\,\frac{\sigma_Y}{\sigma_X}</annotation></semantics></math></p>
+<p>相关系数衡量关系有多紧密，斜率衡量 Y 对 X 有多敏感，两者不是一回事。一只股票与市场的相关系数只有 0.3，但如果它自身波动很大，贝塔仍然可以超过 1。</p>
+<p>当 X 和 Y 的标准差相同时，斜率就等于相关系数。相关系数小于 1 意味着斜率小于 1：X 偏离均值 1 个标准差时，Y 的预测值只偏离不到 1 个标准差。这个现象叫向均值回归，“回归”这个名字就是这么来的。</p>
+<h3 id="4-完整算例从数据到检验">4. 完整算例：从数据到检验</h3>
+<p>5 组数据：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>X</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Y</td>
+<td>2</td>
+<td>4</td>
+<td>5</td>
+<td>4</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>第一步，算均值</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\bar{X} = 3</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\bar{Y} = 4</annotation></semantics></math>。</p>
+<p><strong>第二步，算离差的乘积和平方</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>X 的离差</th>
+<th>Y 的离差</th>
+<th>乘积</th>
+<th>X 离差²</th>
+<th>Y 离差²</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>−2</td>
+<td>−2</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>−1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>4</td>
+<td>1</td>
+</tr>
+<tr>
+<td>合计</td>
+<td></td>
+<td>6</td>
+<td>10</td>
+<td>6</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>第三步，算系数</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mfrac><mn>6</mn><mn>10</mn></mfrac><mo>=</mo><mn>0.6</mn><mo>,</mo><mspace width="1.0em"></mspace><mover><mi>α</mi><mo accent="true">̂</mo></mover><mo>=</mo><mn>4</mn><mo>−</mo><mn>0.6</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>2.2</mn></mrow><annotation encoding="application/x-tex">\hat{\beta} = \frac{6}{10} = 0.6,\quad \hat{\alpha} = 4 - 0.6 \times 3 = 2.2</annotation></semantics></math></p>
+<p><strong>第四步，算拟合值和残差</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>X</th>
+<th>Y</th>
+<th>拟合值</th>
+<th>残差</th>
+<th>残差²</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>2.8</td>
+<td>−0.8</td>
+<td>0.64</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4</td>
+<td>3.4</td>
+<td>0.6</td>
+<td>0.36</td>
+</tr>
+<tr>
+<td>3</td>
+<td>5</td>
+<td>4.0</td>
+<td>1.0</td>
+<td>1.00</td>
+</tr>
+<tr>
+<td>4</td>
+<td>4</td>
+<td>4.6</td>
+<td>−0.6</td>
+<td>0.36</td>
+</tr>
+<tr>
+<td>5</td>
+<td>5</td>
+<td>5.2</td>
+<td>−0.2</td>
+<td>0.04</td>
+</tr>
+<tr>
+<td>合计</td>
+<td></td>
+<td></td>
+<td>0</td>
+<td>2.40</td>
+</tr>
+</tbody>
+</table></div>
+<p>残差之和为 0，符合前面说的性质。第二条性质也可以验证：残差与 X 的乘积之和为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.8</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>2</mn><mo>×</mo><mn>0.6</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>1.0</mn><mo>+</mo><mn>4</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.6</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>5</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1 \times (-0.8) + 2 \times 0.6 + 3 \times 1.0 + 4 \times (-0.6) + 5 \times (-0.2) = 0</annotation></semantics></math>。</p>
+<p><strong>用数字看“最小”</strong>：换几条别的直线试试，残差平方和都比 2.40 大。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>直线</th>
+<th>残差平方和</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>2.2</mn><mo>+</mo><mn>0.6</mn><mi>X</mi></mrow><annotation encoding="application/x-tex">Y = 2.2 + 0.6X</annotation></semantics></math>（OLS）</td>
+<td>2.40</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>2.5</mn><mo>+</mo><mn>0.5</mn><mi>X</mi></mrow><annotation encoding="application/x-tex">Y = 2.5 + 0.5X</annotation></semantics></math>（斜率小一点，仍过均值点）</td>
+<td>2.50</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>1.9</mn><mo>+</mo><mn>0.7</mn><mi>X</mi></mrow><annotation encoding="application/x-tex">Y = 1.9 + 0.7X</annotation></semantics></math>（斜率大一点，仍过均值点）</td>
+<td>2.50</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>2.4</mn><mo>+</mo><mn>0.6</mn><mi>X</mi></mrow><annotation encoding="application/x-tex">Y = 2.4 + 0.6X</annotation></semantics></math>（斜率不变，整体上移 0.2）</td>
+<td>2.60</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>第五步，算拟合优度</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mi>S</mi><mi>S</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">TSS = 6</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>S</mi><mi>S</mi><mo>=</mo><mn>2.4</mn></mrow><annotation encoding="application/x-tex">RSS = 2.4</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>S</mi><mi>S</mi><mo>=</mo><mn>3.6</mn></mrow><annotation encoding="application/x-tex">ESS = 3.6</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mn>2.4</mn><mn>6</mn></mfrac><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">R^2 = 1 - \frac{2.4}{6} = 0.6</annotation></semantics></math></p>
+<p><strong>第六步，算标准误并检验</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mi>R</mi><mo>=</mo><msqrt><mfrac><mrow><mi>R</mi><mi>S</mi><mi>S</mi></mrow><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow></mfrac></msqrt><mo>=</mo><msqrt><mfrac><mn>2.4</mn><mn>3</mn></mfrac></msqrt><mo>=</mo><mn>0.894</mn></mrow><annotation encoding="application/x-tex">SER = \sqrt{\frac{RSS}{n - 2}} = \sqrt{\frac{2.4}{3}} = 0.894</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mi>S</mi><mi>E</mi><mi>R</mi></mrow><msqrt><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt></mfrac><mo>=</mo><mfrac><mn>0.894</mn><msqrt><mn>10</mn></msqrt></mfrac><mo>=</mo><mn>0.283</mn></mrow><annotation encoding="application/x-tex">SE(\hat{\beta}) = \frac{SER}{\sqrt{\sum (X_i - \bar{X})^2}} = \frac{0.894}{\sqrt{10}} = 0.283</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mn>0.6</mn><mn>0.283</mn></mfrac><mo>=</mo><mn>2.12</mn></mrow><annotation encoding="application/x-tex">t = \frac{0.6}{0.283} = 2.12</annotation></semantics></math></p>
+<p>自由度为 3 的 t 分布，双尾 5% 的临界值是 3.182。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.12</mn><mo>&lt;</mo><mn>3.182</mn></mrow><annotation encoding="application/x-tex">2.12 &lt; 3.182</annotation></semantics></math>，不能拒绝斜率为 0。</p>
+<p>这个结果值得体会：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 有 0.6，看起来不错，但只有 5 个数据点，斜率的估计很不精确，所以不显著。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 高不等于系数显著，样本量很重要。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="5 个数据点、最小二乘拟合线和各点的残差" data-plot="58,616,46,296,0,6" data-x="X|2|" data-y="2|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0</text>
+<line class="fg-grid" x1="58" y1="260.3" x2="616" y2="260.3"/>
+<text class="fg-tick" x="50" y="264.3" text-anchor="end">1</text>
+<line class="fg-grid" x1="58" y1="224.6" x2="616" y2="224.6"/>
+<text class="fg-tick" x="50" y="228.6" text-anchor="end">2</text>
+<line class="fg-grid" x1="58" y1="188.9" x2="616" y2="188.9"/>
+<text class="fg-tick" x="50" y="192.9" text-anchor="end">3</text>
+<line class="fg-grid" x1="58" y1="153.1" x2="616" y2="153.1"/>
+<text class="fg-tick" x="50" y="157.1" text-anchor="end">4</text>
+<line class="fg-grid" x1="58" y1="117.4" x2="616" y2="117.4"/>
+<text class="fg-tick" x="50" y="121.4" text-anchor="end">5</text>
+<line class="fg-grid" x1="58" y1="81.7" x2="616" y2="81.7"/>
+<text class="fg-tick" x="50" y="85.7" text-anchor="end">6</text>
+<line class="fg-grid" x1="58" y1="46.0" x2="616" y2="46.0"/>
+<text class="fg-tick" x="50" y="50.0" text-anchor="end">7</text>
+<line class="fg-ref" x1="151.0" y1="224.6" x2="151.0" y2="196.0"/>
+<line class="fg-ref" x1="244.0" y1="153.1" x2="244.0" y2="174.6"/>
+<line class="fg-ref" x1="337.0" y1="117.4" x2="337.0" y2="153.1"/>
+<line class="fg-ref" x1="430.0" y1="153.1" x2="430.0" y2="131.7"/>
+<line class="fg-ref" x1="523.0" y1="117.4" x2="523.0" y2="110.3"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">0</text>
+<line class="fg-axis" x1="151.0" y1="296" x2="151.0" y2="300"/>
+<text class="fg-tick" x="151.0" y="314" text-anchor="middle">1</text>
+<line class="fg-axis" x1="244.0" y1="296" x2="244.0" y2="300"/>
+<text class="fg-tick" x="244.0" y="314" text-anchor="middle">2</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">3</text>
+<line class="fg-axis" x1="430.0" y1="296" x2="430.0" y2="300"/>
+<text class="fg-tick" x="430.0" y="314" text-anchor="middle">4</text>
+<line class="fg-axis" x1="523.0" y1="296" x2="523.0" y2="300"/>
+<text class="fg-tick" x="523.0" y="314" text-anchor="middle">5</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">6</text>
+<path class="fg-line fg-s1" d="M58.0,217.4 L60.3,216.9 L62.6,216.4 L65.0,215.8 L67.3,215.3 L69.6,214.8 L72.0,214.2 L74.3,213.7 L76.6,213.1 L78.9,212.6 L81.2,212.1 L83.6,211.5 L85.9,211.0 L88.2,210.5 L90.5,209.9 L92.9,209.4 L95.2,208.9 L97.5,208.3 L99.8,207.8 L102.2,207.2 L104.5,206.7 L106.8,206.2 L109.2,205.6 L111.5,205.1 L113.8,204.6 L116.1,204.0 L118.5,203.5 L120.8,203.0 L123.1,202.4 L125.4,201.9 L127.8,201.4 L130.1,200.8 L132.4,200.3 L134.7,199.8 L137.1,199.2 L139.4,198.7 L141.7,198.1 L144.0,197.6 L146.3,197.1 L148.7,196.5 L151.0,196.0 L153.3,195.5 L155.7,194.9 L158.0,194.4 L160.3,193.9 L162.6,193.3 L164.9,192.8 L167.3,192.2 L169.6,191.7 L171.9,191.2 L174.2,190.6 L176.6,190.1 L178.9,189.6 L181.2,189.0 L183.6,188.5 L185.9,188.0 L188.2,187.4 L190.5,186.9 L192.8,186.4 L195.2,185.8 L197.5,185.3 L199.8,184.8 L202.2,184.2 L204.5,183.7 L206.8,183.1 L209.1,182.6 L211.4,182.1 L213.8,181.5 L216.1,181.0 L218.4,180.5 L220.8,179.9 L223.1,179.4 L225.4,178.9 L227.7,178.3 L230.1,177.8 L232.4,177.2 L234.7,176.7 L237.0,176.2 L239.3,175.6 L241.7,175.1 L244.0,174.6 L246.3,174.0 L248.6,173.5 L251.0,173.0 L253.3,172.4 L255.6,171.9 L257.9,171.4 L260.3,170.8 L262.6,170.3 L264.9,169.8 L267.2,169.2 L269.6,168.7 L271.9,168.1 L274.2,167.6 L276.6,167.1 L278.9,166.5 L281.2,166.0 L283.5,165.5 L285.9,164.9 L288.2,164.4 L290.5,163.9 L292.8,163.3 L295.1,162.8 L297.5,162.2 L299.8,161.7 L302.1,161.2 L304.4,160.6 L306.8,160.1 L309.1,159.6 L311.4,159.0 L313.8,158.5 L316.1,158.0 L318.4,157.4 L320.7,156.9 L323.1,156.4 L325.4,155.8 L327.7,155.3 L330.0,154.7 L332.4,154.2 L334.7,153.7 L337.0,153.1 L339.3,152.6 L341.6,152.1 L344.0,151.5 L346.3,151.0 L348.6,150.5 L350.9,149.9 L353.3,149.4 L355.6,148.9 L357.9,148.3 L360.2,147.8 L362.6,147.2 L364.9,146.7 L367.2,146.2 L369.6,145.6 L371.9,145.1 L374.2,144.6 L376.5,144.0 L378.9,143.5 L381.2,143.0 L383.5,142.4 L385.8,141.9 L388.1,141.4 L390.5,140.8 L392.8,140.3 L395.1,139.8 L397.4,139.2 L399.8,138.7 L402.1,138.1 L404.4,137.6 L406.8,137.1 L409.1,136.5 L411.4,136.0 L413.7,135.5 L416.1,134.9 L418.4,134.4 L420.7,133.9 L423.0,133.3 L425.4,132.8 L427.7,132.2 L430.0,131.7 L432.3,131.2 L434.6,130.6 L437.0,130.1 L439.3,129.6 L441.6,129.0 L444.0,128.5 L446.3,128.0 L448.6,127.4 L450.9,126.9 L453.2,126.4 L455.6,125.8 L457.9,125.3 L460.2,124.8 L462.6,124.2 L464.9,123.7 L467.2,123.1 L469.5,122.6 L471.9,122.1 L474.2,121.5 L476.5,121.0 L478.8,120.5 L481.1,119.9 L483.5,119.4 L485.8,118.9 L488.1,118.3 L490.4,117.8 L492.8,117.2 L495.1,116.7 L497.4,116.2 L499.8,115.6 L502.1,115.1 L504.4,114.6 L506.7,114.0 L509.0,113.5 L511.4,113.0 L513.7,112.4 L516.0,111.9 L518.4,111.4 L520.7,110.8 L523.0,110.3 L525.3,109.8 L527.6,109.2 L530.0,108.7 L532.3,108.1 L534.6,107.6 L537.0,107.1 L539.3,106.5 L541.6,106.0 L543.9,105.5 L546.2,104.9 L548.6,104.4 L550.9,103.9 L553.2,103.3 L555.5,102.8 L557.9,102.2 L560.2,101.7 L562.5,101.2 L564.9,100.6 L567.2,100.1 L569.5,99.6 L571.8,99.0 L574.1,98.5 L576.5,98.0 L578.8,97.4 L581.1,96.9 L583.5,96.4 L585.8,95.8 L588.1,95.3 L590.4,94.8 L592.8,94.2 L595.1,93.7 L597.4,93.1 L599.7,92.6 L602.0,92.1 L604.4,91.5 L606.7,91.0 L609.0,90.5 L611.4,89.9 L613.7,89.4 L616.0,88.9" data-name="拟合线 Y = 2.2 + 0.6X" data-v="2.20,2.23,2.26,2.29,2.32,2.35,2.38,2.41,2.44,2.47,2.50,2.53,2.56,2.59,2.62,2.65,2.68,2.71,2.74,2.77,2.80,2.83,2.86,2.89,2.92,2.95,2.98,3.01,3.04,3.07,3.10,3.13,3.16,3.19,3.22,3.25,3.28,3.31,3.34,3.37,3.40,3.43,3.46,3.49,3.52,3.55,3.58,3.61,3.64,3.67,3.70,3.73,3.76,3.79,3.82,3.85,3.88,3.91,3.94,3.97,4.00,4.03,4.06,4.09,4.12,4.15,4.18,4.21,4.24,4.27,4.30,4.33,4.36,4.39,4.42,4.45,4.48,4.51,4.54,4.57,4.60,4.63,4.66,4.69,4.72,4.75,4.78,4.81,4.84,4.87,4.90,4.93,4.96,4.99,5.02,5.05,5.08,5.11,5.14,5.17,5.20,5.23,5.26,5.29,5.32,5.35,5.38,5.41,5.44,5.47,5.50,5.53,5.56,5.59,5.62,5.65,5.68,5.71,5.74,5.77,5.80"/>
+<circle class="fg-dot fg-f2" cx="151.0" cy="224.6" r="5"><title>(1, 2)，残差 -0.8</title></circle>
+<circle class="fg-dot fg-f2" cx="244.0" cy="153.1" r="5"><title>(2, 4)，残差 +0.6</title></circle>
+<circle class="fg-dot fg-f2" cx="337.0" cy="117.4" r="5"><title>(3, 5)，残差 +1.0</title></circle>
+<circle class="fg-dot fg-f2" cx="430.0" cy="153.1" r="5"><title>(4, 4)，残差 -0.6</title></circle>
+<circle class="fg-dot fg-f2" cx="523.0" cy="117.4" r="5"><title>(5, 5)，残差 -0.2</title></circle>
+<text class="fg-lab" x="347.0" y="113.4" text-anchor="start">残差 +1.0</text>
+<text class="fg-lab" x="161.0" y="236.6" text-anchor="start">残差 −0.8</text>
+<circle class="fg-dot fg-f1" cx="337.0" cy="153.1" r="5"><title>拟合线一定经过均值点 (3, 4)</title></circle>
+<text class="fg-lab" x="349.0" y="175.1" text-anchor="start">拟合线一定经过均值点 (3, 4)</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">X</text>
+<text class="fg-tick" x="8" y="34">Y</text>
+</svg>
+<figcaption>图 1　算例的 5 个数据点（橙点）、最小二乘拟合线和各点的残差（灰色竖线）。把鼠标移到图上可以读数。</figcaption>
+</figure>
+<p>图 1 是这个算例的全貌。残差是每个点到拟合线的竖直距离，最小二乘法选的就是让这五段竖线的平方和最小的那条直线。拟合线一定经过均值点 (3, 4)。</p>
+<h3 id="5-斜率标准误的公式告诉我们什么">5. 斜率标准误的公式告诉我们什么</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mi>S</mi><mi>E</mi><mi>R</mi></mrow><msqrt><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></msqrt></mfrac></mrow><annotation encoding="application/x-tex">SE(\hat{\beta}) = \frac{SER}{\sqrt{\sum (X_i - \bar{X})^2}}</annotation></semantics></math></p>
+<ul>
+<li>分子是残差的典型大小：数据点离直线越近，斜率估计越准。</li>
+<li>分母随样本量增大而增大：数据越多越准。</li>
+<li>分母随 X 的离散程度增大而增大：X 的取值越分散越准。如果所有 X 都挤在一起，就没法判断直线的倾斜程度。</li>
+</ul>
+<p><strong>为什么是这个形式</strong>：斜率估计值可以写成各个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>i</mi></msub><annotation encoding="application/x-tex">Y_i</annotation></semantics></math> 的加权和，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mo>∑</mo><msub><mi>w</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msub><mi>Y</mi><mi>i</mi></msub><mo>,</mo><mspace width="1.0em"></mspace><msub><mi>w</mi><mi>i</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover></mrow><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>j</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\hat{\beta} = \sum w_i\,Y_i,\quad w_i = \frac{X_i - \bar{X}}{\sum (X_j - \bar{X})^2}</annotation></semantics></math></p>
+<p>（由斜率公式的分子展开，并利用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sum (X_i - \bar{X}) = 0</annotation></semantics></math> 得到。）算例中 5 个权重是 −0.2、−0.1、0、0.1、0.2，乘以 Y 再相加：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.4</mn><mo>−</mo><mn>0.4</mn><mo>+</mo><mn>0</mn><mo>+</mo><mn>0.4</mn><mo>+</mo><mn>1.0</mn><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">-0.4 - 0.4 + 0 + 0.4 + 1.0 = 0.6</annotation></semantics></math>。离 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>X</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar{X}</annotation></semantics></math> 越远的点权重越大，正中间的点权重为 0，对斜率没有发言权。</p>
+<p>每个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>i</mi></msub><annotation encoding="application/x-tex">Y_i</annotation></semantics></math> 带着方差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math> 的误差，且各期误差互不相关，同方差时加权和的方差是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>σ</mi><mn>2</mn></msup><mo>∑</mo><msubsup><mi>w</mi><mi>i</mi><mn>2</mn></msubsup><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\mathrm{Var}(\hat{\beta}) = \sigma^2 \sum w_i^2 = \frac{\sigma^2}{\sum (X_i - \bar{X})^2}</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math> 未知，用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">SER^2</annotation></semantics></math> 代替，再开方，就是上面的公式。它和样本均值的标准误 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">s/\sqrt{n}</annotation></semantics></math> 是同一个结构：因为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msubsup><mi>s</mi><mi>X</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sum (X_i - \bar{X})^2 = (n-1)\,s_X^2</annotation></semantics></math>，所以</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mi>S</mi><mi>E</mi><mi>R</mi></mrow><mrow><msub><mi>s</mi><mi>X</mi></msub><msqrt><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msqrt></mrow></mfrac></mrow><annotation encoding="application/x-tex">SE(\hat{\beta}) = \frac{SER}{s_X\sqrt{n - 1}}</annotation></semantics></math></p>
+<p>噪声的大小除以样本量的平方根，只是多除了一个 X 的标准差。</p>
+<p><strong>为什么 SER 除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n - 2</annotation></semantics></math></strong>：残差必须满足两个条件（残差之和为 0、残差与 X 的乘积之和为 0），所以 n 个残差里只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n - 2</annotation></semantics></math> 个可以自由取值。算例中知道了任意 3 个残差，另外 2 个就可以由这两个条件解出来。这和 <a href="qa05.html">QA 5</a> 里样本方差除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - 1</annotation></semantics></math> 是同一个道理，那里只估计了均值一个参数，这里估计了截距和斜率两个。</p>
+<p><strong>用数字看样本量的作用</strong>：假设把算例的 5 个数据点原样再观测 3 遍，共 20 个点。斜率仍是 0.6，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 仍是 0.6，但 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">\sum (X_i - \bar{X})^2 = 40</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>S</mi><mi>S</mi><mo>=</mo><mn>9.6</mn></mrow><annotation encoding="application/x-tex">RSS = 9.6</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mi>R</mi><mo>=</mo><msqrt><mfrac><mn>9.6</mn><mn>18</mn></mfrac></msqrt><mo>=</mo><mn>0.730</mn><mo>,</mo><mspace width="1.0em"></mspace><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>0.730</mn><msqrt><mn>40</mn></msqrt></mfrac><mo>=</mo><mn>0.115</mn><mo>,</mo><mspace width="1.0em"></mspace><mi>t</mi><mo>=</mo><mfrac><mn>0.6</mn><mn>0.115</mn></mfrac><mo>=</mo><mn>5.20</mn></mrow><annotation encoding="application/x-tex">SER = \sqrt{\frac{9.6}{18}} = 0.730,\quad SE(\hat{\beta}) = \frac{0.730}{\sqrt{40}} = 0.115,\quad t = \frac{0.6}{0.115} = 5.20</annotation></semantics></math></p>
+<p>自由度为 18 的 t 分布，双尾 5% 的临界值是 2.101，这时斜率高度显著。直线和拟合程度都没变，变的只是证据的数量。</p>
+<h3 id="6-r2-的含义和误区">6. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 的含义和误区</h3>
+<p>一元回归中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msup><mi>ρ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">R^2 = \rho^2</annotation></semantics></math>。相关系数 0.5 听起来不低，但对应的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 只有 0.25，也就是只解释了四分之一的波动。</p>
+<p>常见误区：</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 高不代表因果关系。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 低不代表回归没用。单只股票对市场回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 往往只有 0.2～0.4，贝塔仍然是有用的风险度量。</li>
+<li>不同被解释变量的回归之间，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 不能比较。</li>
+</ul>
+<p><strong>为什么总平方和能拆成两部分</strong>：每个点对均值的偏离可以拆成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msub><mover><mi>ε</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">Y_i - \bar{Y} = (\hat{Y}_i - \bar{Y}) + \hat{\varepsilon}_i</annotation></semantics></math>。两边平方再求和，会多出一个交叉项 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mover><mi>ε</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">2\sum (\hat{Y}_i - \bar{Y})\,\hat{\varepsilon}_i</annotation></semantics></math>。因为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo>=</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\hat{Y}_i - \bar{Y} = \hat{\beta}(X_i - \bar{X})</annotation></semantics></math>，而残差之和为 0、残差与 X 的乘积之和也为 0，这个交叉项正好等于 0，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mi>S</mi><mi>S</mi><mo>=</mo><mi>E</mi><mi>S</mi><mi>S</mi><mo>+</mo><mi>R</mi><mi>S</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">TSS = ESS + RSS</annotation></semantics></math>。这个分解是 OLS 那两个条件的直接结果，随手画的一条直线不满足。</p>
+<p><strong>为什么一元回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 等于相关系数的平方</strong>：记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mrow><mi>X</mi><mi>Y</mi></mrow></msub><mo>=</mo><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_{XY} = \sum (X_i - \bar{X})(Y_i - \bar{Y})</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mrow><mi>X</mi><mi>X</mi></mrow></msub><annotation encoding="application/x-tex">S_{XX}</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mrow><mi>Y</mi><mi>Y</mi></mrow></msub><annotation encoding="application/x-tex">S_{YY}</annotation></semantics></math> 类推，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><msub><mi>S</mi><mrow><mi>X</mi><mi>Y</mi></mrow></msub><mi>/</mi><msub><mi>S</mi><mrow><mi>X</mi><mi>X</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\hat{\beta} = S_{XY}/S_{XX}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mi>S</mi><mi>S</mi><mo>=</mo><msub><mi>S</mi><mrow><mi>Y</mi><mi>Y</mi></mrow></msub></mrow><annotation encoding="application/x-tex">TSS = S_{YY}</annotation></semantics></math>，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>S</mi><mi>S</mi><mo>=</mo><mo>∑</mo><msup><mover><mi>β</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><msup><mover><mi>β</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><msub><mi>S</mi><mrow><mi>X</mi><mi>X</mi></mrow></msub><mo>=</mo><mfrac><msubsup><mi>S</mi><mrow><mi>X</mi><mi>Y</mi></mrow><mn>2</mn></msubsup><msub><mi>S</mi><mrow><mi>X</mi><mi>X</mi></mrow></msub></mfrac><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mfrac><msubsup><mi>S</mi><mrow><mi>X</mi><mi>Y</mi></mrow><mn>2</mn></msubsup><mrow><msub><mi>S</mi><mrow><mi>X</mi><mi>X</mi></mrow></msub><mspace width="0.167em"></mspace><msub><mi>S</mi><mrow><mi>Y</mi><mi>Y</mi></mrow></msub></mrow></mfrac><mo>=</mo><msubsup><mi>ρ</mi><mrow><mi>X</mi><mi>Y</mi></mrow><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">ESS = \sum \hat{\beta}^2 (X_i - \bar{X})^2 = \hat{\beta}^2 S_{XX} = \frac{S_{XY}^2}{S_{XX}} \quad\Rightarrow\quad R^2 = \frac{S_{XY}^2}{S_{XX}\,S_{YY}} = \rho_{XY}^2</annotation></semantics></math></p>
+<p>用第 4 节的算例验证：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>×</mo><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">6^2/(10 \times 6) = 0.6</annotation></semantics></math>。</p>
+<p><strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 和显著性是两回事</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 回答“X 解释了 Y 的多大比例”，t 检验回答“有多大把握说斜率不是 0”。一元回归中两者由下面的恒等式联系起来：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>R</mi><mn>2</mn></msup></mrow><mrow><mn>1</mn><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">t^2 = \frac{(n - 2)\,R^2}{1 - R^2}</annotation></semantics></math></p>
+<p>同样的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>，样本量越大 t 越大。第 4 节的算例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>0.6</mn><mi>/</mi><mn>0.4</mn><mo>=</mo><mn>4.5</mn></mrow><annotation encoding="application/x-tex">3 \times 0.6/0.4 = 4.5</annotation></semantics></math>，开方得 2.12，与直接计算一致。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情形</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math></th>
+<th>样本量</th>
+<th>t 统计量</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 4 节的算例</td>
+<td>0.60</td>
+<td>5</td>
+<td>2.12</td>
+<td>拟合看起来不错，但不显著</td>
+</tr>
+<tr>
+<td>相关系数 0.2 的两个序列</td>
+<td>0.04</td>
+<td>500</td>
+<td>4.56</td>
+<td>只解释 4% 的波动，但高度显著</td>
+</tr>
+</tbody>
+</table></div>
+<p>第二种情形在金融里很常见：用某个信号预测下一期收益，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 只有百分之几，但只要关系稳定、样本足够多，它就是真实存在的，也可能有交易价值。反过来，第一种情形提醒我们，小样本里漂亮的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 可能只是巧合。</p>
+<h3 id="7-贝塔把风险分成两部分">7. 贝塔把风险分成两部分</h3>
+<p>对回归式两边取方差（残差与市场收益不相关）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>σ</mi><mi>i</mi><mn>2</mn></msubsup><mo>=</mo><msup><mi>β</mi><mn>2</mn></msup><msubsup><mi>σ</mi><mi>m</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mi>ε</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">\sigma_i^2 = \beta^2\sigma_m^2 + \sigma_\varepsilon^2</annotation></semantics></math></p>
+<p>第一项是系统性风险，第二项是特质风险。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 正是第一项占总方差的比例。</p>
+<p>算例：某股票的贝塔为 1.5，市场波动率 15%，股票自身波动率 30%。</p>
+<ul>
+<li>系统性方差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>1.5</mn><mn>2</mn></msup><mo>×</mo><msup><mn>0.15</mn><mn>2</mn></msup><mo>=</mo><mn>0.0506</mn></mrow><annotation encoding="application/x-tex">1.5^2 \times 0.15^2 = 0.0506</annotation></semantics></math></li>
+<li>总方差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.30</mn><mn>2</mn></msup><mo>=</mo><mn>0.09</mn></mrow><annotation encoding="application/x-tex">0.30^2 = 0.09</annotation></semantics></math></li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.0506</mn><mi>/</mi><mn>0.09</mn><mo>=</mo><mn>56</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R^2 = 0.0506 / 0.09 = 56\%</annotation></semantics></math></li>
+<li>特质波动率：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>0.09</mn><mo>−</mo><mn>0.0506</mn></mrow></msqrt><mo>=</mo><mn>19.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sqrt{0.09 - 0.0506} = 19.8\%</annotation></semantics></math></li>
+</ul>
+<p>这只股票 56% 的方差来自市场，其余 44% 是它自己的，可以通过分散化消除。</p>
+<p><strong>估计贝塔时数据频率的选择</strong>：贝塔通常用日收益或周收益估计，而不是越高频越好。用 3 秒快照这样的高频收益做回归时，个股和指数的价格更新不同步：指数已经变动，个股可能还没有新的成交，这一格的收益记为 0。这会使两者的同期协方差被低估，估计出的贝塔和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 都偏低，频率越高、股票成交越不活跃，偏得越多。这不是回归公式的问题，而是数据不满足“X 和 Y 是同一时刻的观测”这个前提。</p>
+<h3 id="8-套期保值的算例">8. 套期保值的算例</h3>
+<p>现货价格变动的标准差为 4%，期货价格变动的标准差为 5%，相关系数 0.9。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mo>*</mo></msup><mo>=</mo><mn>0.9</mn><mo>×</mo><mfrac><mn>4</mn><mn>5</mn></mfrac><mo>=</mo><mn>0.72</mn></mrow><annotation encoding="application/x-tex">h^* = 0.9 \times \frac{4}{5} = 0.72</annotation></semantics></math></p>
+<p>每 1 单位现货头寸，卖出 0.72 单位期货。对冲后方差减少的比例等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msup><mn>0.9</mn><mn>2</mn></msup><mo>=</mo><mn>81</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R^2 = 0.9^2 = 81\%</annotation></semantics></math>，剩下 19% 的方差是对冲不掉的，叫基差风险（basis risk）。相关系数越低，对冲效果越差：相关系数 0.5 时只能消除 25% 的方差。</p>
+<h3 id="9-变量取对数后系数怎么解释">9. 变量取对数后系数怎么解释</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>斜率的含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>α</mi><mo>+</mo><mi>β</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">Y = \alpha + \beta X</annotation></semantics></math></td>
+<td>X 增加 1 个单位，Y 平均变动 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 个单位</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>Y</mi><mo>=</mo><mi>α</mi><mo>+</mo><mi>β</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">\ln Y = \alpha + \beta \ln X</annotation></semantics></math></td>
+<td>X 增加 1%，Y 平均变动约 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>%（弹性）</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>Y</mi><mo>=</mo><mi>α</mi><mo>+</mo><mi>β</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">\ln Y = \alpha + \beta X</annotation></semantics></math></td>
+<td>X 增加 1 个单位，Y 平均变动约 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mi>β</mi></mrow><annotation encoding="application/x-tex">100\beta</annotation></semantics></math>%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>为什么取对数后变成百分比</strong>：对数的变动近似等于百分比变动，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>Y</mi><mo>≈</mo><mi mathvariant="normal">Δ</mi><mi>Y</mi><mi>/</mi><mi>Y</mi></mrow><annotation encoding="application/x-tex">\Delta \ln Y \approx \Delta Y / Y</annotation></semantics></math>（对数收益率近似等于简单收益率，是同一件事）。所以被解释变量取了对数，斜率说的就是 Y 的百分比变动；解释变量也取了对数，说的就是“X 变动百分之几对应 Y 变动百分之几”。</p>
+<p>这个近似只在变动较小时准确。第三种模型里 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">\beta = 0.05</annotation></semantics></math> 时，X 增加 1 个单位，Y 精确的变动是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>0.05</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>5.13</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{0.05} - 1 = 5.13\%</annotation></semantics></math>，与 5% 很接近；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\beta = 0.5</annotation></semantics></math> 时精确值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mn>0.5</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>64.9</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{0.5} - 1 = 64.9\%</annotation></semantics></math>，就不能再说“约 50%”了。</p>
+<h3 id="10-不要外推">10. 不要外推</h3>
+<p>回归线只在样本覆盖的 X 范围内可靠。用正常市场的数据估计出的关系，去预测市场暴跌 30% 时的情形，是在数据范围之外外推，关系很可能已经变了。压力测试不能简单依赖历史回归，原因之一就在这里。</p>
+<h3 id="11-虚拟变量回归的小算例">11. 虚拟变量回归的小算例</h3>
+<p>核心概念第 6 节说，对虚拟变量做回归，截距是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 0</annotation></semantics></math> 组的均值，斜率是两组均值之差。用数字验证一次。</p>
+<p>比较某只股票开盘后半小时与其他时段的买卖价差（单位：基点）。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D = 1</annotation></semantics></math> 表示开盘后半小时：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>D</th>
+<th>0</th>
+<th>0</th>
+<th>0</th>
+<th>1</th>
+<th>1</th>
+<th>1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>价差 Y</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+</tr>
+</tbody>
+</table></div>
+<p>两组的均值分别是 3 和 6。按 OLS 的公式算：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>D</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\bar{D} = 0.5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>4.5</mn></mrow><annotation encoding="application/x-tex">\bar{Y} = 4.5</annotation></semantics></math>，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>D</mi><mi>i</mi></msub><mo>−</mo><mover><mi>D</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mn>6</mn><mo>×</mo><mn>0.25</mn><mo>=</mo><mn>1.5</mn><mo>,</mo><mspace width="1.0em"></mspace><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>D</mi><mi>i</mi></msub><mo>−</mo><mover><mi>D</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4.5</mn></mrow><annotation encoding="application/x-tex">\sum (D_i - \bar{D})^2 = 6 \times 0.25 = 1.5,\quad \sum (D_i - \bar{D})(Y_i - \bar{Y}) = 4.5</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mfrac><mn>4.5</mn><mn>1.5</mn></mfrac><mo>=</mo><mn>3</mn><mo>,</mo><mspace width="1.0em"></mspace><mover><mi>α</mi><mo accent="true">̂</mo></mover><mo>=</mo><mn>4.5</mn><mo>−</mo><mn>3</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\hat{\beta} = \frac{4.5}{1.5} = 3,\quad \hat{\alpha} = 4.5 - 3 \times 0.5 = 3</annotation></semantics></math></p>
+<p>截距 3 正是其他时段的平均价差，斜率 3 正是两组均值之差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>−</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">6 - 3</annotation></semantics></math>。</p>
+<p><strong>为什么一定是这样</strong>：D 只取两个值，回归线只需要在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 0</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D = 1</annotation></semantics></math> 两处给出预测。要让残差平方和最小，每一处的最优预测就是该组的均值，所以直线经过 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0, 3)</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>6</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1, 6)</annotation></semantics></math> 两点。</p>
+<p>继续算下去：残差为 −1、0、1、−1、0、1，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>S</mi><mi>S</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">RSS = 4</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mi>R</mi><mo>=</mo><msqrt><mrow><mn>4</mn><mi>/</mi><mn>4</mn></mrow></msqrt><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">SER = \sqrt{4/4} = 1</annotation></semantics></math>，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>1</mn><msqrt><mn>1.5</mn></msqrt></mfrac><mo>=</mo><mn>0.816</mn><mo>,</mo><mspace width="1.0em"></mspace><mi>t</mi><mo>=</mo><mfrac><mn>3</mn><mn>0.816</mn></mfrac><mo>=</mo><mn>3.67</mn></mrow><annotation encoding="application/x-tex">SE(\hat{\beta}) = \frac{1}{\sqrt{1.5}} = 0.816,\quad t = \frac{3}{0.816} = 3.67</annotation></semantics></math></p>
+<p>这与 <a href="qa06.html">QA 6</a> 中两组独立样本均值之差的检验是同一个检验（两组方差相同时，两种算法的标准误相等）。用回归来做的好处是容易扩展：想同时控制成交量、波动率等其他因素，只要把它们加进回归，这就是下一章的多元回归。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　计算斜率和截距</strong></p>
+<p>某股票月收益与市场月收益的协方差为 0.006，市场收益的方差为 0.004；股票和市场的平均月收益分别为 1.0% 和 0.6%。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mfrac><mn>0.006</mn><mn>0.004</mn></mfrac><mo>=</mo><mn>1.5</mn><mo>,</mo><mspace width="1.0em"></mspace><mover><mi>α</mi><mo accent="true">̂</mo></mover><mo>=</mo><mn>1.0</mn><mi>%</mi><mo>−</mo><mn>1.5</mn><mo>×</mo><mn>0.6</mn><mi>%</mi><mo>=</mo><mn>0.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\hat{\beta} = \frac{0.006}{0.004} = 1.5,\quad \hat{\alpha} = 1.0\% - 1.5 \times 0.6\% = 0.1\%</annotation></semantics></math></p>
+<p><strong>例 2　用相关系数求斜率和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math></strong></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">\rho = 0.6</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>Y</mi></msub><mo>=</mo><mn>30</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma_Y = 30\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>X</mi></msub><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma_X = 20\%</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mn>0.6</mn><mo>×</mo><mfrac><mn>30</mn><mn>20</mn></mfrac><mo>=</mo><mn>0.9</mn><mo>,</mo><mspace width="1.0em"></mspace><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msup><mn>0.6</mn><mn>2</mn></msup><mo>=</mo><mn>0.36</mn></mrow><annotation encoding="application/x-tex">\hat{\beta} = 0.6 \times \frac{30}{20} = 0.9,\quad R^2 = 0.6^2 = 0.36</annotation></semantics></math></p>
+<p>市场只解释了这只股票 36% 的波动。</p>
+<p><strong>例 3　检验斜率是否等于 1</strong></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mn>1.2</mn></mrow><annotation encoding="application/x-tex">\hat{\beta} = 1.2</annotation></semantics></math>，标准误 0.1，大样本。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><mn>1.2</mn><mo>−</mo><mn>1</mn></mrow><mn>0.1</mn></mfrac><mo>=</mo><mn>2.0</mn><mo>&gt;</mo><mn>1.96</mn></mrow><annotation encoding="application/x-tex">t = \frac{1.2 - 1}{0.1} = 2.0 &gt; 1.96</annotation></semantics></math></p>
+<p>在 5% 水平下拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\beta = 1</annotation></semantics></math>。95% 置信区间为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>1.004</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>1.396</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[1.004,\ 1.396]</annotation></semantics></math>，不包含 1，结论一致。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>斜率的分母是 <strong>X 的方差</strong>，不是 Y 的方差，也不是标准差。</li>
+<li>用相关系数算斜率时是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mi>Y</mi></msub><mi>/</mi><msub><mi>σ</mi><mi>X</mi></msub></mrow><annotation encoding="application/x-tex">\sigma_Y / \sigma_X</annotation></semantics></math>，Y 在分子上。</li>
+<li>检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\beta = 1</annotation></semantics></math> 时分子要减 1；软件默认输出的 t 值检验的是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta = 0</annotation></semantics></math>。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 高不代表存在因果关系，也不代表模型设定正确。</li>
+<li>OLS 不要求变量服从正态分布。</li>
+<li>截距的含义是 X 为 0 时 Y 的预测值，X 取不到 0 时没有实际意义。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.0045</mn></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(X, Y) = 0.0045</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.0025</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(X) = 0.0025</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">V</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">r</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.0144</mn></mrow><annotation encoding="application/x-tex">\mathrm{Var}(Y) = 0.0144</annotation></semantics></math>。Y 对 X 回归的斜率是：</p>
+<ul>
+<li>A. 0.31</li>
+<li>B. 0.75</li>
+<li>C. 1.80</li>
+<li>D. 3.20</li>
+</ul>
+<p><strong>2.</strong> 某基金收益与基准收益的相关系数为 0.8，基金收益的标准差为 25%，基准收益的标准差为 10%。基金对基准回归的斜率和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 分别是：</p>
+<ul>
+<li>A. 0.32，0.64</li>
+<li>B. 2.0，0.64</li>
+<li>C. 2.0，0.80</li>
+<li>D. 0.32，0.80</li>
+</ul>
+<p><strong>3.</strong> 大样本回归的斜率估计值为 0.85，标准误为 0.25。在 5% 显著性水平下做双尾检验，以下哪项正确？</p>
+<ul>
+<li>A. 拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta = 0</annotation></semantics></math>，也拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\beta = 1</annotation></semantics></math></li>
+<li>B. 拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta = 0</annotation></semantics></math>，不能拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\beta = 1</annotation></semantics></math></li>
+<li>C. 不能拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta = 0</annotation></semantics></math>，拒绝 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\beta = 1</annotation></semantics></math></li>
+<li>D. 两个原假设都不能拒绝</li>
+</ul>
+<p><strong>4.</strong> 回归的总平方和为 500，残差平方和为 200。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 等于：</p>
+<ul>
+<li>A. 0.29</li>
+<li>B. 0.40</li>
+<li>C. 0.60</li>
+<li>D. 0.71</li>
+</ul>
+<p><strong>5.</strong> 以下哪项<strong>不是</strong> OLS 的假设？</p>
+<ul>
+<li>A. 误差项的条件均值为 0</li>
+<li>B. 解释变量服从正态分布</li>
+<li>C. 观测值独立同分布</li>
+<li>D. 不太可能出现极端的异常值</li>
+</ul>
+<p><strong>6.</strong> Y 的样本均值为 8，X 的样本均值为 5，斜率估计值为 1.2。截距估计值是：</p>
+<ul>
+<li>A. 2.0</li>
+<li>B. 3.8</li>
+<li>C. 6.8</li>
+<li>D. 14.0</li>
+</ul>
+<p><strong>7.</strong> 已知 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\sum (X_i - \bar{X})(Y_i - \bar{Y}) = 6</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\sum (X_i - \bar{X})^2 = 10</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\bar{X} = 3</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\bar{Y} = 4</annotation></semantics></math>。回归的斜率和截距分别是：</p>
+<ul>
+<li>A. 0.6，2.2</li>
+<li>B. 1.67，−1.0</li>
+<li>C. 0.6，4.0</li>
+<li>D. 0.6，5.8</li>
+</ul>
+<p><strong>8.</strong> 某股票的贝塔为 1.2，市场波动率为 20%，股票自身的波动率为 40%。股票对市场回归的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 是：</p>
+<ul>
+<li>A. 0.24</li>
+<li>B. 0.36</li>
+<li>C. 0.60</li>
+<li>D. 0.72</li>
+</ul>
+<p><strong>9.</strong> 现货价格变动的标准差为 3%，期货价格变动的标准差为 4%，两者的相关系数为 0.8。最小方差套期保值比率是：</p>
+<ul>
+<li>A. 0.60</li>
+<li>B. 0.80</li>
+<li>C. 1.07</li>
+<li>D. 1.33</li>
+</ul>
+<p><strong>10.</strong> 一元回归有 5 个观测值，残差平方和为 2.4。回归标准误最接近：</p>
+<ul>
+<li>A. 0.69</li>
+<li>B. 0.80</li>
+<li>C. 0.89</li>
+<li>D. 1.55</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0045</mn><mi>/</mi><mn>0.0025</mn><mo>=</mo><mn>1.8</mn></mrow><annotation encoding="application/x-tex">0.0045 / 0.0025 = 1.8</annotation></semantics></math>。A 是除以 Y 的方差的结果。</p>
+<p><strong>2. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mn>0.8</mn><mo>×</mo><mn>25</mn><mi>/</mi><mn>10</mn><mo>=</mo><mn>2.0</mn></mrow><annotation encoding="application/x-tex">\hat{\beta} = 0.8 \times 25 / 10 = 2.0</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msup><mn>0.8</mn><mn>2</mn></msup><mo>=</mo><mn>0.64</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.8^2 = 0.64</annotation></semantics></math>。A 把标准差的比值写反了。</p>
+<p><strong>3. B。</strong> 检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta = 0</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0.85</mn><mi>/</mi><mn>0.25</mn><mo>=</mo><mn>3.4</mn><mo>&gt;</mo><mn>1.96</mn></mrow><annotation encoding="application/x-tex">t = 0.85 / 0.25 = 3.4 &gt; 1.96</annotation></semantics></math>，拒绝。检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\beta = 1</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.85</mn><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.25</mn><mo>=</mo><mi>−</mi><mn>0.6</mn></mrow><annotation encoding="application/x-tex">t = (0.85 - 1) / 0.25 = -0.6</annotation></semantics></math>，绝对值小于 1.96，不能拒绝。</p>
+<p><strong>4. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>200</mn><mi>/</mi><mn>500</mn><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">1 - 200/500 = 0.6</annotation></semantics></math>。</p>
+<p><strong>5. B。</strong> OLS 不要求解释变量服从正态分布。</p>
+<p><strong>6. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>−</mo><mn>1.2</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">8 - 1.2 \times 5 = 2</annotation></semantics></math>。</p>
+<p><strong>7. A。</strong> 斜率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>6</mn><mi>/</mi><mn>10</mn><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">= 6/10 = 0.6</annotation></semantics></math>；截距 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>4</mn><mo>−</mo><mn>0.6</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>2.2</mn></mrow><annotation encoding="application/x-tex">= 4 - 0.6 \times 3 = 2.2</annotation></semantics></math>。B 把分子分母写反了。</p>
+<p><strong>8. B。</strong> 系统性方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msup><mn>1.2</mn><mn>2</mn></msup><mo>×</mo><msup><mn>0.2</mn><mn>2</mn></msup><mo>=</mo><mn>0.0576</mn></mrow><annotation encoding="application/x-tex">= 1.2^2 \times 0.2^2 = 0.0576</annotation></semantics></math>；总方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.16</mn></mrow><annotation encoding="application/x-tex">= 0.16</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.0576</mn><mi>/</mi><mn>0.16</mn><mo>=</mo><mn>0.36</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.0576/0.16 = 0.36</annotation></semantics></math>。</p>
+<p><strong>9. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mo>×</mo><mn>3</mn><mi>/</mi><mn>4</mn><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">0.8 \times 3/4 = 0.6</annotation></semantics></math>。C 把两个标准差的位置写反了。</p>
+<p><strong>10. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>2.4</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow></msqrt><mo>=</mo><mn>0.894</mn></mrow><annotation encoding="application/x-tex">\sqrt{2.4/(5 - 2)} = 0.894</annotation></semantics></math>。A 除以了 n，B 忘了开方。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa06.html">上一章：QA 6　假设检验</a><a class="next" href="qa08.html">下一章：QA 8　多元回归</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

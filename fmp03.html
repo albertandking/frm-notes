@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 3　基金管理（Fund Management）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp03.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html" class="current" aria-current="page">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-3-基金管理fund-management">FMP 3　基金管理（Fund Management）</h1>
+<p>建议用时：3.25 小时（读讲义 115 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>区分开放式基金、封闭式基金和交易所交易基金（ETF）。</li>
+<li>计算开放式基金的单位净值（net asset value，NAV），理解各种费用对长期收益的影响。</li>
+<li>识别共同基金中的不当交易行为：延时交易、择时交易、抢先交易、定向经纪。</li>
+<li>说出对冲基金（hedge fund）与共同基金（mutual fund）的主要区别。</li>
+<li>计算对冲基金的费用和投资者的净收益，理解门槛收益率、高水位线、回拨条款。</li>
+<li>描述主要的对冲基金策略及其风险。</li>
+<li>了解共同基金和对冲基金的业绩特征，以及业绩统计中的几种偏差。</li>
+</ol>
+<p>考试重点是三类基金的区别、NAV 计算、“2 加 20”收费的计算（含门槛收益率和高水位线）、各策略的做法、对冲基金指数的偏差方向。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：基金是替别人管钱的机构。这一章对共同基金和对冲基金各问一遍：投资者按什么价格进出，管理人怎么收费，公布的业绩能不能信。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>投资者按什么价格买卖份额</td>
+<td>三种形式（第 1 节）和单位净值（第 2 节）</td>
+</tr>
+<tr>
+<td>管理人收多少钱</td>
+<td>共同基金的费用（第 3 节）、对冲基金的收费（第 6 节）</td>
+</tr>
+<tr>
+<td>规则有哪些空子可钻</td>
+<td>不当交易行为（第 4 节）</td>
+</tr>
+<tr>
+<td>对冲基金有什么不同，怎么赚钱，风险在哪</td>
+<td>两类基金的区别（第 5 节）、策略（第 7 节）、主经纪商和风险（第 9 节）</td>
+</tr>
+<tr>
+<td>公布的业绩可信吗</td>
+<td>业绩和统计偏差（第 8 节）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="1-共同基金的三种形式">1. 共同基金的三种形式</h3>
+<p>基金把许多投资者的钱汇集起来，由专业经理统一投资。对小投资者的好处是分散化和专业管理。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>开放式基金（open-end fund）</th>
+<th>封闭式基金（closed-end fund）</th>
+<th>ETF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>份额数量</td>
+<td>随申购、赎回每天变动</td>
+<td>固定</td>
+<td>可由机构创设和赎回</td>
+</tr>
+<tr>
+<td>投资者与谁交易</td>
+<td>与基金本身</td>
+<td>在交易所与其他投资者</td>
+<td>在交易所与其他投资者</td>
+</tr>
+<tr>
+<td>成交价格</td>
+<td>当天收盘后算出的 NAV</td>
+<td>市场价格，可能高于或低于 NAV（多数时候折价）</td>
+<td>市场价格，非常接近 NAV</td>
+</tr>
+<tr>
+<td>交易时间</td>
+<td>每天只有一个价格</td>
+<td>交易时间内随时</td>
+<td>交易时间内随时</td>
+</tr>
+<tr>
+<td>能否卖空、设限价单</td>
+<td>不能</td>
+<td>能</td>
+<td>能</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：三种形式的差别归到一个问题上：投资者想退出时，把份额卖给谁。卖回给基金，价格就是 NAV，但每天只有一个；卖给其他投资者，随时能成交，价格由买卖双方决定，可能偏离 NAV。ETF 允许机构直接和基金换份额，靠这一点把市价拉回 NAV 附近。折溢价和 ETF 套利的算例见“深入理解”第 2 节。</p>
+<p>开放式基金是最常见的形式，通常说的“共同基金”指的就是它。按投资对象分：</p>
+<ul>
+<li>货币市场基金：投资短期、高质量的债务工具，是银行存款的替代品。</li>
+<li>债券基金、股票基金、混合基金。</li>
+<li>指数基金（index fund）：被动跟踪某个指数，费用很低。衡量跟踪效果的指标是跟踪误差（tracking error）。</li>
+</ul>
+<h3 id="2-单位净值">2. 单位净值</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>A</mi><mi>V</mi><mo>=</mo><mfrac><mrow><mtext mathvariant="normal">基金资产的市值</mtext><mo>−</mo><mtext mathvariant="normal">负债</mtext></mrow><mtext mathvariant="normal">已发行份额数</mtext></mfrac></mrow><annotation encoding="application/x-tex">NAV = \frac{\text{基金资产的市值} - \text{负债}}{\text{已发行份额数}}</annotation></semantics></math></p>
+<ul>
+<li>开放式基金每天在收盘时（美国为下午 4 点）计算一次 NAV。</li>
+<li>当天收盘前提交的申购和赎回都按当天的 NAV 成交，投资者下单时不知道成交价。</li>
+</ul>
+<p><strong>怎么读这个公式</strong>：NAV 是每一份基金对应多少净资产，相当于基金的“每股价格”。股票在交易时间里行情不断刷新，开放式基金一天只有这一个价格，第 4 节的前两种不当交易钻的就是这个空子。</p>
+<p><strong>小例子</strong>：基金资产 105，负债 5，共 10 份，NAV 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>105</mn><mo>−</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>10</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">(105 - 5)/10 = 10</annotation></semantics></math>。带申购费的算例见“深入理解”第 2 节和例 1。</p>
+<h3 id="3-共同基金的费用">3. 共同基金的费用</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>费用</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前端收费（front-end load）</td>
+<td>申购时按投资金额的一定比例一次性收取</td>
+</tr>
+<tr>
+<td>后端收费（back-end load）</td>
+<td>赎回时收取，持有时间越长通常越低</td>
+</tr>
+<tr>
+<td>费用率（expense ratio）</td>
+<td>每年的管理费、销售服务费和其他运营费用占资产的比例</td>
+</tr>
+</tbody>
+</table></div>
+<p>费用每年都收，在复利作用下对长期收益的影响很大。主动管理的股票基金费用率明显高于指数基金。</p>
+<p><strong>小例子</strong>：投入 100 元，前端收费 5%，实际买到 95 元的份额，这笔钱只收一次；费用率 1%，则每年再从资产里扣掉约 1%。10 年累计下来的影响见“深入理解”第 3 节。</p>
+<h3 id="4-共同基金的不当交易行为">4. 共同基金的不当交易行为</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>行为</th>
+<th>做法</th>
+<th>为什么有问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>延时交易（late trading）</td>
+<td>下午 4 点之后提交的订单仍按 4 点的 NAV 成交</td>
+<td>收盘后出了消息，这类交易者可以按旧价格买卖，属于违法行为</td>
+</tr>
+<tr>
+<td>择时交易（market timing）</td>
+<td>利用 NAV 中的过时价格（stale price）频繁进出</td>
+<td>基金持有交易不活跃的证券或已收盘的境外证券时，NAV 没有反映最新信息；套利者的收益来自其他持有人被摊薄的利益</td>
+</tr>
+<tr>
+<td>抢先交易（front running）</td>
+<td>知道基金即将进行大额交易的人，抢在基金之前为自己买卖</td>
+<td>利用了客户的信息，抬高了基金的交易成本</td>
+</tr>
+<tr>
+<td>定向经纪（directed brokerage）</td>
+<td>基金把交易佣金给某家券商，换取该券商向客户推荐这只基金</td>
+<td>券商的推荐不再客观，基金选择券商也不是出于执行质量</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：前两种利用的是 NAV 一天只算一次、其中有些价格已经过时。后两种是知情的人或管理人拿基金的交易信息和佣金给自己换好处。四种行为的受害者都是基金的其他持有人。择时交易怎样赚钱见“深入理解”第 5 节。</p>
+<h3 id="5-对冲基金与共同基金的区别">5. 对冲基金与共同基金的区别</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>共同基金</th>
+<th>对冲基金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>投资者</td>
+<td>公众</td>
+<td>只面向合格投资者（富裕个人和机构）</td>
+</tr>
+<tr>
+<td>监管</td>
+<td>严格：要公开招募说明书、披露投资政策</td>
+<td>宽松得多</td>
+</tr>
+<tr>
+<td>赎回</td>
+<td>随时可以赎回</td>
+<td>有锁定期（lock-up period），赎回要提前通知</td>
+</tr>
+<tr>
+<td>NAV</td>
+<td>每天计算</td>
+<td>不要求每天公布</td>
+</tr>
+<tr>
+<td>杠杆、卖空、衍生品</td>
+<td>受到严格限制</td>
+<td>可以自由使用</td>
+</tr>
+<tr>
+<td>投资策略</td>
+<td>必须披露</td>
+<td>不必披露</td>
+</tr>
+<tr>
+<td>收费</td>
+<td>管理费</td>
+<td>管理费加业绩报酬</td>
+</tr>
+<tr>
+<td>业绩目标</td>
+<td>相对收益：跑赢基准</td>
+<td>绝对收益：无论市场涨跌都赚钱</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：各行的差别都出自第一行。共同基金卖给公众，监管处处设限，保护不懂行的人；对冲基金只卖给有能力自己判断、也亏得起的人，监管就放手，于是才有锁定期、杠杆、卖空和业绩报酬。</p>
+<p>“对冲”这个名字来自早期的做法：同时持有多头和空头，对冲掉市场整体的涨跌。今天很多对冲基金并不对冲，名字只是沿用下来。</p>
+<h3 id="6-对冲基金的收费">6. 对冲基金的收费</h3>
+<p>典型结构是“2 加 20”（2 plus 20）：每年收取管理资产的 2% 作为管理费，另收利润的 20% 作为业绩报酬（incentive fee）。</p>
+<p><strong>小例子</strong>：管理 100 元，当年费前赚 20 元。管理费是 2 元；业绩报酬按扣除管理费后的利润 18 元计算，是 3.6 元。投资者到手 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mo>−</mo><mn>2</mn><mo>−</mo><mn>3.6</mn><mo>=</mo><mn>14.4</mn></mrow><annotation encoding="application/x-tex">20 - 2 - 3.6 = 14.4</annotation></semantics></math> 元。</p>
+<p>保护投资者的条款：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>条款</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>门槛收益率（hurdle rate）</td>
+<td>收益率超过这个水平，才开始计提业绩报酬</td>
+</tr>
+<tr>
+<td>高水位线（high-water mark）</td>
+<td>以前的亏损没有补回来之前，不计提业绩报酬</td>
+</tr>
+<tr>
+<td>回拨条款（clawback）</td>
+<td>以前收取的业绩报酬有一部分留在专门账户里，以后发生亏损时可以用来补偿投资者</td>
+</tr>
+</tbody>
+</table></div>
+<p>三个条款防的是同一件事：管理人赚了分成、亏了不赔。它们限制管理人在业绩不够好或者刚亏过钱的时候拿分成。逐年的算例见“深入理解”第 6 节、例 2 和例 3，这种收费为什么鼓励冒险见第 7 节。另有两点补充：</p>
+<ul>
+<li>高水位线常配有比例调整条款（proportional adjustment clause）：如果投资者在亏损后赎回了一部分，需要补回的亏损额按剩余资产的比例相应下调。</li>
+<li>基金中的基金（fund of funds）投资于多只对冲基金，替投资者挑选和分散，自己再收一层费用（例如“1 加 10”）。</li>
+</ul>
+<h3 id="7-对冲基金的主要策略">7. 对冲基金的主要策略</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>策略</th>
+<th>做法</th>
+<th>主要风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多空股票（long/short equity）</td>
+<td>买入认为被低估的股票，卖空认为被高估的股票</td>
+<td>选股错误；净头寸不为零时有市场风险</td>
+</tr>
+<tr>
+<td>专做空头（dedicated short）</td>
+<td>专找被高估的公司卖空，例如财务报表有问题的公司</td>
+<td>市场长期上涨时逆风，亏损没有上限</td>
+</tr>
+<tr>
+<td>困境证券（distressed securities）</td>
+<td>买入濒临破产或已破产公司的债券，等待重组后升值；主动型的会参与重组谈判</td>
+<td>重组结果和时间不确定，流动性差</td>
+</tr>
+<tr>
+<td>并购套利（merger arbitrage）</td>
+<td>并购宣布后买入目标公司；换股并购时同时卖空收购方</td>
+<td>交易失败</td>
+</tr>
+<tr>
+<td>可转债套利（convertible arbitrage）</td>
+<td>买入可转换债券，卖空标的股票对冲股价风险</td>
+<td>信用风险、利率风险、流动性风险</td>
+</tr>
+<tr>
+<td>固定收益套利（fixed income arbitrage）</td>
+<td>买入相对便宜的债券、卖空相对贵的债券，赚取利差收敛</td>
+<td>利差小，靠高杠杆放大；利差扩大时被迫平仓</td>
+</tr>
+<tr>
+<td>新兴市场（emerging markets）</td>
+<td>投资发展中国家的股票和债券</td>
+<td>政治风险、汇率风险、流动性风险</td>
+</tr>
+<tr>
+<td>全球宏观（global macro）</td>
+<td>对汇率、利率、股指的宏观走势下注</td>
+<td>判断错误或回归均衡的时间比预想的长</td>
+</tr>
+<tr>
+<td>管理期货（managed futures）</td>
+<td>用技术分析或基本面分析预测商品等期货的价格，常做趋势跟踪</td>
+<td>趋势反转，历史回测过度拟合</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：九种策略大致分三类。一类对方向下注：专做空头、新兴市场、全球宏观、管理期货。一类找两样相关资产之间的价格偏差，买便宜的、卖贵的，等偏差消失：多空股票、可转债套利、固定收益套利；偏差通常很小，要靠杠杆放大。还有一类赌某个公司事件的结果：困境证券和并购套利。几种策略的具体做法见“深入理解”第 8 节和例 4。</p>
+<p>多空股票策略的几种“中性”：</p>
+<ul>
+<li>资金中性（dollar neutral）：多头金额等于空头金额。</li>
+<li>贝塔中性（beta neutral）：组合的贝塔为零，这才是真正对冲了市场风险。</li>
+<li>行业中性、因子中性：在每个行业或每个风险因子上多空相抵。</li>
+</ul>
+<p><strong>小例子</strong>：多头 100 万元，贝塔 1.2；空头 100 万元，贝塔 0.8。组合是资金中性的，但按贝塔折算还净多 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>1.2</mn><mo>−</mo><mn>100</mn><mo>×</mo><mn>0.8</mn><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">100 \times 1.2 - 100 \times 0.8 = 40</annotation></semantics></math> 万元，市场下跌 10% 时预计仍要亏约 4 万元。</p>
+<h3 id="8-业绩和业绩统计的偏差">8. 业绩和业绩统计的偏差</h3>
+<p>共同基金：</p>
+<ul>
+<li>平均而言，主动管理的基金扣除费用后跑不赢市场。</li>
+<li>过去业绩好的基金，以后未必继续好，业绩缺乏持续性。</li>
+<li>基金公布的平均年收益率如果是算术平均，会高估投资者实际得到的复合收益率。</li>
+</ul>
+<p>对冲基金指数的三种偏差，都使指数高估了行业的真实业绩：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>偏差</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>自我选择偏差（self-selection bias）</td>
+<td>是否向数据库报告是自愿的，业绩差的基金往往不报</td>
+</tr>
+<tr>
+<td>回填偏差（backfill bias）</td>
+<td>基金在业绩好了之后才开始报告，并把以前的好成绩一并填入数据库</td>
+</tr>
+<tr>
+<td>幸存者偏差（survivorship bias）</td>
+<td>清盘的基金从数据库中消失，留下的都是活下来的</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：三种偏差是同一个毛病，数据库里只留下了成绩好的那部分。算术平均为什么偏高见“深入理解”第 4 节，三种偏差放在一起的例子见第 10 节。</p>
+<h3 id="9-主经纪商和对冲基金的风险">9. 主经纪商和对冲基金的风险</h3>
+<p>主经纪商（prime broker）是为对冲基金提供融资、融券、清算和托管的银行。它决定基金要交多少抵押品，也就决定了基金能用多大的杠杆。</p>
+<p><strong>它在回答什么</strong>：对冲基金的杠杆从哪里来，谁管着它。钱和券都是向主经纪商借的，资产下跌或者主经纪商提高抵押品要求时，基金就得卖资产还债。下面三种风险常常同时发作，数字例子和长期资本管理公司的案例见“深入理解”第 9 节。</p>
+<p>对冲基金的主要风险：</p>
+<ul>
+<li>杠杆：小幅的不利变动就会造成大比例的亏损。</li>
+<li>流动性：持有不易变现的资产，却面临追加保证金和投资者赎回。</li>
+<li>拥挤交易：许多基金持有相似的头寸，一起平仓时价格急剧恶化。</li>
+</ul>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么要学基金">1. 为什么要学基金</h3>
+<p>基金是市场上的重要参与者，也是风险管理的对象。共同基金的风险主要落在投资者身上，监管的关注点是公平对待所有持有人；对冲基金使用杠杆、卖空和衍生品，它们的风险会通过主经纪商传给银行，1998 年长期资本管理公司的事件说明一家对冲基金的失败足以威胁整个金融体系。后面学到的 VaR、压力测试、流动性风险，很多都以对冲基金的失败案例为背景。</p>
+<p>另外，对冲基金的收费结构是一个典型的“激励问题”：管理人拿的是一份看涨期权，这会影响他愿意承担多大的风险。读懂这一点对理解交易员的奖金制度和银行的风险文化同样有用。</p>
+<h3 id="2-完整算例nav申购和折溢价">2. 完整算例：NAV、申购和折溢价</h3>
+<p>某开放式基金持有证券市值 5.20 亿元，现金 0.12 亿元，应付款项等负债 0.07 亿元，已发行 2500 万份。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>A</mi><mi>V</mi><mo>=</mo><mfrac><mrow><mn>5.20</mn><mo>+</mo><mn>0.12</mn><mo>−</mo><mn>0.07</mn></mrow><mn>0.25</mn></mfrac><mo>=</mo><mn>21.00</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">NAV = \frac{5.20 + 0.12 - 0.07}{0.25} = 21.00 \text{ 元}</annotation></semantics></math></p>
+<p>投资者申购 10000 元，前端收费 4%：</p>
+<ul>
+<li>实际用于申购的金额：10000 × 96% = 9600 元</li>
+<li>得到的份额：9600 / 21.00 = 457.14 份</li>
+</ul>
+<p>如果这是一只封闭式基金，NAV 同为 21.00 元，但交易所里的成交价是 18.90 元，折价率为 (18.90 − 21.00) / 21.00 = −10%。封闭式基金不能按 NAV 赎回，折价没有办法直接套利，所以可以长期存在。</p>
+<p>ETF 靠创设和赎回机制消除折溢价。假设某 ETF 对应的一篮子股票价值 50.00 元，而 ETF 的市价是 50.40 元：</p>
+<ol type="1">
+<li>授权的机构买入一篮子股票，成本 50.00 元。</li>
+<li>把这篮子股票交给 ETF，换来新的 ETF 份额。</li>
+<li>在市场上以 50.40 元卖出，每份赚 0.40 元。</li>
+</ol>
+<p>这样做的人多了，ETF 价格被压低、股票价格被抬高，溢价消失。折价时方向相反：买入 ETF，换回股票卖出。</p>
+<h3 id="3-完整算例费用对长期收益的影响">3. 完整算例：费用对长期收益的影响</h3>
+<p>投资 10000 元，持有 10 年，基金每年的费前收益率为 8%。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情形</th>
+<th>计算</th>
+<th>10 年后的金额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>没有任何费用</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10000</mn><mo>×</mo><msup><mn>1.08</mn><mn>10</mn></msup></mrow><annotation encoding="application/x-tex">10000 \times 1.08^{10}</annotation></semantics></math></td>
+<td>21589 元</td>
+</tr>
+<tr>
+<td>每年费用率 1.5%</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10000</mn><mo>×</mo><msup><mn>1.065</mn><mn>10</mn></msup></mrow><annotation encoding="application/x-tex">10000 \times 1.065^{10}</annotation></semantics></math></td>
+<td>18771 元</td>
+</tr>
+<tr>
+<td>每年费用率 1.5%，另有 5% 前端收费</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9500</mn><mo>×</mo><msup><mn>1.065</mn><mn>10</mn></msup></mrow><annotation encoding="application/x-tex">9500 \times 1.065^{10}</annotation></semantics></math></td>
+<td>17833 元</td>
+</tr>
+<tr>
+<td>指数基金，每年费用率 0.1%</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10000</mn><mo>×</mo><msup><mn>1.079</mn><mn>10</mn></msup></mrow><annotation encoding="application/x-tex">10000 \times 1.079^{10}</annotation></semantics></math></td>
+<td>21390 元</td>
+</tr>
+</tbody>
+</table></div>
+<p>第三种情形下，费用吃掉了 21589 − 17833 = 3756 元，相当于全部投资收益（11589 元）的三成多。1.5% 听起来不多，但它是每年从本金加收益的总额里扣的，10 年复利下来影响很大。</p>
+<p>这也是“主动基金平均跑不赢市场”的直接原因。所有投资者合起来持有的就是整个市场，费前的平均收益率等于市场收益率；扣掉费用和交易成本之后，平均水平必然低于市场。</p>
+<h3 id="4-平均收益率的陷阱">4. 平均收益率的陷阱</h3>
+<p>某基金 5 年的收益率依次为 +30%、−20%、+25%、−10%、+15%。</p>
+<ul>
+<li>算术平均：(30 − 20 + 25 − 10 + 15) / 5 = 8%</li>
+<li>期初的 1 元到期末变为 1.30 × 0.80 × 1.25 × 0.90 × 1.15 = 1.3455 元</li>
+<li>复合年收益率（几何平均）：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>1.3455</mn><mrow><mn>1</mn><mi>/</mi><mn>5</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>6.1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.3455^{1/5} - 1 = 6.1\%</annotation></semantics></math></li>
+</ul>
+<p>投资者实际得到的是 6.1%，不是 8%。收益率波动越大，两者差得越多。极端的例子：先涨 50% 再跌 50%，算术平均是 0，实际上亏了 25%。</p>
+<h3 id="5-择时交易是怎么赚钱的">5. 择时交易是怎么赚钱的</h3>
+<p>一只美国的基金持有日本股票。日本市场在美国时间凌晨收盘，基金下午 4 点算 NAV 时，用的是十几个小时前的收盘价。</p>
+<p>假设白天美国股市大涨 3%，根据经验，第二天日本股市多半会跟涨。交易者在下午 3 点 55 分按“旧”的 NAV 申购，第二天日本股市上涨后 NAV 上升，再赎回。</p>
+<p>这笔利润不是凭空来的。基金以偏低的价格发行了新份额，原有持有人的权益被摊薄了。频繁的申购赎回还迫使基金保留更多现金、承担更多交易成本。</p>
+<p>延时交易则更直接：4 点收盘后公司公布了好消息，有特权的交易者在 5 点下单，却仍然按 4 点的 NAV 成交，等于看着答案下注。21 世纪初美国查处了一批允许特定客户这样做的基金公司。</p>
+<h3 id="6-完整算例对冲基金的费用">6. 完整算例：对冲基金的费用</h3>
+<p>以下算例都假设管理费按年初资产计算，业绩报酬按扣除管理费后的利润计算（合同有不同的约定方式，做题时以题目说明为准）。</p>
+<p><strong>基本情形</strong>　“2 加 20”，当年费前收益率 20%。</p>
+<ul>
+<li>管理费：2%</li>
+<li>业绩报酬：20% × (20% − 2%) = 3.6%</li>
+<li>费用合计 5.6%，投资者净收益 20% − 5.6% = 14.4%</li>
+</ul>
+<p><strong>有门槛收益率</strong>　门槛为 5%，只对超过门槛的部分计提。</p>
+<ul>
+<li>业绩报酬：20% × (18% − 5%) = 2.6%</li>
+<li>投资者净收益：18% − 2.6% = 15.4%</li>
+</ul>
+<p><strong>亏损年份</strong>　费前收益率 −10%。</p>
+<ul>
+<li>管理费照收 2%，没有业绩报酬，投资者净收益 −12%。</li>
+<li>管理人不分担亏损。</li>
+</ul>
+<p><strong>高水位线，连续三年</strong>　年初每份 100 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>年份</th>
+<th>年初</th>
+<th>费前收益</th>
+<th>管理费</th>
+<th>计提业绩报酬前</th>
+<th>高水位线</th>
+<th>业绩报酬</th>
+<th>年末</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>100</td>
+<td>−18% = −18</td>
+<td>2</td>
+<td>80</td>
+<td>100</td>
+<td>0</td>
+<td>80</td>
+</tr>
+<tr>
+<td>2</td>
+<td>80</td>
+<td>+15% = +12</td>
+<td>1.6</td>
+<td>90.4</td>
+<td>100</td>
+<td>0</td>
+<td>90.4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>90.4</td>
+<td>+25% = +22.6</td>
+<td>1.808</td>
+<td>111.192</td>
+<td>100</td>
+<td>20% × 11.192 = 2.238</td>
+<td>108.954</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>第 2 年赚了钱，但净值仍低于 100，不计提。</li>
+<li>第 3 年只对超过 100 的部分 11.192 计提。如果没有高水位线，第 3 年的业绩报酬会是 20% × (22.6 − 1.808) = 4.158。</li>
+</ul>
+<p><strong>比例调整条款</strong>　一只基金从 2 亿元亏到 1.6 亿元，累计亏损 4000 万元。此时投资者赎回了 8000 万元（一半）。对剩下的 8000 万元资产，需要补回的亏损按比例降为 2000 万元，即净值回到 1 亿元以上才重新计提业绩报酬。</p>
+<h3 id="7-业绩报酬是一份期权">7. 业绩报酬是一份期权</h3>
+<p>管理人赚了分 20%，亏了不赔，这个收益结构和看涨期权一样。期权的价值随波动率上升而上升，所以管理人有动力冒险。</p>
+<p>算例：“2 加 20”的基金采用一个策略，50% 的概率赚 40%，50% 的概率亏 30%。</p>
+<ul>
+<li>费前期望收益：0.5 × 40% + 0.5 × (−30%) = 5%</li>
+<li>赚的时候，费用 = 2% + 20% × 38% = 9.6%；亏的时候，费用 = 2%</li>
+<li>期望费用：0.5 × 9.6% + 0.5 × 2% = 5.8%</li>
+<li>投资者的期望净收益：0.5 × (40% − 9.6%) + 0.5 × (−32%) = 15.2% − 16% = −0.8%</li>
+</ul>
+<p>费前期望收益是 5%，管理人拿走的期望值是 5.8%，投资者的期望收益是负的。这个策略对管理人很有吸引力，对投资者没有。</p>
+<p>高水位线能缓解这个问题，但也有副作用：基金大亏之后，净值离高水位线很远，管理人很长时间拿不到业绩报酬，于是有两种冲动，一是孤注一掷，二是干脆清盘、另起一只新基金。</p>
+<p>基金中的基金还有一个容易忽略的地方：业绩报酬是每只底层基金各自收的，赚的收、亏的不退。假设基金中的基金（收费“1 加 10”）平均投资于两只“2 加 20”的对冲基金，一只费前赚 40%，另一只费前亏 20%：</p>
+<ol type="1">
+<li>第一只：费用 9.6%，净收益 30.4%。</li>
+<li>第二只：只收管理费 2%，净收益 −22%。</li>
+<li>两只平均：(30.4% − 22%) / 2 = 4.2%，而费前的平均收益是 10%。</li>
+<li>基金中的基金再收：管理费 1%，业绩报酬 10% × (4.2% − 1%) = 0.32%。</li>
+<li>最终投资者得到 4.2% − 1.32% = 2.88%。</li>
+</ol>
+<p>费前 10% 的收益，到投资者手里只剩 2.88%。</p>
+<h3 id="8-几种策略的具体做法">8. 几种策略的具体做法</h3>
+<p><strong>并购套利：现金收购</strong>。A 公司宣布以每股 30 元现金收购 T 公司，T 的股价从 22 元跳到 28 元，没有到 30 元是因为交易可能失败。套利者以 28 元买入：</p>
+<ul>
+<li>交易成功：赚 2 元，收益率 2 / 28 = 7.1%。</li>
+<li>交易失败：股价跌回 22 元，亏 6 元。</li>
+<li>设成功概率为 p，盈亏平衡的条件是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>p</mi><mo>=</mo><mn>6</mn><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">2p = 6(1 - p)</annotation></semantics></math>，解得 p = 75%。</li>
+</ul>
+<p>套利者认为成功概率高于 75% 才值得做。这个策略平时赚小钱，偶尔亏大钱，收益分布左偏。注意它用的是公开宣布后的信息，与内幕交易无关。</p>
+<p><strong>并购套利：换股收购</strong>。A 公司宣布用 0.5 股 A 换 1 股 T。A 股价 60 元，对应 T 的价值是 30 元，而 T 的市价是 28 元。套利者买入 2 股 T（56 元），卖空 1 股 A（60 元），锁定 4 元的价差。交易完成时 2 股 T 换成 1 股 A，正好用来归还卖空的股票，无论 A 那时的股价是多少。卖空 A 的目的是消除 A 股价波动的影响。</p>
+<p><strong>可转债套利</strong>。可转换债券相当于普通债券加上一份股票的看涨期权。基金经理认为这份内含期权定价偏低，于是买入可转债，同时卖空适量的股票，使组合不受股价小幅变动的影响（这叫 Delta 对冲，后面会学到）。剩下的利率风险和信用风险可以用利率期货和信用违约互换对冲。</p>
+<p><strong>固定收益套利</strong>。两只期限相近的国债，一只是新发行的，流动性好、价格略贵；另一只是早先发行的，价格略便宜。买入便宜的、卖空贵的，等价差收敛。价差可能只有几个基点，要靠 20 倍以上的杠杆才有可观的收益。</p>
+<p><strong>全球宏观</strong>。1992 年，索罗斯的基金判断英镑在欧洲汇率机制里的汇率定得太高、英国央行守不住，于是大举卖空英镑。英镑最终退出汇率机制并大幅贬值，基金获利约 10 亿美元。这类策略的难处是：即使判断正确，失衡也可能持续很久才纠正。</p>
+<h3 id="9-杠杆主经纪商与长期资本管理公司">9. 杠杆、主经纪商与长期资本管理公司</h3>
+<p><strong>杠杆的机制</strong>。一只基金有 100 的自有资金，从主经纪商借入 400，持有 500 的资产，杠杆 5 倍。主经纪商要求权益不低于资产的 20%。</p>
+<ol type="1">
+<li>资产下跌 4%，损失 20。权益变为 80，下跌 20%。</li>
+<li>资产为 480，权益比例 = 80 / 480 = 16.7%，低于 20%。</li>
+<li>要恢复 20%，资产最多为 80 / 20% = 400，必须卖掉 80 的资产还债。</li>
+</ol>
+<p>资产只跌了 4%，基金就被迫卖出六分之一的持仓。如果很多基金持有同样的资产、同时被迫卖出，价格进一步下跌，又触发新一轮平仓。这种螺旋是杠杆投资者面临的最大风险。</p>
+<p><strong>长期资本管理公司（LTCM）</strong>。这家 1994 年成立的基金由著名交易员和诺贝尔奖得主组成，主要做固定收益套利：买入流动性差、收益率略高的债券，卖空流动性好、收益率略低的债券，赌利差收敛，杠杆在 25 倍以上。</p>
+<p>1998 年 8 月俄罗斯国债违约，全球投资者涌向最安全、流动性最好的资产，这叫“安全投资转移”（flight to quality）。LTCM 做多的债券下跌、做空的债券上涨，各个市场上的利差同时扩大。它原以为分散在不同市场的头寸，在危机中变得高度相关。巨额亏损带来追加保证金，而它的头寸太大，卖不动。最后纽约联储出面协调，十几家大银行注资约 36 亿美元接管了它的头寸。</p>
+<p>教训：</p>
+<ul>
+<li>历史数据估出的相关系数在危机时会失效。</li>
+<li>模型说利差终将收敛，但基金可能撑不到那一天。</li>
+<li>杠杆加上流动性不足是致命的组合。</li>
+</ul>
+<h3 id="10-对冲基金指数为什么偏高">10. 对冲基金指数为什么偏高</h3>
+<p>设想有 10 只基金同时成立。一年后 3 只亏损严重、清盘，3 只业绩平平、不向数据库报告，4 只业绩好的向数据库报告，并补填了前一年的数据。数据库显示的“行业平均收益率”只来自这 4 只。</p>
+<ul>
+<li>那 3 只清盘的被排除在外：幸存者偏差。</li>
+<li>那 3 只没报告的被排除在外：自我选择偏差。</li>
+<li>那 4 只补填的历史数据是在知道结果之后才加入的：回填偏差。</li>
+</ul>
+<p>三种偏差方向一致，都是高估收益、低估风险。用对冲基金指数的历史数据来论证“对冲基金能提供超额收益”时，要打折扣。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　NAV</strong></p>
+<p>某开放式基金持有股票市值 8.4 亿元、债券市值 3.1 亿元、现金 0.6 亿元，负债 0.1 亿元，已发行 6000 万份。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>A</mi><mi>V</mi><mo>=</mo><mfrac><mrow><mn>8.4</mn><mo>+</mo><mn>3.1</mn><mo>+</mo><mn>0.6</mn><mo>−</mo><mn>0.1</mn></mrow><mn>0.6</mn></mfrac><mo>=</mo><mn>20.00</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">NAV = \frac{8.4 + 3.1 + 0.6 - 0.1}{0.6} = 20.00 \text{ 元}</annotation></semantics></math></p>
+<p><strong>例 2　“2 加 20”与门槛收益率</strong></p>
+<p>某对冲基金收费“2 加 20”，门槛收益率 4%，业绩报酬按扣除管理费后超过门槛的部分计算。当年费前收益率 15%。</p>
+<ul>
+<li>扣除管理费后：13%</li>
+<li>业绩报酬：20% × (13% − 4%) = 1.8%</li>
+<li>投资者净收益：13% − 1.8% = 11.2%</li>
+</ul>
+<p><strong>例 3　高水位线</strong></p>
+<p>某基金每份净值的高水位线为 120 元。去年年末净值为 100 元，今年扣除管理费后、计提业绩报酬前的净值为 126 元，业绩报酬比例 20%。</p>
+<ul>
+<li>可计提的利润：126 − 120 = 6 元（而不是 126 − 100 = 26 元）</li>
+<li>业绩报酬：1.2 元</li>
+<li>年末净值 124.8 元，这成为新的高水位线</li>
+</ul>
+<p><strong>例 4　并购套利的盈亏平衡概率</strong></p>
+<p>目标公司公告前股价 40 元，收购方出价每股 50 元现金，公告后目标公司股价为 47 元。买入后，成功赚 3 元，失败亏 7 元。盈亏平衡的成功概率 p 满足 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>p</mi><mo>=</mo><mn>7</mn><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">3p = 7(1 - p)</annotation></semantics></math>，p = 70%。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>开放式基金按 NAV 与基金本身交易，每天只有一个价格；封闭式基金和 ETF 在交易所交易，价格由供求决定。封闭式基金常有折价，ETF 因为可以创设和赎回，价格贴近 NAV。</li>
+<li>延时交易是 4 点以后下单仍按 4 点价格成交，是违法的；择时交易利用的是 NAV 里的过时价格。两者不要混淆。</li>
+<li>管理费无论盈亏都收；业绩报酬只在盈利时收，亏损时管理人不赔。</li>
+<li>门槛收益率和高水位线是两回事：前者是每年要先跨过的收益率，后者是要先补回历史亏损。</li>
+<li>算业绩报酬时先看清计算基础：是费前利润还是扣除管理费后的利润，是全部利润还是超过门槛的部分。</li>
+<li>资金中性不等于贝塔中性。多空金额相等但贝塔不同，组合仍然有市场风险。</li>
+<li>对冲基金指数的三种偏差都使业绩被高估，没有哪一种是低估。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某开放式基金持有证券市值 9.6 亿元，现金 0.5 亿元，负债 0.1 亿元，已发行 4000 万份。单位净值是：</p>
+<ul>
+<li>A. 24.00 元</li>
+<li>B. 25.00 元</li>
+<li>C. 25.25 元</li>
+<li>D. 25.50 元</li>
+</ul>
+<p><strong>2.</strong> 关于三类基金，以下哪项正确？</p>
+<ul>
+<li>A. 开放式基金的份额在交易所交易，价格可能偏离 NAV</li>
+<li>B. 封闭式基金的投资者可以随时按 NAV 向基金赎回</li>
+<li>C. ETF 的份额可以由机构用一篮子证券创设或赎回，因此市价贴近 NAV</li>
+<li>D. ETF 每天只在收盘后按 NAV 成交一次</li>
+</ul>
+<p><strong>3.</strong> 某对冲基金收费“2 加 20”，业绩报酬按扣除管理费后的利润计算，没有门槛收益率。当年费前收益率为 25%。投资者的净收益率是：</p>
+<ul>
+<li>A. 18.0%</li>
+<li>B. 18.4%</li>
+<li>C. 20.0%</li>
+<li>D. 23.0%</li>
+</ul>
+<p><strong>4.</strong> 某对冲基金收费“2 加 20”，门槛收益率为 6%，业绩报酬按扣除管理费后超过门槛的部分计算。当年费前收益率为 16%。投资者的净收益率是：</p>
+<ul>
+<li>A. 11.2%</li>
+<li>B. 12.0%</li>
+<li>C. 12.4%</li>
+<li>D. 14.0%</li>
+</ul>
+<p><strong>5.</strong> 某对冲基金每份净值的高水位线为 100 元，去年亏损后年末净值为 85 元。今年扣除管理费后、计提业绩报酬前的净值为 105 元，业绩报酬比例为 20%。今年每份计提的业绩报酬是：</p>
+<ul>
+<li>A. 0 元</li>
+<li>B. 1 元</li>
+<li>C. 4 元</li>
+<li>D. 21 元</li>
+</ul>
+<p><strong>6.</strong> 某基金公司允许一位大客户在下午 5 点提交申购订单，并按当天下午 4 点的 NAV 成交。这种行为属于：</p>
+<ul>
+<li>A. 择时交易</li>
+<li>B. 延时交易</li>
+<li>C. 抢先交易</li>
+<li>D. 定向经纪</li>
+</ul>
+<p><strong>7.</strong> A 公司宣布以 1 股 A 换 2 股 T 的方式收购 T 公司。A 股价为 80 元，T 股价为 38 元。并购套利的标准做法是：</p>
+<ul>
+<li>A. 买入 1 股 A，卖空 2 股 T</li>
+<li>B. 买入 2 股 T，卖空 1 股 A</li>
+<li>C. 同时买入 A 和 T</li>
+<li>D. 同时卖空 A 和 T</li>
+</ul>
+<p><strong>8.</strong> 一只对冲基金在连续两年取得好业绩之后才开始向数据库报告，并把前两年的收益率一并填入。这给对冲基金指数带来的偏差是：</p>
+<ul>
+<li>A. 幸存者偏差，使指数收益被低估</li>
+<li>B. 回填偏差，使指数收益被高估</li>
+<li>C. 回填偏差，使指数收益被低估</li>
+<li>D. 幸存者偏差，使指数收益被高估</li>
+</ul>
+<p><strong>9.</strong> 某“2 加 20”的对冲基金（业绩报酬按扣除管理费后的利润计算）采用的策略有 60% 的概率费前赚 30%，40% 的概率费前亏 20%。投资者的期望净收益率最接近：</p>
+<ul>
+<li>A. 4.64%</li>
+<li>B. 5.36%</li>
+<li>C. 8.00%</li>
+<li>D. 10.00%</li>
+</ul>
+<p><strong>10.</strong> 某基金第一年的收益率为 +50%，第二年为 −50%。两年的复合年收益率最接近：</p>
+<ul>
+<li>A. −25.0%</li>
+<li>B. −13.4%</li>
+<li>C. 0%</li>
+<li>D. +13.4%</li>
+</ul>
+<p><strong>11.</strong> 与共同基金相比，以下哪项是对冲基金的特点？</p>
+<ul>
+<li>A. 必须每天公布 NAV 并允许投资者随时赎回</li>
+<li>B. 面向公众募集，投资策略必须公开披露</li>
+<li>C. 可以较自由地使用杠杆、卖空和衍生品，并收取业绩报酬</li>
+<li>D. 受到比共同基金更严格的监管</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> (9.6 + 0.5 − 0.1) / 0.4 = 25.00 元。C 忘了减负债；A 只用了证券市值，现金和负债都没有算。</p>
+<p><strong>2. C。</strong> 创设和赎回机制使套利者能消除 ETF 的折溢价。A 描述的是封闭式基金或 ETF；B 错，封闭式基金不能赎回，只能在交易所卖出；D 描述的是开放式基金。</p>
+<p><strong>3. B。</strong> 管理费 2%，业绩报酬 = 20% × 23% = 4.6%，净收益 = 25% − 6.6% = 18.4%。A 按费前利润计提业绩报酬（20% × 25% = 5%）；C 只扣了业绩报酬；D 只扣了管理费。</p>
+<p><strong>4. C。</strong> 扣除管理费后为 14%，业绩报酬 = 20% × (14% − 6%) = 1.6%，净收益 = 14% − 1.6% = 12.4%。A 忽略了门槛（20% × 14% = 2.8%）；D 没有扣业绩报酬。</p>
+<p><strong>5. B。</strong> 只对超过高水位线的部分计提：20% × (105 − 100) = 1 元。C 按今年的全部涨幅 20 元计提，忽略了高水位线。</p>
+<p><strong>6. B。</strong> 收盘后下单却按收盘价成交是延时交易。择时交易是利用 NAV 中的过时价格，订单本身是在截止时间前提交的。</p>
+<p><strong>7. B。</strong> 2 股 T 将换成 1 股 A，价值 80 元，现在只需 76 元。买入 2 股 T、卖空 1 股 A，锁定 4 元价差，并消除 A 股价变动的影响。A 把方向做反了。</p>
+<p><strong>8. B。</strong> 事后补填好业绩是回填偏差，方向是高估。幸存者偏差说的是清盘的基金从数据库里消失。</p>
+<p><strong>9. A。</strong> 费前期望收益 = 0.6 × 30% − 0.4 × 20% = 10%。期望费用 = 2% + 0.6 × 20% × 28% = 5.36%。投资者的期望净收益 = 10% − 5.36% = 4.64%。B 是管理人的期望费用；D 是费前期望收益；C 只扣了管理费。</p>
+<p><strong>10. B。</strong> 1.5 × 0.5 = 0.75，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>0.75</mn></msqrt><mo>−</mo><mn>1</mn><mo>=</mo><mi>−</mi><mn>13.4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sqrt{0.75} - 1 = -13.4\%</annotation></semantics></math>。C 是算术平均；A 是两年的累计收益率，不是年化值。</p>
+<p><strong>11. C。</strong> A、B 是共同基金的特点；D 说反了，对冲基金受到的监管更宽松。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp02.html">上一章：FMP 2　保险公司与养老金计划</a><a class="next" href="fmp04.html">下一章：FMP 4　衍生品导论</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

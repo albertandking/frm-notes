@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>机器学习 1　学习的数学框架｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="ml01.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html" class="current" aria-current="page">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="机器学习-1-学习的数学框架">机器学习 1　学习的数学框架</h1>
+<p>建议用时：3 小时（读正文 130 分钟，做题 50 分钟）</p>
+<p>对应 CQF 模块 4“数据科学与机器学习Ⅰ”的开头部分（机器学习的数学工具）。需要先读<a href="math01.html">数学 1</a>、<a href="math02.html">数学 2</a> 和<a href="math05.html">数学 5</a>，并学完 <a href="qa14.html">QA 14</a>。这是选读内容，FRM 一级不考。</p>
+<h2 id="本篇要掌握什么">本篇要掌握什么</h2>
+<ol type="1">
+<li>机器学习要解决的问题：用有限的数据，找到对没见过的数据也有效的规则。</li>
+<li>损失函数和经验风险最小化：为什么“均方误差”会得到均值，“绝对误差”会得到中位数。</li>
+<li>偏差—方差分解的推导，以及它为什么解释了过拟合和欠拟合。</li>
+<li>训练集、验证集、测试集和交叉验证。</li>
+<li>时间序列数据的滚动验证：为什么不能随机打乱。</li>
+</ol>
+<h2 id="正文">正文</h2>
+<h3 id="1-学习到底在学什么">1. 学习到底在学什么</h3>
+<p><a href="qa14.html">QA 14</a> 讲过监督学习：已知一批输入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> 和对应的答案 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>，要找一个函数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>f</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat f</annotation></semantics></math>，使得遇到新的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> 时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>f</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\hat f(x)</annotation></semantics></math> 接近真实的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>。</p>
+<p>关键在“新的”两个字。训练数据上拟合得好不算本事，因为只要模型足够复杂，总能把训练数据背下来。机器学习真正要的是<strong>泛化</strong>（generalization）：在没见过的数据上也准。本篇所有内容，都围绕怎样度量泛化、怎样让泛化更好。</p>
+<h3 id="2-损失函数和经验风险最小化">2. 损失函数和经验风险最小化</h3>
+<p><strong>损失函数</strong>（loss function）度量一次预测错得有多离谱。最常用的两个：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>公式</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>平方损失</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo>−</mo><mover><mi>y</mi><mo accent="true">̂</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(y - \hat y)^2</annotation></semantics></math></td>
+<td>对大误差惩罚很重，处处可导</td>
+</tr>
+<tr>
+<td>绝对损失</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>y</mi><mo>−</mo><mover><mi>y</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">\lvert y - \hat y\rvert</annotation></semantics></math></td>
+<td>对大误差不那么敏感，在 0 处有折角</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>经验风险</strong>（empirical risk）是损失在训练数据上的平均值。<strong>经验风险最小化</strong>（empirical risk minimization，ERM）就是选能使它最小的模型。线性回归（<a href="qa07.html">QA 7</a>）用的就是平方损失下的 ERM。</p>
+<p><strong>怎样理解：损失函数决定“最好的预测”是什么。</strong> 先看最简单的情形：不用任何输入，只用一个常数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> 去预测所有数据。</p>
+<ul>
+<li>用平方损失，使 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mi>c</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\frac{1}{n}\sum(y_i - c)^2</annotation></semantics></math> 最小的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> 是样本均值。对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> 求导并令其为 0：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mfrac><mn>2</mn><mi>n</mi></mfrac><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mi>c</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-\frac{2}{n}\sum(y_i - c) = 0</annotation></semantics></math>，得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mover><mi>y</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">c = \bar y</annotation></semantics></math>。</li>
+<li>用绝对损失，最优的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> 是样本中位数。</li>
+</ul>
+<p>数值例子：四个数据 1、2、3、10。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>常数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math></th>
+<th>平方损失（均方误差）</th>
+<th>绝对损失（平均绝对误差）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>均值 4</td>
+<td>12.5（最小）</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td>中位数 2.5</td>
+<td>14.75</td>
+<td>2.5（最小）</td>
+</tr>
+</tbody>
+</table></div>
+<p>数据里有一个很大的离群值 10。平方损失被它拉着，最优预测向 10 靠拢（4）；绝对损失不受离群值影响（2.5）。这和 <a href="qa05.html">QA 5</a> 里“均值受极端值影响，中位数不受”是同一件事。</p>
+<p>在风险管理里，选哪种损失就是选“你在乎什么”：在乎大亏损就用平方损失；在乎典型情形就用绝对损失。分位数回归用的是另一种不对称的损失，估计 VaR 时会用到。</p>
+<h3 id="3-偏差方差分解">3. 偏差—方差分解</h3>
+<p><strong>问题</strong>：同一个模型，用不同的训练数据训练，结果会不一样。预测误差来自哪里？</p>
+<p>设真实关系为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">y = f(x) + \varepsilon</annotation></semantics></math>，其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> 是均值为 0、方差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math> 的噪声，与模型无关。用某个训练集训练出的模型记作 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>f</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\hat f(x)</annotation></semantics></math>。固定一个新的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>，在训练集的随机性上取平均，期望平方预测误差可以分解为：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo>−</mo><mover><mi>f</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">]</mo><mo>=</mo><munder><munder><mrow><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mover><mi>f</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>−</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><msup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mn>2</mn></msup></mrow><mo accent="true">⏟</mo></munder><msup><mtext mathvariant="normal">偏差</mtext><mn>2</mn></msup></munder><mo>+</mo><munder><munder><mrow><mi>E</mi><mo minsize="180%" maxsize="180%" stretchy="true" form="prefix">[</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mover><mi>f</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mover><mi>f</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><msup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mn>2</mn></msup><mo minsize="180%" maxsize="180%" stretchy="true" form="postfix">]</mo></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">方差</mtext></munder><mo>+</mo><munder><munder><msup><mi>σ</mi><mn>2</mn></msup><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">噪声</mtext></munder></mrow><annotation encoding="application/x-tex">E\big[(y - \hat f(x))^2\big] = \underbrace{\big(E[\hat f(x)] - f(x)\big)^2}_{\text{偏差}^2} + \underbrace{E\Big[\big(\hat f(x) - E[\hat f(x)]\big)^2\Big]}_{\text{方差}} + \underbrace{\sigma^2}_{\text{噪声}}</annotation></semantics></math></p>
+<p><strong>推导</strong>。记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>f</mi><mo accent="true">‾</mo></mover><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mover><mi>f</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\bar f = E[\hat f(x)]</annotation></semantics></math>。把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>−</mo><mover><mi>f</mi><mo accent="true">̂</mo></mover></mrow><annotation encoding="application/x-tex">y - \hat f</annotation></semantics></math> 拆成三段：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>−</mo><mover><mi>f</mi><mo accent="true">̂</mo></mover><mo>=</mo><mi>ε</mi><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>f</mi><mo>−</mo><mover><mi>f</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mover><mi>f</mi><mo accent="true">‾</mo></mover><mo>−</mo><mover><mi>f</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">y - \hat f = \varepsilon + (f - \bar f) + (\bar f - \hat f)</annotation></semantics></math></p>
+<p>平方后展开，交叉项的期望都是 0：噪声 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> 与其余两项独立且均值为 0；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>f</mi><mo>−</mo><mover><mi>f</mi><mo accent="true">‾</mo></mover><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(f - \bar f)</annotation></semantics></math> 是常数，而 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mover><mi>f</mi><mo accent="true">‾</mo></mover><mo>−</mo><mover><mi>f</mi><mo accent="true">̂</mo></mover><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">E[\bar f - \hat f] = 0</annotation></semantics></math>。剩下三个平方项，恰好是噪声、偏差平方和方差。</p>
+<p>三项的含义：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项</th>
+<th>含义</th>
+<th>怎样降低</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>偏差²</td>
+<td>模型的形式不对，平均而言也猜不准。比如用直线去拟合曲线</td>
+<td>用更复杂的模型</td>
+</tr>
+<tr>
+<td>方差</td>
+<td>模型对训练数据过于敏感，换一批数据结果就大变</td>
+<td>用更简单的模型，或更多的数据</td>
+</tr>
+<tr>
+<td>噪声</td>
+<td>数据本身的随机性，任何模型都消除不了</td>
+<td>无法降低</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-用数值看偏差方差的权衡">4. 用数值看偏差—方差的权衡</h3>
+<p>设真实关系是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mi>π</mi><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">y = \sin(2\pi x) + \varepsilon</annotation></semantics></math>，噪声标准差 0.3（方差 0.09）。每次随机取 30 个训练点，用不同次数的多项式去拟合，重复 400 次，在 50 个检验点上计算三项：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>多项式次数</th>
+<th>偏差²</th>
+<th>方差</th>
+<th>噪声</th>
+<th>总误差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0.2120</td>
+<td>0.0206</td>
+<td>0.09</td>
+<td>0.3226</td>
+</tr>
+<tr>
+<td>3</td>
+<td>0.0061</td>
+<td>0.0186</td>
+<td>0.09</td>
+<td>0.1147</td>
+</tr>
+<tr>
+<td>5</td>
+<td>0.0002</td>
+<td>0.0673</td>
+<td>0.09</td>
+<td>0.1575</td>
+</tr>
+<tr>
+<td>7</td>
+<td>0.0013</td>
+<td>0.3918</td>
+<td>0.09</td>
+<td>0.4831</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="偏差平方随模型复杂度下降，方差随模型复杂度上升，总误差呈 U 形" data-plot="58,616,46,296,1,7" data-x="次数|0|" data-y="4|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0.0</text>
+<line class="fg-grid" x1="58" y1="250.5" x2="616" y2="250.5"/>
+<text class="fg-tick" x="50" y="254.5" text-anchor="end">0.1</text>
+<line class="fg-grid" x1="58" y1="205.1" x2="616" y2="205.1"/>
+<text class="fg-tick" x="50" y="209.1" text-anchor="end">0.2</text>
+<line class="fg-grid" x1="58" y1="159.6" x2="616" y2="159.6"/>
+<text class="fg-tick" x="50" y="163.6" text-anchor="end">0.3</text>
+<line class="fg-grid" x1="58" y1="114.2" x2="616" y2="114.2"/>
+<text class="fg-tick" x="50" y="118.2" text-anchor="end">0.4</text>
+<line class="fg-grid" x1="58" y1="68.7" x2="616" y2="68.7"/>
+<text class="fg-tick" x="50" y="72.7" text-anchor="end">0.5</text>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">1</text>
+<line class="fg-axis" x1="244.0" y1="296" x2="244.0" y2="300"/>
+<text class="fg-tick" x="244.0" y="314" text-anchor="middle">3</text>
+<line class="fg-axis" x1="430.0" y1="296" x2="430.0" y2="300"/>
+<text class="fg-tick" x="430.0" y="314" text-anchor="middle">5</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">7</text>
+<path class="fg-line fg-s1" d="M58.0,199.6 L244.0,293.2 L430.0,295.9 L616.0,295.4"/>
+<path class="fg-line fg-s2" d="M58.0,286.6 L244.0,287.6 L430.0,265.4 L616.0,117.9"/>
+<path class="fg-line fg-s3" d="M58.0,149.4 L244.0,243.9 L430.0,224.4 L616.0,76.4"/>
+<circle class="fg-dot fg-f1" cx="58.0" cy="199.6" r="4"><title>偏差² 1 年：0.21%</title></circle>
+<circle class="fg-dot fg-f1" cx="244.0" cy="293.2" r="4"><title>偏差² 3 年：0.01%</title></circle>
+<circle class="fg-dot fg-f1" cx="430.0" cy="295.9" r="4"><title>偏差² 5 年：0.00%</title></circle>
+<circle class="fg-dot fg-f1" cx="616.0" cy="295.4" r="4"><title>偏差² 7 年：0.00%</title></circle>
+<circle class="fg-dot fg-f2" cx="58.0" cy="286.6" r="4"><title>方差 1 年：0.02%</title></circle>
+<circle class="fg-dot fg-f2" cx="244.0" cy="287.6" r="4"><title>方差 3 年：0.02%</title></circle>
+<circle class="fg-dot fg-f2" cx="430.0" cy="265.4" r="4"><title>方差 5 年：0.07%</title></circle>
+<circle class="fg-dot fg-f2" cx="616.0" cy="117.9" r="4"><title>方差 7 年：0.39%</title></circle>
+<circle class="fg-dot fg-f3" cx="58.0" cy="149.4" r="4"><title>总误差（含噪声 0.09） 1 年：0.32%</title></circle>
+<circle class="fg-dot fg-f3" cx="244.0" cy="243.9" r="4"><title>总误差（含噪声 0.09） 3 年：0.11%</title></circle>
+<circle class="fg-dot fg-f3" cx="430.0" cy="224.4" r="4"><title>总误差（含噪声 0.09） 5 年：0.16%</title></circle>
+<circle class="fg-dot fg-f3" cx="616.0" cy="76.4" r="4"><title>总误差（含噪声 0.09） 7 年：0.48%</title></circle>
+<line class="fg-line fg-s1" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">偏差²</text>
+<line class="fg-line fg-s2" x1="135" y1="12" x2="153" y2="12"/>
+<text class="fg-lab" x="159" y="16">方差</text>
+<line class="fg-line fg-s3" x1="205" y1="12" x2="223" y2="12"/>
+<text class="fg-lab" x="229" y="16">总误差（含噪声 0.09）</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">多项式的次数（模型复杂度）</text>
+<text class="fg-tick" x="8" y="34">均方误差</text>
+</svg>
+<figcaption>图 1　偏差²、方差和总误差随多项式次数的变化。次数越高，偏差越小，方差越大；总误差在中间（3 次）最低。</figcaption>
+</figure>
+<p>从表和图 1 能读出三件事：</p>
+<ul>
+<li><strong>次数 1（直线）</strong>：偏差大（0.2120），方差小。直线怎么调整都拟合不了一条波浪线，这叫<strong>欠拟合</strong>（underfitting）。</li>
+<li><strong>次数 7</strong>：偏差几乎为 0，但方差飙到 0.3918。模型太灵活，会把训练数据里的噪声也当成规律学进去，换一批数据就是另一条曲线，这叫<strong>过拟合</strong>（overfitting）。</li>
+<li><strong>总误差呈 U 形</strong>，最低点在中间。机器学习的核心任务，就是找到这个平衡点：不是越复杂越好，也不是越简单越好。</li>
+</ul>
+<p>这个结论在 <a href="qa14.html">QA 14</a> 里是文字，这里是它的推导和数值验证。</p>
+<h3 id="5-训练误差骗人测试误差才算数">5. 训练误差骗人，测试误差才算数</h3>
+<p>再看一次具体的训练：随机取一组 30 个点，分别拟合 1～9 次多项式，比较两种误差。训练误差是在这 30 个点上算的，测试误差是在 200 个新点上算的（含噪声 0.09）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>多项式次数</th>
+<th>训练误差</th>
+<th>测试误差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0.3290</td>
+<td>0.2901</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0.3205</td>
+<td>0.2991</td>
+</tr>
+<tr>
+<td>3</td>
+<td>0.0474</td>
+<td>0.1328</td>
+</tr>
+<tr>
+<td>5</td>
+<td>0.0437</td>
+<td>0.1263</td>
+</tr>
+<tr>
+<td>7</td>
+<td>0.0427</td>
+<td>0.1285</td>
+</tr>
+<tr>
+<td>9</td>
+<td>0.0420</td>
+<td>0.1318</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="训练误差随复杂度单调下降，测试误差先降后基本持平" data-plot="58,616,46,296,1,9" data-x="次数|0|" data-y="4|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0.0</text>
+<line class="fg-grid" x1="58" y1="230.2" x2="616" y2="230.2"/>
+<text class="fg-tick" x="50" y="234.2" text-anchor="end">0.1</text>
+<line class="fg-grid" x1="58" y1="164.4" x2="616" y2="164.4"/>
+<text class="fg-tick" x="50" y="168.4" text-anchor="end">0.2</text>
+<line class="fg-grid" x1="58" y1="98.6" x2="616" y2="98.6"/>
+<text class="fg-tick" x="50" y="102.6" text-anchor="end">0.3</text>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">1</text>
+<line class="fg-axis" x1="127.8" y1="296" x2="127.8" y2="300"/>
+<text class="fg-tick" x="127.8" y="314" text-anchor="middle">2</text>
+<line class="fg-axis" x1="197.5" y1="296" x2="197.5" y2="300"/>
+<text class="fg-tick" x="197.5" y="314" text-anchor="middle">3</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">5</text>
+<line class="fg-axis" x1="476.5" y1="296" x2="476.5" y2="300"/>
+<text class="fg-tick" x="476.5" y="314" text-anchor="middle">7</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">9</text>
+<path class="fg-line fg-s2" d="M58.0,79.6 L127.8,85.2 L197.5,264.8 L337.0,267.3 L476.5,267.9 L616.0,268.4"/>
+<path class="fg-line fg-s1" d="M58.0,105.1 L127.8,99.2 L197.5,208.6 L337.0,212.9 L476.5,211.5 L616.0,209.3"/>
+<circle class="fg-dot fg-f2" cx="58.0" cy="79.6" r="4"><title>训练误差 1 年：0.33%</title></circle>
+<circle class="fg-dot fg-f2" cx="127.8" cy="85.2" r="4"><title>训练误差 2 年：0.32%</title></circle>
+<circle class="fg-dot fg-f2" cx="197.5" cy="264.8" r="4"><title>训练误差 3 年：0.05%</title></circle>
+<circle class="fg-dot fg-f2" cx="337.0" cy="267.3" r="4"><title>训练误差 5 年：0.04%</title></circle>
+<circle class="fg-dot fg-f2" cx="476.5" cy="267.9" r="4"><title>训练误差 7 年：0.04%</title></circle>
+<circle class="fg-dot fg-f2" cx="616.0" cy="268.4" r="4"><title>训练误差 9 年：0.04%</title></circle>
+<circle class="fg-dot fg-f1" cx="58.0" cy="105.1" r="4"><title>测试误差 1 年：0.29%</title></circle>
+<circle class="fg-dot fg-f1" cx="127.8" cy="99.2" r="4"><title>测试误差 2 年：0.30%</title></circle>
+<circle class="fg-dot fg-f1" cx="197.5" cy="208.6" r="4"><title>测试误差 3 年：0.13%</title></circle>
+<circle class="fg-dot fg-f1" cx="337.0" cy="212.9" r="4"><title>测试误差 5 年：0.13%</title></circle>
+<circle class="fg-dot fg-f1" cx="476.5" cy="211.5" r="4"><title>测试误差 7 年：0.13%</title></circle>
+<circle class="fg-dot fg-f1" cx="616.0" cy="209.3" r="4"><title>测试误差 9 年：0.13%</title></circle>
+<line class="fg-line fg-s2" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">训练误差</text>
+<line class="fg-line fg-s1" x1="152" y1="12" x2="170" y2="12"/>
+<text class="fg-lab" x="176" y="16">测试误差</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">多项式的次数</text>
+<text class="fg-tick" x="8" y="34">均方误差</text>
+</svg>
+<figcaption>图 2　同一组数据上，训练误差随次数单调下降，测试误差降到 3 次之后基本不再改善。</figcaption>
+</figure>
+<p>训练误差随着模型变复杂，只降不升；测试误差降到 3 次就到头了，之后甚至略有回升。<strong>只看训练误差，会误以为越复杂越好。</strong></p>
+<p>这一组数据里 9 次的测试误差没有崩掉，是因为样本有 30 个点，足以约束 9 次多项式。样本越少、次数越高，高次多项式在没有数据的区间就越容易冲出去，所以样本量和模型复杂度要匹配，这是实务中最常犯的错误之一。可以用附录里的代码把 N 改小，自己试一试。</p>
+<h3 id="6-训练集验证集测试集">6. 训练集、验证集、测试集</h3>
+<p>测试误差在实际中是没法直接算的，因为不知道真实的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>。办法是留出一部分数据，<strong>假装</strong>它们是新数据：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>数据集</th>
+<th>用途</th>
+<th>能看吗</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>训练集</td>
+<td>拟合模型的参数</td>
+<td>随便用</td>
+</tr>
+<tr>
+<td>验证集</td>
+<td>在多个候选模型（比如不同次数）之间选择，调超参数</td>
+<td>选完模型后不能再据此反复调整</td>
+</tr>
+<tr>
+<td>测试集</td>
+<td>最后评估一次，给出对泛化误差的估计</td>
+<td>只能用一次，用过就不再“干净”</td>
+</tr>
+</tbody>
+</table></div>
+<p>要三份而不是两份，是因为<strong>用验证集选过模型之后，验证误差就已经偏乐观了</strong>：你是从很多候选里挑了在验证集上最好的，这本身就带有“挑到运气好的”的成分。测试集一直不碰，才能给出诚实的估计。</p>
+<p>常见的比例是 60/20/20 或 70/15/15。数据很少时，留出验证集会让训练数据更少，这时用交叉验证。</p>
+<h3 id="7-交叉验证">7. 交叉验证</h3>
+<p><strong>K 折交叉验证</strong>（K-fold cross-validation）：把数据随机分成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 份。每次拿其中 1 份当验证集，其余 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">K-1</annotation></semantics></math> 份训练，轮流 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 次，把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 个验证误差取平均。</p>
+<p>还是上面那 30 个点，做 5 折交叉验证，得到各次数的验证均方误差：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>次数</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>验证均方误差</td>
+<td>0.4145</td>
+<td>1.1720</td>
+<td>0.0597</td>
+<td>0.0926</td>
+<td>0.0960</td>
+<td>0.0784</td>
+</tr>
+</tbody>
+</table></div>
+<p>3 次最低，选 3 次。每个数据点都轮流当过一次验证数据，所以数据利用得更充分。</p>
+<p>也要看到它的两面：2 次和 6 次的验证误差竟然比 1 次还大。原因是每一折只用 24 个点训练，有些折里恰好有一段区间没有数据，高次多项式在那一段会冲出去。交叉验证的结果本身也有随机性，选模型时不要过分相信某个数字的第三位小数，看大趋势。</p>
+<h3 id="8-正则化不改变模型限制它的自由度">8. 正则化：不改变模型，限制它的自由度</h3>
+<p>不降低次数，而是在损失里加一个对系数大小的惩罚，系数就不能随便取大值，模型就“没那么灵活”。这叫<strong>正则化</strong>（regularization），<a href="qa15.html">QA 15</a> 讲过岭回归和 Lasso。在 9 次多项式上做岭回归，改变惩罚强度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></th>
+<th>训练误差</th>
+<th>测试误差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0（无惩罚）</td>
+<td>0.0420</td>
+<td>0.1318</td>
+</tr>
+<tr>
+<td>0.01</td>
+<td>0.0457</td>
+<td>0.1210</td>
+</tr>
+<tr>
+<td>0.1</td>
+<td>0.0661</td>
+<td>0.1280</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0.1563</td>
+<td>0.1496</td>
+</tr>
+<tr>
+<td>10</td>
+<td>0.3964</td>
+<td>0.3658</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 增大，训练误差一路上升（模型越来越受束缚），测试误差先降后升，最低点在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>0.01</mn></mrow><annotation encoding="application/x-tex">\lambda = 0.01</annotation></semantics></math> 附近。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 是用来调节偏差—方差权衡的旋钮：太小，方差大；太大，偏差大。选它同样靠验证集或交叉验证。</p>
+<h3 id="9-时间序列不能随机打乱">9. 时间序列：不能随机打乱</h3>
+<p>你的数据是行情，这一点要特别小心。随机分折会把<strong>未来的数据放进训练集、过去的数据放进验证集</strong>，模型等于偷看了答案，验证误差会好得离谱，上线之后却表现平平。</p>
+<p>正确的做法是<strong>滚动（前向）验证</strong>（walk-forward validation）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>第几轮</th>
+<th>训练集</th>
+<th>验证集</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>第 1～100 天</td>
+<td>第 101～120 天</td>
+</tr>
+<tr>
+<td>2</td>
+<td>第 1～120 天</td>
+<td>第 121～140 天</td>
+</tr>
+<tr>
+<td>3</td>
+<td>第 1～140 天</td>
+<td>第 141～160 天</td>
+</tr>
+</tbody>
+</table></div>
+<p>训练集永远在验证集之前。另外，如果特征里用到了滚动窗口（比如过去 20 天的波动率），训练集和验证集的交界处要留出一段隔离期，避免窗口把两边的信息串起来。</p>
+<p>在金融里，这个问题有一个更大的版本：<strong>回测过拟合</strong>。对同一段历史数据试了几百种策略，挑出最好的那个，它的夏普比率是“从很多次尝试里挑出来的最大值”，不能代表它的真实水平。你的 tick 数据量大，更容易让人觉得“数据多就不会过拟合”，其实尝试的次数越多，越要保留一段从未碰过的数据做最后检验。</p>
+<h2 id="常见误区">常见误区</h2>
+<ol type="1">
+<li><strong>用训练误差判断模型好坏。</strong> 训练误差随复杂度只降不升，不能反映泛化。</li>
+<li><strong>认为越复杂的模型越好。</strong> 复杂度增加偏差下降、方差上升，总误差呈 U 形。</li>
+<li><strong>在测试集上反复调参。</strong> 测试集用过多次就不再是“新数据”，估计会偏乐观。</li>
+<li><strong>时间序列数据随机分折。</strong> 会泄露未来信息，验证误差失真。</li>
+<li><strong>只做一次随机划分就下结论。</strong> 验证误差本身有随机性，用交叉验证或多次重复。</li>
+<li><strong>把平方损失下的结论用到所有场合。</strong> 损失函数不同，最优的预测不同（均值、中位数、分位数）。</li>
+</ol>
+<h2 id="附录用-python-验证可选">附录：用 Python 验证（可选）</h2>
+<p>下面的代码只用 Python 标准库，不需要安装任何东西。它在同一组 30 个点上拟合不同次数的多项式，对比训练误差和测试误差，再对 9 次多项式加岭惩罚，复现正文第 5、8 节的两张表。</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> solve(A, b):</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="co">&quot;&quot;&quot;高斯消元解线性方程组 A x = b。&quot;&quot;&quot;</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">len</span>(b)</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    M <span class="op">=</span> [A[i][:] <span class="op">+</span> [b[i]] <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n)]</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n):</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>        p <span class="op">=</span> <span class="bu">max</span>(<span class="bu">range</span>(i, n), key<span class="op">=</span><span class="kw">lambda</span> r: <span class="bu">abs</span>(M[r][i]))</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>        M[i], M[p] <span class="op">=</span> M[p], M[i]</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> r <span class="kw">in</span> <span class="bu">range</span>(i <span class="op">+</span> <span class="dv">1</span>, n):</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>            g <span class="op">=</span> M[r][i] <span class="op">/</span> M[i][i]</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>            <span class="cf">for</span> c <span class="kw">in</span> <span class="bu">range</span>(i, n <span class="op">+</span> <span class="dv">1</span>):</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>                M[r][c] <span class="op">-=</span> g <span class="op">*</span> M[i][c]</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>    x <span class="op">=</span> [<span class="fl">0.0</span>] <span class="op">*</span> n</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n <span class="op">-</span> <span class="dv">1</span>, <span class="op">-</span><span class="dv">1</span>, <span class="op">-</span><span class="dv">1</span>):</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>        x[i] <span class="op">=</span> (M[i][n] <span class="op">-</span> <span class="bu">sum</span>(M[i][c] <span class="op">*</span> x[c] <span class="cf">for</span> c <span class="kw">in</span> <span class="bu">range</span>(i <span class="op">+</span> <span class="dv">1</span>, n))) <span class="op">/</span> M[i][i]</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> x</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> fit(xs, ys, d, lam<span class="op">=</span><span class="fl">0.0</span>):</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>    <span class="co">&quot;&quot;&quot;d 次多项式的岭回归（lam=0 即普通最小二乘），自变量先换成 2x-1 以减轻数值病态。&quot;&quot;&quot;</span></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>    k <span class="op">=</span> d <span class="op">+</span> <span class="dv">1</span></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>    A <span class="op">=</span> [[<span class="bu">sum</span>((<span class="dv">2</span> <span class="op">*</span> x <span class="op">-</span> <span class="dv">1</span>) <span class="op">**</span> (i <span class="op">+</span> j) <span class="cf">for</span> x <span class="kw">in</span> xs) <span class="op">+</span> (lam <span class="cf">if</span> i <span class="op">==</span> j <span class="kw">and</span> i <span class="op">&gt;</span> <span class="dv">0</span> <span class="cf">else</span> <span class="fl">0.0</span>)</span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>          <span class="cf">for</span> j <span class="kw">in</span> <span class="bu">range</span>(k)] <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(k)]</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>    b <span class="op">=</span> [<span class="bu">sum</span>(y <span class="op">*</span> (<span class="dv">2</span> <span class="op">*</span> x <span class="op">-</span> <span class="dv">1</span>) <span class="op">**</span> i <span class="cf">for</span> x, y <span class="kw">in</span> <span class="bu">zip</span>(xs, ys)) <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(k)]</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> solve(A, b)</span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> pred(w, x):</span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> <span class="bu">sum</span>(c <span class="op">*</span> (<span class="dv">2</span> <span class="op">*</span> x <span class="op">-</span> <span class="dv">1</span>) <span class="op">**</span> i <span class="cf">for</span> i, c <span class="kw">in</span> <span class="bu">enumerate</span>(w))</span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a>f <span class="op">=</span> <span class="kw">lambda</span> x: math.sin(<span class="dv">2</span> <span class="op">*</span> math.pi <span class="op">*</span> x)      <span class="co"># 真实关系</span></span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>N, SD <span class="op">=</span> <span class="dv">30</span>, <span class="fl">0.3</span></span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a>random.seed(<span class="dv">7</span>)</span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a>xs <span class="op">=</span> [random.random() <span class="cf">for</span> _ <span class="kw">in</span> <span class="bu">range</span>(N)]</span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a>ys <span class="op">=</span> [f(x) <span class="op">+</span> random.gauss(<span class="dv">0</span>, SD) <span class="cf">for</span> x <span class="kw">in</span> xs]</span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a>big <span class="op">=</span> [i <span class="op">/</span> <span class="dv">199</span> <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">200</span>)]          <span class="co"># 200 个新点，用来估计测试误差</span></span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;次数  训练误差  测试误差&quot;</span>)</span>
+<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> d <span class="kw">in</span> (<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>, <span class="dv">5</span>, <span class="dv">7</span>, <span class="dv">9</span>):</span>
+<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>    w <span class="op">=</span> fit(xs, ys, d)</span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>    tr <span class="op">=</span> <span class="bu">sum</span>((pred(w, x) <span class="op">-</span> y) <span class="op">**</span> <span class="dv">2</span> <span class="cf">for</span> x, y <span class="kw">in</span> <span class="bu">zip</span>(xs, ys)) <span class="op">/</span> N</span>
+<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a>    te <span class="op">=</span> <span class="bu">sum</span>((pred(w, x) <span class="op">-</span> f(x)) <span class="op">**</span> <span class="dv">2</span> <span class="cf">for</span> x <span class="kw">in</span> big) <span class="op">/</span> <span class="dv">200</span> <span class="op">+</span> SD <span class="op">**</span> <span class="dv">2</span></span>
+<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f&quot;</span><span class="sc">{</span>d<span class="sc">:&gt;3}</span><span class="ss">  </span><span class="sc">{</span>tr<span class="sc">:.4f}</span><span class="ss">    </span><span class="sc">{</span>te<span class="sc">:.4f}</span><span class="ss">&quot;</span>)</span>
+<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;9 次多项式的岭回归&quot;</span>)</span>
+<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;lambda  训练误差  测试误差&quot;</span>)</span>
+<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> lam <span class="kw">in</span> (<span class="dv">0</span>, <span class="fl">0.01</span>, <span class="fl">0.1</span>, <span class="dv">1</span>, <span class="dv">10</span>):</span>
+<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a>    w <span class="op">=</span> fit(xs, ys, <span class="dv">9</span>, lam)</span>
+<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a>    tr <span class="op">=</span> <span class="bu">sum</span>((pred(w, x) <span class="op">-</span> y) <span class="op">**</span> <span class="dv">2</span> <span class="cf">for</span> x, y <span class="kw">in</span> <span class="bu">zip</span>(xs, ys)) <span class="op">/</span> N</span>
+<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a>    te <span class="op">=</span> <span class="bu">sum</span>((pred(w, x) <span class="op">-</span> f(x)) <span class="op">**</span> <span class="dv">2</span> <span class="cf">for</span> x <span class="kw">in</span> big) <span class="op">/</span> <span class="dv">200</span> <span class="op">+</span> SD <span class="op">**</span> <span class="dv">2</span></span>
+<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f&quot;</span><span class="sc">{</span>lam<span class="sc">:&gt;6}</span><span class="ss">  </span><span class="sc">{</span>tr<span class="sc">:.4f}</span><span class="ss">    </span><span class="sc">{</span>te<span class="sc">:.4f}</span><span class="ss">&quot;</span>)</span></code></pre></div>
+<p>我运行得到的输出如下（Python 版本不同时随机数可能不一样，数值会略有出入）：</p>
+<pre><code>次数  训练误差  测试误差
+  1  0.3290    0.2901
+  2  0.3205    0.2991
+  3  0.0474    0.1328
+  5  0.0437    0.1263
+  7  0.0427    0.1285
+  9  0.0420    0.1318
+9 次多项式的岭回归
+lambda  训练误差  测试误差
+     0  0.0420    0.1318
+  0.01  0.0457    0.1210
+   0.1  0.0661    0.1280
+     1  0.1563    0.1496
+    10  0.3964    0.3658</code></pre>
+<p>可以动手试的两件事：把样本量 <code>N</code> 改成 20，看 9 次多项式的测试误差有多糟；把 <code>random.seed(7)</code> 换成别的数，看哪些结论不随数据改变。</p>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 数据为 2、4、6、20，用一个常数预测。使平均绝对误差最小的常数是：</p>
+<ul>
+<li>A. 4</li>
+<li>B. 5</li>
+<li>C. 8</li>
+<li>D. 20</li>
+</ul>
+<p><strong>2.</strong> 在偏差—方差分解中，使用一条直线去拟合明显的曲线关系，主要的问题是：</p>
+<ul>
+<li>A. 偏差大</li>
+<li>B. 方差大</li>
+<li>C. 噪声大</li>
+<li>D. 训练误差大于测试误差</li>
+</ul>
+<p><strong>3.</strong> 某模型的训练均方误差为 0.02，验证均方误差为 0.35。最合理的判断是：</p>
+<ul>
+<li>A. 欠拟合，应增加模型复杂度</li>
+<li>B. 过拟合，应简化模型或增加数据</li>
+<li>C. 模型已经很好</li>
+<li>D. 噪声太大，无法改进</li>
+</ul>
+<p><strong>4.</strong> 下列关于测试集的说法正确的是：</p>
+<ul>
+<li>A. 可以反复用测试集调超参数</li>
+<li>B. 测试集误差应当小于训练误差</li>
+<li>C. 测试集只用于最后的一次评估</li>
+<li>D. 测试集应当参与模型训练</li>
+</ul>
+<p><strong>5.</strong> 用 3 年的日度数据预测下一天的收益率方向，下列验证方法最合理的是：</p>
+<ul>
+<li>A. 随机抽 20% 的日期作为验证集</li>
+<li>B. 用后 20% 的日期作验证集，前 80% 训练</li>
+<li>C. 用最近 20% 训练，前 80% 验证</li>
+<li>D. 全部数据训练，再在同一批数据上评估</li>
+</ul>
+<p><strong>6.</strong> 岭回归的惩罚系数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 从很小增大到很大，通常会观察到：</p>
+<ul>
+<li>A. 训练误差下降，方差上升</li>
+<li>B. 训练误差上升，偏差上升</li>
+<li>C. 偏差下降，方差下降</li>
+<li>D. 训练误差不变</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. B。</strong> 绝对损失的最优常数是中位数。四个数排序后中间两个是 4 和 6，中位数 5（4 到 6 之间任何数的平均绝对误差都相同，取中点 5）。A 是平均值的误用（平均值是 8）；C 是均值 8，对应平方损失；D 是离群值。</p>
+<p><strong>2. A。</strong> 直线形式太死板，无论用哪批数据训练，平均而言都拟合不了曲线，这是偏差大（欠拟合）。方差大是模型过于灵活的问题。</p>
+<p><strong>3. B。</strong> 训练误差很小、验证误差很大，说明模型把训练数据背下来了，没有泛化，是过拟合。应简化模型、加正则化或增加数据。A 的情形是训练误差和验证误差都高。</p>
+<p><strong>4. C。</strong> 测试集只能用于最后一次评估。A 会使测试集失去“新数据”的性质；B 不一定，测试误差通常大于训练误差；D 与测试集的定义矛盾。</p>
+<p><strong>5. B。</strong> 时间序列必须保持“训练在前、验证在后”。A 会把未来数据放进训练集，泄露信息；C 用后来的数据训练去预测更早的数据，时间顺序反了；D 在训练数据上评估，只能得到训练误差。</p>
+<p><strong>6. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 越大，对系数的约束越强，模型越简单：训练误差上升，偏差上升，方差下降。A、C 的说法与此相反或自相矛盾；训练误差随 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 增大会上升，不是不变。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="math05.html">上一篇：数学 5　概率统计补充</a><a class="next" href="ml02.html">下一篇：机器学习 2　梯度下降与线性模型</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

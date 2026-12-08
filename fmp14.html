@@ -1,0 +1,1809 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 14　期权交易策略（Trading Strategies）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp14.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html" class="current" aria-current="page">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-14-期权交易策略trading-strategies">FMP 14　期权交易策略（Trading Strategies）</h1>
+<p>建议用时：3.75 小时（读讲义 130 分钟，做题 95 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>保本票据（principal protected note）的构造和可行的条件。</li>
+<li>股票加单个期权的策略：备兑看涨（covered call）和保护性看跌（protective put），以及它们与看跌—看涨平价的关系。</li>
+<li>价差策略（spread）：牛市价差、熊市价差、盒式价差、蝶式价差、日历价差、对角价差的构造、到期收益和适用的市场观点。</li>
+<li>组合策略（combination）：跨式、宽跨式、条式、带式的构造、到期收益和适用的市场观点。</li>
+<li>对每种策略，能列出分段损益表，算出最大利润、最大亏损和盈亏平衡点。</li>
+</ol>
+<p>考试重点是给定权利金后计算某个到期股价下的利润、最大利润和亏损、盈亏平衡点，以及根据市场观点选择策略。计算本身不难，关键是方法：按行权价把到期股价分段，逐段把每条腿的收益加起来，再减去期初的净成本。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：把 <a href="fmp12.html">FMP 12</a> 的四种基本头寸和股票像积木一样叠起来，拼出想要的损益形状。读每种策略时问三件事：持有人对市场是什么看法，想防什么，为此付出什么代价。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>想保住本金，又想分享上涨</td>
+<td>保本票据（第 2 节）</td>
+</tr>
+<tr>
+<td>手里有股票，想增厚收益或防下跌</td>
+<td>股票加单个期权（第 3 节）、领口（第 6 节）</td>
+</tr>
+<tr>
+<td>对涨跌方向有看法，想省权利金、限制亏损</td>
+<td>牛市价差、熊市价差（第 4 节）</td>
+</tr>
+<tr>
+<td>认为股价会停在某个价位附近</td>
+<td>蝶式价差、日历价差（第 4 节）</td>
+</tr>
+<tr>
+<td>认为会大幅波动，但不知道方向</td>
+<td>跨式、宽跨式、条式、带式（第 5 节）</td>
+</tr>
+</tbody>
+</table></div>
+<p>策略的名字很多，计算方法只有一种：按行权价分段，把各条腿的收益相加，见“深入理解”第 1 节。按市场观点选策略的汇总表见第 11 节。</p>
+<h3 id="1-约定">1. 约定</h3>
+<ul>
+<li>除非特别说明，同一策略中的期权标的相同、到期日相同，且都是欧式期权。</li>
+<li><strong>收益</strong>（payoff）指到期时各条腿的价值之和；<strong>利润</strong>（profit）＝收益 − 期初净成本。期初净支出权利金时成本为正，净收入权利金时成本为负。按惯例不考虑权利金的时间价值。</li>
+<li>行权价从低到高记作 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>K</mi><mn>2</mn></msub><mo>&lt;</mo><msub><mi>K</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">K_1 &lt; K_2 &lt; K_3</annotation></semantics></math>。</li>
+<li>策略的“腿”（leg）指组成它的每一个头寸。</li>
+</ul>
+<p><strong>小例子</strong>：买入一个期权付 5 元，卖出另一个收 2 元，净成本是 3 元。到期总收益 10 元，利润就是 7 元。</p>
+<h3 id="2-保本票据">2. 保本票据</h3>
+<p><strong>保本票据</strong>（principal protected note，PPN）是银行向保守型投资者发行的产品：到期至少归还本金，同时让投资者分享某个风险资产（股票、指数等）上涨的收益。</p>
+<p>构造：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">保本票据</mtext><mo>=</mo><mtext mathvariant="normal">零息债券（到期面值等于本金）</mtext><mo>+</mo><mtext mathvariant="normal">看涨期权</mtext></mrow><annotation encoding="application/x-tex">\text{保本票据} = \text{零息债券（到期面值等于本金）} + \text{看涨期权}</annotation></semantics></math></p>
+<ul>
+<li>用本金的一部分买入到期面值等于本金的零息债券，保证到期归还本金。</li>
+<li>剩下的钱（本金减零息债券价格，也就是利息的现值）用来买入标的资产的看涨期权。</li>
+<li>到期时，标的上涨则得到“本金＋期权收益”，标的下跌则只拿回本金。</li>
+</ul>
+<p>投资者的代价是放弃了利息：最差的情况下拿回本金，但损失了这段时间本可以赚到的无风险利息，标的资产的股息也拿不到。</p>
+<p>可行条件：利息的现值要够买期权。<strong>利率越低、期限越短</strong>，省下的利息越少；<strong>波动率越高、标的股息越低</strong>，期权越贵。这些情况下标准的保本票据做不出来，银行通常会修改条款：提高行权价（虚值期权更便宜）、给收益设上限、加入敲出条款、降低参与率等。此外，银行在定价里包含了自己的利润，投资者还承担发行银行的信用风险。</p>
+<p><strong>小例子</strong>：本金 100 元，零息债券现在卖 90 元，剩下的 10 元是买期权的预算。期权报价 8 元，产品做得出来；报价 12 元就做不出来，只能改条款。持有人的看法是“可能涨，但本金不能亏”，代价是利息。带利率的算例见“深入理解”第 3 节。</p>
+<h3 id="3-股票加单个期权">3. 股票加单个期权</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>策略</th>
+<th>构造</th>
+<th>到期损益的形状</th>
+<th>目的</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>备兑看涨（covered call）</td>
+<td>买入股票＋卖出看涨</td>
+<td>类似卖出看跌</td>
+<td>持有股票，认为短期不会大涨，赚权利金增厚收益</td>
+</tr>
+<tr>
+<td>保护性看跌（protective put）</td>
+<td>买入股票＋买入看跌</td>
+<td>类似买入看涨</td>
+<td>持有股票，担心下跌，买保险</td>
+</tr>
+<tr>
+<td>反向备兑看涨</td>
+<td>卖空股票＋买入看涨</td>
+<td>类似买入看跌</td>
+<td>给卖空头寸买保险</td>
+</tr>
+<tr>
+<td>反向保护性看跌</td>
+<td>卖空股票＋卖出看跌</td>
+<td>类似卖出看涨</td>
+<td>卖空股票，同时赚权利金</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：四种策略都是一个股票头寸加一个期权。期权是买入的，就是给股票头寸买保险，代价是保费；期权是卖出的，就是把股票头寸某一侧的收益卖掉，换来权利金。后两种是前两种的镜像，把买入股票换成了卖空股票。</p>
+<p>设买入股票的价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math>，期权行权价为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>。</p>
+<p><strong>备兑看涨</strong>（卖出看涨收到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>股票损益</th>
+<th>卖出看涨的收益</th>
+<th>利润</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≤</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T \leq K</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">S_T - S_0</annotation></semantics></math></td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">S_T - S_0 + c</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &gt; K</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">S_T - S_0</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">-(S_T - K)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">K - S_0 + c</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>最大利润：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mo>+</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">K - S_0 + c</annotation></semantics></math>（上涨收益在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 处封顶）</li>
+<li>最大亏损：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">S_0 - c</annotation></semantics></math>（股价跌到 0）</li>
+<li>盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">S_0 - c</annotation></semantics></math></li>
+</ul>
+<p><strong>小例子</strong>：100 元买入股票，卖出行权价 110 的看涨期权，收到 3 元。股价涨到 130，利润只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>110</mn><mo>−</mo><mn>100</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">110 - 100 + 3 = 13</annotation></semantics></math> 元；股价跌到 80，亏 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">20 - 3 = 17</annotation></semantics></math> 元。权利金只垫了 3 元，下跌的风险还在。</p>
+<p><strong>保护性看跌</strong>（买入看跌付出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>股票损益</th>
+<th>买入看跌的收益</th>
+<th>利润</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&lt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &lt; K</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">S_T - S_0</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">K - S_T</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">K - S_0 - p</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≥</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T \geq K</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">S_T - S_0</annotation></semantics></math></td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">S_T - S_0 - p</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>最大利润：无限</li>
+<li>最大亏损：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><mo>+</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">S_0 - K + p</annotation></semantics></math>（下跌损失在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 处封底）</li>
+<li>盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>+</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">S_0 + p</annotation></semantics></math></li>
+</ul>
+<p><strong>小例子</strong>：100 元买入股票，买入行权价 90 的看跌期权，付出 4 元。股价跌到 60，亏损停在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>90</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">100 - 90 + 4 = 14</annotation></semantics></math> 元；股价涨到 130，利润是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>26</mn></mrow><annotation encoding="application/x-tex">30 - 4 = 26</annotation></semantics></math> 元。两种策略用同一组数据的算例见“深入理解”第 2 节，那里的图 1 把它们和只持有股票画在一起，并说明了损益形状为什么分别像卖出看跌和买入看涨。</p>
+<h3 id="4-价差策略">4. 价差策略</h3>
+<p>价差策略由<strong>同一类型</strong>的两个或多个期权组成（都是看涨，或都是看跌）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>策略</th>
+<th>构造</th>
+<th>市场观点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>牛市价差（bull spread）</td>
+<td>买入低行权价的期权，卖出高行权价的期权</td>
+<td>温和看涨</td>
+</tr>
+<tr>
+<td>熊市价差（bear spread）</td>
+<td>买入高行权价的期权，卖出低行权价的期权</td>
+<td>温和看跌</td>
+</tr>
+<tr>
+<td>盒式价差（box spread）</td>
+<td>看涨期权牛市价差＋看跌期权熊市价差</td>
+<td>无方向，锁定无风险收益</td>
+</tr>
+<tr>
+<td>蝶式价差（butterfly spread）</td>
+<td>买入低、高行权价的期权各 1 份，卖出 2 份中间行权价的期权</td>
+<td>股价将停在中间行权价附近</td>
+</tr>
+<tr>
+<td>日历价差（calendar spread）</td>
+<td>行权价相同：卖出近月期权，买入远月期权</td>
+<td>近月到期时股价将停在行权价附近</td>
+</tr>
+<tr>
+<td>对角价差（diagonal spread）</td>
+<td>两个期权的行权价和到期日都不同</td>
+<td>视具体构造而定</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：六种价差按用途分成三组。牛市和熊市价差是对方向下注，用卖出的那条腿省权利金，同时把盈亏都封住。蝶式和日历价差是赌股价停在某个价位附近，花一笔小钱，最多亏掉这笔钱。盒式价差不赌任何事，是一笔无风险的借贷。对角价差知道定义即可。</p>
+<p><strong>牛市价差</strong>：“买低卖高”。用看涨期权构造时，买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 看涨（付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mn>1</mn></msub><annotation encoding="application/x-tex">c_1</annotation></semantics></math>），卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看涨（收 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mn>2</mn></msub><annotation encoding="application/x-tex">c_2</annotation></semantics></math>）。因为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>&gt;</mo><msub><mi>c</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">c_1 &gt; c_2</annotation></semantics></math>，期初净支出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>−</mo><msub><mi>c</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">c_1 - c_2</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 看涨</th>
+<th>卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看涨</th>
+<th>总收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≤</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T \leq K_1</annotation></semantics></math></td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>S</mi><mi>T</mi></msub><mo>&lt;</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">K_1 &lt; S_T &lt; K_2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T - K_1</annotation></semantics></math></td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T - K_1</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≥</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_T \geq K_2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T - K_1</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">-(S_T - K_2)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>最大利润：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>c</mi><mn>1</mn></msub><mo>−</mo><msub><mi>c</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(K_2 - K_1) - (c_1 - c_2)</annotation></semantics></math></li>
+<li>最大亏损：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>−</mo><msub><mi>c</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">c_1 - c_2</annotation></semantics></math></li>
+<li>盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>c</mi><mn>1</mn></msub><mo>−</mo><msub><mi>c</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">K_1 + (c_1 - c_2)</annotation></semantics></math></li>
+</ul>
+<p><strong>小例子</strong>：买入行权价 100 的看涨期权付 6 元，卖出行权价 110 的看涨期权收 2 元，净成本 4 元。到期股价在 110 以上赚 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">10 - 4 = 6</annotation></semantics></math> 元，在 100 以下亏 4 元，盈亏平衡点是 104。完整算例见“深入理解”第 4 节（利润线见那里的图 2）和例 1。</p>
+<p>也可以用看跌期权构造：买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 看跌，卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看跌。因为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>&gt;</mo><msub><mi>p</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">p_2 &gt; p_1</annotation></semantics></math>，期初<strong>净收入</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>−</mo><msub><mi>p</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">p_2 - p_1</annotation></semantics></math>；到期收益为 0 或负。最大利润是净收入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>−</mo><msub><mi>p</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">p_2 - p_1</annotation></semantics></math>，最大亏损是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mn>2</mn></msub><mo>−</mo><msub><mi>p</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(K_2 - K_1) - (p_2 - p_1)</annotation></semantics></math>。</p>
+<p><strong>熊市价差</strong>：“买高卖低”。用看跌期权构造时，买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看跌（付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mn>2</mn></msub><annotation encoding="application/x-tex">p_2</annotation></semantics></math>），卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 看跌（收 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mn>1</mn></msub><annotation encoding="application/x-tex">p_1</annotation></semantics></math>），期初净支出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>−</mo><msub><mi>p</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">p_2 - p_1</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看跌</th>
+<th>卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 看跌</th>
+<th>总收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≤</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T \leq K_1</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">K_2 - S_T</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>K</mi><mn>1</mn></msub><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">-(K_1 - S_T)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>S</mi><mi>T</mi></msub><mo>&lt;</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">K_1 &lt; S_T &lt; K_2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">K_2 - S_T</annotation></semantics></math></td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">K_2 - S_T</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≥</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_T \geq K_2</annotation></semantics></math></td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>最大利润：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mn>2</mn></msub><mo>−</mo><msub><mi>p</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(K_2 - K_1) - (p_2 - p_1)</annotation></semantics></math></li>
+<li>最大亏损：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>−</mo><msub><mi>p</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">p_2 - p_1</annotation></semantics></math></li>
+<li>盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>p</mi><mn>2</mn></msub><mo>−</mo><msub><mi>p</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">K_2 - (p_2 - p_1)</annotation></semantics></math></li>
+</ul>
+<p>用看涨期权构造：买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看涨，卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 看涨，期初净收入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>−</mo><msub><mi>c</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">c_1 - c_2</annotation></semantics></math>。</p>
+<p>熊市价差是牛市价差的镜像，算例见“深入理解”第 5 节，那里还有四种构造方法期初是净支出还是净收入的记法。</p>
+<p>牛市和熊市价差的共同点：最大利润和最大亏损都有限。与直接买入单个期权相比，卖出的那条腿降低了成本，代价是放弃了一部分潜在收益。</p>
+<p><strong>盒式价差</strong>：把行权价同为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 的看涨期权牛市价差和看跌期权熊市价差加在一起。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>看涨牛市价差的收益</th>
+<th>看跌熊市价差的收益</th>
+<th>总收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≤</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T \leq K_1</annotation></semantics></math></td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>S</mi><mi>T</mi></msub><mo>&lt;</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">K_1 &lt; S_T &lt; K_2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T - K_1</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">K_2 - S_T</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≥</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_T \geq K_2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math></td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>无论到期股价是多少，收益都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math>，所以它今天的价值必须是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">盒式价差的价值</mtext><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\text{盒式价差的价值} = (K_2 - K_1)\,e^{-rT}</annotation></semantics></math></p>
+<p>市场价格偏离这个值时可以套利：价格偏低就买入盒式价差，偏高就卖出。这个结论<strong>只对欧式期权成立</strong>。</p>
+<p><strong>怎么读这个公式</strong>：到期一定收到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math>，相当于一张面值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math> 的零息债券，今天的价值就是面值的现值。收益为什么恒定、美式期权为什么不行，见“深入理解”第 6 节；套利的算例见例 4。</p>
+<p><strong>蝶式价差</strong>：三个行权价，通常等间距，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>K</mi><mn>1</mn></msub><mo>+</mo><msub><mi>K</mi><mn>3</mn></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">K_2 = (K_1 + K_3)/2</annotation></semantics></math>，且 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 接近当前股价。用看涨期权构造：买入 1 份 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 看涨，买入 1 份 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>3</mn></msub><annotation encoding="application/x-tex">K_3</annotation></semantics></math> 看涨，卖出 2 份 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看涨。期初净支出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mn>1</mn></msub><mo>+</mo><msub><mi>c</mi><mn>3</mn></msub><mo>−</mo><mn>2</mn><msub><mi>c</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">c_1 + c_3 - 2c_2</annotation></semantics></math>，是一个小的正数。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 看涨</th>
+<th>卖出 2 份 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看涨</th>
+<th>买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>3</mn></msub><annotation encoding="application/x-tex">K_3</annotation></semantics></math> 看涨</th>
+<th>总收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≤</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T \leq K_1</annotation></semantics></math></td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>S</mi><mi>T</mi></msub><mo>≤</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">K_1 &lt; S_T \leq K_2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T - K_1</annotation></semantics></math></td>
+<td>0</td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T - K_1</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>&lt;</mo><msub><mi>S</mi><mi>T</mi></msub><mo>&lt;</mo><msub><mi>K</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">K_2 &lt; S_T &lt; K_3</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T - K_1</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">-2(S_T - K_2)</annotation></semantics></math></td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>3</mn></msub><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">K_3 - S_T</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≥</mo><msub><mi>K</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">S_T \geq K_3</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T - K_1</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">-2(S_T - K_2)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">S_T - K_3</annotation></semantics></math></td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>最大利润：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mtext mathvariant="normal">净成本</mtext></mrow><annotation encoding="application/x-tex">(K_2 - K_1) - \text{净成本}</annotation></semantics></math>，在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>=</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_T = K_2</annotation></semantics></math> 时取得</li>
+<li>最大亏损：净成本</li>
+<li>盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>+</mo><mtext mathvariant="normal">净成本</mtext></mrow><annotation encoding="application/x-tex">K_1 + \text{净成本}</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>3</mn></msub><mo>−</mo><mtext mathvariant="normal">净成本</mtext></mrow><annotation encoding="application/x-tex">K_3 - \text{净成本}</annotation></semantics></math></li>
+</ul>
+<p><strong>小例子</strong>：行权价 90、100、110 的看涨期权价格为 11、5、1 元，净成本是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>11</mn><mo>+</mo><mn>1</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">11 + 1 - 2 \times 5 = 2</annotation></semantics></math> 元。到期股价正好是 100 时收益 10 元，利润 8 元；股价在 90 以下或 110 以上，亏掉 2 元。盈亏平衡点是 92 和 108。完整算例见“深入理解”第 7 节（利润线见那里的图 3）和例 2。</p>
+<p>用看跌期权构造（买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>3</mn></msub><annotation encoding="application/x-tex">K_3</annotation></semantics></math> 看跌各 1 份，卖出 2 份 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看跌）得到完全相同的收益；对欧式期权，由平价关系可知两种构造的成本也相同。把所有头寸反过来就是<strong>卖出蝶式价差</strong>，在股价大幅偏离 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 时获得小额利润。</p>
+<p><strong>日历价差</strong>：两个期权的行权价相同、到期日不同。用看涨期权构造时，卖出近月看涨，买入远月看涨。远月期权更贵，所以期初有净支出。通常在近月期权到期时把远月期权卖掉平仓。</p>
+<ul>
+<li>近月到期时股价接近行权价：卖出的近月期权几乎一文不值，买入的远月期权还有可观的时间价值，利润最大。</li>
+<li>股价远低于或远高于行权价：两个期权的价值相差很小，亏损接近期初的净支出。</li>
+<li>损益形状类似蝶式价差，但它是曲线，因为平仓时远月期权还没到期，其价值要用定价模型计算。</li>
+<li>行权价接近现价的叫中性日历价差；行权价较高的是牛市日历价差；较低的是熊市日历价差。</li>
+<li>反过来（买入近月、卖出远月）是<strong>反向日历价差</strong>，在股价大幅偏离行权价时获得小额利润。</li>
+</ul>
+<p>日历价差和蝶式价差的看法相同，利润的来源不同：它赚的是近月期权比远月期权时间价值流失得更快，带数字的说明见“深入理解”第 8 节。</p>
+<p><strong>对角价差</strong>：两个期权的行权价和到期日都不同，损益形态更多样。</p>
+<h3 id="5-组合策略">5. 组合策略</h3>
+<p>组合策略同时包含<strong>看涨和看跌</strong>期权。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>策略</th>
+<th>构造</th>
+<th>市场观点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>跨式（straddle）</td>
+<td>买入 1 份看涨＋1 份看跌，行权价相同</td>
+<td>将大幅波动，方向不明</td>
+</tr>
+<tr>
+<td>宽跨式（strangle）</td>
+<td>买入 1 份 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 看跌＋1 份 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看涨，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">K_1 &lt; K_2</annotation></semantics></math></td>
+<td>将大幅波动，方向不明；成本更低，需要更大的波动才获利</td>
+</tr>
+<tr>
+<td>条式（strip）</td>
+<td>买入 1 份看涨＋<strong>2 份看跌</strong>，行权价相同</td>
+<td>将大幅波动，下跌的可能性更大</td>
+</tr>
+<tr>
+<td>带式（strap）</td>
+<td>买入 <strong>2 份看涨</strong>＋1 份看跌，行权价相同</td>
+<td>将大幅波动，上涨的可能性更大</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：四种都是同时买入看涨和看跌，赌的是股价动得够大，方向无所谓。代价是付两份权利金，股价不动就亏。宽跨式改用两个虚值期权来省钱；条式和带式在跨式上多买一份，表示对方向有一点倾向。</p>
+<p>到期收益（行权价相同的三种，记行权价为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>跨式</th>
+<th>条式</th>
+<th>带式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≤</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T \leq K</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">K - S_T</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">2(K - S_T)</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">K - S_T</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &gt; K</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T - K</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T - K</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">2(S_T - K)</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>宽跨式的到期收益：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 看跌</th>
+<th>买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看涨</th>
+<th>总收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≤</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T \leq K_1</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">K_1 - S_T</annotation></semantics></math></td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">K_1 - S_T</annotation></semantics></math></td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>&lt;</mo><msub><mi>S</mi><mi>T</mi></msub><mo>&lt;</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">K_1 &lt; S_T &lt; K_2</annotation></semantics></math></td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≥</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_T \geq K_2</annotation></semantics></math></td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_T - K_2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_T - K_2</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>盈亏平衡点（“成本”指期初付出的权利金总额）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>策略</th>
+<th>下方盈亏平衡点</th>
+<th>上方盈亏平衡点</th>
+<th>最大亏损</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>跨式</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><mtext mathvariant="normal">成本</mtext></mrow><annotation encoding="application/x-tex">K - \text{成本}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>+</mo><mtext mathvariant="normal">成本</mtext></mrow><annotation encoding="application/x-tex">K + \text{成本}</annotation></semantics></math></td>
+<td>成本（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>=</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T = K</annotation></semantics></math> 时）</td>
+</tr>
+<tr>
+<td>宽跨式</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>−</mo><mtext mathvariant="normal">成本</mtext></mrow><annotation encoding="application/x-tex">K_1 - \text{成本}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>+</mo><mtext mathvariant="normal">成本</mtext></mrow><annotation encoding="application/x-tex">K_2 + \text{成本}</annotation></semantics></math></td>
+<td>成本（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>≤</mo><msub><mi>S</mi><mi>T</mi></msub><mo>≤</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">K_1 \leq S_T \leq K_2</annotation></semantics></math> 时）</td>
+</tr>
+<tr>
+<td>条式</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><mtext mathvariant="normal">成本</mtext><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">K - \text{成本}/2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>+</mo><mtext mathvariant="normal">成本</mtext></mrow><annotation encoding="application/x-tex">K + \text{成本}</annotation></semantics></math></td>
+<td>成本</td>
+</tr>
+<tr>
+<td>带式</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>−</mo><mtext mathvariant="normal">成本</mtext></mrow><annotation encoding="application/x-tex">K - \text{成本}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>+</mo><mtext mathvariant="normal">成本</mtext><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">K + \text{成本}/2</annotation></semantics></math></td>
+<td>成本</td>
+</tr>
+</tbody>
+</table></div>
+<p>买入这四种组合的最大亏损都是付出的权利金；卖出它们（如<strong>卖出跨式</strong>，short straddle）则是收取权利金、赌股价不动，股价大幅波动时亏损没有上限。</p>
+<p><strong>小例子</strong>：行权价 100 的看涨期权 4 元、看跌期权 3 元。跨式的成本是 7 元，股价涨过 107 或跌破 93 才赚钱。条式的成本是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">4 + 2 \times 3 = 10</annotation></semantics></math> 元，下方每跌 1 元赚 2 元，盈亏平衡点是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>10</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>95</mn></mrow><annotation encoding="application/x-tex">100 - 10/2 = 95</annotation></semantics></math> 和 110。四种策略用同一组数据的对比见“深入理解”第 9 节（利润线见那里的图 4）和例 3，卖出跨式的教训见第 10 节。</p>
+<h3 id="6-领口策略">6. 领口策略</h3>
+<p><strong>领口（collar）</strong>：持有股票，买入低行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 的看跌期权，同时卖出高行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 的看涨期权。相当于保护性看跌加备兑看涨：用卖出看涨的权利金支付看跌期权的保险费，代价是上涨收益在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 处封顶。到期时每股的价值被限制在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 之间。两个期权的权利金正好相等时叫零成本领口（zero-cost collar）。</p>
+<p><strong>小例子</strong>：100 元买入股票，买入行权价 90 的看跌期权，卖出行权价 110 的看涨期权，两份权利金相等。到期时不论股价是多少，每股的价值都在 90 和 110 之间，利润在 −10 元和 +10 元之间。持有人的看法是“不想再担下跌的风险，也不指望大涨”，保险没花钱，代价是让出了 110 以上的收益。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-分段列表法一个方法解决所有计算题">1. 分段列表法：一个方法解决所有计算题</h3>
+<p>任何期权组合的到期损益都可以用同一套步骤算出来：</p>
+<ol type="1">
+<li>把所有行权价从小到大排在数轴上，它们把到期股价切成若干段。</li>
+<li>在每一段里，判断每条腿是否被行权，写出它的收益。买入的腿收益为正，卖出的腿收益为负，份数是几就乘以几。</li>
+<li>把各条腿的收益相加，得到总收益。</li>
+<li>算出期初净成本（买入付出的权利金减卖出收到的权利金）。</li>
+<li>利润＝总收益 − 净成本。令利润为 0，解出盈亏平衡点。</li>
+</ol>
+<p>考试时不需要背下每种策略的公式，会用这个方法就够了。下面的算例都使用同一组市场数据，方便相互比较。</p>
+<p><strong>本章算例的统一设定</strong>：股票现价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>55</mn></mrow><annotation encoding="application/x-tex">S_0 = 55</annotation></semantics></math> 元，无股息；无风险利率 4%（连续复利）；所有期权 6 个月后到期，均为欧式。期权价格（每股）如下：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>行权价</th>
+<th>看涨期权价格</th>
+<th>看跌期权价格</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>50</td>
+<td>7.50</td>
+<td>1.51</td>
+</tr>
+<tr>
+<td>55</td>
+<td>4.60</td>
+<td>3.51</td>
+</tr>
+<tr>
+<td>60</td>
+<td>2.50</td>
+<td>6.31</td>
+</tr>
+</tbody>
+</table></div>
+<p>这组价格满足看跌—看涨平价。以行权价 50 为例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>+</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>7.50</mn><mo>+</mo><mn>50</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn></mrow></msup><mo>=</mo><mn>7.50</mn><mo>+</mo><mn>49.01</mn><mo>=</mo><mn>56.51</mn></mrow><annotation encoding="application/x-tex">c + Ke^{-rT} = 7.50 + 50e^{-0.02} = 7.50 + 49.01 = 56.51</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>+</mo><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>1.51</mn><mo>+</mo><mn>55</mn><mo>=</mo><mn>56.51</mn></mrow><annotation encoding="application/x-tex">p + S_0 = 1.51 + 55 = 56.51</annotation></semantics></math>。</p>
+<h3 id="2-备兑看涨和保护性看跌">2. 备兑看涨和保护性看跌</h3>
+<p><strong>备兑看涨</strong>：以 55 元买入股票，卖出行权价 60 元的看涨期权，收到 2.50 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>股票损益</th>
+<th>期权收益</th>
+<th>权利金</th>
+<th>利润</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>40</td>
+<td>−15</td>
+<td>0</td>
+<td>＋2.50</td>
+<td>−12.50</td>
+</tr>
+<tr>
+<td>52.50</td>
+<td>−2.50</td>
+<td>0</td>
+<td>＋2.50</td>
+<td>0</td>
+</tr>
+<tr>
+<td>55</td>
+<td>0</td>
+<td>0</td>
+<td>＋2.50</td>
+<td>2.50</td>
+</tr>
+<tr>
+<td>60</td>
+<td>5</td>
+<td>0</td>
+<td>＋2.50</td>
+<td>7.50</td>
+</tr>
+<tr>
+<td>70</td>
+<td>15</td>
+<td>−10</td>
+<td>＋2.50</td>
+<td>7.50</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>最大利润 7.50 元（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>−</mo><mn>55</mn><mo>+</mo><mn>2.50</mn></mrow><annotation encoding="application/x-tex">60 - 55 + 2.50</annotation></semantics></math>），盈亏平衡点 52.50 元（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>−</mo><mn>2.50</mn></mrow><annotation encoding="application/x-tex">55 - 2.50</annotation></semantics></math>）。</li>
+<li>权利金提供了 2.50 元的缓冲，但下跌的风险基本还在；上涨超过 60 元的部分全部让给了期权买方。</li>
+<li>它不是“无风险的收益增强”。备兑看涨的损益形状是卖出看跌期权的形状：收益有限、下跌时亏损很大。</li>
+</ul>
+<p><strong>保护性看跌</strong>：以 55 元买入股票，买入行权价 50 元的看跌期权，付出 1.51 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>股票损益</th>
+<th>期权收益</th>
+<th>权利金</th>
+<th>利润</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>40</td>
+<td>−15</td>
+<td>10</td>
+<td>−1.51</td>
+<td>−6.51</td>
+</tr>
+<tr>
+<td>50</td>
+<td>−5</td>
+<td>0</td>
+<td>−1.51</td>
+<td>−6.51</td>
+</tr>
+<tr>
+<td>56.51</td>
+<td>1.51</td>
+<td>0</td>
+<td>−1.51</td>
+<td>0</td>
+</tr>
+<tr>
+<td>70</td>
+<td>15</td>
+<td>0</td>
+<td>−1.51</td>
+<td>13.49</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>最大亏损 6.51 元（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>−</mo><mn>50</mn><mo>+</mo><mn>1.51</mn></mrow><annotation encoding="application/x-tex">55 - 50 + 1.51</annotation></semantics></math>），盈亏平衡点 56.51 元（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>+</mo><mn>1.51</mn></mrow><annotation encoding="application/x-tex">55 + 1.51</annotation></semantics></math>）。</li>
+<li>行权价相当于保险的“免赔额”：行权价越高，保护越充分，保费（权利金）也越贵。</li>
+</ul>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="只持有股票、备兑看涨和保护性看跌的到期利润" data-plot="58,616,46,296,40,70" data-x="到期股价|1|" data-y="2|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="281.3" x2="616" y2="281.3"/>
+<text class="fg-tick" x="50" y="285.3" text-anchor="end">-15</text>
+<line class="fg-grid" x1="58" y1="244.5" x2="616" y2="244.5"/>
+<text class="fg-tick" x="50" y="248.5" text-anchor="end">-10</text>
+<line class="fg-grid" x1="58" y1="207.8" x2="616" y2="207.8"/>
+<text class="fg-tick" x="50" y="211.8" text-anchor="end">-5</text>
+<line class="fg-grid" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<text class="fg-tick" x="50" y="175.0" text-anchor="end">0</text>
+<line class="fg-grid" x1="58" y1="134.2" x2="616" y2="134.2"/>
+<text class="fg-tick" x="50" y="138.2" text-anchor="end">5</text>
+<line class="fg-grid" x1="58" y1="97.5" x2="616" y2="97.5"/>
+<text class="fg-tick" x="50" y="101.5" text-anchor="end">10</text>
+<line class="fg-grid" x1="58" y1="60.7" x2="616" y2="60.7"/>
+<text class="fg-tick" x="50" y="64.7" text-anchor="end">15</text>
+<line class="fg-ref" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">40</text>
+<line class="fg-axis" x1="151.0" y1="296" x2="151.0" y2="300"/>
+<text class="fg-tick" x="151.0" y="314" text-anchor="middle">45</text>
+<line class="fg-axis" x1="244.0" y1="296" x2="244.0" y2="300"/>
+<text class="fg-tick" x="244.0" y="314" text-anchor="middle">50</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">55</text>
+<line class="fg-axis" x1="430.0" y1="296" x2="430.0" y2="300"/>
+<text class="fg-tick" x="430.0" y="314" text-anchor="middle">60</text>
+<line class="fg-axis" x1="523.0" y1="296" x2="523.0" y2="300"/>
+<text class="fg-tick" x="523.0" y="314" text-anchor="middle">65</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">70</text>
+<path class="fg-line fg-s3" d="M58.0,281.3 L60.3,280.4 L62.6,279.5 L65.0,278.5 L67.3,277.6 L69.6,276.7 L72.0,275.8 L74.3,274.9 L76.6,273.9 L78.9,273.0 L81.2,272.1 L83.6,271.2 L85.9,270.3 L88.2,269.3 L90.5,268.4 L92.9,267.5 L95.2,266.6 L97.5,265.7 L99.8,264.8 L102.2,263.8 L104.5,262.9 L106.8,262.0 L109.2,261.1 L111.5,260.2 L113.8,259.2 L116.1,258.3 L118.5,257.4 L120.8,256.5 L123.1,255.6 L125.4,254.6 L127.8,253.7 L130.1,252.8 L132.4,251.9 L134.7,251.0 L137.1,250.0 L139.4,249.1 L141.7,248.2 L144.0,247.3 L146.3,246.4 L148.7,245.4 L151.0,244.5 L153.3,243.6 L155.6,242.7 L158.0,241.8 L160.3,240.9 L162.6,239.9 L164.9,239.0 L167.3,238.1 L169.6,237.2 L171.9,236.3 L174.2,235.3 L176.6,234.4 L178.9,233.5 L181.2,232.6 L183.6,231.7 L185.9,230.7 L188.2,229.8 L190.5,228.9 L192.8,228.0 L195.2,227.1 L197.5,226.1 L199.8,225.2 L202.2,224.3 L204.5,223.4 L206.8,222.5 L209.1,221.6 L211.5,220.6 L213.8,219.7 L216.1,218.8 L218.4,217.9 L220.8,217.0 L223.1,216.0 L225.4,215.1 L227.7,214.2 L230.1,213.3 L232.4,212.4 L234.7,211.4 L237.0,210.5 L239.3,209.6 L241.7,208.7 L244.0,207.8 L246.3,206.8 L248.7,205.9 L251.0,205.0 L253.3,204.1 L255.6,203.2 L257.9,202.2 L260.3,201.3 L262.6,200.4 L264.9,199.5 L267.2,198.6 L269.6,197.7 L271.9,196.7 L274.2,195.8 L276.6,194.9 L278.9,194.0 L281.2,193.1 L283.5,192.1 L285.9,191.2 L288.2,190.3 L290.5,189.4 L292.8,188.5 L295.1,187.5 L297.5,186.6 L299.8,185.7 L302.1,184.8 L304.4,183.9 L306.8,182.9 L309.1,182.0 L311.4,181.1 L313.8,180.2 L316.1,179.3 L318.4,178.4 L320.7,177.4 L323.1,176.5 L325.4,175.6 L327.7,174.7 L330.0,173.8 L332.3,172.8 L334.7,171.9 L337.0,171.0 L339.3,170.1 L341.6,169.2 L344.0,168.2 L346.3,167.3 L348.6,166.4 L350.9,165.5 L353.3,164.6 L355.6,163.6 L357.9,162.7 L360.2,161.8 L362.6,160.9 L364.9,160.0 L365.1,159.9 L367.2,159.1 L369.6,158.1 L371.9,157.2 L374.2,156.3 L376.5,155.4 L378.8,154.5 L381.2,153.5 L383.5,152.6 L385.8,151.7 L388.1,150.8 L390.5,149.9 L392.8,148.9 L395.1,148.0 L397.4,147.1 L399.8,146.2 L402.1,145.3 L404.4,144.3 L406.8,143.4 L409.1,142.5 L411.4,141.6 L413.7,140.7 L416.1,139.8 L418.4,138.8 L420.7,137.9 L423.0,137.0 L425.4,136.1 L427.7,135.2 L430.0,134.2 L432.3,133.3 L434.7,132.4 L437.0,131.5 L439.3,130.6 L441.6,129.6 L443.9,128.7 L446.3,127.8 L448.6,126.9 L450.9,126.0 L453.2,125.0 L455.6,124.1 L457.9,123.2 L460.2,122.3 L462.6,121.4 L464.9,120.4 L467.2,119.5 L469.5,118.6 L471.9,117.7 L474.2,116.8 L476.5,115.9 L478.8,114.9 L481.1,114.0 L483.5,113.1 L485.8,112.2 L488.1,111.3 L490.4,110.3 L492.8,109.4 L495.1,108.5 L497.4,107.6 L499.8,106.7 L502.1,105.7 L504.4,104.8 L506.7,103.9 L509.1,103.0 L511.4,102.1 L513.7,101.1 L516.0,100.2 L518.3,99.3 L520.7,98.4 L523.0,97.5 L525.3,96.6 L527.6,95.6 L530.0,94.7 L532.3,93.8 L534.6,92.9 L537.0,92.0 L539.3,91.0 L541.6,90.1 L543.9,89.2 L546.2,88.3 L548.6,87.4 L550.9,86.4 L553.2,85.5 L555.5,84.6 L557.9,83.7 L560.2,82.8 L562.5,81.8 L564.9,80.9 L567.2,80.0 L569.5,79.1 L571.8,78.2 L574.1,77.2 L576.5,76.3 L578.8,75.4 L581.1,74.5 L583.5,73.6 L585.8,72.7 L588.1,71.7 L590.4,70.8 L592.8,69.9 L595.1,69.0 L597.4,68.1 L599.7,67.1 L602.0,66.2 L604.4,65.3 L606.7,64.4 L609.0,63.5 L611.4,62.5 L613.7,61.6 L616.0,60.7" data-name="只持有股票" data-v="-15.00,-14.75,-14.50,-14.25,-14.00,-13.75,-13.50,-13.25,-13.00,-12.75,-12.50,-12.25,-12.00,-11.75,-11.50,-11.25,-11.00,-10.75,-10.50,-10.25,-10.00,-9.75,-9.50,-9.25,-9.00,-8.75,-8.50,-8.25,-8.00,-7.75,-7.50,-7.25,-7.00,-6.75,-6.50,-6.25,-6.00,-5.75,-5.50,-5.25,-5.00,-4.75,-4.50,-4.25,-4.00,-3.75,-3.50,-3.25,-3.00,-2.75,-2.50,-2.25,-2.00,-1.75,-1.50,-1.25,-1.00,-0.75,-0.50,-0.25,0.00,0.25,0.50,0.75,1.00,1.25,1.50,1.75,2.00,2.25,2.50,2.75,3.00,3.25,3.50,3.75,4.00,4.25,4.50,4.75,5.00,5.25,5.50,5.75,6.00,6.25,6.50,6.75,7.00,7.25,7.50,7.75,8.00,8.25,8.50,8.75,9.00,9.25,9.50,9.75,10.00,10.25,10.50,10.75,11.00,11.25,11.50,11.75,12.00,12.25,12.50,12.75,13.00,13.25,13.50,13.75,14.00,14.25,14.50,14.75,15.00"/>
+<path class="fg-line fg-s1" d="M58.0,262.9 L60.3,262.0 L62.6,261.1 L65.0,260.2 L67.3,259.2 L69.6,258.3 L72.0,257.4 L74.3,256.5 L76.6,255.6 L78.9,254.6 L81.2,253.7 L83.6,252.8 L85.9,251.9 L88.2,251.0 L90.5,250.0 L92.9,249.1 L95.2,248.2 L97.5,247.3 L99.8,246.4 L102.2,245.4 L104.5,244.5 L106.8,243.6 L109.2,242.7 L111.5,241.8 L113.8,240.9 L116.1,239.9 L118.5,239.0 L120.8,238.1 L123.1,237.2 L125.4,236.3 L127.8,235.3 L130.1,234.4 L132.4,233.5 L134.7,232.6 L137.1,231.7 L139.4,230.7 L141.7,229.8 L144.0,228.9 L146.3,228.0 L148.7,227.1 L151.0,226.1 L153.3,225.2 L155.6,224.3 L158.0,223.4 L160.3,222.5 L162.6,221.6 L164.9,220.6 L167.3,219.7 L169.6,218.8 L171.9,217.9 L174.2,217.0 L176.6,216.0 L178.9,215.1 L181.2,214.2 L183.6,213.3 L185.9,212.4 L188.2,211.4 L190.5,210.5 L192.8,209.6 L195.2,208.7 L197.5,207.8 L199.8,206.8 L202.2,205.9 L204.5,205.0 L206.8,204.1 L209.1,203.2 L211.5,202.2 L213.8,201.3 L216.1,200.4 L218.4,199.5 L220.8,198.6 L223.1,197.7 L225.4,196.7 L227.7,195.8 L230.1,194.9 L232.4,194.0 L234.7,193.1 L237.0,192.1 L239.3,191.2 L241.7,190.3 L244.0,189.4 L246.3,188.5 L248.7,187.5 L251.0,186.6 L253.3,185.7 L255.6,184.8 L257.9,183.9 L260.3,182.9 L262.6,182.0 L264.9,181.1 L267.2,180.2 L269.6,179.3 L271.9,178.4 L274.2,177.4 L276.6,176.5 L278.9,175.6 L281.2,174.7 L283.5,173.8 L285.9,172.8 L288.2,171.9 L290.5,171.0 L292.8,170.1 L295.1,169.2 L297.5,168.2 L299.8,167.3 L302.1,166.4 L304.4,165.5 L306.8,164.6 L309.1,163.6 L311.4,162.7 L313.8,161.8 L316.1,160.9 L318.4,160.0 L320.7,159.1 L323.1,158.1 L325.4,157.2 L327.7,156.3 L330.0,155.4 L332.3,154.5 L334.7,153.5 L337.0,152.6 L339.3,151.7 L341.6,150.8 L344.0,149.9 L346.3,148.9 L348.6,148.0 L350.9,147.1 L353.3,146.2 L355.6,145.3 L357.9,144.3 L360.2,143.4 L362.6,142.5 L364.9,141.6 L365.1,141.5 L367.2,140.7 L369.6,139.8 L371.9,138.8 L374.2,137.9 L376.5,137.0 L378.8,136.1 L381.2,135.2 L383.5,134.2 L385.8,133.3 L388.1,132.4 L390.5,131.5 L392.8,130.6 L395.1,129.6 L397.4,128.7 L399.8,127.8 L402.1,126.9 L404.4,126.0 L406.8,125.0 L409.1,124.1 L411.4,123.2 L413.7,122.3 L416.1,121.4 L418.4,120.4 L420.7,119.5 L423.0,118.6 L425.4,117.7 L427.7,116.8 L430.0,115.9 L432.3,115.9 L434.7,115.9 L437.0,115.9 L439.3,115.9 L441.6,115.9 L443.9,115.9 L446.3,115.9 L448.6,115.9 L450.9,115.9 L453.2,115.9 L455.6,115.9 L457.9,115.9 L460.2,115.9 L462.6,115.9 L464.9,115.9 L467.2,115.9 L469.5,115.9 L471.9,115.9 L474.2,115.9 L476.5,115.9 L478.8,115.9 L481.1,115.9 L483.5,115.9 L485.8,115.9 L488.1,115.9 L490.4,115.9 L492.8,115.9 L495.1,115.9 L497.4,115.9 L499.8,115.9 L502.1,115.9 L504.4,115.9 L506.7,115.9 L509.1,115.9 L511.4,115.9 L513.7,115.9 L516.0,115.9 L518.3,115.9 L520.7,115.9 L523.0,115.9 L525.3,115.9 L527.6,115.9 L530.0,115.9 L532.3,115.9 L534.6,115.9 L537.0,115.9 L539.3,115.9 L541.6,115.9 L543.9,115.9 L546.2,115.9 L548.6,115.9 L550.9,115.9 L553.2,115.9 L555.5,115.9 L557.9,115.9 L560.2,115.9 L562.5,115.9 L564.9,115.9 L567.2,115.9 L569.5,115.9 L571.8,115.9 L574.1,115.9 L576.5,115.9 L578.8,115.9 L581.1,115.9 L583.5,115.9 L585.8,115.9 L588.1,115.9 L590.4,115.9 L592.8,115.9 L595.1,115.9 L597.4,115.9 L599.7,115.9 L602.0,115.9 L604.4,115.9 L606.7,115.9 L609.0,115.9 L611.4,115.9 L613.7,115.9 L616.0,115.9" data-name="备兑看涨" data-v="-12.50,-12.25,-12.00,-11.75,-11.50,-11.25,-11.00,-10.75,-10.50,-10.25,-10.00,-9.75,-9.50,-9.25,-9.00,-8.75,-8.50,-8.25,-8.00,-7.75,-7.50,-7.25,-7.00,-6.75,-6.50,-6.25,-6.00,-5.75,-5.50,-5.25,-5.00,-4.75,-4.50,-4.25,-4.00,-3.75,-3.50,-3.25,-3.00,-2.75,-2.50,-2.25,-2.00,-1.75,-1.50,-1.25,-1.00,-0.75,-0.50,-0.25,0.00,0.25,0.50,0.75,1.00,1.25,1.50,1.75,2.00,2.25,2.50,2.75,3.00,3.25,3.50,3.75,4.00,4.25,4.50,4.75,5.00,5.25,5.50,5.75,6.00,6.25,6.50,6.75,7.00,7.25,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50,7.50"/>
+<path class="fg-line fg-s2" d="M58.0,218.9 L60.3,218.9 L62.6,218.9 L65.0,218.9 L67.3,218.9 L69.6,218.9 L72.0,218.9 L74.3,218.9 L76.6,218.9 L78.9,218.9 L81.2,218.9 L83.6,218.9 L85.9,218.9 L88.2,218.9 L90.5,218.9 L92.9,218.9 L95.2,218.9 L97.5,218.9 L99.8,218.9 L102.2,218.9 L104.5,218.9 L106.8,218.9 L109.2,218.9 L111.5,218.9 L113.8,218.9 L116.1,218.9 L118.5,218.9 L120.8,218.9 L123.1,218.9 L125.4,218.9 L127.8,218.9 L130.1,218.9 L132.4,218.9 L134.7,218.9 L137.1,218.9 L139.4,218.9 L141.7,218.9 L144.0,218.9 L146.3,218.9 L148.7,218.9 L151.0,218.9 L153.3,218.9 L155.6,218.9 L158.0,218.9 L160.3,218.9 L162.6,218.9 L164.9,218.9 L167.3,218.9 L169.6,218.9 L171.9,218.9 L174.2,218.9 L176.6,218.9 L178.9,218.9 L181.2,218.9 L183.6,218.9 L185.9,218.9 L188.2,218.9 L190.5,218.9 L192.8,218.9 L195.2,218.9 L197.5,218.9 L199.8,218.9 L202.2,218.9 L204.5,218.9 L206.8,218.9 L209.1,218.9 L211.5,218.9 L213.8,218.9 L216.1,218.9 L218.4,218.9 L220.8,218.9 L223.1,218.9 L225.4,218.9 L227.7,218.9 L230.1,218.9 L232.4,218.9 L234.7,218.9 L237.0,218.9 L239.3,218.9 L241.7,218.9 L244.0,218.9 L246.3,217.9 L248.7,217.0 L251.0,216.1 L253.3,215.2 L255.6,214.3 L257.9,213.4 L260.3,212.4 L262.6,211.5 L264.9,210.6 L267.2,209.7 L269.6,208.8 L271.9,207.8 L274.2,206.9 L276.6,206.0 L278.9,205.1 L281.2,204.2 L283.5,203.2 L285.9,202.3 L288.2,201.4 L290.5,200.5 L292.8,199.6 L295.1,198.6 L297.5,197.7 L299.8,196.8 L302.1,195.9 L304.4,195.0 L306.8,194.1 L309.1,193.1 L311.4,192.2 L313.8,191.3 L316.1,190.4 L318.4,189.5 L320.7,188.5 L323.1,187.6 L325.4,186.7 L327.7,185.8 L330.0,184.9 L332.3,183.9 L334.7,183.0 L337.0,182.1 L339.3,181.2 L341.6,180.3 L344.0,179.3 L346.3,178.4 L348.6,177.5 L350.9,176.6 L353.3,175.7 L355.6,174.8 L357.9,173.8 L360.2,172.9 L362.6,172.0 L364.9,171.1 L365.1,171.0 L367.2,170.2 L369.6,169.2 L371.9,168.3 L374.2,167.4 L376.5,166.5 L378.8,165.6 L381.2,164.6 L383.5,163.7 L385.8,162.8 L388.1,161.9 L390.5,161.0 L392.8,160.0 L395.1,159.1 L397.4,158.2 L399.8,157.3 L402.1,156.4 L404.4,155.4 L406.8,154.5 L409.1,153.6 L411.4,152.7 L413.7,151.8 L416.1,150.9 L418.4,149.9 L420.7,149.0 L423.0,148.1 L425.4,147.2 L427.7,146.3 L430.0,145.3 L432.3,144.4 L434.7,143.5 L437.0,142.6 L439.3,141.7 L441.6,140.7 L443.9,139.8 L446.3,138.9 L448.6,138.0 L450.9,137.1 L453.2,136.1 L455.6,135.2 L457.9,134.3 L460.2,133.4 L462.6,132.5 L464.9,131.6 L467.2,130.6 L469.5,129.7 L471.9,128.8 L474.2,127.9 L476.5,127.0 L478.8,126.0 L481.1,125.1 L483.5,124.2 L485.8,123.3 L488.1,122.4 L490.4,121.4 L492.8,120.5 L495.1,119.6 L497.4,118.7 L499.8,117.8 L502.1,116.8 L504.4,115.9 L506.7,115.0 L509.1,114.1 L511.4,113.2 L513.7,112.2 L516.0,111.3 L518.3,110.4 L520.7,109.5 L523.0,108.6 L525.3,107.7 L527.6,106.7 L530.0,105.8 L532.3,104.9 L534.6,104.0 L537.0,103.1 L539.3,102.1 L541.6,101.2 L543.9,100.3 L546.2,99.4 L548.6,98.5 L550.9,97.5 L553.2,96.6 L555.5,95.7 L557.9,94.8 L560.2,93.9 L562.5,92.9 L564.9,92.0 L567.2,91.1 L569.5,90.2 L571.8,89.3 L574.1,88.4 L576.5,87.4 L578.8,86.5 L581.1,85.6 L583.5,84.7 L585.8,83.8 L588.1,82.8 L590.4,81.9 L592.8,81.0 L595.1,80.1 L597.4,79.2 L599.7,78.2 L602.0,77.3 L604.4,76.4 L606.7,75.5 L609.0,74.6 L611.4,73.6 L613.7,72.7 L616.0,71.8" data-name="保护性看跌" data-v="-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.51,-6.26,-6.01,-5.76,-5.51,-5.26,-5.01,-4.76,-4.51,-4.26,-4.01,-3.76,-3.51,-3.26,-3.01,-2.76,-2.51,-2.26,-2.01,-1.76,-1.51,-1.26,-1.01,-0.76,-0.51,-0.26,-0.01,0.24,0.49,0.74,0.99,1.24,1.49,1.74,1.99,2.24,2.49,2.74,2.99,3.24,3.49,3.74,3.99,4.24,4.49,4.74,4.99,5.24,5.49,5.74,5.99,6.24,6.49,6.74,6.99,7.24,7.49,7.74,7.99,8.24,8.49,8.74,8.99,9.24,9.49,9.74,9.99,10.24,10.49,10.74,10.99,11.24,11.49,11.74,11.99,12.24,12.49,12.74,12.99,13.24,13.49"/>
+<text class="fg-lab" x="606.7" y="237.2" text-anchor="end">备兑看涨：股价高于 60 后利润封顶在 7.50</text>
+<text class="fg-lab" x="606.7" y="255.2" text-anchor="end">保护性看跌：股价低于 50 后亏损封底在 6.51</text>
+<line class="fg-line fg-s3" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">只持有股票</text>
+<line class="fg-line fg-s1" x1="164" y1="12" x2="182" y2="12"/>
+<text class="fg-lab" x="188" y="16">备兑看涨</text>
+<line class="fg-line fg-s2" x1="258" y1="12" x2="276" y2="12"/>
+<text class="fg-lab" x="282" y="16">保护性看跌</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">到期股价</text>
+<text class="fg-tick" x="8" y="34">每股利润（元）</text>
+</svg>
+<figcaption>图 1　只持有股票、备兑看涨和保护性看跌的到期利润（买入价 55 元）。备兑看涨把 60 元以上的收益换成了 2.50 元的权利金；保护性看跌花 1.51 元把亏损限制在 6.51 元以内。</figcaption>
+</figure>
+<p>图 1 把两种策略和只持有股票放在一起比较。备兑看涨（蓝线）在股价低于 60 元时始终比只持有股票高 2.50 元，高于 60 元后变平；保护性看跌（橙线）在股价高于 50 元时始终比只持有股票低 1.51 元，低于 50 元后变平。两者都是用一头的收益去换另一头的保护。</p>
+<p><strong>与平价的关系</strong>。由 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>+</mo><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mi>c</mi><mo>+</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">p + S_0 = c + Ke^{-rT}</annotation></semantics></math>：</p>
+<ul>
+<li>保护性看跌（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>+</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">S_0 + p</annotation></semantics></math>）等于看涨期权加一笔无风险投资，所以它的损益形状是买入看涨的形状。</li>
+<li>备兑看涨（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">S_0 - c</annotation></semantics></math>）等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">Ke^{-rT} - p</annotation></semantics></math>，即一笔无风险投资加卖出看跌，所以它的损益形状是卖出看跌的形状。</li>
+</ul>
+<h3 id="3-保本票据的算例">3. 保本票据的算例</h3>
+<p>银行设计一款 3 年期、本金 1,000 元的保本票据，挂钩某股票指数。3 年期无风险利率为 6%（连续复利）。</p>
+<ul>
+<li>零息债券的成本：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>000</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.06</mn><mo>×</mo><mn>3</mn></mrow></msup><mo>=</mo><mn>835.27</mn></mrow><annotation encoding="application/x-tex">1{,}000 \times e^{-0.06 \times 3} = 835.27</annotation></semantics></math> 元</li>
+<li>可用于购买期权的资金：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>835.27</mn><mo>=</mo><mn>164.73</mn></mrow><annotation encoding="application/x-tex">1{,}000 - 835.27 = 164.73</annotation></semantics></math> 元</li>
+</ul>
+<p>如果一份名义本金 1,000 元、3 年期的平值指数看涨期权的价格是 150 元，低于 164.73 元，产品可行，差额 14.73 元是银行的利润空间。</p>
+<p>到期时：指数上涨 30%，投资者得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>000</mn><mo>+</mo><mn>300</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>300</mn></mrow><annotation encoding="application/x-tex">1{,}000 + 300 = 1{,}300</annotation></semantics></math> 元；指数下跌 30%，投资者得到 1,000 元。</p>
+<p>如果利率只有 2%（连续复利）：零息债券的成本是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>000</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.06</mn></mrow></msup><mo>=</mo><mn>941.76</mn></mrow><annotation encoding="application/x-tex">1{,}000 \times e^{-0.06} = 941.76</annotation></semantics></math> 元，只剩 58.24 元，买不起 150 元的平值期权。这时只能改用虚值期权、给收益封顶，或者只给投资者一部分上涨收益。低利率环境下保本产品难做，原因就在这里。</p>
+<p>投资者其实可以自己买零息债券和期权来复制这个产品。保本票据的价值在于方便，以及散户难以直接交易长期限的期权。</p>
+<h3 id="4-牛市价差的算例">4. 牛市价差的算例</h3>
+<p>买入行权价 50 元的看涨期权（7.50 元），卖出行权价 60 元的看涨期权（2.50 元）。净成本 5.00 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>买入 50 看涨</th>
+<th>卖出 60 看涨</th>
+<th>总收益</th>
+<th>利润</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>45</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>−5.00</td>
+</tr>
+<tr>
+<td>50</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>−5.00</td>
+</tr>
+<tr>
+<td>55</td>
+<td>5</td>
+<td>0</td>
+<td>5</td>
+<td>0</td>
+</tr>
+<tr>
+<td>58</td>
+<td>8</td>
+<td>0</td>
+<td>8</td>
+<td>3.00</td>
+</tr>
+<tr>
+<td>60</td>
+<td>10</td>
+<td>0</td>
+<td>10</td>
+<td>5.00</td>
+</tr>
+<tr>
+<td>70</td>
+<td>20</td>
+<td>−10</td>
+<td>10</td>
+<td>5.00</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>最大利润：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>−</mo><mn>5.00</mn><mo>=</mo><mn>5.00</mn></mrow><annotation encoding="application/x-tex">10 - 5.00 = 5.00</annotation></semantics></math> 元；最大亏损：5.00 元；盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>+</mo><mn>5.00</mn><mo>=</mo><mn>55</mn></mrow><annotation encoding="application/x-tex">50 + 5.00 = 55</annotation></semantics></math> 元。</li>
+<li>与单独买入行权价 50 元的看涨期权（成本 7.50 元）相比，成本降到 5.00 元，代价是放弃了 60 元以上的收益。如果投资者认为股价会涨但涨不过 60 元，卖掉这部分自己认为用不上的上涨空间是合算的。</li>
+</ul>
+<p>按两个行权价与现价的关系，牛市价差有三种激进程度：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>成本</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>两个期权都是虚值</td>
+<td>最低</td>
+<td>最激进：获利概率小，但赚到最大利润时回报率高</td>
+</tr>
+<tr>
+<td>一个实值、一个虚值</td>
+<td>中等</td>
+<td>折中</td>
+</tr>
+<tr>
+<td>两个期权都是实值</td>
+<td>最高</td>
+<td>最保守：获利概率大，回报率低</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>用看跌期权构造</strong>：买入行权价 50 元的看跌期权（1.51 元），卖出行权价 60 元的看跌期权（6.31 元）。期初净收入 4.80 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>买入 50 看跌</th>
+<th>卖出 60 看跌</th>
+<th>总收益</th>
+<th>利润</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>45</td>
+<td>5</td>
+<td>−15</td>
+<td>−10</td>
+<td>−5.20</td>
+</tr>
+<tr>
+<td>55</td>
+<td>0</td>
+<td>−5</td>
+<td>−5</td>
+<td>−0.20</td>
+</tr>
+<tr>
+<td>60</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>4.80</td>
+</tr>
+<tr>
+<td>70</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>4.80</td>
+</tr>
+</tbody>
+</table></div>
+<p>最大利润 4.80 元，最大亏损 5.20 元，盈亏平衡点 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>−</mo><mn>4.80</mn><mo>=</mo><mn>55.20</mn></mrow><annotation encoding="application/x-tex">60 - 4.80 = 55.20</annotation></semantics></math> 元。损益形状与看涨期权版本相同。两个版本的利润相差 0.20 元，原因是看涨版本期初付出 5.00 元、看跌版本期初收入 4.80 元，两者相差的 9.80 元在 6 个月里的利息（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9.80</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>e</mi><mn>0.02</mn></msup><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.20</mn></mrow><annotation encoding="application/x-tex">9.80 \times (e^{0.02} - 1) = 0.20</annotation></semantics></math> 元）没有计入“利润”。考虑资金的时间价值后，两种构造是等价的。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="用行权价 50 和 60 的看涨期权构造的牛市价差的到期利润" data-plot="58,616,46,296,40,70" data-x="到期股价|1|" data-y="2|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="278.1" x2="616" y2="278.1"/>
+<text class="fg-tick" x="50" y="282.1" text-anchor="end">-6</text>
+<line class="fg-grid" x1="58" y1="242.4" x2="616" y2="242.4"/>
+<text class="fg-tick" x="50" y="246.4" text-anchor="end">-4</text>
+<line class="fg-grid" x1="58" y1="206.7" x2="616" y2="206.7"/>
+<text class="fg-tick" x="50" y="210.7" text-anchor="end">-2</text>
+<line class="fg-grid" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<text class="fg-tick" x="50" y="175.0" text-anchor="end">0</text>
+<line class="fg-grid" x1="58" y1="135.3" x2="616" y2="135.3"/>
+<text class="fg-tick" x="50" y="139.3" text-anchor="end">2</text>
+<line class="fg-grid" x1="58" y1="99.6" x2="616" y2="99.6"/>
+<text class="fg-tick" x="50" y="103.6" text-anchor="end">4</text>
+<line class="fg-grid" x1="58" y1="63.9" x2="616" y2="63.9"/>
+<text class="fg-tick" x="50" y="67.9" text-anchor="end">6</text>
+<line class="fg-ref" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">40</text>
+<line class="fg-axis" x1="151.0" y1="296" x2="151.0" y2="300"/>
+<text class="fg-tick" x="151.0" y="314" text-anchor="middle">45</text>
+<line class="fg-axis" x1="244.0" y1="296" x2="244.0" y2="300"/>
+<text class="fg-tick" x="244.0" y="314" text-anchor="middle">50</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">55</text>
+<line class="fg-axis" x1="430.0" y1="296" x2="430.0" y2="300"/>
+<text class="fg-tick" x="430.0" y="314" text-anchor="middle">60</text>
+<line class="fg-axis" x1="523.0" y1="296" x2="523.0" y2="300"/>
+<text class="fg-tick" x="523.0" y="314" text-anchor="middle">65</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">70</text>
+<path class="fg-line fg-s1" d="M58.0,260.3 L60.3,260.3 L62.6,260.3 L65.0,260.3 L67.3,260.3 L69.6,260.3 L72.0,260.3 L74.3,260.3 L76.6,260.3 L78.9,260.3 L81.2,260.3 L83.6,260.3 L85.9,260.3 L88.2,260.3 L90.5,260.3 L92.9,260.3 L95.2,260.3 L97.5,260.3 L99.8,260.3 L102.2,260.3 L104.5,260.3 L106.8,260.3 L109.2,260.3 L111.5,260.3 L113.8,260.3 L116.1,260.3 L118.5,260.3 L120.8,260.3 L123.1,260.3 L125.4,260.3 L127.8,260.3 L130.1,260.3 L132.4,260.3 L134.7,260.3 L137.1,260.3 L139.4,260.3 L141.7,260.3 L144.0,260.3 L146.3,260.3 L148.7,260.3 L151.0,260.3 L153.3,260.3 L155.6,260.3 L158.0,260.3 L160.3,260.3 L162.6,260.3 L164.9,260.3 L167.3,260.3 L169.6,260.3 L171.9,260.3 L174.2,260.3 L176.6,260.3 L178.9,260.3 L181.2,260.3 L183.6,260.3 L185.9,260.3 L188.2,260.3 L190.5,260.3 L192.8,260.3 L195.2,260.3 L197.5,260.3 L199.8,260.3 L202.2,260.3 L204.5,260.3 L206.8,260.3 L209.1,260.3 L211.5,260.3 L213.8,260.3 L216.1,260.3 L218.4,260.3 L220.8,260.3 L223.1,260.3 L225.4,260.3 L227.7,260.3 L230.1,260.3 L232.4,260.3 L234.7,260.3 L237.0,260.3 L239.3,260.3 L241.7,260.3 L244.0,260.3 L246.3,258.1 L248.7,255.8 L251.0,253.6 L253.3,251.4 L255.6,249.1 L257.9,246.9 L260.3,244.7 L262.6,242.4 L264.9,240.2 L267.2,238.0 L269.6,235.7 L271.9,233.5 L274.2,231.3 L276.6,229.0 L278.9,226.8 L281.2,224.6 L283.5,222.3 L285.9,220.1 L288.2,217.9 L290.5,215.6 L292.8,213.4 L295.1,211.2 L297.5,208.9 L299.8,206.7 L302.1,204.5 L304.4,202.2 L306.8,200.0 L309.1,197.8 L311.4,195.6 L313.8,193.3 L316.1,191.1 L318.4,188.9 L320.7,186.6 L323.1,184.4 L325.4,182.2 L327.7,179.9 L330.0,177.7 L332.3,175.5 L334.7,173.2 L337.0,171.0 L339.3,168.8 L341.6,166.5 L344.0,164.3 L346.3,162.1 L348.6,159.8 L350.9,157.6 L353.3,155.4 L355.6,153.1 L357.9,150.9 L360.2,148.7 L362.6,146.4 L364.9,144.2 L367.2,142.0 L369.6,139.8 L371.9,137.5 L374.2,135.3 L376.5,133.1 L378.8,130.8 L381.2,128.6 L383.5,126.4 L385.8,124.1 L388.1,121.9 L390.5,119.7 L392.8,117.4 L395.1,115.2 L397.4,113.0 L399.8,110.7 L402.1,108.5 L404.4,106.3 L406.8,104.0 L409.1,101.8 L411.4,99.6 L413.7,97.3 L416.1,95.1 L418.4,92.9 L420.7,90.6 L423.0,88.4 L425.4,86.2 L427.7,83.9 L430.0,81.7 L432.3,81.7 L434.7,81.7 L437.0,81.7 L439.3,81.7 L441.6,81.7 L443.9,81.7 L446.3,81.7 L448.6,81.7 L450.9,81.7 L453.2,81.7 L455.6,81.7 L457.9,81.7 L460.2,81.7 L462.6,81.7 L464.9,81.7 L467.2,81.7 L469.5,81.7 L471.9,81.7 L474.2,81.7 L476.5,81.7 L478.8,81.7 L481.1,81.7 L483.5,81.7 L485.8,81.7 L488.1,81.7 L490.4,81.7 L492.8,81.7 L495.1,81.7 L497.4,81.7 L499.8,81.7 L502.1,81.7 L504.4,81.7 L506.7,81.7 L509.1,81.7 L511.4,81.7 L513.7,81.7 L516.0,81.7 L518.3,81.7 L520.7,81.7 L523.0,81.7 L525.3,81.7 L527.6,81.7 L530.0,81.7 L532.3,81.7 L534.6,81.7 L537.0,81.7 L539.3,81.7 L541.6,81.7 L543.9,81.7 L546.2,81.7 L548.6,81.7 L550.9,81.7 L553.2,81.7 L555.5,81.7 L557.9,81.7 L560.2,81.7 L562.5,81.7 L564.9,81.7 L567.2,81.7 L569.5,81.7 L571.8,81.7 L574.1,81.7 L576.5,81.7 L578.8,81.7 L581.1,81.7 L583.5,81.7 L585.8,81.7 L588.1,81.7 L590.4,81.7 L592.8,81.7 L595.1,81.7 L597.4,81.7 L599.7,81.7 L602.0,81.7 L604.4,81.7 L606.7,81.7 L609.0,81.7 L611.4,81.7 L613.7,81.7 L616.0,81.7" data-name="牛市价差" data-v="-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-5.00,-4.75,-4.50,-4.25,-4.00,-3.75,-3.50,-3.25,-3.00,-2.75,-2.50,-2.25,-2.00,-1.75,-1.50,-1.25,-1.00,-0.75,-0.50,-0.25,0.00,0.25,0.50,0.75,1.00,1.25,1.50,1.75,2.00,2.25,2.50,2.75,3.00,3.25,3.50,3.75,4.00,4.25,4.50,4.75,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00,5.00"/>
+<circle class="fg-dot fg-f1" cx="337.0" cy="171.0" r="5"><title>盈亏平衡点 55</title></circle>
+<text class="fg-lab" x="347.0" y="187.0" text-anchor="start">盈亏平衡点 55</text>
+<text class="fg-lab" x="76.6" y="252.3" text-anchor="start">最大亏损 5.00（股价不高于 50）</text>
+<text class="fg-lab" x="597.4" y="73.7" text-anchor="end">最大利润 5.00（股价不低于 60）</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">到期股价</text>
+<text class="fg-tick" x="8" y="34">每股利润（元）</text>
+</svg>
+<figcaption>图 2　用行权价 50 元和 60 元的看涨期权构造的牛市价差的到期利润。利润和亏损都有上限，折点就是两个行权价。</figcaption>
+</figure>
+<h3 id="5-熊市价差的算例">5. 熊市价差的算例</h3>
+<p>买入行权价 60 元的看跌期权（6.31 元），卖出行权价 50 元的看跌期权（1.51 元）。净成本 4.80 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>买入 60 看跌</th>
+<th>卖出 50 看跌</th>
+<th>总收益</th>
+<th>利润</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>45</td>
+<td>15</td>
+<td>−5</td>
+<td>10</td>
+<td>5.20</td>
+</tr>
+<tr>
+<td>50</td>
+<td>10</td>
+<td>0</td>
+<td>10</td>
+<td>5.20</td>
+</tr>
+<tr>
+<td>55.20</td>
+<td>4.80</td>
+<td>0</td>
+<td>4.80</td>
+<td>0</td>
+</tr>
+<tr>
+<td>58</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>−2.80</td>
+</tr>
+<tr>
+<td>60</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>−4.80</td>
+</tr>
+<tr>
+<td>70</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>−4.80</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>最大利润：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>−</mo><mn>4.80</mn><mo>=</mo><mn>5.20</mn></mrow><annotation encoding="application/x-tex">10 - 4.80 = 5.20</annotation></semantics></math> 元；最大亏损：4.80 元；盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>−</mo><mn>4.80</mn><mo>=</mo><mn>55.20</mn></mrow><annotation encoding="application/x-tex">60 - 4.80 = 55.20</annotation></semantics></math> 元。</li>
+</ul>
+<p>牛市和熊市价差的四种构造方法可以这样记：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>用看涨期权</th>
+<th>用看跌期权</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>牛市价差（买低卖高）</td>
+<td>期初净支出</td>
+<td>期初净收入</td>
+</tr>
+<tr>
+<td>熊市价差（买高卖低）</td>
+<td>期初净收入</td>
+<td>期初净支出</td>
+</tr>
+</tbody>
+</table></div>
+<p>道理很简单：看涨期权行权价越低越贵，看跌期权行权价越高越贵。买的那个更贵就是净支出，卖的那个更贵就是净收入。</p>
+<h3 id="6-盒式价差合成的无风险贷款">6. 盒式价差：合成的无风险贷款</h3>
+<p>把上面的看涨牛市价差（成本 5.00 元）和看跌熊市价差（成本 4.80 元）加起来，总成本 9.80 元，到期收益恒为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>−</mo><mn>50</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">60 - 50 = 10</annotation></semantics></math> 元。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>9.80</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">10 \times e^{-0.04 \times 0.5} = 9.80 \text{ 元}</annotation></semantics></math></p>
+<p>成本正好等于 10 元的现值，没有套利机会。买入盒式价差相当于按无风险利率贷出一笔钱，卖出盒式价差相当于借入一笔钱。</p>
+<p>如果市场上这个盒式价差只卖 9.60 元：买入它，同时按无风险利率借入 9.60 元。到期收到 10 元，还款 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9.60</mn><mo>×</mo><msup><mi>e</mi><mn>0.02</mn></msup><mo>=</mo><mn>9.79</mn></mrow><annotation encoding="application/x-tex">9.60 \times e^{0.02} = 9.79</annotation></semantics></math> 元，无风险利润 0.21 元。换个角度看，9.60 元的投资 6 个月后变成 10 元，隐含的连续复利年化收益率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mi>/</mi><mn>9.60</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.5</mn><mo>=</mo><mn>8.16</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\ln(10/9.60)/0.5 = 8.16\%</annotation></semantics></math>，高于 4% 的无风险利率。</p>
+<p>为什么盒式价差的收益恒定：买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 看涨并卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 看跌，合成了一个以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> <strong>买入</strong>股票的远期；买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看跌并卖出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 看涨，合成了一个以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> <strong>卖出</strong>股票的远期。一买一卖，锁定差价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math>。</p>
+<p><strong>美式期权的陷阱</strong>：如果用美式期权构造，卖出的期权可能被对方提前行权，收益就不再是确定的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math>。美式盒式价差的价值不等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">(K_2 - K_1)e^{-rT}</annotation></semantics></math>，看起来“定价错误”的美式盒式价差并不是套利机会。曾有交易员因为把美式期权的盒式价差当成无风险套利而遭受损失。</p>
+<h3 id="7-蝶式价差的算例">7. 蝶式价差的算例</h3>
+<p>买入行权价 50 元和 60 元的看涨期权各 1 份，卖出 2 份行权价 55 元的看涨期权。</p>
+<p>净成本：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7.50</mn><mo>+</mo><mn>2.50</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>4.60</mn><mo>=</mo><mn>0.80</mn></mrow><annotation encoding="application/x-tex">7.50 + 2.50 - 2 \times 4.60 = 0.80</annotation></semantics></math> 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>买入 50 看涨</th>
+<th>卖出 2 份 55 看涨</th>
+<th>买入 60 看涨</th>
+<th>总收益</th>
+<th>利润</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>45</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>−0.80</td>
+</tr>
+<tr>
+<td>50.80</td>
+<td>0.80</td>
+<td>0</td>
+<td>0</td>
+<td>0.80</td>
+<td>0</td>
+</tr>
+<tr>
+<td>53</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>2.20</td>
+</tr>
+<tr>
+<td>55</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>5</td>
+<td>4.20</td>
+</tr>
+<tr>
+<td>57</td>
+<td>7</td>
+<td>−4</td>
+<td>0</td>
+<td>3</td>
+<td>2.20</td>
+</tr>
+<tr>
+<td>59.20</td>
+<td>9.20</td>
+<td>−8.40</td>
+<td>0</td>
+<td>0.80</td>
+<td>0</td>
+</tr>
+<tr>
+<td>65</td>
+<td>15</td>
+<td>−20</td>
+<td>5</td>
+<td>0</td>
+<td>−0.80</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>最大利润：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>−</mo><mn>0.80</mn><mo>=</mo><mn>4.20</mn></mrow><annotation encoding="application/x-tex">5 - 0.80 = 4.20</annotation></semantics></math> 元（股价正好停在 55 元）；最大亏损：0.80 元；盈亏平衡点：50.80 元和 59.20 元。</li>
+<li>花 0.80 元，赌股价落在 50.80 元和 59.20 元之间。成本低、亏损有限，但要赚到接近最大利润，股价必须落在很窄的范围里。</li>
+</ul>
+<p>用看跌期权构造：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.51</mn><mo>+</mo><mn>6.31</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>3.51</mn><mo>=</mo><mn>0.80</mn></mrow><annotation encoding="application/x-tex">1.51 + 6.31 - 2 \times 3.51 = 0.80</annotation></semantics></math> 元，成本相同。</p>
+<p>蝶式价差可以看成一个牛市价差（买 50、卖 55）加一个熊市价差（卖 55、买 60）。它的成本为正，说明期权价格对行权价是“凸”的：中间行权价的期权价格低于两边价格的平均值（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.60</mn><mo>&lt;</mo><mo stretchy="false" form="prefix">(</mo><mn>7.50</mn><mo>+</mo><mn>2.50</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mn>5.00</mn></mrow><annotation encoding="application/x-tex">4.60 &lt; (7.50 + 2.50)/2 = 5.00</annotation></semantics></math>）。如果不是这样，蝶式价差的成本为零或负而收益非负，就存在套利。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="行权价 50、55、60 的蝶式价差的到期利润" data-plot="58,616,46,296,44,66" data-x="到期股价|2|" data-y="2|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">-2</text>
+<line class="fg-grid" x1="58" y1="260.3" x2="616" y2="260.3"/>
+<text class="fg-tick" x="50" y="264.3" text-anchor="end">-1</text>
+<line class="fg-grid" x1="58" y1="224.6" x2="616" y2="224.6"/>
+<text class="fg-tick" x="50" y="228.6" text-anchor="end">0</text>
+<line class="fg-grid" x1="58" y1="188.9" x2="616" y2="188.9"/>
+<text class="fg-tick" x="50" y="192.9" text-anchor="end">1</text>
+<line class="fg-grid" x1="58" y1="153.1" x2="616" y2="153.1"/>
+<text class="fg-tick" x="50" y="157.1" text-anchor="end">2</text>
+<line class="fg-grid" x1="58" y1="117.4" x2="616" y2="117.4"/>
+<text class="fg-tick" x="50" y="121.4" text-anchor="end">3</text>
+<line class="fg-grid" x1="58" y1="81.7" x2="616" y2="81.7"/>
+<text class="fg-tick" x="50" y="85.7" text-anchor="end">4</text>
+<line class="fg-grid" x1="58" y1="46.0" x2="616" y2="46.0"/>
+<text class="fg-tick" x="50" y="50.0" text-anchor="end">5</text>
+<line class="fg-ref" x1="58" y1="224.6" x2="616" y2="224.6"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">44</text>
+<line class="fg-axis" x1="108.7" y1="296" x2="108.7" y2="300"/>
+<text class="fg-tick" x="108.7" y="314" text-anchor="middle">46</text>
+<line class="fg-axis" x1="159.5" y1="296" x2="159.5" y2="300"/>
+<text class="fg-tick" x="159.5" y="314" text-anchor="middle">48</text>
+<line class="fg-axis" x1="210.2" y1="296" x2="210.2" y2="300"/>
+<text class="fg-tick" x="210.2" y="314" text-anchor="middle">50</text>
+<line class="fg-axis" x1="260.9" y1="296" x2="260.9" y2="300"/>
+<text class="fg-tick" x="260.9" y="314" text-anchor="middle">52</text>
+<line class="fg-axis" x1="311.6" y1="296" x2="311.6" y2="300"/>
+<text class="fg-tick" x="311.6" y="314" text-anchor="middle">54</text>
+<line class="fg-axis" x1="362.4" y1="296" x2="362.4" y2="300"/>
+<text class="fg-tick" x="362.4" y="314" text-anchor="middle">56</text>
+<line class="fg-axis" x1="413.1" y1="296" x2="413.1" y2="300"/>
+<text class="fg-tick" x="413.1" y="314" text-anchor="middle">58</text>
+<line class="fg-axis" x1="463.8" y1="296" x2="463.8" y2="300"/>
+<text class="fg-tick" x="463.8" y="314" text-anchor="middle">60</text>
+<line class="fg-axis" x1="514.5" y1="296" x2="514.5" y2="300"/>
+<text class="fg-tick" x="514.5" y="314" text-anchor="middle">62</text>
+<line class="fg-axis" x1="565.3" y1="296" x2="565.3" y2="300"/>
+<text class="fg-tick" x="565.3" y="314" text-anchor="middle">64</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">66</text>
+<path class="fg-line fg-s1" d="M58.0,253.1 L60.3,253.1 L62.6,253.1 L65.0,253.1 L67.3,253.1 L69.6,253.1 L71.9,253.1 L74.3,253.1 L76.6,253.1 L78.9,253.1 L81.2,253.1 L83.6,253.1 L85.9,253.1 L88.2,253.1 L90.5,253.1 L92.9,253.1 L95.2,253.1 L97.5,253.1 L99.8,253.1 L102.2,253.1 L104.5,253.1 L106.8,253.1 L109.1,253.1 L111.5,253.1 L113.8,253.1 L116.1,253.1 L118.4,253.1 L120.8,253.1 L123.1,253.1 L125.4,253.1 L127.8,253.1 L130.1,253.1 L132.4,253.1 L134.7,253.1 L137.1,253.1 L139.4,253.1 L141.7,253.1 L144.0,253.1 L146.4,253.1 L148.7,253.1 L151.0,253.1 L153.3,253.1 L155.7,253.1 L158.0,253.1 L160.3,253.1 L162.6,253.1 L165.0,253.1 L167.3,253.1 L169.6,253.1 L171.9,253.1 L174.3,253.1 L176.6,253.1 L178.9,253.1 L181.2,253.1 L183.6,253.1 L185.9,253.1 L188.2,253.1 L190.5,253.1 L192.8,253.1 L195.2,253.1 L197.5,253.1 L199.8,253.1 L202.2,253.1 L204.5,253.1 L206.8,253.1 L209.1,253.1 L210.2,253.1 L211.4,251.4 L213.8,248.1 L216.1,244.8 L218.4,241.5 L220.7,238.3 L223.1,235.0 L225.4,231.7 L227.7,228.4 L230.0,225.2 L230.5,224.6 L232.4,221.9 L234.7,218.6 L237.0,215.3 L239.3,212.1 L241.7,208.8 L244.0,205.5 L246.3,202.3 L248.6,199.0 L251.0,195.7 L253.3,192.4 L255.6,189.2 L257.9,185.9 L260.3,182.6 L262.6,179.3 L264.9,176.1 L267.2,172.8 L269.6,169.5 L271.9,166.2 L274.2,163.0 L276.6,159.7 L278.9,156.4 L281.2,153.1 L283.5,149.9 L285.9,146.6 L288.2,143.3 L290.5,140.0 L292.8,136.8 L295.2,133.5 L297.5,130.2 L299.8,127.0 L302.1,123.7 L304.5,120.4 L306.8,117.1 L309.1,113.9 L311.4,110.6 L313.8,107.3 L316.1,104.0 L318.4,100.8 L320.7,97.5 L323.1,94.2 L325.4,90.9 L327.7,87.7 L330.0,84.4 L332.3,81.1 L334.7,77.8 L337.0,74.6 L339.3,77.8 L341.7,81.1 L344.0,84.4 L346.3,87.7 L348.6,90.9 L350.9,94.2 L353.3,97.5 L355.6,100.8 L357.9,104.0 L360.2,107.3 L362.6,110.6 L364.9,113.9 L367.2,117.1 L369.5,120.4 L371.9,123.7 L374.2,127.0 L376.5,130.2 L378.8,133.5 L381.2,136.8 L383.5,140.0 L385.8,143.3 L388.1,146.6 L390.5,149.9 L392.8,153.1 L395.1,156.4 L397.4,159.7 L399.8,163.0 L402.1,166.2 L404.4,169.5 L406.8,172.8 L409.1,176.1 L411.4,179.3 L413.7,182.6 L416.1,185.9 L418.4,189.2 L420.7,192.4 L423.0,195.7 L425.4,199.0 L427.7,202.3 L430.0,205.5 L432.3,208.8 L434.7,212.1 L437.0,215.3 L439.3,218.6 L441.6,221.9 L443.5,224.6 L444.0,225.2 L446.3,228.4 L448.6,231.7 L450.9,235.0 L453.3,238.3 L455.6,241.5 L457.9,244.8 L460.2,248.1 L462.6,251.4 L463.8,253.1 L464.9,253.1 L467.2,253.1 L469.5,253.1 L471.8,253.1 L474.2,253.1 L476.5,253.1 L478.8,253.1 L481.2,253.1 L483.5,253.1 L485.8,253.1 L488.1,253.1 L490.4,253.1 L492.8,253.1 L495.1,253.1 L497.4,253.1 L499.8,253.1 L502.1,253.1 L504.4,253.1 L506.7,253.1 L509.0,253.1 L511.4,253.1 L513.7,253.1 L516.0,253.1 L518.3,253.1 L520.7,253.1 L523.0,253.1 L525.3,253.1 L527.6,253.1 L530.0,253.1 L532.3,253.1 L534.6,253.1 L537.0,253.1 L539.3,253.1 L541.6,253.1 L543.9,253.1 L546.2,253.1 L548.6,253.1 L550.9,253.1 L553.2,253.1 L555.5,253.1 L557.9,253.1 L560.2,253.1 L562.5,253.1 L564.9,253.1 L567.2,253.1 L569.5,253.1 L571.8,253.1 L574.1,253.1 L576.5,253.1 L578.8,253.1 L581.1,253.1 L583.5,253.1 L585.8,253.1 L588.1,253.1 L590.4,253.1 L592.7,253.1 L595.1,253.1 L597.4,253.1 L599.7,253.1 L602.1,253.1 L604.4,253.1 L606.7,253.1 L609.0,253.1 L611.3,253.1 L613.7,253.1 L616.0,253.1" data-name="蝶式价差" data-v="-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.75,-0.57,-0.38,-0.20,-0.02,0.17,0.35,0.53,0.72,0.90,1.08,1.27,1.45,1.63,1.82,2.00,2.18,2.37,2.55,2.73,2.92,3.10,3.28,3.47,3.65,3.83,4.02,4.20,4.02,3.83,3.65,3.47,3.28,3.10,2.92,2.73,2.55,2.37,2.18,2.00,1.82,1.63,1.45,1.27,1.08,0.90,0.72,0.53,0.35,0.17,-0.02,-0.20,-0.38,-0.57,-0.75,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80,-0.80"/>
+<circle class="fg-dot fg-f1" cx="337.0" cy="74.6" r="5"><title>股价停在 55：最大利润 4.20</title></circle>
+<text class="fg-lab" x="347.0" y="70.6" text-anchor="start">股价停在 55：最大利润 4.20</text>
+<circle class="fg-dot fg-f1" cx="230.5" cy="224.6" r="5"><title>50.80</title></circle>
+<text class="fg-lab" x="222.5" y="216.6" text-anchor="end">50.80</text>
+<circle class="fg-dot fg-f1" cx="443.5" cy="224.6" r="5"><title>59.20</title></circle>
+<text class="fg-lab" x="451.5" y="216.6" text-anchor="start">59.20</text>
+<text class="fg-lab" x="70.7" y="269.1" text-anchor="start">最大亏损 0.80</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">到期股价</text>
+<text class="fg-tick" x="8" y="34">每股利润（元）</text>
+</svg>
+<figcaption>图 3　行权价 50、55、60 元的蝶式价差的到期利润。股价停在中间的行权价 55 元时利润最大，离得越远利润越小，最多亏掉净成本 0.80 元。</figcaption>
+</figure>
+<h3 id="8-日历价差的直观理解">8. 日历价差的直观理解</h3>
+<p>行权价 55 元：卖出 3 个月后到期的看涨期权，假设价格为 3.20 元；买入 6 个月后到期的看涨期权，价格 4.60 元。净成本 1.40 元。</p>
+<p>3 个月后近月期权到期时，分三种情况看：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>近月到期时的股价</th>
+<th>卖出的近月期权</th>
+<th>买入的远月期权（还剩 3 个月）</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>远低于 55</td>
+<td>作废，价值 0</td>
+<td>深度虚值，价值接近 0</td>
+<td>亏损接近 1.40 元</td>
+</tr>
+<tr>
+<td>接近 55</td>
+<td>作废或只需付出很少</td>
+<td>平值，时间价值最大</td>
+<td>利润最大</td>
+</tr>
+<tr>
+<td>远高于 55</td>
+<td>付出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mn>55</mn></mrow><annotation encoding="application/x-tex">S_T - 55</annotation></semantics></math></td>
+<td>深度实值，价值略高于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mn>55</mn></mrow><annotation encoding="application/x-tex">S_T - 55</annotation></semantics></math></td>
+<td>亏损接近 1.40 元</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果 3 个月后股价正好是 55 元，而剩余 3 个月的平值看涨期权仍值 3.20 元左右，那么卖出远月期权平仓可得 3.20 元，利润约为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.20</mn><mo>−</mo><mn>1.40</mn><mo>=</mo><mn>1.80</mn></mrow><annotation encoding="application/x-tex">3.20 - 1.40 = 1.80</annotation></semantics></math> 元。</p>
+<p>日历价差赚的是时间价值衰减速度的差异：越接近到期，期权的时间价值流失得越快。卖出的近月期权时间价值流失得快，买入的远月期权流失得慢。只要股价不大幅偏离行权价，这个差异就是利润。</p>
+<h3 id="9-跨式宽跨式条式带式的算例">9. 跨式、宽跨式、条式、带式的算例</h3>
+<p><strong>跨式</strong>：买入行权价 55 元的看涨（4.60 元）和看跌（3.51 元），成本 8.11 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>看涨收益</th>
+<th>看跌收益</th>
+<th>总收益</th>
+<th>利润</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>40</td>
+<td>0</td>
+<td>15</td>
+<td>15</td>
+<td>6.89</td>
+</tr>
+<tr>
+<td>46.89</td>
+<td>0</td>
+<td>8.11</td>
+<td>8.11</td>
+<td>0</td>
+</tr>
+<tr>
+<td>55</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>−8.11</td>
+</tr>
+<tr>
+<td>63.11</td>
+<td>8.11</td>
+<td>0</td>
+<td>8.11</td>
+<td>0</td>
+</tr>
+<tr>
+<td>70</td>
+<td>15</td>
+<td>0</td>
+<td>15</td>
+<td>6.89</td>
+</tr>
+</tbody>
+</table></div>
+<p>盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>−</mo><mn>8.11</mn><mo>=</mo><mn>46.89</mn></mrow><annotation encoding="application/x-tex">55 - 8.11 = 46.89</annotation></semantics></math> 元和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>+</mo><mn>8.11</mn><mo>=</mo><mn>63.11</mn></mrow><annotation encoding="application/x-tex">55 + 8.11 = 63.11</annotation></semantics></math> 元。股价要涨或跌超过 14.7% 才开始赚钱。</p>
+<p><strong>宽跨式</strong>：买入行权价 50 元的看跌（1.51 元）和行权价 60 元的看涨（2.50 元），成本 4.01 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>看跌收益</th>
+<th>看涨收益</th>
+<th>总收益</th>
+<th>利润</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>40</td>
+<td>10</td>
+<td>0</td>
+<td>10</td>
+<td>5.99</td>
+</tr>
+<tr>
+<td>45.99</td>
+<td>4.01</td>
+<td>0</td>
+<td>4.01</td>
+<td>0</td>
+</tr>
+<tr>
+<td>50～60</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>−4.01</td>
+</tr>
+<tr>
+<td>64.01</td>
+<td>0</td>
+<td>4.01</td>
+<td>4.01</td>
+<td>0</td>
+</tr>
+<tr>
+<td>70</td>
+<td>0</td>
+<td>10</td>
+<td>10</td>
+<td>5.99</td>
+</tr>
+</tbody>
+</table></div>
+<p>盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>−</mo><mn>4.01</mn><mo>=</mo><mn>45.99</mn></mrow><annotation encoding="application/x-tex">50 - 4.01 = 45.99</annotation></semantics></math> 元和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>+</mo><mn>4.01</mn><mo>=</mo><mn>64.01</mn></mrow><annotation encoding="application/x-tex">60 + 4.01 = 64.01</annotation></semantics></math> 元。</p>
+<p>与跨式比较：宽跨式的成本只有跨式的一半左右，最大亏损更小；但盈亏平衡点离现价更远，而且在 50～60 元的整个区间里都是最大亏损。两个行权价离得越远，成本越低，需要的波动越大。</p>
+<p><strong>条式</strong>：买入 1 份行权价 55 元的看涨和 2 份看跌，成本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.60</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>3.51</mn><mo>=</mo><mn>11.62</mn></mrow><annotation encoding="application/x-tex">4.60 + 2 \times 3.51 = 11.62</annotation></semantics></math> 元。</p>
+<ul>
+<li>股价下跌时每跌 1 元赚 2 元，下方盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>−</mo><mn>11.62</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>49.19</mn></mrow><annotation encoding="application/x-tex">55 - 11.62/2 = 49.19</annotation></semantics></math> 元。</li>
+<li>上方盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>+</mo><mn>11.62</mn><mo>=</mo><mn>66.62</mn></mrow><annotation encoding="application/x-tex">55 + 11.62 = 66.62</annotation></semantics></math> 元。</li>
+</ul>
+<p><strong>带式</strong>：买入 2 份行权价 55 元的看涨和 1 份看跌，成本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>4.60</mn><mo>+</mo><mn>3.51</mn><mo>=</mo><mn>12.71</mn></mrow><annotation encoding="application/x-tex">2 \times 4.60 + 3.51 = 12.71</annotation></semantics></math> 元。</p>
+<ul>
+<li>上方盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>+</mo><mn>12.71</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>61.36</mn></mrow><annotation encoding="application/x-tex">55 + 12.71/2 = 61.36</annotation></semantics></math> 元（约数）。</li>
+<li>下方盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>−</mo><mn>12.71</mn><mo>=</mo><mn>42.29</mn></mrow><annotation encoding="application/x-tex">55 - 12.71 = 42.29</annotation></semantics></math> 元。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>策略</th>
+<th>成本</th>
+<th>下方盈亏平衡点</th>
+<th>上方盈亏平衡点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>跨式</td>
+<td>8.11</td>
+<td>46.89</td>
+<td>63.11</td>
+</tr>
+<tr>
+<td>宽跨式</td>
+<td>4.01</td>
+<td>45.99</td>
+<td>64.01</td>
+</tr>
+<tr>
+<td>条式</td>
+<td>11.62</td>
+<td>49.19</td>
+<td>66.62</td>
+</tr>
+<tr>
+<td>带式</td>
+<td>12.71</td>
+<td>42.29</td>
+<td>61.36</td>
+</tr>
+</tbody>
+</table></div>
+<p>记忆：条式（strip）偏空，多买的是看跌；带式（strap）偏多，多买的是看涨。</p>
+<p><strong>买入跨式不是“只要有大消息就赚钱”</strong>。如果市场普遍预期即将有重大消息（财报、并购结果、判决），期权的价格里已经包含了这个预期，权利金会很贵。买入跨式要赚钱，实际的波动必须<strong>超过市场已经预期的波动</strong>。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="跨式和宽跨式的到期利润" data-plot="58,616,46,296,38,72" data-x="到期股价|2|" data-y="2|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="271.0" x2="616" y2="271.0"/>
+<text class="fg-tick" x="50" y="275.0" text-anchor="end">-8</text>
+<line class="fg-grid" x1="58" y1="221.0" x2="616" y2="221.0"/>
+<text class="fg-tick" x="50" y="225.0" text-anchor="end">-4</text>
+<line class="fg-grid" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<text class="fg-tick" x="50" y="175.0" text-anchor="end">0</text>
+<line class="fg-grid" x1="58" y1="121.0" x2="616" y2="121.0"/>
+<text class="fg-tick" x="50" y="125.0" text-anchor="end">4</text>
+<line class="fg-grid" x1="58" y1="71.0" x2="616" y2="71.0"/>
+<text class="fg-tick" x="50" y="75.0" text-anchor="end">8</text>
+<line class="fg-ref" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="90.8" y1="296" x2="90.8" y2="300"/>
+<text class="fg-tick" x="90.8" y="314" text-anchor="middle">40</text>
+<line class="fg-axis" x1="172.9" y1="296" x2="172.9" y2="300"/>
+<text class="fg-tick" x="172.9" y="314" text-anchor="middle">45</text>
+<line class="fg-axis" x1="254.9" y1="296" x2="254.9" y2="300"/>
+<text class="fg-tick" x="254.9" y="314" text-anchor="middle">50</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">55</text>
+<line class="fg-axis" x1="419.1" y1="296" x2="419.1" y2="300"/>
+<text class="fg-tick" x="419.1" y="314" text-anchor="middle">60</text>
+<line class="fg-axis" x1="501.1" y1="296" x2="501.1" y2="300"/>
+<text class="fg-tick" x="501.1" y="314" text-anchor="middle">65</text>
+<line class="fg-axis" x1="583.2" y1="296" x2="583.2" y2="300"/>
+<text class="fg-tick" x="583.2" y="314" text-anchor="middle">70</text>
+<path class="fg-line fg-s1" d="M58.0,59.9 L60.3,61.6 L62.6,63.4 L65.0,65.2 L67.3,67.0 L69.6,68.7 L72.0,70.5 L74.3,72.3 L76.6,74.0 L78.9,75.8 L81.2,77.6 L83.6,79.4 L85.9,81.1 L88.2,82.9 L90.6,84.7 L92.9,86.4 L95.2,88.2 L97.5,90.0 L99.8,91.7 L102.2,93.5 L104.5,95.3 L106.8,97.1 L109.2,98.8 L111.5,100.6 L113.8,102.4 L116.1,104.1 L118.4,105.9 L120.8,107.7 L123.1,109.5 L125.4,111.2 L127.8,113.0 L130.1,114.8 L132.4,116.5 L134.7,118.3 L137.0,120.1 L139.4,121.9 L141.7,123.6 L144.0,125.4 L146.3,127.2 L148.7,128.9 L151.0,130.7 L153.3,132.5 L155.7,134.3 L158.0,136.0 L160.3,137.8 L162.6,139.6 L164.9,141.3 L167.3,143.1 L169.6,144.9 L171.9,146.6 L174.3,148.4 L176.6,150.2 L178.9,152.0 L181.2,153.7 L183.5,155.5 L185.9,157.3 L188.2,159.0 L189.1,159.8 L190.5,160.8 L192.9,162.6 L195.2,164.4 L197.5,166.1 L199.8,167.9 L202.1,169.7 L203.9,171.0 L204.5,171.4 L206.8,173.2 L209.1,175.0 L211.5,176.8 L213.8,178.5 L216.1,180.3 L218.4,182.1 L220.7,183.8 L223.1,185.6 L225.4,187.4 L227.7,189.1 L230.1,190.9 L232.4,192.7 L234.7,194.5 L237.0,196.2 L239.3,198.0 L241.7,199.8 L244.0,201.5 L246.3,203.3 L248.7,205.1 L251.0,206.9 L253.3,208.6 L254.9,209.9 L255.6,210.4 L258.0,212.2 L260.3,213.9 L262.6,215.7 L264.9,217.5 L267.2,219.2 L269.6,221.0 L271.9,222.8 L274.2,224.6 L276.5,226.3 L278.9,228.1 L281.2,229.9 L283.5,231.6 L285.9,233.4 L288.2,235.2 L290.5,237.0 L292.8,238.7 L295.2,240.5 L297.5,242.3 L299.8,244.0 L302.1,245.8 L304.4,247.6 L306.8,249.4 L309.1,251.1 L311.4,252.9 L313.8,254.7 L316.1,256.4 L318.4,258.2 L320.7,260.0 L323.1,261.8 L325.4,263.5 L327.7,265.3 L330.0,267.1 L332.4,268.8 L334.7,270.6 L337.0,272.4 L339.3,270.6 L341.6,268.8 L344.0,267.1 L346.3,265.3 L348.6,263.5 L350.9,261.8 L353.3,260.0 L355.6,258.2 L357.9,256.4 L360.3,254.7 L362.6,252.9 L364.9,251.1 L367.2,249.4 L369.6,247.6 L371.9,245.8 L374.2,244.0 L376.5,242.3 L378.8,240.5 L381.2,238.7 L383.5,237.0 L385.8,235.2 L388.1,233.4 L390.5,231.6 L392.8,229.9 L395.1,228.1 L397.5,226.3 L399.8,224.6 L402.1,222.8 L404.4,221.0 L406.8,219.2 L409.1,217.5 L411.4,215.7 L413.7,213.9 L416.0,212.2 L418.4,210.4 L419.1,209.9 L420.7,208.6 L423.0,206.9 L425.4,205.1 L427.7,203.3 L430.0,201.5 L432.3,199.8 L434.7,198.0 L437.0,196.2 L439.3,194.5 L441.6,192.7 L443.9,190.9 L446.3,189.1 L448.6,187.4 L450.9,185.6 L453.2,183.8 L455.6,182.1 L457.9,180.3 L460.2,178.5 L462.6,176.8 L464.9,175.0 L467.2,173.2 L469.5,171.4 L470.1,171.0 L471.9,169.7 L474.2,167.9 L476.5,166.1 L478.8,164.4 L481.1,162.6 L483.5,160.8 L484.9,159.7 L485.8,159.0 L488.1,157.3 L490.4,155.5 L492.8,153.7 L495.1,152.0 L497.4,150.2 L499.8,148.4 L502.1,146.6 L504.4,144.9 L506.7,143.1 L509.1,141.3 L511.4,139.6 L513.7,137.8 L516.0,136.0 L518.3,134.3 L520.7,132.5 L523.0,130.7 L525.3,128.9 L527.7,127.2 L530.0,125.4 L532.3,123.6 L534.6,121.9 L537.0,120.1 L539.3,118.3 L541.6,116.5 L543.9,114.8 L546.2,113.0 L548.6,111.2 L550.9,109.5 L553.2,107.7 L555.5,105.9 L557.9,104.1 L560.2,102.4 L562.5,100.6 L564.8,98.8 L567.2,97.1 L569.5,95.3 L571.8,93.5 L574.1,91.7 L576.5,90.0 L578.8,88.2 L581.1,86.4 L583.5,84.7 L585.8,82.9 L588.1,81.1 L590.4,79.4 L592.8,77.6 L595.1,75.8 L597.4,74.0 L599.7,72.3 L602.1,70.5 L604.4,68.7 L606.7,67.0 L609.0,65.2 L611.4,63.4 L613.7,61.6 L616.0,59.9" data-name="跨式" data-v="8.89,8.61,8.32,8.04,7.76,7.47,7.19,6.91,6.62,6.34,6.06,5.77,5.49,5.21,4.92,4.64,4.36,4.07,3.79,3.51,3.22,2.94,2.66,2.37,2.09,1.81,1.52,1.24,0.96,0.67,0.39,0.11,-0.18,-0.46,-0.74,-1.03,-1.31,-1.59,-1.88,-2.16,-2.44,-2.73,-3.01,-3.29,-3.58,-3.86,-4.14,-4.43,-4.71,-4.99,-5.28,-5.56,-5.84,-6.13,-6.41,-6.69,-6.98,-7.26,-7.54,-7.83,-8.11,-7.83,-7.54,-7.26,-6.98,-6.69,-6.41,-6.13,-5.84,-5.56,-5.28,-4.99,-4.71,-4.43,-4.14,-3.86,-3.58,-3.29,-3.01,-2.73,-2.44,-2.16,-1.88,-1.59,-1.31,-1.03,-0.74,-0.46,-0.18,0.11,0.39,0.67,0.96,1.24,1.52,1.81,2.09,2.37,2.66,2.94,3.22,3.51,3.79,4.07,4.36,4.64,4.92,5.21,5.49,5.77,6.06,6.34,6.62,6.91,7.19,7.47,7.76,8.04,8.32,8.61,8.89"/>
+<path class="fg-line fg-s2" d="M58.0,71.1 L60.3,72.9 L62.6,74.7 L65.0,76.4 L67.3,78.2 L69.6,80.0 L72.0,81.8 L74.3,83.5 L76.6,85.3 L78.9,87.1 L81.2,88.8 L83.6,90.6 L85.9,92.4 L88.2,94.1 L90.6,95.9 L92.9,97.7 L95.2,99.5 L97.5,101.2 L99.8,103.0 L102.2,104.8 L104.5,106.5 L106.8,108.3 L109.2,110.1 L111.5,111.9 L113.8,113.6 L116.1,115.4 L118.4,117.2 L120.8,118.9 L123.1,120.7 L125.4,122.5 L127.8,124.2 L130.1,126.0 L132.4,127.8 L134.7,129.6 L137.0,131.3 L139.4,133.1 L141.7,134.9 L144.0,136.6 L146.3,138.4 L148.7,140.2 L151.0,142.0 L153.3,143.7 L155.7,145.5 L158.0,147.3 L160.3,149.0 L162.6,150.8 L164.9,152.6 L167.3,154.4 L169.6,156.1 L171.9,157.9 L174.3,159.7 L176.6,161.4 L178.9,163.2 L181.2,165.0 L183.5,166.7 L185.9,168.5 L188.2,170.3 L189.1,171.0 L190.5,172.1 L192.9,173.8 L195.2,175.6 L197.5,177.4 L199.8,179.1 L202.1,180.9 L203.9,182.2 L204.5,182.7 L206.8,184.5 L209.1,186.2 L211.5,188.0 L213.8,189.8 L216.1,191.5 L218.4,193.3 L220.7,195.1 L223.1,196.9 L225.4,198.6 L227.7,200.4 L230.1,202.2 L232.4,203.9 L234.7,205.7 L237.0,207.5 L239.3,209.2 L241.7,211.0 L244.0,212.8 L246.3,214.6 L248.7,216.3 L251.0,218.1 L253.3,219.9 L254.9,221.1 L255.6,221.1 L258.0,221.1 L260.3,221.1 L262.6,221.1 L264.9,221.1 L267.2,221.1 L269.6,221.1 L271.9,221.1 L274.2,221.1 L276.5,221.1 L278.9,221.1 L281.2,221.1 L283.5,221.1 L285.9,221.1 L288.2,221.1 L290.5,221.1 L292.8,221.1 L295.2,221.1 L297.5,221.1 L299.8,221.1 L302.1,221.1 L304.4,221.1 L306.8,221.1 L309.1,221.1 L311.4,221.1 L313.8,221.1 L316.1,221.1 L318.4,221.1 L320.7,221.1 L323.1,221.1 L325.4,221.1 L327.7,221.1 L330.0,221.1 L332.4,221.1 L334.7,221.1 L337.0,221.1 L339.3,221.1 L341.6,221.1 L344.0,221.1 L346.3,221.1 L348.6,221.1 L350.9,221.1 L353.3,221.1 L355.6,221.1 L357.9,221.1 L360.3,221.1 L362.6,221.1 L364.9,221.1 L367.2,221.1 L369.6,221.1 L371.9,221.1 L374.2,221.1 L376.5,221.1 L378.8,221.1 L381.2,221.1 L383.5,221.1 L385.8,221.1 L388.1,221.1 L390.5,221.1 L392.8,221.1 L395.1,221.1 L397.5,221.1 L399.8,221.1 L402.1,221.1 L404.4,221.1 L406.8,221.1 L409.1,221.1 L411.4,221.1 L413.7,221.1 L416.0,221.1 L418.4,221.1 L419.1,221.1 L420.7,219.9 L423.0,218.1 L425.4,216.3 L427.7,214.6 L430.0,212.8 L432.3,211.0 L434.7,209.2 L437.0,207.5 L439.3,205.7 L441.6,203.9 L443.9,202.2 L446.3,200.4 L448.6,198.6 L450.9,196.9 L453.2,195.1 L455.6,193.3 L457.9,191.5 L460.2,189.8 L462.6,188.0 L464.9,186.2 L467.2,184.5 L469.5,182.7 L470.1,182.2 L471.9,180.9 L474.2,179.1 L476.5,177.4 L478.8,175.6 L481.1,173.8 L483.5,172.1 L484.9,171.0 L485.8,170.3 L488.1,168.5 L490.4,166.8 L492.8,165.0 L495.1,163.2 L497.4,161.4 L499.8,159.7 L502.1,157.9 L504.4,156.1 L506.7,154.4 L509.1,152.6 L511.4,150.8 L513.7,149.0 L516.0,147.3 L518.3,145.5 L520.7,143.7 L523.0,142.0 L525.3,140.2 L527.7,138.4 L530.0,136.6 L532.3,134.9 L534.6,133.1 L537.0,131.3 L539.3,129.6 L541.6,127.8 L543.9,126.0 L546.2,124.2 L548.6,122.5 L550.9,120.7 L553.2,118.9 L555.5,117.2 L557.9,115.4 L560.2,113.6 L562.5,111.9 L564.8,110.1 L567.2,108.3 L569.5,106.5 L571.8,104.8 L574.1,103.0 L576.5,101.2 L578.8,99.5 L581.1,97.7 L583.5,95.9 L585.8,94.1 L588.1,92.4 L590.4,90.6 L592.8,88.8 L595.1,87.1 L597.4,85.3 L599.7,83.5 L602.1,81.7 L604.4,80.0 L606.7,78.2 L609.0,76.4 L611.4,74.7 L613.7,72.9 L616.0,71.1" data-name="宽跨式" data-v="7.99,7.71,7.42,7.14,6.86,6.57,6.29,6.01,5.72,5.44,5.16,4.87,4.59,4.31,4.02,3.74,3.46,3.17,2.89,2.61,2.32,2.04,1.76,1.47,1.19,0.91,0.62,0.34,0.06,-0.23,-0.51,-0.79,-1.08,-1.36,-1.64,-1.93,-2.21,-2.49,-2.78,-3.06,-3.34,-3.63,-3.91,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-4.01,-3.91,-3.63,-3.34,-3.06,-2.78,-2.49,-2.21,-1.93,-1.64,-1.36,-1.08,-0.79,-0.51,-0.23,0.06,0.34,0.62,0.91,1.19,1.47,1.76,2.04,2.32,2.61,2.89,3.17,3.46,3.74,4.02,4.31,4.59,4.87,5.16,5.44,5.72,6.01,6.29,6.57,6.86,7.14,7.42,7.71,7.99"/>
+<text class="fg-lab" x="337.0" y="288.4" text-anchor="middle">跨式：最多亏 8.11</text>
+<text class="fg-lab" x="337.0" y="213.1" text-anchor="middle">宽跨式：最多亏 4.01</text>
+<line class="fg-line fg-s1" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">跨式</text>
+<line class="fg-line fg-s2" x1="128" y1="12" x2="146" y2="12"/>
+<text class="fg-lab" x="152" y="16">宽跨式</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">到期股价</text>
+<text class="fg-tick" x="8" y="34">每股利润（元）</text>
+</svg>
+<figcaption>图 4　跨式（蓝线）和宽跨式（橙线）的到期利润。两者都在股价大幅波动时赚钱；宽跨式的成本低一半，但股价要走得更远才能盈利。</figcaption>
+</figure>
+<p>图 4 比较了跨式和宽跨式。跨式的最低点是一个尖角，只有股价恰好停在 55 元时才亏到 8.11 元；宽跨式的最低处是一段平台，股价落在 50～60 元之间都亏 4.01 元。把这两条线上下翻转，就是卖出跨式和卖出宽跨式的利润：盈利有限，亏损没有上限。</p>
+<h3 id="10-卖出跨式与巴林银行">10. 卖出跨式与巴林银行</h3>
+<p>卖出跨式的损益与买入正好相反：股价停在行权价附近时赚到全部权利金（上例中最多 8.11 元），股价大幅变动时亏损没有上限。它在大多数时候稳定盈利，偶尔出现巨额亏损。</p>
+<p>1995 年巴林银行的倒闭是最著名的例子。新加坡的交易员尼克·里森（Nick Leeson）大量卖出日经 225 指数的跨式组合，赌日本股市维持窄幅震荡，用收到的权利金掩盖此前的亏损。1995 年 1 月阪神大地震后日经指数大跌，卖出的看跌期权深度实值；他又买入大量日经指数期货试图托住市场，结果亏损进一步扩大，最终总亏损约 8.3 亿英镑（约 13 亿美元），超过了银行的全部资本。</p>
+<p>这个案例在“风险管理基础”里是操作风险的例子（交易和结算职责没有分离），从本章的角度看，它说明了卖出波动率策略的尾部风险：收益有限、亏损无限，再叠加杠杆，一次极端事件就足以致命。</p>
+<h3 id="11-按市场观点选择策略">11. 按市场观点选择策略</h3>
+<p>投资者的观点有两个维度：对<strong>方向</strong>的看法和对<strong>波动</strong>的看法。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>观点</th>
+<th>可选策略</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>大涨</td>
+<td>买入看涨</td>
+</tr>
+<tr>
+<td>温和上涨</td>
+<td>牛市价差；备兑看涨（已持有股票）</td>
+</tr>
+<tr>
+<td>大跌</td>
+<td>买入看跌</td>
+</tr>
+<tr>
+<td>温和下跌</td>
+<td>熊市价差</td>
+</tr>
+<tr>
+<td>持有股票，担心下跌</td>
+<td>保护性看跌；领口</td>
+</tr>
+<tr>
+<td>大幅波动，方向不明</td>
+<td>买入跨式、宽跨式；卖出蝶式价差；反向日历价差</td>
+</tr>
+<tr>
+<td>大幅波动，偏向下跌</td>
+<td>条式</td>
+</tr>
+<tr>
+<td>大幅波动，偏向上涨</td>
+<td>带式</td>
+</tr>
+<tr>
+<td>窄幅震荡</td>
+<td>买入蝶式价差；日历价差；卖出跨式或宽跨式（亏损无上限）</td>
+</tr>
+<tr>
+<td>没有观点，只想锁定利率</td>
+<td>盒式价差</td>
+</tr>
+</tbody>
+</table></div>
+<p>同样是赌“股价不动”，买入蝶式价差的最大亏损是有限的，卖出跨式的亏损没有上限。蝶式价差可以理解为卖出跨式再买入两侧的虚值期权作保护。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　牛市价差</strong></p>
+<p>股票现价 32 元。买入行权价 30 元的看涨期权（3.50 元），卖出行权价 35 元的看涨期权（1.00 元）。</p>
+<ul>
+<li>净成本：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.50</mn><mo>−</mo><mn>1.00</mn><mo>=</mo><mn>2.50</mn></mrow><annotation encoding="application/x-tex">3.50 - 1.00 = 2.50</annotation></semantics></math> 元</li>
+<li>最大利润：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>35</mn><mo>−</mo><mn>30</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>2.50</mn><mo>=</mo><mn>2.50</mn></mrow><annotation encoding="application/x-tex">(35 - 30) - 2.50 = 2.50</annotation></semantics></math> 元（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≥</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">S_T \geq 35</annotation></semantics></math>）</li>
+<li>最大亏损：2.50 元（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>≤</mo><mn>30</mn></mrow><annotation encoding="application/x-tex">S_T \leq 30</annotation></semantics></math>）</li>
+<li>盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>+</mo><mn>2.50</mn><mo>=</mo><mn>32.50</mn></mrow><annotation encoding="application/x-tex">30 + 2.50 = 32.50</annotation></semantics></math> 元</li>
+<li>到期股价 34 元时：收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>34</mn><mo>−</mo><mn>30</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">34 - 30 = 4</annotation></semantics></math> 元，利润 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>−</mo><mn>2.50</mn><mo>=</mo><mn>1.50</mn></mrow><annotation encoding="application/x-tex">4 - 2.50 = 1.50</annotation></semantics></math> 元</li>
+</ul>
+<p><strong>例 2　蝶式价差</strong></p>
+<p>行权价 80、85、90 元的看跌期权价格分别为 1.20、3.00、5.80 元。买入 80 和 90 看跌各 1 份，卖出 2 份 85 看跌。</p>
+<ul>
+<li>净成本：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.20</mn><mo>+</mo><mn>5.80</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>3.00</mn><mo>=</mo><mn>1.00</mn></mrow><annotation encoding="application/x-tex">1.20 + 5.80 - 2 \times 3.00 = 1.00</annotation></semantics></math> 元</li>
+<li>到期股价 83 元时，各条腿的收益：买入 80 看跌为 0；买入 90 看跌为 7；卖出 2 份 85 看跌为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mi>−</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">-2 \times 2 = -4</annotation></semantics></math>。总收益 3 元，利润 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>−</mo><mn>1.00</mn><mo>=</mo><mn>2.00</mn></mrow><annotation encoding="application/x-tex">3 - 1.00 = 2.00</annotation></semantics></math> 元</li>
+<li>最大利润：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>85</mn><mo>−</mo><mn>80</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>1.00</mn><mo>=</mo><mn>4.00</mn></mrow><annotation encoding="application/x-tex">(85 - 80) - 1.00 = 4.00</annotation></semantics></math> 元（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>=</mo><mn>85</mn></mrow><annotation encoding="application/x-tex">S_T = 85</annotation></semantics></math>）</li>
+<li>盈亏平衡点：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80</mn><mo>+</mo><mn>1.00</mn><mo>=</mo><mn>81</mn></mrow><annotation encoding="application/x-tex">80 + 1.00 = 81</annotation></semantics></math> 元和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>90</mn><mo>−</mo><mn>1.00</mn><mo>=</mo><mn>89</mn></mrow><annotation encoding="application/x-tex">90 - 1.00 = 89</annotation></semantics></math> 元</li>
+</ul>
+<p><strong>例 3　跨式和条式</strong></p>
+<p>行权价 40 元的看涨期权价格 2.80 元，看跌期权价格 2.20 元。</p>
+<ul>
+<li>跨式：成本 5.00 元。盈亏平衡点 35 元和 45 元。到期股价 33 元时利润 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mo>−</mo><mn>5.00</mn><mo>=</mo><mn>2.00</mn></mrow><annotation encoding="application/x-tex">7 - 5.00 = 2.00</annotation></semantics></math> 元。</li>
+<li>条式：成本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.80</mn><mo>+</mo><mn>2</mn><mo>×</mo><mn>2.20</mn><mo>=</mo><mn>7.20</mn></mrow><annotation encoding="application/x-tex">2.80 + 2 \times 2.20 = 7.20</annotation></semantics></math> 元。到期股价 33 元时收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>7</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">2 \times 7 = 14</annotation></semantics></math> 元，利润 6.80 元；到期股价 47 元时收益 7 元，利润 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.20</mn></mrow><annotation encoding="application/x-tex">-0.20</annotation></semantics></math> 元。盈亏平衡点 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>−</mo><mn>7.20</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>36.40</mn></mrow><annotation encoding="application/x-tex">40 - 7.20/2 = 36.40</annotation></semantics></math> 元和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>+</mo><mn>7.20</mn><mo>=</mo><mn>47.20</mn></mrow><annotation encoding="application/x-tex">40 + 7.20 = 47.20</annotation></semantics></math> 元。</li>
+</ul>
+<p><strong>例 4　盒式价差套利</strong></p>
+<p>行权价 100 元和 110 元的欧式期权，1 年后到期，无风险利率 5%（连续复利）。看涨期权价格分别为 12.00 元和 6.50 元，看跌期权价格分别为 4.00 元和 8.30 元。</p>
+<ul>
+<li>看涨牛市价差成本：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12.00</mn><mo>−</mo><mn>6.50</mn><mo>=</mo><mn>5.50</mn></mrow><annotation encoding="application/x-tex">12.00 - 6.50 = 5.50</annotation></semantics></math> 元</li>
+<li>看跌熊市价差成本：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8.30</mn><mo>−</mo><mn>4.00</mn><mo>=</mo><mn>4.30</mn></mrow><annotation encoding="application/x-tex">8.30 - 4.00 = 4.30</annotation></semantics></math> 元</li>
+<li>盒式价差成本：9.80 元</li>
+<li>理论价值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn></mrow></msup><mo>=</mo><mn>9.51</mn></mrow><annotation encoding="application/x-tex">10 \times e^{-0.05} = 9.51</annotation></semantics></math> 元</li>
+</ul>
+<p>市场价格高于理论价值，应<strong>卖出</strong>盒式价差（卖出 100 看涨、买入 110 看涨、卖出 110 看跌、买入 100 看跌），收到 9.80 元并按无风险利率投资。到期时投资变成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9.80</mn><mo>×</mo><msup><mi>e</mi><mn>0.05</mn></msup><mo>=</mo><mn>10.30</mn></mrow><annotation encoding="application/x-tex">9.80 \times e^{0.05} = 10.30</annotation></semantics></math> 元，支付盒式价差的固定收益 10 元，无风险利润 0.30 元。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>牛市价差是“买低卖高”，熊市价差是“买高卖低”，指的都是<strong>行权价</strong>。无论用看涨还是看跌期权构造，这个规则不变。</li>
+<li>用看涨期权做牛市价差是期初净支出，用看跌期权做牛市价差是期初净收入；熊市价差正好相反。</li>
+<li>蝶式价差中间行权价的期权是<strong>卖出 2 份</strong>，算净成本时不要漏乘 2。</li>
+<li>条式是 1 份看涨加 2 份看跌（偏空），带式是 2 份看涨加 1 份看跌（偏多）。两者盈亏平衡点不对称，有 2 份期权的那一侧要把成本除以 2。</li>
+<li>备兑看涨的损益形状像卖出看跌，保护性看跌的损益形状像买入看涨，不要记反。</li>
+<li>盒式价差的价值是行权价之差的<strong>现值</strong>，而且只对欧式期权成立。</li>
+<li>买入蝶式价差和卖出跨式都是赌股价不动，但前者亏损有限，后者亏损无限。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 投资者以 40 元买入股票，同时卖出行权价为 45 元的看涨期权，收到权利金 3 元。到期时股价为 50 元。每股利润是：</p>
+<ul>
+<li>A. 8 元</li>
+<li>B. 10 元</li>
+<li>C. 13 元</li>
+<li>D. 15 元</li>
+</ul>
+<p><strong>2.</strong> 投资者以 60 元买入股票，同时买入行权价为 55 元的看跌期权，权利金 2 元。该策略每股的最大亏损是：</p>
+<ul>
+<li>A. 2 元</li>
+<li>B. 5 元</li>
+<li>C. 7 元</li>
+<li>D. 60 元</li>
+</ul>
+<p><strong>3.</strong> 买入行权价为 30 元的看涨期权（权利金 3 元），卖出行权价为 35 元的看涨期权（权利金 1 元）。该策略的最大利润和盈亏平衡点分别是：</p>
+<ul>
+<li>A. 2 元，32 元</li>
+<li>B. 3 元，33 元</li>
+<li>C. 5 元，32 元</li>
+<li>D. 3 元，32 元</li>
+</ul>
+<p><strong>4.</strong> 买入行权价为 50 元的看跌期权（权利金 5 元），卖出行权价为 40 元的看跌期权（权利金 1.5 元）。到期时股价为 43 元。每股利润是：</p>
+<ul>
+<li>A. −3.5 元</li>
+<li>B. 3.5 元</li>
+<li>C. 6.5 元</li>
+<li>D. 7.0 元</li>
+</ul>
+<p><strong>5.</strong> 用行权价为 40 元和 50 元、6 个月后到期的欧式期权构造盒式价差。无风险利率为 5%（连续复利）。不存在套利机会时，该盒式价差今天的价值最接近：</p>
+<ul>
+<li>A. 9.75 元</li>
+<li>B. 10.00 元</li>
+<li>C. 10.25 元</li>
+<li>D. 19.51 元</li>
+</ul>
+<p><strong>6.</strong> 行权价为 40、45、50 元的看涨期权价格分别为 7 元、4 元、2 元。投资者买入行权价 40 元和 50 元的看涨期权各 1 份，卖出 2 份行权价 45 元的看涨期权。到期时股价为 47 元。每股利润是：</p>
+<ul>
+<li>A. −1 元</li>
+<li>B. 1 元</li>
+<li>C. 2 元</li>
+<li>D. 3 元</li>
+</ul>
+<p><strong>7.</strong> 投资者买入行权价为 60 元的看涨期权和看跌期权各 1 份，权利金分别为 4 元和 3 元。该策略的两个盈亏平衡点是：</p>
+<ul>
+<li>A. 53 元和 67 元</li>
+<li>B. 56 元和 63 元</li>
+<li>C. 57 元和 64 元</li>
+<li>D. 53 元和 64 元</li>
+</ul>
+<p><strong>8.</strong> 某公司即将公布一项重大诉讼的判决结果。投资者认为股价将大幅波动，而且下跌的可能性大于上涨。最适合的策略是：</p>
+<ul>
+<li>A. 买入蝶式价差</li>
+<li>B. 买入带式组合</li>
+<li>C. 买入条式组合</li>
+<li>D. 买入牛市价差</li>
+</ul>
+<p><strong>9.</strong> 投资者用看涨期权构造日历价差：卖出近月期权，买入行权价相同的远月期权。近月期权到期时，以下哪种情况下利润最大？</p>
+<ul>
+<li>A. 股价远高于行权价</li>
+<li>B. 股价远低于行权价</li>
+<li>C. 股价接近行权价</li>
+<li>D. 股价无论高低，利润都相同</li>
+</ul>
+<p><strong>10.</strong> 投资者买入行权价为 45 元的看跌期权（权利金 2 元）和行权价为 55 元的看涨期权（权利金 1.5 元）。到期时股价为 58 元。每股利润是：</p>
+<ul>
+<li>A. −3.5 元</li>
+<li>B. −0.5 元</li>
+<li>C. 0.5 元</li>
+<li>D. 3.0 元</li>
+</ul>
+<p><strong>11.</strong> 银行发行 2 年期、本金 1,000 元的保本票据，2 年期无风险利率为 5%（连续复利）。不考虑银行利润，每份票据中可用于购买期权的资金最接近：</p>
+<ul>
+<li>A. 92.97 元</li>
+<li>B. 95.16 元</li>
+<li>C. 100.00 元</li>
+<li>D. 904.84 元</li>
+</ul>
+<p><strong>12.</strong> 备兑看涨（买入股票并卖出看涨期权）的到期损益形状，与以下哪种头寸最相似？</p>
+<ul>
+<li>A. 买入看涨期权</li>
+<li>B. 买入看跌期权</li>
+<li>C. 卖出看涨期权</li>
+<li>D. 卖出看跌期权</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. A。</strong> 股价高于 45 元，股票被按 45 元买走：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>45</mn><mo>−</mo><mn>40</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">45 - 40 + 3 = 8</annotation></semantics></math> 元。C 按 50 元计算股票收益再加权利金，忘了看涨期权已被行权；B 只算了股票的涨幅，既没有封顶也没有加权利金。</p>
+<p><strong>2. C。</strong> 股价跌破 55 元时可按 55 元卖出：最大亏损 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>60</mn><mo>−</mo><mn>55</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">= 60 - 55 + 2 = 7</annotation></semantics></math> 元。A 只算了权利金；B 漏了权利金。</p>
+<p><strong>3. D。</strong> 净成本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">3 - 1 = 2</annotation></semantics></math> 元。最大利润 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>35</mn><mo>−</mo><mn>30</mn><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>2</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">= (35 - 30) - 2 = 3</annotation></semantics></math> 元；盈亏平衡点 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>30</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">= 30 + 2 = 32</annotation></semantics></math> 元。A 把净成本当成了最大利润（2 元是最大亏损）；C 没有扣除成本。</p>
+<p><strong>4. B。</strong> 这是熊市价差。买入的 50 看跌收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>−</mo><mn>43</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">50 - 43 = 7</annotation></semantics></math> 元，卖出的 40 看跌没有被行权。净成本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>−</mo><mn>1.5</mn><mo>=</mo><mn>3.5</mn></mrow><annotation encoding="application/x-tex">5 - 1.5 = 3.5</annotation></semantics></math> 元，利润 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mo>−</mo><mn>3.5</mn><mo>=</mo><mn>3.5</mn></mrow><annotation encoding="application/x-tex">7 - 3.5 = 3.5</annotation></semantics></math> 元。D 是收益，没有扣成本；C 是最大利润（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>−</mo><mn>3.5</mn></mrow><annotation encoding="application/x-tex">10 - 3.5</annotation></semantics></math>），只有股价不高于 40 元时才能得到。</p>
+<p><strong>5. A。</strong> 到期收益恒为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>−</mo><mn>40</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">50 - 40 = 10</annotation></semantics></math> 元，今天的价值是它的现值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>9.75</mn></mrow><annotation encoding="application/x-tex">10 \times e^{-0.05 \times 0.5} = 9.75</annotation></semantics></math> 元。B 没有折现；C 算成了终值；D 把两个价差的收益重复相加后再折现。</p>
+<p><strong>6. C。</strong> 净成本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mo>+</mo><mn>2</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">7 + 2 - 2 \times 4 = 1</annotation></semantics></math> 元。到期股价 47 元：买入 40 看涨收益 7；卖出 2 份 45 看涨收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mo>×</mo><mn>2</mn><mo>=</mo><mi>−</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">-2 \times 2 = -4</annotation></semantics></math>；买入 50 看涨收益 0。总收益 3 元，利润 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">3 - 1 = 2</annotation></semantics></math> 元。D 是收益，没有扣成本。</p>
+<p><strong>7. A。</strong> 成本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">4 + 3 = 7</annotation></semantics></math> 元，盈亏平衡点为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>−</mo><mn>7</mn><mo>=</mo><mn>53</mn></mrow><annotation encoding="application/x-tex">60 - 7 = 53</annotation></semantics></math> 元和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>67</mn></mrow><annotation encoding="application/x-tex">60 + 7 = 67</annotation></semantics></math> 元。B 和 C 分别只用了一个期权的权利金。</p>
+<p><strong>8. C。</strong> 条式是 1 份看涨加 2 份看跌，在大幅波动中偏向下跌。带式（B）偏向上涨；蝶式价差（A）在股价不动时获利；牛市价差（D）是温和看涨。</p>
+<p><strong>9. C。</strong> 股价接近行权价时，卖出的近月期权价值接近 0，买入的远月期权时间价值最大。股价远离行权价时，两个期权的价值接近，亏损接近期初的净支出。</p>
+<p><strong>10. B。</strong> 这是宽跨式，成本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>1.5</mn><mo>=</mo><mn>3.5</mn></mrow><annotation encoding="application/x-tex">2 + 1.5 = 3.5</annotation></semantics></math> 元。到期股价 58 元：看涨收益 3 元，看跌收益 0，利润 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>−</mo><mn>3.5</mn><mo>=</mo><mi>−</mi><mn>0.5</mn></mrow><annotation encoding="application/x-tex">3 - 3.5 = -0.5</annotation></semantics></math> 元。股价虽然超过了 55 元，但还没到上方盈亏平衡点 58.5 元。D 是收益。</p>
+<p><strong>11. B。</strong> 零息债券成本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>000</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn><mo>×</mo><mn>2</mn></mrow></msup><mo>=</mo><mn>904.84</mn></mrow><annotation encoding="application/x-tex">1{,}000 \times e^{-0.05 \times 2} = 904.84</annotation></semantics></math> 元，余下 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>904.84</mn><mo>=</mo><mn>95.16</mn></mrow><annotation encoding="application/x-tex">1{,}000 - 904.84 = 95.16</annotation></semantics></math> 元。A 是按年复利算的结果；C 是单利的近似；D 是零息债券的成本。</p>
+<p><strong>12. D。</strong> 由平价，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>c</mi><mo>=</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">S_0 - c = Ke^{-rT} - p</annotation></semantics></math>：备兑看涨等价于卖出看跌加一笔无风险投资，上涨收益封顶、下跌亏损很大。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp13.html">上一章：FMP 13　期权性质</a><a class="next" href="fmp15.html">下一章：FMP 15　奇异期权</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

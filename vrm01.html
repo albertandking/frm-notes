@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 1　金融风险的度量（Measures of Financial Risk）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm01.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html" class="current" aria-current="page">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-1-金融风险的度量measures-of-financial-risk">VRM 1　金融风险的度量（Measures of Financial Risk）</h1>
+<p>建议用时：3 小时（读讲义 100 分钟，做题 80 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>均值—方差框架（mean-variance framework）的内容、它成立的条件和它的局限。</li>
+<li>在险价值（Value at Risk，VaR）的定义，三个要素（置信水平、持有期、金额），以及正确的文字解读。</li>
+<li>在正态分布假设下计算 VaR，区分“以零为基准”和“以均值为基准”两种口径。</li>
+<li>在离散的损失分布下读出 VaR。</li>
+<li>预期亏损（Expected Shortfall，ES）的定义，在正态分布和离散分布下的计算。</li>
+<li>一致性风险度量（coherent risk measure）的四条公理，判断 VaR、ES、标准差各自满足哪些。</li>
+<li>用数字反例说明 VaR 不满足次可加性（subadditivity）。</li>
+<li>谱风险度量（spectral risk measure）的思想，以及 VaR 和 ES 各自对应的权重函数。</li>
+</ol>
+<p>考试重点是 VaR 和 ES 的计算（正态分布和离散分布各一类）、VaR 的文字解读、四条公理的辨析。每道题先看清三件事：置信水平是多少，持有期多长，分布的均值要不要算进去。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-均值方差框架">1. 均值—方差框架</h3>
+<p>用两个数概括一项投资：收益率的均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>（代表回报）和标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>（代表风险）。两项资产按权重 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mn>1</mn></msub><annotation encoding="application/x-tex">w_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>w</mi><mn>2</mn></msub><annotation encoding="application/x-tex">w_2</annotation></semantics></math> 组合后：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>μ</mi><mi>P</mi></msub><mo>=</mo><msub><mi>w</mi><mn>1</mn></msub><msub><mi>μ</mi><mn>1</mn></msub><mo>+</mo><msub><mi>w</mi><mn>2</mn></msub><msub><mi>μ</mi><mn>2</mn></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>σ</mi><mi>P</mi></msub><mo>=</mo><msqrt><mrow><msubsup><mi>w</mi><mn>1</mn><mn>2</mn></msubsup><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>w</mi><mn>2</mn><mn>2</mn></msubsup><msubsup><mi>σ</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mi>ρ</mi><mspace width="0.167em"></mspace><msub><mi>w</mi><mn>1</mn></msub><msub><mi>w</mi><mn>2</mn></msub><msub><mi>σ</mi><mn>1</mn></msub><msub><mi>σ</mi><mn>2</mn></msub></mrow></msqrt></mrow><annotation encoding="application/x-tex">\mu_P = w_1\mu_1 + w_2\mu_2, \qquad \sigma_P = \sqrt{w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2\rho\,w_1 w_2\sigma_1\sigma_2}</annotation></semantics></math></p>
+<p>只要相关系数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho &lt; 1</annotation></semantics></math>，组合的标准差就小于两个标准差的加权平均，这就是分散化。在每个风险水平上取收益最高的组合，连起来得到有效前沿（efficient frontier）。这些内容在风险管理基础和数量分析中已经讲过，本章关心的是它什么时候够用、什么时候不够用。</p>
+<ul>
+<li><strong>够用的条件</strong>：收益率服从正态分布（或者更一般的椭圆分布）。正态分布由 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 完全决定，知道了这两个数就知道了任何分位数，标准差就是完整的风险描述。</li>
+<li><strong>不够用的情形</strong>：分布有偏（偏度不为零）或厚尾（峰度大于 3）时，两个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 相同的组合，发生极端损失的概率可以相差很多。标准差还把上涨和下跌的偏离同等看待，而风险管理者只关心下跌的一侧。</li>
+</ul>
+<h3 id="2-var-的定义">2. VaR 的定义</h3>
+<p>VaR 回答一个问题：在给定的置信水平下，给定的持有期内，损失不会超过多少？</p>
+<p>设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> 为持有期内的损失（亏损记为正数，盈利记为负数），置信水平为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mtext mathvariant="normal">VaR</mtext><mi>α</mi></msub><annotation encoding="application/x-tex">\text{VaR}_\alpha</annotation></semantics></math> 是损失分布的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 分位数：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>L</mi><mo>&gt;</mo><msub><mtext mathvariant="normal">VaR</mtext><mi>α</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">P(L &gt; \text{VaR}_\alpha) = 1 - \alpha</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>要素</th>
+<th>含义</th>
+<th>常见取值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>置信水平 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math></td>
+<td>损失不超过 VaR 的概率</td>
+<td>95%、99%</td>
+</tr>
+<tr>
+<td>持有期</td>
+<td>损失是在多长时间内计量的</td>
+<td>1 天、10 天、1 年</td>
+</tr>
+<tr>
+<td>金额（或百分比）</td>
+<td>VaR 本身，是一个正数</td>
+<td>如 500 万元</td>
+</tr>
+</tbody>
+</table></div>
+<p>“1 天 99% VaR 为 500 万元”的正确解读有三种等价的说法：</p>
+<ul>
+<li>有 99% 的把握，明天的损失不超过 500 万元。</li>
+<li>明天的损失超过 500 万元的概率是 1%。</li>
+<li>平均每 100 个交易日，有 1 天的损失超过 500 万元。</li>
+</ul>
+<p>VaR <strong>不是</strong>最大可能损失，它也<strong>没有</strong>说损失超过 500 万元的那一天会亏多少。</p>
+<h3 id="3-正态分布下的-var">3. 正态分布下的 VaR</h3>
+<p>设持有期内的收益率服从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>μ</mi><mo>,</mo><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(\mu, \sigma^2)</annotation></semantics></math>，组合价值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mi>α</mi></msub><annotation encoding="application/x-tex">z_\alpha</annotation></semantics></math> 是标准正态分布的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 分位数（单尾）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>口径</th>
+<th>公式</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>以零为基准（绝对 VaR）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">VaR</mtext><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>z</mi><mi>α</mi></msub><mi>σ</mi><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>V</mi></mrow><annotation encoding="application/x-tex">\text{VaR} = (z_\alpha\sigma - \mu)\,V</annotation></semantics></math></td>
+<td>相对于期初价值的损失</td>
+</tr>
+<tr>
+<td>以均值为基准（相对 VaR）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">VaR</mtext><mo>=</mo><msub><mi>z</mi><mi>α</mi></msub><mi>σ</mi><mspace width="0.167em"></mspace><mi>V</mi></mrow><annotation encoding="application/x-tex">\text{VaR} = z_\alpha\sigma\,V</annotation></semantics></math></td>
+<td>相对于期末期望价值的损失</td>
+</tr>
+</tbody>
+</table></div>
+<p>持有期很短（1 天、10 天）时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 相对于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 很小，通常取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\mu = 0</annotation></semantics></math>，两种口径相同。持有期是 1 年时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> 不能忽略，题目给了均值就按第一种口径算，除非题目另有说明。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>置信水平（单尾）</th>
+<th>90%</th>
+<th>95%</th>
+<th>97.5%</th>
+<th>99%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mi>α</mi></msub><annotation encoding="application/x-tex">z_\alpha</annotation></semantics></math></td>
+<td>1.282</td>
+<td>1.645</td>
+<td>1.960</td>
+<td>2.326</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-预期亏损es">4. 预期亏损（ES）</h3>
+<p>ES 是损失超过 VaR 时的平均损失，也叫条件 VaR（conditional VaR，CVaR）、预期尾部损失（expected tail loss）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">ES</mtext><mi>α</mi></msub><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mspace width="0.167em"></mspace><mi>L</mi><mo>∣</mo><mi>L</mi><mo>&gt;</mo><msub><mtext mathvariant="normal">VaR</mtext><mi>α</mi></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\text{ES}_\alpha = E[\,L \mid L &gt; \text{VaR}_\alpha\,]</annotation></semantics></math></p>
+<p>VaR 是尾部的入口，ES 是尾部的平均深度。同一置信水平下 ES 一定不小于 VaR。</p>
+<p>正态分布下（以零为基准），记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 为标准正态密度函数：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">ES</mtext><mi>α</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>σ</mi><mspace width="0.167em"></mspace><mfrac><mrow><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>z</mi><mi>α</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mn>1</mn><mo>−</mo><mi>α</mi></mrow></mfrac><mo>−</mo><mi>μ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>V</mi></mrow><annotation encoding="application/x-tex">\text{ES}_\alpha = \left(\sigma\,\frac{\phi(z_\alpha)}{1 - \alpha} - \mu\right)V</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>置信水平</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mi>α</mi></msub><annotation encoding="application/x-tex">z_\alpha</annotation></semantics></math>（VaR 的乘数）</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>z</mi><mi>α</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\phi(z_\alpha)/(1 - \alpha)</annotation></semantics></math>（ES 的乘数）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>95%</td>
+<td>1.645</td>
+<td>2.063</td>
+</tr>
+<tr>
+<td>97.5%</td>
+<td>1.960</td>
+<td>2.338</td>
+</tr>
+<tr>
+<td>99%</td>
+<td>2.326</td>
+<td>2.665</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="5-一致性风险度量的四条公理">5. 一致性风险度量的四条公理</h3>
+<p>记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\rho(X)</annotation></semantics></math> 为组合 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 的风险度量值（数值越大风险越高）。一个“讲道理”的风险度量应该满足：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>公理</th>
+<th>数学表述</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单调性（monotonicity）</td>
+<td>若任何情况下 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 的结果都不比 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> 差，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\rho(X) \le \rho(Y)</annotation></semantics></math></td>
+<td>结果总是更好的组合，风险不应更高</td>
+</tr>
+<tr>
+<td>平移不变性（translation invariance）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>+</mo><mi>c</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">\rho(X + c) = \rho(X) - c</annotation></semantics></math></td>
+<td>加入金额为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> 的现金，风险恰好减少 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>正齐次性（positive homogeneity）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>λ</mi><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>λ</mi><mspace width="0.167em"></mspace><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\rho(\lambda X) = \lambda\,\rho(X)</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\lambda &gt; 0</annotation></semantics></math></td>
+<td>头寸放大 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 倍，风险也放大 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 倍</td>
+</tr>
+<tr>
+<td>次可加性（subadditivity）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>+</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\rho(X + Y) \le \rho(X) + \rho(Y)</annotation></semantics></math></td>
+<td>合并不会增加风险，分散化不应受罚</td>
+</tr>
+</tbody>
+</table></div>
+<p>四条都满足的叫一致性风险度量。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风险度量</th>
+<th>单调性</th>
+<th>平移不变性</th>
+<th>正齐次性</th>
+<th>次可加性</th>
+<th>是否一致</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>VaR</td>
+<td>满足</td>
+<td>满足</td>
+<td>满足</td>
+<td><strong>不一定满足</strong></td>
+<td>否</td>
+</tr>
+<tr>
+<td>ES</td>
+<td>满足</td>
+<td>满足</td>
+<td>满足</td>
+<td>满足</td>
+<td>是</td>
+</tr>
+<tr>
+<td>标准差</td>
+<td>不满足</td>
+<td>不满足</td>
+<td>满足</td>
+<td>满足</td>
+<td>否</td>
+</tr>
+</tbody>
+</table></div>
+<p>当收益率服从正态分布（椭圆分布）时，VaR 是标准差的固定倍数，这时 VaR 满足次可加性。问题出在非正态、尤其是损失集中在小概率事件上的分布。</p>
+<h3 id="6-谱风险度量">6. 谱风险度量</h3>
+<p>把风险度量写成损失分布各个分位数的加权平均：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mi>w</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>q</mi><mi>p</mi></msub><mspace width="0.167em"></mspace><mi>d</mi><mi>p</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>w</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo>≥</mo><mn>0</mn><mo>,</mo><mspace width="1.0em"></mspace><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mi>w</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>p</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho = \int_0^1 w(p)\,q_p\,dp, \qquad w(p) \ge 0, \quad \int_0^1 w(p)\,dp = 1</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>q</mi><mi>p</mi></msub><annotation encoding="application/x-tex">q_p</annotation></semantics></math> 是损失的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 分位数，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">w(p)</annotation></semantics></math> 是给这个分位数的权重，反映对不同严重程度的损失有多在意。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风险度量</th>
+<th>权重函数</th>
+<th>权重是否随 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 单调不减</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>VaR</td>
+<td>全部权重压在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">p = \alpha</annotation></semantics></math> 这一个分位数上</td>
+<td>否（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 之后权重又回到零）</td>
+</tr>
+<tr>
+<td>ES</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>≤</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">p \le \alpha</annotation></semantics></math> 时为零，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&gt;</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">p &gt; \alpha</annotation></semantics></math> 时为常数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">1/(1 - \alpha)</annotation></semantics></math></td>
+<td>是</td>
+</tr>
+<tr>
+<td>一般的谱风险度量</td>
+<td>损失越大，权重越高，如指数形式的权重</td>
+<td>是</td>
+</tr>
+</tbody>
+</table></div>
+<p>结论：谱风险度量是一致性风险度量，当且仅当权重函数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">w(p)</annotation></semantics></math> 关于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 单调不减，也就是越坏的结果得到的权重不能越小。ES 满足这一点，VaR 不满足。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么需要一个专门的风险度量">1. 为什么需要一个专门的“风险度量”</h3>
+<p>一家银行的交易账户里有股票、债券、外汇、期权，各有各的风险指标：股票看贝塔，债券看久期，期权看 Delta、Gamma、Vega。这些指标之间不能相加，管理层没法据此回答“全行明天最多可能亏多少”，也没法决定要准备多少资本。</p>
+<p>风险度量的任务是把整个损失分布压缩成一个数，这个数要能跨资产类别比较，能汇总，最好还能直接解读成“需要多少钱来兜底”。标准差、VaR、ES 是三种压缩办法，区别在于它们各自看分布的哪一部分：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>标准差</th>
+<th>VaR</th>
+<th>ES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>看的是什么</td>
+<td>整个分布围绕均值的离散程度</td>
+<td>尾部的起点（一个分位数）</td>
+<td>尾部的平均值</td>
+</tr>
+<tr>
+<td>是否区分盈亏方向</td>
+<td>不区分</td>
+<td>只看损失一侧</td>
+<td>只看损失一侧</td>
+</tr>
+<tr>
+<td>是否反映尾部的形状</td>
+<td>正态时间接反映，否则不反映</td>
+<td>不反映</td>
+<td>反映</td>
+</tr>
+</tbody>
+</table></div>
+<p>压缩必然丢失信息。本章的全部内容，可以理解为在讨论每种压缩丢掉了什么、丢掉的部分什么时候要紧。</p>
+<h3 id="2-均值方差框架为什么在厚尾下失灵">2. 均值—方差框架为什么在厚尾下失灵</h3>
+<p>设想两个组合，日收益率的均值都是 0，标准差都是 1%。</p>
+<ul>
+<li>组合甲服从正态分布。损失超过 3%（3 个标准差）的概率是 0.13%，大约 3 年一次。</li>
+<li>组合乙卖出了深度虚值期权：绝大多数日子赚一点权利金，极少数日子巨亏。它的分布左偏、厚尾，损失超过 3% 的概率可能是 1% 以上，一年好几次。</li>
+</ul>
+<p>在均值—方差框架里，这两个组合完全一样。按标准差配置资本的机构，会认为它们需要同样多的资本，而组合乙实际上危险得多。金融资产的日收益率普遍比正态分布厚尾（VRM 3 会详细讲原因），所以风险管理不能只靠标准差，要直接度量尾部，这就引出了 VaR。</p>
+<h3 id="3-完整算例正态分布下的-var">3. 完整算例：正态分布下的 VaR</h3>
+<p>某组合价值 100 百万元，年收益率服从正态分布，均值 8%，标准差 20%。求 1 年期 99% VaR（单尾）。</p>
+<p><strong>第一步，找到收益率的 1% 分位数</strong>。正态分布左尾 1% 的位置在均值下方 2.326 个标准差处：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mrow><mn>1</mn><mi>%</mi></mrow></msub><mo>=</mo><mi>μ</mi><mo>−</mo><msub><mi>z</mi><mn>0.99</mn></msub><mspace width="0.167em"></mspace><mi>σ</mi><mo>=</mo><mn>8</mn><mi>%</mi><mo>−</mo><mn>2.326</mn><mo>×</mo><mn>20</mn><mi>%</mi><mo>=</mo><mi>−</mi><mn>38.52</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r_{1\%} = \mu - z_{0.99}\,\sigma = 8\% - 2.326 \times 20\% = -38.52\%</annotation></semantics></math></p>
+<p>意思是：只有 1% 的概率，年收益率会低于 −38.52%。</p>
+<p><strong>第二步，换成金额</strong>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">VaR（以零为基准）</mtext><mo>=</mo><mn>38.52</mn><mi>%</mi><mo>×</mo><mn>100</mn><mo>=</mo><mn>38.52</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{VaR（以零为基准）} = 38.52\% \times 100 = 38.52 \text{ 百万元}</annotation></semantics></math></p>
+<p><strong>如果以均值为基准</strong>：期末的期望价值是 108 百万元，1% 分位数对应的价值是 61.48 百万元，两者相差</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">VaR（以均值为基准）</mtext><mo>=</mo><mn>2.326</mn><mo>×</mo><mn>20</mn><mi>%</mi><mo>×</mo><mn>100</mn><mo>=</mo><mn>46.52</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{VaR（以均值为基准）} = 2.326 \times 20\% \times 100 = 46.52 \text{ 百万元}</annotation></semantics></math></p>
+<p>两种口径相差的正好是期望收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mi>V</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">\mu V = 8</annotation></semantics></math> 百万元。</p>
+<p><strong>日 VaR 的情形</strong>：如果同一组合的日收益率标准差是 1.26%，日均值约 0.03%，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mi>σ</mi><mo>=</mo><mn>2.93</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">z\sigma = 2.93\%</annotation></semantics></math>，均值只有它的百分之一，忽略不计。所以日 VaR 的题目几乎都直接用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mi>α</mi></msub><mi>σ</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">z_\alpha\sigma V</annotation></semantics></math>。</p>
+<h3 id="4-离散分布下怎么读出-var-和-es">4. 离散分布下怎么读出 VaR 和 ES</h3>
+<p>实际的损失分布常常不是光滑的曲线。信用组合、操作风险的损失分布，往往是“大概率没事，小概率亏一大笔”。这时 VaR 的定义要写得更仔细：</p>
+<blockquote>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mtext mathvariant="normal">VaR</mtext><mi>α</mi></msub><annotation encoding="application/x-tex">\text{VaR}_\alpha</annotation></semantics></math> 是满足 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>L</mi><mo>≤</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>≥</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">P(L \le x) \ge \alpha</annotation></semantics></math> 的最小的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>。</p>
+</blockquote>
+<p>做法是把结果按损失从小到大排列，累加概率，累计概率第一次达到或超过 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> 的那个损失就是 VaR。</p>
+<p><strong>算例</strong>。某头寸在持有期末的结果如下（单位：百万元）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>结果</th>
+<th>概率</th>
+<th>累计概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>L</mi><mo>≤</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(L \le x)</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>盈利 2（损失 −2）</td>
+<td>90%</td>
+<td>90%</td>
+</tr>
+<tr>
+<td>损失 1</td>
+<td>6%</td>
+<td>96%</td>
+</tr>
+<tr>
+<td>损失 5</td>
+<td>3%</td>
+<td>99%</td>
+</tr>
+<tr>
+<td>损失 10</td>
+<td>1%</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>95% VaR</strong>：累计概率到“损失 1”时为 96%，首次超过 95%，所以 95% VaR 为 1 百万元。</p>
+<p><strong>97% VaR</strong>：到“损失 1”时为 96%，不够；到“损失 5”时为 99%，够了。97% VaR 为 5 百万元。</p>
+<p><strong>95% ES</strong>：取最坏的 5% 的结果求平均。最坏的 5% 由三部分组成：1% 的概率损失 10，3% 的概率损失 5，还差 1% 从“损失 1”这一档里补足：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">ES</mtext><mrow><mn>95</mn><mi>%</mi></mrow></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mi>%</mi><mo>×</mo><mn>10</mn><mo>+</mo><mn>3</mn><mi>%</mi><mo>×</mo><mn>5</mn><mo>+</mo><mn>1</mn><mi>%</mi><mo>×</mo><mn>1</mn></mrow><mrow><mn>5</mn><mi>%</mi></mrow></mfrac><mo>=</mo><mfrac><mn>0.26</mn><mn>0.05</mn></mfrac><mo>=</mo><mn>5.2</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{ES}_{95\%} = \frac{1\% \times 10 + 3\% \times 5 + 1\% \times 1}{5\%} = \frac{0.26}{0.05} = 5.2 \text{ 百万元}</annotation></semantics></math></p>
+<p><strong>97% ES</strong>：最坏的 3% 由 1% 的“损失 10”和 2% 的“损失 5”组成：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">ES</mtext><mrow><mn>97</mn><mi>%</mi></mrow></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mi>%</mi><mo>×</mo><mn>10</mn><mo>+</mo><mn>2</mn><mi>%</mi><mo>×</mo><mn>5</mn></mrow><mrow><mn>3</mn><mi>%</mi></mrow></mfrac><mo>=</mo><mn>6.67</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{ES}_{97\%} = \frac{1\% \times 10 + 2\% \times 5}{3\%} = 6.67 \text{ 百万元}</annotation></semantics></math></p>
+<p>两点值得注意。第一，95% VaR 只有 1 百万元，而 95% ES 是 5.2 百万元，VaR 对尾部那 4% 的大额损失视而不见。第二，置信水平从 95% 提到 97%，VaR 从 1 跳到 5：离散分布下 VaR 对置信水平的选择很敏感，ES 则变化平缓（5.2 到 6.67）。</p>
+<p>当置信水平正好落在两档的交界上（比如本例的 96% 或 99%）时，不同教材的取法不完全一致。考试题一般会避开这种情形；遇到时按上面“累计概率首次达到或超过 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>”的规则取较小的损失。</p>
+<h3 id="5-正态分布下-es-公式的由来">5. 正态分布下 ES 公式的由来</h3>
+<p>设损失 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mi>−</mi><mi>μ</mi><mo>+</mo><mi>σ</mi><mi>Z</mi></mrow><annotation encoding="application/x-tex">L = -\mu + \sigma Z</annotation></semantics></math>（这里把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math> 取为 1，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math> 为标准正态变量）。损失超过 VaR 等价于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>&gt;</mo><msub><mi>z</mi><mi>α</mi></msub></mrow><annotation encoding="application/x-tex">Z &gt; z_\alpha</annotation></semantics></math>。于是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">ES</mtext><mi>α</mi></msub><mo>=</mo><mi>−</mi><mi>μ</mi><mo>+</mo><mi>σ</mi><mspace width="0.167em"></mspace><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>Z</mi><mo>∣</mo><mi>Z</mi><mo>&gt;</mo><msub><mi>z</mi><mi>α</mi></msub><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>−</mi><mi>μ</mi><mo>+</mo><mi>σ</mi><mspace width="0.167em"></mspace><mfrac><mrow><msubsup><mo>∫</mo><msub><mi>z</mi><mi>α</mi></msub><mi>∞</mi></msubsup><mi>z</mi><mspace width="0.167em"></mspace><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>z</mi></mrow><mrow><mn>1</mn><mo>−</mo><mi>α</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{ES}_\alpha = -\mu + \sigma\,E[Z \mid Z &gt; z_\alpha] = -\mu + \sigma\,\frac{\int_{z_\alpha}^{\infty} z\,\phi(z)\,dz}{1 - \alpha}</annotation></semantics></math></p>
+<p>标准正态密度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>1</mn><msqrt><mrow><mn>2</mn><mi>π</mi></mrow></msqrt></mfrac><msup><mi>e</mi><mrow><mi>−</mi><msup><mi>z</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\phi(z) = \frac{1}{\sqrt{2\pi}}e^{-z^2/2}</annotation></semantics></math> 有一个方便的性质：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>ϕ</mi><mo>′</mo></msup><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mi>z</mi><mspace width="0.167em"></mspace><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\phi&#39;(z) = -z\,\phi(z)</annotation></semantics></math>，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mspace width="0.167em"></mspace><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">z\,\phi(z)</annotation></semantics></math> 的原函数是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">-\phi(z)</annotation></semantics></math>，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><msub><mi>z</mi><mi>α</mi></msub><mi>∞</mi></msubsup><mi>z</mi><mspace width="0.167em"></mspace><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>z</mi><mo>=</mo><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>z</mi><mi>α</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\int_{z_\alpha}^{\infty} z\,\phi(z)\,dz = \phi(z_\alpha)</annotation></semantics></math></p>
+<p>代回去就得到核心概念里的公式。以 99% 为例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><mn>2.326</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.02665</mn></mrow><annotation encoding="application/x-tex">\phi(2.326) = 0.02665</annotation></semantics></math>，除以 0.01 得 2.665。</p>
+<p><strong>算例</strong>。沿用第 3 节的组合，取日收益率均值为 0、标准差为 1.26%，价值 100 百万元：</p>
+<ul>
+<li>1 天 99% VaR <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>2.326</mn><mo>×</mo><mn>1.26</mn><mi>%</mi><mo>×</mo><mn>100</mn><mo>=</mo><mn>2.93</mn></mrow><annotation encoding="application/x-tex">= 2.326 \times 1.26\% \times 100 = 2.93</annotation></semantics></math> 百万元</li>
+<li>1 天 99% ES <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>2.665</mn><mo>×</mo><mn>1.26</mn><mi>%</mi><mo>×</mo><mn>100</mn><mo>=</mo><mn>3.36</mn></mrow><annotation encoding="application/x-tex">= 2.665 \times 1.26\% \times 100 = 3.36</annotation></semantics></math> 百万元</li>
+</ul>
+<p>正态分布下，99% ES 只比 99% VaR 高约 15%（2.665/2.326）。分布的尾部越厚，这个比值越大。所以 ES 与 VaR 之比本身就是衡量尾部厚度的一个指标。</p>
+<p>还有一个巧合值得记住：97.5% ES 的乘数是 2.338，与 99% VaR 的乘数 2.326 几乎相等。巴塞尔委员会在交易账户资本的改革中，把市场风险的计量从 99% VaR 改成 97.5% ES，就是基于这一点：在正态分布下两者的资本要求大致相当，而在厚尾分布下 ES 会要求更多资本。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="正态分布下一天的损益分布，以及 99% VaR 和 99% ES 的位置" data-plot="58,616,46,296,-5,5" data-x="损益|2|" data-y="4|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="296.0" x2="616" y2="296.0"/>
+<text class="fg-tick" x="50" y="300.0" text-anchor="end">0.0</text>
+<line class="fg-grid" x1="58" y1="226.6" x2="616" y2="226.6"/>
+<text class="fg-tick" x="50" y="230.6" text-anchor="end">0.1</text>
+<line class="fg-grid" x1="58" y1="157.1" x2="616" y2="157.1"/>
+<text class="fg-tick" x="50" y="161.1" text-anchor="end">0.2</text>
+<line class="fg-grid" x1="58" y1="87.7" x2="616" y2="87.7"/>
+<text class="fg-tick" x="50" y="91.7" text-anchor="end">0.3</text>
+<path class="fg-tail fg-f2" d="M58.0,296.0 L58.0,295.9 L59.0,295.9 L59.9,295.9 L60.9,295.9 L61.9,295.9 L62.8,295.9 L63.8,295.9 L64.7,295.9 L65.7,295.9 L66.7,295.9 L67.6,295.9 L68.6,295.8 L69.6,295.8 L70.5,295.8 L71.5,295.8 L72.4,295.8 L73.4,295.8 L74.4,295.8 L75.3,295.8 L76.3,295.8 L77.3,295.8 L78.2,295.7 L79.2,295.7 L80.1,295.7 L81.1,295.7 L82.1,295.7 L83.0,295.7 L84.0,295.7 L85.0,295.6 L85.9,295.6 L86.9,295.6 L87.8,295.6 L88.8,295.6 L89.8,295.5 L90.7,295.5 L91.7,295.5 L92.7,295.5 L93.6,295.5 L94.6,295.4 L95.5,295.4 L96.5,295.4 L97.5,295.3 L98.4,295.3 L99.4,295.3 L100.4,295.2 L101.3,295.2 L102.3,295.2 L103.2,295.1 L104.2,295.1 L105.2,295.0 L106.1,295.0 L107.1,295.0 L108.1,294.9 L109.0,294.9 L110.0,294.8 L110.9,294.7 L111.9,294.7 L112.9,294.6 L113.8,294.6 L114.8,294.5 L115.8,294.4 L116.7,294.4 L117.7,294.3 L118.6,294.2 L119.6,294.2 L120.6,294.1 L121.5,294.0 L122.5,293.9 L123.5,293.8 L124.4,293.7 L125.4,293.6 L126.3,293.5 L127.3,293.4 L128.3,293.3 L129.2,293.2 L130.2,293.1 L131.2,293.0 L132.1,292.9 L133.1,292.7 L134.0,292.6 L135.0,292.5 L136.0,292.3 L136.9,292.2 L137.9,292.0 L138.9,291.9 L139.8,291.7 L140.8,291.5 L141.7,291.4 L142.7,291.2 L143.7,291.0 L144.6,290.8 L145.6,290.6 L146.6,290.4 L147.5,290.2 L148.5,290.0 L149.4,289.7 L150.4,289.5 L151.4,289.3 L152.3,289.0 L153.3,288.8 L154.3,288.5 L155.2,288.2 L156.2,287.9 L157.1,287.7 L158.1,287.4 L159.1,287.1 L160.0,286.7 L161.0,286.4 L162.0,286.1 L162.9,285.7 L163.9,285.4 L164.8,285.0 L165.8,284.7 L166.8,284.3 L167.7,283.9 L168.7,283.5 L169.7,283.1 L170.6,282.6 L171.6,282.2 L172.5,281.7 L173.5,281.3 L173.5,296.0 Z"/>
+<line class="fg-ref" x1="173.5" y1="73.8" x2="173.5" y2="296"/>
+<line class="fg-ref" x1="149.5" y1="143.2" x2="149.5" y2="296"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">-5</text>
+<line class="fg-axis" x1="113.8" y1="296" x2="113.8" y2="300"/>
+<text class="fg-tick" x="113.8" y="314" text-anchor="middle">-4</text>
+<line class="fg-axis" x1="169.6" y1="296" x2="169.6" y2="300"/>
+<text class="fg-tick" x="169.6" y="314" text-anchor="middle">-3</text>
+<line class="fg-axis" x1="225.4" y1="296" x2="225.4" y2="300"/>
+<text class="fg-tick" x="225.4" y="314" text-anchor="middle">-2</text>
+<line class="fg-axis" x1="281.2" y1="296" x2="281.2" y2="300"/>
+<text class="fg-tick" x="281.2" y="314" text-anchor="middle">-1</text>
+<line class="fg-axis" x1="337.0" y1="296" x2="337.0" y2="300"/>
+<text class="fg-tick" x="337.0" y="314" text-anchor="middle">0</text>
+<line class="fg-axis" x1="392.8" y1="296" x2="392.8" y2="300"/>
+<text class="fg-tick" x="392.8" y="314" text-anchor="middle">1</text>
+<line class="fg-axis" x1="448.6" y1="296" x2="448.6" y2="300"/>
+<text class="fg-tick" x="448.6" y="314" text-anchor="middle">2</text>
+<line class="fg-axis" x1="504.4" y1="296" x2="504.4" y2="300"/>
+<text class="fg-tick" x="504.4" y="314" text-anchor="middle">3</text>
+<line class="fg-axis" x1="560.2" y1="296" x2="560.2" y2="300"/>
+<text class="fg-tick" x="560.2" y="314" text-anchor="middle">4</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">5</text>
+<path class="fg-line fg-s1" d="M58.0,295.9 L60.3,295.9 L62.6,295.9 L65.0,295.9 L67.3,295.9 L69.6,295.8 L72.0,295.8 L74.3,295.8 L76.6,295.8 L78.9,295.7 L81.3,295.7 L83.6,295.7 L85.9,295.6 L88.2,295.6 L90.5,295.5 L92.9,295.5 L95.2,295.4 L97.5,295.3 L99.8,295.3 L102.2,295.2 L104.5,295.1 L106.8,295.0 L109.2,294.8 L111.5,294.7 L113.8,294.6 L116.1,294.4 L118.4,294.2 L120.8,294.1 L123.1,293.9 L125.4,293.6 L127.8,293.4 L130.1,293.1 L132.4,292.8 L134.7,292.5 L137.1,292.1 L139.4,291.8 L141.7,291.4 L144.0,290.9 L146.3,290.4 L148.7,289.9 L151.0,289.4 L153.3,288.8 L155.6,288.1 L158.0,287.4 L160.3,286.7 L162.6,285.9 L165.0,285.0 L167.3,284.1 L169.6,283.1 L171.9,282.0 L174.2,280.9 L176.6,279.7 L178.9,278.5 L181.2,277.1 L183.6,275.7 L185.9,274.2 L188.2,272.6 L190.5,270.9 L192.8,269.1 L195.2,267.3 L197.5,265.3 L199.8,263.2 L202.2,261.1 L204.5,258.8 L206.8,256.4 L209.1,253.9 L211.5,251.4 L213.8,248.7 L216.1,245.9 L218.4,243.0 L220.7,240.0 L223.1,236.8 L225.4,233.6 L227.7,230.3 L230.1,226.9 L232.4,223.3 L234.7,219.7 L237.0,216.0 L239.3,212.2 L241.7,208.3 L244.0,204.3 L246.3,200.3 L248.7,196.2 L251.0,192.0 L253.3,187.7 L255.6,183.5 L257.9,179.1 L260.3,174.8 L262.6,170.4 L264.9,166.0 L267.2,161.6 L269.6,157.2 L271.9,152.8 L274.2,148.4 L276.6,144.1 L278.9,139.8 L281.2,135.5 L283.5,131.4 L285.9,127.2 L288.2,123.2 L290.5,119.3 L292.8,115.5 L295.1,111.8 L297.5,108.3 L299.8,104.8 L302.1,101.6 L304.5,98.5 L306.8,95.5 L309.1,92.8 L311.4,90.2 L313.8,87.8 L316.1,85.6 L318.4,83.7 L320.7,81.9 L323.1,80.4 L325.4,79.1 L327.7,78.0 L330.0,77.2 L332.4,76.6 L334.7,76.2 L337.0,76.1 L339.3,76.2 L341.6,76.6 L344.0,77.2 L346.3,78.0 L348.6,79.1 L350.9,80.4 L353.3,81.9 L355.6,83.7 L357.9,85.6 L360.3,87.8 L362.6,90.2 L364.9,92.8 L367.2,95.5 L369.6,98.5 L371.9,101.6 L374.2,104.8 L376.5,108.3 L378.8,111.8 L381.2,115.5 L383.5,119.3 L385.8,123.2 L388.1,127.2 L390.5,131.4 L392.8,135.5 L395.1,139.8 L397.4,144.1 L399.8,148.4 L402.1,152.8 L404.4,157.2 L406.8,161.6 L409.1,166.0 L411.4,170.4 L413.7,174.8 L416.1,179.1 L418.4,183.5 L420.7,187.7 L423.0,192.0 L425.4,196.2 L427.7,200.3 L430.0,204.3 L432.3,208.3 L434.7,212.2 L437.0,216.0 L439.3,219.7 L441.6,223.3 L443.9,226.9 L446.3,230.3 L448.6,233.6 L450.9,236.8 L453.2,240.0 L455.6,243.0 L457.9,245.9 L460.2,248.7 L462.6,251.4 L464.9,253.9 L467.2,256.4 L469.5,258.8 L471.9,261.1 L474.2,263.2 L476.5,265.3 L478.8,267.3 L481.1,269.1 L483.5,270.9 L485.8,272.6 L488.1,274.2 L490.4,275.7 L492.8,277.1 L495.1,278.5 L497.4,279.7 L499.8,280.9 L502.1,282.0 L504.4,283.1 L506.7,284.1 L509.1,285.0 L511.4,285.9 L513.7,286.7 L516.0,287.4 L518.3,288.1 L520.7,288.8 L523.0,289.4 L525.3,289.9 L527.6,290.4 L530.0,290.9 L532.3,291.4 L534.6,291.8 L537.0,292.1 L539.3,292.5 L541.6,292.8 L543.9,293.1 L546.2,293.4 L548.6,293.6 L550.9,293.9 L553.2,294.1 L555.5,294.2 L557.9,294.4 L560.2,294.6 L562.5,294.7 L564.9,294.8 L567.2,295.0 L569.5,295.1 L571.8,295.2 L574.1,295.3 L576.5,295.3 L578.8,295.4 L581.1,295.5 L583.5,295.5 L585.8,295.6 L588.1,295.6 L590.4,295.7 L592.8,295.7 L595.1,295.7 L597.4,295.8 L599.7,295.8 L602.0,295.8 L604.4,295.8 L606.7,295.9 L609.0,295.9 L611.3,295.9 L613.7,295.9 L616.0,295.9" data-name="一天损益的概率密度" data-v="0.0001,0.0002,0.0002,0.0003,0.0003,0.0004,0.0005,0.0007,0.0009,0.0011,0.0013,0.0017,0.0021,0.0025,0.0031,0.0038,0.0046,0.0055,0.0067,0.0080,0.0096,0.0114,0.0135,0.0159,0.0186,0.0217,0.0253,0.0293,0.0337,0.0387,0.0442,0.0503,0.0570,0.0643,0.0722,0.0807,0.0898,0.0996,0.1099,0.1207,0.1320,0.1438,0.1559,0.1683,0.1809,0.1936,0.2062,0.2188,0.2311,0.2430,0.2544,0.2652,0.2753,0.2844,0.2926,0.2998,0.3057,0.3104,0.3139,0.3159,0.3166,0.3159,0.3139,0.3104,0.3057,0.2998,0.2926,0.2844,0.2753,0.2652,0.2544,0.2430,0.2311,0.2188,0.2062,0.1936,0.1809,0.1683,0.1559,0.1438,0.1320,0.1207,0.1099,0.0996,0.0898,0.0807,0.0722,0.0643,0.0570,0.0503,0.0442,0.0387,0.0337,0.0293,0.0253,0.0217,0.0186,0.0159,0.0135,0.0114,0.0096,0.0080,0.0067,0.0055,0.0046,0.0038,0.0031,0.0025,0.0021,0.0017,0.0013,0.0011,0.0009,0.0007,0.0005,0.0004,0.0003,0.0003,0.0002,0.0002,0.0001"/>
+<text class="fg-lab" x="179.5" y="87.7" text-anchor="start">99% VaR = 2.93</text>
+<text class="fg-lab" x="143.5" y="157.1" text-anchor="end">99% ES = 3.36</text>
+<text class="fg-lab" x="63.6" y="264.8" text-anchor="start">阴影：最坏的 1%</text>
+<text class="fg-lab" x="409.5" y="108.5" text-anchor="start">99% 的日子里，亏损不超过 VaR</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">一天的损益（百万元）</text>
+<text class="fg-tick" x="8" y="34">概率密度</text>
+</svg>
+<figcaption>图 1　上面算例中一天损益的分布（正态，标准差 1.26 百万元）。VaR 是把最坏的 1% 与其余 99% 分开的那个位置，ES 是阴影部分的平均亏损，所以 ES 一定在 VaR 的左边。</figcaption>
+</figure>
+<p>图 1 画出了两者的位置。VaR 只是一个分界点，它不关心阴影部分的形状：尾部再往左拖长一倍，只要分界点不动，VaR 就不变。ES 是阴影部分的平均值，尾部越长它越大。这就是 VaR“看不到尾部”而 ES 能看到的含义，下一节的第一个缺陷说的正是这件事。</p>
+<h3 id="6-var-的三个缺陷">6. VaR 的三个缺陷</h3>
+<p><strong>缺陷一：不看尾部里面的情况</strong>。两个组合的 99% VaR 都是 500 万元，一个在最坏的 1% 里平均亏 600 万元，另一个平均亏 5,000 万元，VaR 无法区分。</p>
+<p><strong>缺陷二：可以被操纵</strong>。正因为 VaR 不看尾部，交易员可以构造“VaR 很低、尾部很肥”的头寸，典型做法是卖出深度虚值期权：99% 的日子里赚到权利金，VaR 看起来很小，剩下 1% 的日子里损失巨大。如果限额和奖金按 VaR 考核，这种头寸会受到鼓励。</p>
+<p><strong>缺陷三：不满足次可加性</strong>。见下一节。</p>
+<p>VaR 的优点也要记住：概念直观，容易向管理层和监管者解释；只需要估计一个分位数，对极端尾部数据的依赖比 ES 小；容易做事后检验（backtesting），只要数超过 VaR 的天数是否与置信水平相符。ES 是尾部的平均值，估计它需要更多的尾部数据，事后检验也更困难。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>VaR</th>
+<th>ES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>是否反映尾部损失的大小</td>
+<td>否</td>
+<td>是</td>
+</tr>
+<tr>
+<td>是否一致性风险度量</td>
+<td>否</td>
+<td>是</td>
+</tr>
+<tr>
+<td>估计的稳定性</td>
+<td>较好</td>
+<td>依赖稀少的尾部数据，较差</td>
+</tr>
+<tr>
+<td>事后检验</td>
+<td>简单</td>
+<td>困难</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-完整算例var-不满足次可加性">7. 完整算例：VaR 不满足次可加性</h3>
+<p>有两笔相互独立的贷款 A 和 B，金额各 100 万元。每笔贷款在一年内违约的概率是 3%，违约则损失全部 100 万元，不违约则损失为 0。取 95% 的置信水平，持有期 1 年。</p>
+<p><strong>单笔贷款</strong>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>损失</th>
+<th>概率</th>
+<th>累计概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>97%</td>
+<td>97%</td>
+</tr>
+<tr>
+<td>100</td>
+<td>3%</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+<p>累计概率在损失为 0 时已经是 97%，超过 95%。所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mrow><mn>95</mn><mi>%</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mtext mathvariant="normal">VaR</mtext><mrow><mn>95</mn><mi>%</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\text{VaR}_{95\%}(A) = \text{VaR}_{95\%}(B) = 0</annotation></semantics></math>。</p>
+<p><strong>两笔贷款合在一起</strong>（独立，概率相乘）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>损失</th>
+<th>情形</th>
+<th>概率</th>
+<th>累计概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>都不违约</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.97</mn><mn>2</mn></msup><mo>=</mo><mn>94.09</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.97^2 = 94.09\%</annotation></semantics></math></td>
+<td>94.09%</td>
+</tr>
+<tr>
+<td>100</td>
+<td>恰有一笔违约</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>0.03</mn><mo>×</mo><mn>0.97</mn><mo>=</mo><mn>5.82</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2 \times 0.03 \times 0.97 = 5.82\%</annotation></semantics></math></td>
+<td>99.91%</td>
+</tr>
+<tr>
+<td>200</td>
+<td>都违约</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.03</mn><mn>2</mn></msup><mo>=</mo><mn>0.09</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.03^2 = 0.09\%</annotation></semantics></math></td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+<p>损失为 0 的累计概率只有 94.09%，不到 95%；到损失 100 时为 99.91%。所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mrow><mn>95</mn><mi>%</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">\text{VaR}_{95\%}(A + B) = 100</annotation></semantics></math> 万元。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">VaR</mtext><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>100</mn><mo>&gt;</mo><mtext mathvariant="normal">VaR</mtext><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mtext mathvariant="normal">VaR</mtext><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn><mo>+</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\text{VaR}(A + B) = 100 &gt; \text{VaR}(A) + \text{VaR}(B) = 0 + 0</annotation></semantics></math></p>
+<p>按 VaR 衡量，把两笔独立的贷款放在一起，风险反而比分开时大。这与常识相反：分散化应该降低风险。如果一家银行按 VaR 给各部门分配资本，把组合拆成一个个单笔贷款的小账户，每个账户的 VaR 都是零，全行的资本要求就“消失”了。</p>
+<p><strong>同一个例子用 ES 来算</strong>：</p>
+<p>单笔贷款最坏的 5% 由 3% 的“损失 100”和 2% 的“损失 0”组成：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">ES</mtext><mrow><mn>95</mn><mi>%</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mn>3</mn><mi>%</mi><mo>×</mo><mn>100</mn><mo>+</mo><mn>2</mn><mi>%</mi><mo>×</mo><mn>0</mn></mrow><mrow><mn>5</mn><mi>%</mi></mrow></mfrac><mo>=</mo><mn>60</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{ES}_{95\%}(A) = \frac{3\% \times 100 + 2\% \times 0}{5\%} = 60 \text{ 万元}</annotation></semantics></math></p>
+<p>组合最坏的 5% 由 0.09% 的“损失 200”和 4.91% 的“损失 100”组成：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">ES</mtext><mrow><mn>95</mn><mi>%</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mn>0.09</mn><mi>%</mi><mo>×</mo><mn>200</mn><mo>+</mo><mn>4.91</mn><mi>%</mi><mo>×</mo><mn>100</mn></mrow><mrow><mn>5</mn><mi>%</mi></mrow></mfrac><mo>=</mo><mfrac><mn>5.09</mn><mn>0.05</mn></mfrac><mo>=</mo><mn>101.8</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{ES}_{95\%}(A + B) = \frac{0.09\% \times 200 + 4.91\% \times 100}{5\%} = \frac{5.09}{0.05} = 101.8 \text{ 万元}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101.8</mn><mo>&lt;</mo><mn>60</mn><mo>+</mo><mn>60</mn><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">101.8 &lt; 60 + 60 = 120</annotation></semantics></math></p>
+<p>ES 满足次可加性，并且正确地显示出分散化的好处。</p>
+<p><strong>问题的根源</strong>：单笔贷款的违约概率 3% 藏在了 95% 置信水平的“盲区”（最坏的 5%）里面，VaR 看不到它。两笔合并后，至少一笔违约的概率升到 5.91%，越过了 5% 的门槛，VaR 才突然看到损失。ES 始终在看盲区里面，所以不会有这种跳变。</p>
+<h3 id="8-四条公理逐条理解">8. 四条公理逐条理解</h3>
+<p>把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\rho(X)</annotation></semantics></math> 理解成“为了让持有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 变得可以接受，需要追加多少现金”，四条公理就都很自然。</p>
+<ul>
+<li><strong>单调性</strong>：如果在任何情形下 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 的结果都不比 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> 差，那么 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> 需要的兜底资金不应更多。标准差不满足：一个稳赚 1 万元到 100 万元之间某个数的头寸，标准差大于一个稳亏 1 万元的头寸，但前者显然更好。</li>
+<li><strong>平移不变性</strong>：往组合里加 100 万元现金，需要的兜底资金正好少 100 万元。标准差不满足：加入现金不改变标准差。</li>
+<li><strong>正齐次性</strong>：头寸翻倍，风险翻倍。这一条假设流动性不是问题；头寸大到难以平仓时，风险的增长会比头寸更快，这是这条公理受到质疑的地方。</li>
+<li><strong>次可加性</strong>：合并两个组合，需要的兜底资金不超过分别兜底之和。它保证了分散化不受罚，也保证了把各部门的风险度量值相加，得到的是全行风险的保守上界。</li>
+</ul>
+<h3 id="9-谱风险度量的直观理解">9. 谱风险度量的直观理解</h3>
+<p>谱风险度量把“风险厌恶”显式地写了出来：先把所有可能的结果按损失从小到大排队，再决定对每个位置的结果有多在意。</p>
+<p><strong>离散的例子</strong>。某组合有 10 个等可能的情景，损失从小到大为（负数表示盈利，单位万元）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>8</mn><mo>,</mo><mspace width="0.222em"></mspace><mo>−</mo><mn>5</mn><mo>,</mo><mspace width="0.222em"></mspace><mo>−</mo><mn>3</mn><mo>,</mo><mspace width="0.222em"></mspace><mo>−</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>2</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>7</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>12</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>20</mn></mrow><annotation encoding="application/x-tex">-8,\ -5,\ -3,\ -1,\ 0,\ 2,\ 4,\ 7,\ 12,\ 20</annotation></semantics></math></p>
+<ul>
+<li><strong>80% ES</strong>：只看最坏的 20%（两个情景），各给 0.5 的权重：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>12</mn><mo>+</mo><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">(12 + 20)/2 = 16</annotation></semantics></math> 万元。</li>
+<li><strong>一个权重递增的谱风险度量</strong>：对最坏的四个情景依次给权重 0.1、0.2、0.3、0.4，其余为零：</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.1</mn><mo>×</mo><mn>4</mn><mo>+</mo><mn>0.2</mn><mo>×</mo><mn>7</mn><mo>+</mo><mn>0.3</mn><mo>×</mo><mn>12</mn><mo>+</mo><mn>0.4</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>13.4</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">0.1 \times 4 + 0.2 \times 7 + 0.3 \times 12 + 0.4 \times 20 = 13.4 \text{ 万元}</annotation></semantics></math></p>
+<p>这两种权重都满足“越坏的结果权重不越小”，所以都是一致性风险度量。</p>
+<p>VaR 相当于只给某一个位置的结果 100% 的权重，比它更坏的结果权重反而是零。这等于说“我很在意排在第 95 百分位的损失，但对更大的损失毫不在意”，这种态度不合理，也正是 VaR 不满足次可加性的原因。</p>
+<p>ES 给尾部所有结果相同的权重，相当于在尾部里是风险中性的。更厌恶风险的管理者可以选择在尾部里权重继续上升的函数，比如指数形式的权重，对最极端的损失给予最高的权重。</p>
+<h3 id="10-与其他章节的联系">10. 与其他章节的联系</h3>
+<ul>
+<li><strong>数量分析</strong>：分位数、正态分布、偏度和峰度在数量分析的分布和样本矩两章讲过；本章是这些工具的直接应用。</li>
+<li><strong>VRM 2</strong>：本章假设损失分布已知，下一章讲怎样从头寸和市场数据把这个分布算出来（历史模拟法、delta-normal 法、蒙特卡洛法）。</li>
+<li><strong>VRM 3</strong>：正态 VaR 公式里的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> 不是常数，要用 EWMA 或 GARCH 逐日更新；厚尾的来源也在那里讨论。</li>
+<li><strong>信用风险和操作风险</strong>：这两类风险的损失分布高度偏斜，持有期通常为 1 年，置信水平取 99.9%，正是 VaR 的次可加性最容易出问题的地方。</li>
+<li><strong>监管实务</strong>：巴塞尔协议对市场风险先后使用过 10 天 99% VaR、压力 VaR，后来改用 97.5% ES；经济资本通常定义为高置信水平下的损失分位数减去预期损失。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　日 VaR 与 ES</strong></p>
+<p>某股票组合价值 2,000 万元，日收益率服从正态分布，均值为 0，标准差为 1.5%。求 1 天 95% 的 VaR 和 ES（单尾）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mrow><mn>95</mn><mi>%</mi></mrow></msub><mo>=</mo><mn>1.645</mn><mo>×</mo><mn>1.5</mn><mi>%</mi><mo>×</mo><mn>2</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>49.35</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{VaR}_{95\%} = 1.645 \times 1.5\% \times 2{,}000 = 49.35 \text{ 万元}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">ES</mtext><mrow><mn>95</mn><mi>%</mi></mrow></msub><mo>=</mo><mn>2.063</mn><mo>×</mo><mn>1.5</mn><mi>%</mi><mo>×</mo><mn>2</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>61.89</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{ES}_{95\%} = 2.063 \times 1.5\% \times 2{,}000 = 61.89 \text{ 万元}</annotation></semantics></math></p>
+<p>解读：有 95% 的把握，明天的损失不超过 49.35 万元；在损失超过这个数的那 5% 的日子里，平均损失 61.89 万元。</p>
+<p><strong>例 2　离散分布的 VaR 和 ES</strong></p>
+<p>某信用头寸一年后的损失分布为：损失 0 的概率 94%，损失 20 万元的概率 4%，损失 50 万元的概率 2%。求 95% 的 VaR 和 ES。</p>
+<p>累计概率：损失 0 为 94%，不到 95%；损失 20 为 98%，超过 95%。所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">VaR</mtext><mrow><mn>95</mn><mi>%</mi></mrow></msub><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">\text{VaR}_{95\%} = 20</annotation></semantics></math> 万元。</p>
+<p>最坏的 5% 由 2% 的“损失 50”和 3% 的“损失 20”组成：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">ES</mtext><mrow><mn>95</mn><mi>%</mi></mrow></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mi>%</mi><mo>×</mo><mn>50</mn><mo>+</mo><mn>3</mn><mi>%</mi><mo>×</mo><mn>20</mn></mrow><mrow><mn>5</mn><mi>%</mi></mrow></mfrac><mo>=</mo><mfrac><mn>1.6</mn><mn>0.05</mn></mfrac><mo>=</mo><mn>32</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 万元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{ES}_{95\%} = \frac{2\% \times 50 + 3\% \times 20}{5\%} = \frac{1.6}{0.05} = 32 \text{ 万元}</annotation></semantics></math></p>
+<p>注意分子里“损失 20”只取 3%，不是全部的 4%：尾部的总概率必须正好是 5%。</p>
+<p><strong>例 3　判断次可加性</strong></p>
+<p>两个相互独立的头寸，各有 4% 的概率损失 500 万元，否则损失为 0。置信水平 95%。</p>
+<p>单个头寸：损失为 0 的概率 96%，超过 95%，VaR 为 0。</p>
+<p>合并后：都不亏的概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.96</mn><mn>2</mn></msup><mo>=</mo><mn>92.16</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.96^2 = 92.16\%</annotation></semantics></math>，不到 95%；至多一个亏损的概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>0.04</mn><mn>2</mn></msup><mo>=</mo><mn>99.84</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - 0.04^2 = 99.84\%</annotation></semantics></math>。VaR 为 500 万元。</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mo>&gt;</mo><mn>0</mn><mo>+</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">500 &gt; 0 + 0</annotation></semantics></math>，VaR 违反次可加性。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>VaR 不是最大损失。“损失不会超过 VaR”是错的，正确的说法要带上置信水平。</li>
+<li>置信水平用单尾的分位数：95% 对应 1.645，99% 对应 2.326。1.96 是 97.5% 单尾（95% 双尾），不要拿它算 95% VaR。</li>
+<li>题目给了均值且持有期较长时，默认用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mi>σ</mi><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo><mi>V</mi></mrow><annotation encoding="application/x-tex">(z\sigma - \mu)V</annotation></semantics></math>；均值是<strong>减去</strong>的，正的期望收益使 VaR 变小。</li>
+<li>离散分布求 ES 时，尾部的概率必须正好凑成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">1 - \alpha</annotation></semantics></math>。VaR 所在的那一档通常只有一部分概率落在尾部里。</li>
+<li>次可加性的不等号方向是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>+</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\rho(X + Y) \le \rho(X) + \rho(Y)</annotation></semantics></math>。VaR“不满足”是指在某些分布下会违反，不是在所有分布下都违反；正态分布下 VaR 是次可加的。</li>
+<li>平移不变性说的是加入现金后风险<strong>减少</strong>同样的金额，不是风险不变。“风险不变”是标准差的性质，正因为如此标准差不满足这条公理。</li>
+<li>谱风险度量成为一致性度量的条件是权重随损失的严重程度<strong>单调不减</strong>。ES 的权重在尾部是常数，满足条件；VaR 的权重集中在一个点上，不满足。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某组合价值 5,000 万元，日收益率服从正态分布，均值为 0，标准差为 1.2%。1 天 99% VaR（单尾）最接近：</p>
+<ul>
+<li>A. 60.0 万元</li>
+<li>B. 98.7 万元</li>
+<li>C. 139.6 万元</li>
+<li>D. 441.3 万元</li>
+</ul>
+<p><strong>2.</strong> 某头寸一年后的损失分布为：损失 0 的概率 93%，损失 30 万元的概率 5%，损失 80 万元的概率 2%。95% 置信水平下的预期亏损（ES）最接近：</p>
+<ul>
+<li>A. 3.1 万元</li>
+<li>B. 30 万元</li>
+<li>C. 44.3 万元</li>
+<li>D. 50 万元</li>
+</ul>
+<p><strong>3.</strong> 两笔相互独立的贷款，每笔在一年内有 2% 的概率损失 1,000 万元，否则损失为 0。在 97% 的置信水平下，以下哪项正确？</p>
+<ul>
+<li>A. 单笔贷款的 VaR 为 0，两笔合并后的 VaR 为 1,000 万元，VaR 违反次可加性</li>
+<li>B. 单笔贷款的 VaR 为 1,000 万元，两笔合并后的 VaR 为 2,000 万元，VaR 满足次可加性</li>
+<li>C. 单笔贷款的 VaR 为 20 万元，两笔合并后的 VaR 为 40 万元，VaR 满足次可加性</li>
+<li>D. 单笔贷款的 VaR 为 0，两笔合并后的 VaR 也为 0，无法判断</li>
+</ul>
+<p><strong>4.</strong> 关于一致性风险度量，以下哪项正确？</p>
+<ul>
+<li>A. VaR 在任何分布下都满足全部四条公理</li>
+<li>B. ES 满足全部四条公理，是一致性风险度量</li>
+<li>C. 标准差满足平移不变性，因为加入现金不改变标准差</li>
+<li>D. 次可加性要求合并后组合的风险不小于各部分风险之和</li>
+</ul>
+<p><strong>5.</strong> 某组合价值 1,000 万元，日收益率服从正态分布，均值为 0，标准差为 2%。1 天 95% 的预期亏损（ES）最接近：</p>
+<ul>
+<li>A. 32.9 万元</li>
+<li>B. 41.3 万元</li>
+<li>C. 46.5 万元</li>
+<li>D. 53.3 万元</li>
+</ul>
+<p><strong>6.</strong> 关于谱风险度量，以下哪项正确？</p>
+<ul>
+<li>A. VaR 是谱风险度量的特例，并且因此是一致性风险度量</li>
+<li>B. 只要权重非负且总和为 1，谱风险度量就是一致性风险度量</li>
+<li>C. ES 对尾部内越大的损失赋予越高的权重</li>
+<li>D. 权重函数随损失分位数单调不减时，谱风险度量是一致性风险度量</li>
+</ul>
+<p><strong>7.</strong> 以下哪种情况下，仅用均值和标准差描述组合的风险最容易产生误导？</p>
+<ul>
+<li>A. 组合由多只大盘股构成，日收益率近似正态分布</li>
+<li>B. 组合是久期很短的国债组合</li>
+<li>C. 组合持续卖出深度虚值期权收取权利金</li>
+<li>D. 组合按固定比例持有股票指数基金和现金</li>
+</ul>
+<p><strong>8.</strong> 某头寸的损失分布为：损失 0 的概率 90%，损失 10 万元的概率 6.5%，损失 40 万元的概率 3%，损失 100 万元的概率 0.5%。99% 置信水平下的 VaR 是：</p>
+<ul>
+<li>A. 10 万元</li>
+<li>B. 40 万元</li>
+<li>C. 70 万元</li>
+<li>D. 100 万元</li>
+</ul>
+<p><strong>9.</strong> 某组合按某个一致性风险度量计算的风险值为 800 万元。现在向组合中加入 200 万元无风险的现金。根据平移不变性，新的风险值是：</p>
+<ul>
+<li>A. 600 万元</li>
+<li>B. 640 万元</li>
+<li>C. 800 万元</li>
+<li>D. 1,000 万元</li>
+</ul>
+<p><strong>10.</strong> 某银行交易账户的 1 天 99% VaR 为 500 万元。以下哪项解读正确？</p>
+<ul>
+<li>A. 明天的最大可能损失是 500 万元</li>
+<li>B. 明天有 99% 的概率损失 500 万元</li>
+<li>C. 明天的损失如果超过 500 万元，平均会损失 500 万元</li>
+<li>D. 平均每 100 个交易日，大约有 1 天的损失超过 500 万元</li>
+</ul>
+<p><strong>11.</strong> 某组合价值 2 亿元，年收益率服从正态分布，均值 10%，标准差 25%。以期初价值为基准（即考虑期望收益），1 年期 95% VaR（单尾）最接近：</p>
+<ul>
+<li>A. 6,225 万元</li>
+<li>B. 8,225 万元</li>
+<li>C. 9,630 万元</li>
+<li>D. 10,225 万元</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.326</mn><mo>×</mo><mn>1.2</mn><mi>%</mi><mo>×</mo><mn>5</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>139.6</mn></mrow><annotation encoding="application/x-tex">2.326 \times 1.2\% \times 5{,}000 = 139.6</annotation></semantics></math> 万元。B 用了 95% 的分位数 1.645；A 只算了一个标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2</mn><mi>%</mi><mo>×</mo><mn>5</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">1.2\% \times 5{,}000</annotation></semantics></math>；D 把 1 天 VaR 乘了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>10</mn></msqrt><annotation encoding="application/x-tex">\sqrt{10}</annotation></semantics></math>，那是 10 天的 VaR。</p>
+<p><strong>2. D。</strong> 95% VaR 为 30 万元（损失 0 的累计概率 93% 不到 95%）。最坏的 5% 由 2% 的“损失 80”和 3% 的“损失 30”组成：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.02</mn><mo>×</mo><mn>80</mn><mo>+</mo><mn>0.03</mn><mo>×</mo><mn>30</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.05</mn><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">(0.02 \times 80 + 0.03 \times 30)/0.05 = 50</annotation></semantics></math> 万元。B 是 VaR；C 把“损失 30”的全部 5% 都算进了尾部，得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>×</mo><mn>30</mn><mo>+</mo><mn>0.02</mn><mo>×</mo><mn>80</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.07</mn><mo>=</mo><mn>44.3</mn></mrow><annotation encoding="application/x-tex">(0.05 \times 30 + 0.02 \times 80)/0.07 = 44.3</annotation></semantics></math>，这时尾部的概率是 7% 而不是 5%；A 是整个分布的期望损失。</p>
+<p><strong>3. A。</strong> 单笔贷款损失为 0 的概率是 98%，超过 97%，VaR 为 0。合并后都不违约的概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.98</mn><mn>2</mn></msup><mo>=</mo><mn>96.04</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.98^2 = 96.04\%</annotation></semantics></math>，不到 97%，VaR 为 1,000 万元。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>000</mn><mo>&gt;</mo><mn>0</mn><mo>+</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1{,}000 &gt; 0 + 0</annotation></semantics></math>，违反次可加性。C 把期望损失当成了 VaR；D 忘了合并后不违约的概率会降到 97% 以下。</p>
+<p><strong>4. B。</strong> ES 满足单调性、平移不变性、正齐次性和次可加性。A 错：VaR 在非正态分布下可能违反次可加性。C 错：平移不变性要求加入现金 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> 后风险减少 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>，标准差不变恰恰说明它不满足。D 把不等号的方向说反了。</p>
+<p><strong>5. B。</strong> 95% ES 的乘数是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo stretchy="false" form="prefix">(</mo><mn>1.645</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.05</mn><mo>=</mo><mn>2.063</mn></mrow><annotation encoding="application/x-tex">\phi(1.645)/0.05 = 2.063</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.063</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>×</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>41.3</mn></mrow><annotation encoding="application/x-tex">2.063 \times 2\% \times 1{,}000 = 41.3</annotation></semantics></math> 万元。A 是 95% VaR（乘数 1.645）；C 是 99% VaR（乘数 2.326）；D 是 99% ES（乘数 2.665）。</p>
+<p><strong>6. D。</strong> 这是谱风险度量成为一致性度量的充要条件。A 错：VaR 的权重集中在一个分位数上，之后又降为零，不满足单调不减，所以不是一致性度量。B 漏掉了单调不减的条件。C 错：ES 对尾部内所有分位数的权重相同，都是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">1/(1 - \alpha)</annotation></semantics></math>。</p>
+<p><strong>7. C。</strong> 卖出深度虚值期权的收益分布严重左偏、厚尾：多数时候小赚，偶尔巨亏。标准差反映不出这种不对称。A、B、D 的收益分布都比较接近对称，均值和标准差大体够用。</p>
+<p><strong>8. B。</strong> 按损失从小到大累加概率：损失 0 为 90%，损失 10 为 96.5%，损失 40 为 99.5%。累计概率首次达到 99% 是在损失 40 万元处。A 是 95% VaR；C 是 99% ES，即 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.005</mn><mo>×</mo><mn>100</mn><mo>+</mo><mn>0.005</mn><mo>×</mo><mn>40</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>0.01</mn><mo>=</mo><mn>70</mn></mrow><annotation encoding="application/x-tex">(0.005 \times 100 + 0.005 \times 40)/0.01 = 70</annotation></semantics></math>；D 是最大损失。</p>
+<p><strong>9. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>+</mo><mi>c</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>c</mi><mo>=</mo><mn>800</mn><mo>−</mo><mn>200</mn><mo>=</mo><mn>600</mn></mrow><annotation encoding="application/x-tex">\rho(X + c) = \rho(X) - c = 800 - 200 = 600</annotation></semantics></math> 万元。现金可以直接用来吸收损失，所以风险值等额下降。C 是“加入现金风险不变”的误解；D 把符号弄反了。</p>
+<p><strong>10. D。</strong> 99% VaR 的含义是损失超过它的概率为 1%，即平均 100 天里有 1 天。A 错：VaR 不是最大损失，那 1% 的日子里损失可以远大于 500 万元。C 描述的是 ES 的概念，而且 ES 一定不小于 VaR，不会正好等于 VaR。</p>
+<p><strong>11. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1.645</mn><mo>×</mo><mn>25</mn><mi>%</mi><mo>−</mo><mn>10</mn><mi>%</mi><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>20</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>31.125</mn><mi>%</mi><mo>×</mo><mn>20</mn><mo>,</mo><mn>000</mn><mo>=</mo><mn>6</mn><mo>,</mo><mn>225</mn></mrow><annotation encoding="application/x-tex">(1.645 \times 25\% - 10\%) \times 20{,}000 = 31.125\% \times 20{,}000 = 6{,}225</annotation></semantics></math> 万元。B 没有减去均值，是以均值为基准的 VaR；D 把均值加了上去；C 用了 99% 的分位数。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp20.html">上一章：FMP 20　互换</a><a class="next" href="vrm02.html">下一章：VRM 2　VaR的计算与应用</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

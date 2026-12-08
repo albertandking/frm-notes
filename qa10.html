@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 10　平稳时间序列（Stationary Time Series）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa10.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html" class="current" aria-current="page">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-10-平稳时间序列stationary-time-series">QA 10　平稳时间序列（Stationary Time Series）</h1>
+<p>建议用时：4 小时（读讲义 140 分钟，做题 100 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>协方差平稳的三个条件。</li>
+<li>白噪声的定义。</li>
+<li>AR、MA、ARMA 模型的形式和性质。</li>
+<li>用自相关函数（ACF）和偏自相关函数（PACF）识别模型。</li>
+<li>用 Box-Pierce 和 Ljung-Box 统计量检验自相关。</li>
+<li>用 AIC 和 BIC 选择模型，用 AR 模型做预测。</li>
+</ol>
+<p>考试重点是 AR(1) 的长期均值和预测、MA(1) 的自相关系数、ACF 和 PACF 的形状判断。这一章概念密集，是数量分析里比较难的一章。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：时间序列里今天的值和昨天的值有关。这一章讲怎样描述这种前后相关，并用它来预测。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>什么样的序列才能拿来建模</td>
+<td>协方差平稳（第 1 节）</td>
+</tr>
+<tr>
+<td>完全没有规律的序列是什么样</td>
+<td>白噪声（第 2 节）</td>
+</tr>
+<tr>
+<td>用什么模型描述前后相关</td>
+<td>AR（第 3 节）、MA（第 4 节）、ARMA（第 5 节）</td>
+</tr>
+<tr>
+<td>拿到数据后选哪个模型</td>
+<td>看 ACF 和 PACF 的形状（第 6 节），比较 AIC 和 BIC（第 8 节）</td>
+</tr>
+<tr>
+<td>数据里到底有没有自相关</td>
+<td>Q 统计量（第 7 节）</td>
+</tr>
+<tr>
+<td>怎样预测</td>
+<td>第 9 节</td>
+</tr>
+</tbody>
+</table></div>
+<p>第 10 节补充季节性。</p>
+<h3 id="1-协方差平稳covariance-stationarity">1. 协方差平稳（covariance stationarity）</h3>
+<p><strong>它在回答什么</strong>：过去的规律能不能用到未来。股价十年前和现在的水平相差很远，没有一个固定的均值，是不平稳的；日收益率常年围绕 0 附近波动，大致平稳。为什么建模非要平稳，见“深入理解”第 2 节。</p>
+<p>时间序列满足以下三条即为协方差平稳：</p>
+<ol type="1">
+<li>均值为常数，不随时间变化。</li>
+<li>方差为常数且有限。</li>
+<li>自协方差只取决于间隔 h，与所处的时点无关：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>t</mi></msub><mo>,</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>h</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>γ</mi><mi>h</mi></msub></mrow><annotation encoding="application/x-tex">\mathrm{Cov}(Y_t, Y_{t-h}) = \gamma_h</annotation></semantics></math>。</li>
+</ol>
+<p>平稳是建模的前提：只有序列的统计特征稳定，用历史数据估计的模型才能用于预测。</p>
+<p><strong>自相关函数</strong>（autocorrelation function，ACF）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mi>h</mi></msub><mo>=</mo><mfrac><msub><mi>γ</mi><mi>h</mi></msub><msub><mi>γ</mi><mn>0</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">\rho_h = \frac{\gamma_h}{\gamma_0}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>γ</mi><mi>h</mi></msub><annotation encoding="application/x-tex">\gamma_h</annotation></semantics></math> 是相隔 h 期的两个值的协方差，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>γ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\gamma_0</annotation></semantics></math> 是间隔为 0 的协方差，也就是方差。相除之后得到相隔 h 期的相关系数，取值在 −1 和 1 之间。例如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>0</mn></msub><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\gamma_0 = 4</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\gamma_1 = 2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\gamma_2 = 1</annotation></semantics></math>，则 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\rho_1 = 0.5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>2</mn></msub><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">\rho_2 = 0.25</annotation></semantics></math>：今天高于均值，明天多半也高于均值，后天的关联弱一些。</p>
+<p><strong>偏自相关函数</strong>（partial autocorrelation function，PACF）：剔除中间各期的影响后，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_t</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>h</mi></mrow></msub><annotation encoding="application/x-tex">Y_{t-h}</annotation></semantics></math> 之间的相关性。</p>
+<p>ACF 问的是“隔 h 期还有没有关联”，PACF 问的是“扣掉中间各期的传递之后，还有没有直接的关联”。带数字的解释见“深入理解”第 6 节。</p>
+<h3 id="2-白噪声white-noise">2. 白噪声（white noise）</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\varepsilon_t</annotation></semantics></math> 满足：均值为 0，方差为常数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>，任意两期之间不相关。</p>
+<p><strong>它在回答什么</strong>：白噪声是纯粹的噪声，知道它过去的全部取值，对猜下一期也没有帮助。后面各个模型里的冲击 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\varepsilon_t</annotation></semantics></math> 就是白噪声。</p>
+<ul>
+<li>白噪声不可预测，ACF 和 PACF 在所有非零间隔上都为 0。</li>
+<li>独立白噪声：各期相互独立，条件比“不相关”更强。</li>
+<li>高斯白噪声：各期独立且服从正态分布。</li>
+<li>一个好的模型，残差应当是白噪声；残差里还有自相关，说明还有信息没被模型利用。</li>
+</ul>
+<h3 id="3-自回归模型-ar">3. 自回归模型 AR</h3>
+<p><strong>AR(1)</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>δ</mi><mo>+</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta + \phi\,Y_{t-1} + \varepsilon_t</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：今天的值等于一个常数，加上昨天的值的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 倍，再加一个新的冲击。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 是序列的记忆：昨天对均值的偏离，有多大比例带到今天。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>性质</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>平稳条件</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>ϕ</mi><mo stretchy="false" form="postfix">|</mo><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lvert \phi \rvert &lt; 1</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>长期均值</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>δ</mi><mrow><mn>1</mn><mo>−</mo><mi>ϕ</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\mu = \dfrac{\delta}{1 - \phi}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>方差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>0</mn></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mrow><mn>1</mn><mo>−</mo><msup><mi>ϕ</mi><mn>2</mn></msup></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\gamma_0 = \dfrac{\sigma^2}{1 - \phi^2}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>ACF</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mi>h</mi></msub><mo>=</mo><msup><mi>ϕ</mi><mi>h</mi></msup></mrow><annotation encoding="application/x-tex">\rho_h = \phi^h</annotation></semantics></math>，逐渐衰减</td>
+</tr>
+<tr>
+<td>PACF</td>
+<td>1 阶之后截尾（为 0）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>小例子</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\delta = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">\phi = 0.8</annotation></semantics></math>，长期均值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.8</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">1/(1 - 0.8) = 5</annotation></semantics></math>，不是 1。验证一下：Y 等于 5 时，下一期的期望是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>0.8</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">1 + 0.8 \times 5 = 5</annotation></semantics></math>，停在原地；Y 等于 10 时，下一期的期望是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>0.8</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">1 + 0.8 \times 10 = 9</annotation></semantics></math>，向 5 靠拢。各项性质的推导见“深入理解”第 3 节，回到均值要多久见第 4 节，计算见例 1。</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 越接近 1，序列的持续性越强，回到均值越慢。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\phi &lt; 0</annotation></semantics></math> 时 ACF 正负交替地衰减。</li>
+<li>AR(p) 包含 p 个滞后项，ACF 逐渐衰减，PACF 在 p 阶之后截尾。</li>
+<li><strong>滞后算子</strong>（lag operator）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> 是一种简写：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">L Y_t = Y_{t-1}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>L</mi><mi>p</mi></msup><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>p</mi></mrow></msub></mrow><annotation encoding="application/x-tex">L^p Y_t = Y_{t-p}</annotation></semantics></math>。AR(p) 可以写成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>ϕ</mi><mn>1</mn></msub><mi>L</mi><mo>−</mo><mi>…</mi><mo>−</mo><msub><mi>ϕ</mi><mi>p</mi></msub><msup><mi>L</mi><mi>p</mi></msup><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>δ</mi><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">(1 - \phi_1 L - \dots - \phi_p L^p)\,Y_t = \delta + \varepsilon_t</annotation></semantics></math>。</li>
+</ul>
+<h3 id="4-移动平均模型-ma">4. 移动平均模型 MA</h3>
+<p><strong>MA(1)</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>μ</mi><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub><mo>+</mo><mi>θ</mi><mspace width="0.167em"></mspace><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">Y_t = \mu + \varepsilon_t + \theta\,\varepsilon_{t-1}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：今天的值等于均值，加上今天的冲击，再加上昨天冲击的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> 倍。像一条消息，当天影响价格，第二天还有余波，第三天就完全消化了。它与 AR 的区别见“深入理解”第 6 节。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>性质</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>平稳条件</td>
+<td>总是平稳</td>
+</tr>
+<tr>
+<td>均值</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>方差</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>0</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>θ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\gamma_0 = (1 + \theta^2)\,\sigma^2</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>ACF</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>θ</mi><mrow><mn>1</mn><mo>+</mo><msup><mi>θ</mi><mn>2</mn></msup></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\rho_1 = \dfrac{\theta}{1 + \theta^2}</annotation></semantics></math>，1 阶之后截尾</td>
+</tr>
+<tr>
+<td>PACF</td>
+<td>逐渐衰减</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>小例子</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\theta = 0.5</annotation></semantics></math>。方差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.25</mn><mo stretchy="false" form="postfix">)</mo><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>1.25</mn><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(1 + 0.25)\sigma^2 = 1.25\sigma^2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><mn>0.5</mn><mi>/</mi><mn>1.25</mn><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">\rho_1 = 0.5/1.25 = 0.4</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho_2 = 0</annotation></semantics></math>。相邻两期共用一个冲击，所以相关；隔两期没有共用的冲击，所以不相关。推导见“深入理解”第 5 节，计算见例 2。</p>
+<ul>
+<li>MA 模型的“记忆”很短：MA(1) 中冲击只影响当期和下一期。</li>
+<li>MA(q) 的 ACF 在 q 阶之后截尾。</li>
+</ul>
+<h3 id="5-arma-模型">5. ARMA 模型</h3>
+<p><strong>ARMA(1,1)</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>δ</mi><mo>+</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub><mo>+</mo><mi>θ</mi><mspace width="0.167em"></mspace><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta + \phi\,Y_{t-1} + \varepsilon_t + \theta\,\varepsilon_{t-1}</annotation></semantics></math></p>
+<p><strong>怎么读这个公式</strong>：把前两个模型拼在一起，既有昨天的值，又有昨天的冲击。</p>
+<ul>
+<li>平稳性只取决于 AR 部分：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>ϕ</mi><mo stretchy="false" form="postfix">|</mo><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lvert \phi \rvert &lt; 1</annotation></semantics></math>。</li>
+<li>长期均值仍为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ϕ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\delta / (1 - \phi)</annotation></semantics></math>。</li>
+<li>ACF 和 PACF 都逐渐衰减，都不截尾。</li>
+<li>优点是可以用较少的参数刻画复杂的自相关结构。</li>
+</ul>
+<h3 id="6-模型识别">6. 模型识别</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>ACF</th>
+<th>PACF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AR(p)</td>
+<td>逐渐衰减</td>
+<td>p 阶后截尾</td>
+</tr>
+<tr>
+<td>MA(q)</td>
+<td>q 阶后截尾</td>
+<td>逐渐衰减</td>
+</tr>
+<tr>
+<td>ARMA(p,q)</td>
+<td>逐渐衰减</td>
+<td>逐渐衰减</td>
+</tr>
+<tr>
+<td>白噪声</td>
+<td>全部为 0</td>
+<td>全部为 0</td>
+</tr>
+</tbody>
+</table></div>
+<p>记忆方法：AR 看 PACF 截尾，MA 看 ACF 截尾。</p>
+<p><strong>怎么用这张表</strong>：“截尾”是指某一阶之后突然变成 0，“逐渐衰减”是指一阶比一阶小、但不会突然消失。例如样本的 ACF 前四阶是 0.70、0.49、0.34、0.24，PACF 第 1 阶是 0.70、之后都接近 0，对应 AR(1)。实际数据里的自相关系数不会正好等于 0，多小才算 0 见“深入理解”第 8 节；形状为什么是这样，见第 6 节和那里的图 2。</p>
+<h3 id="7-自相关的联合检验">7. 自相关的联合检验</h3>
+<p>原假设：前 h 阶自相关系数都为 0。T 为样本量。</p>
+<p><strong>它在回答什么</strong>：一阶一阶地看自相关系数，看得多了总有碰巧偏大的。Q 统计量把前 h 阶合在一起只问一次。</p>
+<p><strong>Box-Pierce 统计量</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mrow><mi>B</mi><mi>P</mi></mrow></msub><mo>=</mo><mi>T</mi><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>h</mi></munderover><msubsup><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mi>i</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">Q_{BP} = T \sum_{i=1}^{h} \hat{\rho}_i^2</annotation></semantics></math></p>
+<p><strong>Ljung-Box 统计量</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mrow><mi>L</mi><mi>B</mi></mrow></msub><mo>=</mo><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>+</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>h</mi></munderover><mfrac><msubsup><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mi>i</mi><mn>2</mn></msubsup><mrow><mi>T</mi><mo>−</mo><mi>i</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">Q_{LB} = T(T+2) \sum_{i=1}^{h} \frac{\hat{\rho}_i^2}{T - i}</annotation></semantics></math></p>
+<ul>
+<li>两者都服从自由度为 h 的卡方分布，统计量大于临界值则拒绝“没有自相关”。</li>
+<li>Ljung-Box 在小样本下表现更好，实务中更常用。</li>
+</ul>
+<p><strong>怎么读 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mrow><mi>B</mi><mi>P</mi></mrow></msub><annotation encoding="application/x-tex">Q_{BP}</annotation></semantics></math></strong>：先把各阶自相关系数平方，正的负的都算偏离，不会相互抵消；加起来再乘以样本量。自相关越强、样本越多，Q 越大。</p>
+<p><strong>小例子</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>200</mn></mrow><annotation encoding="application/x-tex">T = 200</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mn>1</mn></msub><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">\hat{\rho}_1 = 0.2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msub><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">\hat{\rho}_2 = 0.1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mrow><mi>B</mi><mi>P</mi></mrow></msub><mo>=</mo><mn>200</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.04</mn><mo>+</mo><mn>0.01</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">Q_{BP} = 200 \times (0.04 + 0.01) = 10</annotation></semantics></math>，大于自由度为 2 的卡方分布 5% 水平的临界值 5.99，拒绝“没有自相关”。例 3 的两个自相关系数与此相同，但样本量只有 100，结论相反。统计量为什么服从卡方分布，见“深入理解”第 8 节。</p>
+<h3 id="8-模型选择aic-和-bic">8. 模型选择：AIC 和 BIC</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>I</mi><mi>C</mi><mo>=</mo><mi>T</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>k</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>B</mi><mi>I</mi><mi>C</mi><mo>=</mo><mi>T</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><mo>+</mo><mi>k</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">AIC = T \ln \hat{\sigma}^2 + 2k,\quad BIC = T \ln \hat{\sigma}^2 + k \ln T</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><annotation encoding="application/x-tex">\hat{\sigma}^2</annotation></semantics></math> 是残差方差，k 是参数个数。</p>
+<p><strong>它在回答什么</strong>：AR(1) 和 AR(2) 选哪个。参数越多拟合得越好，所以不能只比残差方差，要给每个参数定一个价：AIC 每个参数收 2，BIC 每个参数收 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">\ln T</annotation></semantics></math>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">T = 100</annotation></semantics></math> 时是 4.61）。两个准则选出不同模型的算例见“深入理解”第 10 节。</p>
+<ul>
+<li>两者都是越小越好：第一项奖励拟合得好，第二项惩罚参数多。</li>
+<li>样本量稍大（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>≥</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">T \ge 8</annotation></semantics></math>）时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>T</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\ln T &gt; 2</annotation></semantics></math>，BIC 的惩罚更重，倾向于选择更小的模型。</li>
+<li>BIC 是一致的：样本量足够大时能选出真实模型。AIC 倾向于选偏大的模型。</li>
+</ul>
+<h3 id="9-预测">9. 预测</h3>
+<p>AR(1) 的预测：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">[</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>δ</mi><mo>+</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><msub><mi>Y</mi><mi>t</mi></msub><mo>,</mo><mspace width="1.0em"></mspace><msub><mi>E</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">[</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>2</mn></mrow></msub><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>δ</mi><mo>+</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><msub><mi>E</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">[</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E_t[Y_{t+1}] = \delta + \phi\,Y_t,\quad E_t[Y_{t+2}] = \delta + \phi\,E_t[Y_{t+1}]</annotation></semantics></math></p>
+<ul>
+<li>多步预测逐步迭代，把上一步的预测值代入。</li>
+<li>预测期越长，预测值越接近长期均值，这就是均值回复（mean reversion）。</li>
+<li>等价写法：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">[</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mi>h</mi></mrow></msub><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>μ</mi><mo>+</mo><msup><mi>ϕ</mi><mi>h</mi></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>t</mi></msub><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E_t[Y_{t+h}] = \mu + \phi^h (Y_t - \mu)</annotation></semantics></math>。</li>
+</ul>
+<p><strong>怎么读等价写法</strong>：预测值等于长期均值，加上当前偏离中还没消退的部分；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ϕ</mi><mi>h</mi></msup><annotation encoding="application/x-tex">\phi^h</annotation></semantics></math> 是 h 期之后偏离还剩下的比例。</p>
+<p><strong>小例子</strong>：沿用第 3 节的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\delta = 1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">\phi = 0.8</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\mu = 5</annotation></semantics></math>，当前值为 10，偏离均值 5。一步预测是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>+</mo><mn>0.8</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">5 + 0.8 \times 5 = 9</annotation></semantics></math>，两步预测是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>+</mo><mn>0.64</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>8.2</mn></mrow><annotation encoding="application/x-tex">5 + 0.64 \times 5 = 8.2</annotation></semantics></math>，与逐步迭代的结果相同。预测有多大的误差，见“深入理解”第 9 节。</p>
+<p>MA(1) 只能预测一步，两步及以后的预测值就是均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>。原因见“深入理解”第 5 节。</p>
+<h3 id="10-季节性">10. 季节性</h3>
+<p>月度或季度数据常有季节性规律，表现为 ACF 在季节性间隔（季度数据的第 4 阶、月度数据的第 12 阶）上出现峰值。可以在模型中加入季节性滞后项，例如季度数据加入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>4</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-4}</annotation></semantics></math>。模型的写法见“深入理解”第 7 节末尾。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-时间序列和前面的回归有什么不同">1. 时间序列和前面的回归有什么不同</h3>
+<p>前几章的回归假设观测值相互独立。时间序列数据恰恰相反：今天的利率和昨天的利率密切相关。这种前后相关既是麻烦（独立性假设不成立），也是机会（可以用过去预测未来）。时间序列模型就是用来刻画这种前后相关的。</p>
+<p>风险管理中的用途：利率、波动率、信用利差都有均值回复的特征，要预测它们未来的水平和不确定性，就要用本章的模型。估值与风险模型那门课里的 EWMA 和 GARCH 波动率模型，结构上就是本章 AR 模型的延伸。</p>
+<h3 id="2-为什么非要平稳">2. 为什么非要“平稳”</h3>
+<p>建模的前提是过去的规律在未来仍然成立。平稳性保证了这一点：均值、方差、前后相关的程度都不随时间变化，所以用任何一段历史数据估计出来的参数都适用于未来。</p>
+<p>不平稳的序列（比如一直上涨的股价）没有固定的均值，用过去十年的平均价格去预测明年的价格毫无意义。处理办法是先把它转换成平稳序列（如把价格转换成收益率），这是下一章的内容。</p>
+<h3 id="3-ar1-各项性质的推导">3. AR(1) 各项性质的推导</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>δ</mi><mo>+</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta + \phi\,Y_{t-1} + \varepsilon_t</annotation></semantics></math></p>
+<p><strong>长期均值</strong>：两边取期望。平稳时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msub><mi>Y</mi><mi>t</mi></msub><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>μ</mi></mrow><annotation encoding="application/x-tex">E[Y_t] = E[Y_{t-1}] = \mu</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mi>δ</mi><mo>+</mo><mi>ϕ</mi><mi>μ</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>μ</mi><mo>=</mo><mfrac><mi>δ</mi><mrow><mn>1</mn><mo>−</mo><mi>ϕ</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\mu = \delta + \phi\mu \quad\Rightarrow\quad \mu = \frac{\delta}{1 - \phi}</annotation></semantics></math></p>
+<p><strong>方差</strong>：两边取方差。平稳时方差相同，且 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\varepsilon_t</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math> 不相关：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>0</mn></msub><mo>=</mo><msup><mi>ϕ</mi><mn>2</mn></msup><msub><mi>γ</mi><mn>0</mn></msub><mo>+</mo><msup><mi>σ</mi><mn>2</mn></msup><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><msub><mi>γ</mi><mn>0</mn></msub><mo>=</mo><mfrac><msup><mi>σ</mi><mn>2</mn></msup><mrow><mn>1</mn><mo>−</mo><msup><mi>ϕ</mi><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\gamma_0 = \phi^2\gamma_0 + \sigma^2 \quad\Rightarrow\quad \gamma_0 = \frac{\sigma^2}{1 - \phi^2}</annotation></semantics></math></p>
+<p><strong>自相关</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_t</annotation></semantics></math> 中有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 倍的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math>，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><mi>ϕ</mi></mrow><annotation encoding="application/x-tex">\rho_1 = \phi</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math> 中又有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 倍的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-2}</annotation></semantics></math>，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>2</mn></msub><mo>=</mo><msup><mi>ϕ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\rho_2 = \phi^2</annotation></semantics></math>，依此类推 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mi>h</mi></msub><mo>=</mo><msup><mi>ϕ</mi><mi>h</mi></msup></mrow><annotation encoding="application/x-tex">\rho_h = \phi^h</annotation></semantics></math>。</p>
+<p><strong>把自相关的推导写严格一点</strong>：用下面的均值回复写法 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>−</mo><mi>μ</mi><mo>=</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t - \mu = \phi\,(Y_{t-1} - \mu) + \varepsilon_t</annotation></semantics></math>，两边同乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>h</mi></mrow></msub><mo>−</mo><mi>μ</mi></mrow><annotation encoding="application/x-tex">Y_{t-h} - \mu</annotation></semantics></math>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h \ge 1</annotation></semantics></math>）再取期望：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munder><munder><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>t</mi></msub><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>h</mi></mrow></msub><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo></mrow><mo accent="true">⏟</mo></munder><msub><mi>γ</mi><mi>h</mi></msub></munder><mo>=</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><munder><munder><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>h</mi></mrow></msub><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo></mrow><mo accent="true">⏟</mo></munder><msub><mi>γ</mi><mrow><mi>h</mi><mo>−</mo><mn>1</mn></mrow></msub></munder><mo>+</mo><munder><munder><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msub><mi>ε</mi><mi>t</mi></msub><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>h</mi></mrow></msub><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo></mrow><mo accent="true">⏟</mo></munder><mn>0</mn></munder></mrow><annotation encoding="application/x-tex">\underbrace{E[(Y_t - \mu)(Y_{t-h} - \mu)]}_{\gamma_h} = \phi\,\underbrace{E[(Y_{t-1} - \mu)(Y_{t-h} - \mu)]}_{\gamma_{h-1}} + \underbrace{E[\varepsilon_t\,(Y_{t-h} - \mu)]}_{0}</annotation></semantics></math></p>
+<p>最后一项为 0，是因为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\varepsilon_t</annotation></semantics></math> 是 t 时刻才出现的新冲击，而 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>h</mi></mrow></msub><annotation encoding="application/x-tex">Y_{t-h}</annotation></semantics></math> 在它之前就已经确定，只由更早的冲击构成，两者不相关。方差推导里“<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\varepsilon_t</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math> 不相关”也是这个原因。于是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mi>h</mi></msub><mo>=</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><msub><mi>γ</mi><mrow><mi>h</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">\gamma_h = \phi\,\gamma_{h-1}</annotation></semantics></math>，每多隔一期，自协方差就乘一次 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>1</mn></msub><mo>=</mo><mi>ϕ</mi><msub><mi>γ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\gamma_1 = \phi\gamma_0</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>2</mn></msub><mo>=</mo><msup><mi>ϕ</mi><mn>2</mn></msup><msub><mi>γ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\gamma_2 = \phi^2\gamma_0</annotation></semantics></math>……除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>γ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\gamma_0</annotation></semantics></math> 即得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mi>h</mi></msub><mo>=</mo><msup><mi>ϕ</mi><mi>h</mi></msup></mrow><annotation encoding="application/x-tex">\rho_h = \phi^h</annotation></semantics></math>。</p>
+<p><strong>怎样理解方差公式</strong>：冲击的方差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>，序列的方差却是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>ϕ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sigma^2/(1 - \phi^2)</annotation></semantics></math>，比它大。原因是今天的 Y 里不只有今天的冲击，还留着以前各期冲击的残余。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">\phi = 0.6</annotation></semantics></math> 时方差是冲击方差的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.36</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1.56</mn></mrow><annotation encoding="application/x-tex">1/(1 - 0.36) = 1.56</annotation></semantics></math> 倍，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">\phi = 0.9</annotation></semantics></math> 时是 5.26 倍，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>0.99</mn></mrow><annotation encoding="application/x-tex">\phi = 0.99</annotation></semantics></math> 时约为 50 倍。持续性越强，旧冲击消退得越慢，累积起来的波动越大。</p>
+<p><strong>为什么要求 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>ϕ</mi><mo stretchy="false" form="postfix">|</mo><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lvert \phi \rvert &lt; 1</annotation></semantics></math></strong>：从方差公式看，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 趋于 1 时分母趋于 0，方差趋于无穷。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\phi = 1</annotation></semantics></math> 时序列成了随机游走，不再平稳。</p>
+<p><strong>均值回复的写法</strong>：把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mi>μ</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ϕ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\delta = \mu(1 - \phi)</annotation></semantics></math> 代回去：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>−</mo><mi>μ</mi><mo>=</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t - \mu = \phi\,(Y_{t-1} - \mu) + \varepsilon_t</annotation></semantics></math></p>
+<p>这个形式最直观：本期对均值的偏离，是上期偏离的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 倍，再加一个新的冲击。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">\phi = 0.6</annotation></semantics></math> 意味着每过一期，偏离平均缩小 40%。</p>
+<p><strong>用数字看均值回复</strong>：例 1 的序列（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\delta = 2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">\phi = 0.6</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\mu = 5</annotation></semantics></math>）当前值为 8，偏离均值 3。未来的冲击期望为 0，所以预测时只需让偏离每期乘以 0.6：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>预测步数 h</th>
+<th>0（当前）</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对均值的偏离 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><msup><mn>0.6</mn><mi>h</mi></msup></mrow><annotation encoding="application/x-tex">3 \times 0.6^h</annotation></semantics></math></td>
+<td>3</td>
+<td>1.8</td>
+<td>1.08</td>
+<td>0.648</td>
+<td>0.389</td>
+</tr>
+<tr>
+<td>预测值</td>
+<td>8</td>
+<td>6.8</td>
+<td>6.08</td>
+<td>5.648</td>
+<td>5.389</td>
+</tr>
+</tbody>
+</table></div>
+<p>这就是核心概念第 9 节的公式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>t</mi></msub><mo stretchy="false" form="prefix">[</mo><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mi>h</mi></mrow></msub><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>μ</mi><mo>+</mo><msup><mi>ϕ</mi><mi>h</mi></msup><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mi>t</mi></msub><mo>−</mo><mi>μ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E_t[Y_{t+h}] = \mu + \phi^h(Y_t - \mu)</annotation></semantics></math>，与逐步迭代 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>0.6</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>6.8</mn></mrow><annotation encoding="application/x-tex">2 + 0.6 \times 8 = 6.8</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>0.6</mn><mo>×</mo><mn>6.8</mn><mo>=</mo><mn>6.08</mn></mrow><annotation encoding="application/x-tex">2 + 0.6 \times 6.8 = 6.08</annotation></semantics></math> 的结果相同。偏离从 3 缩到一半（1.5）发生在第 1 步和第 2 步之间，与下一节半衰期公式算出的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.5</mn><mi>/</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.6</mn><mo>=</mo><mn>1.36</mn></mrow><annotation encoding="application/x-tex">\ln 0.5/\ln 0.6 = 1.36</annotation></semantics></math> 期一致。</p>
+<h3 id="4-冲击的持续时间半衰期">4. 冲击的持续时间：半衰期</h3>
+<p>一个冲击在 h 期之后还剩下 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ϕ</mi><mi>h</mi></msup><annotation encoding="application/x-tex">\phi^h</annotation></semantics></math>。偏离缩小到一半所需的时间叫半衰期（half-life）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>ϕ</mi><mi>h</mi></msup><mo>=</mo><mn>0.5</mn><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>h</mi><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>0.5</mn></mrow><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>ϕ</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\phi^h = 0.5 \quad\Rightarrow\quad h = \frac{\ln 0.5}{\ln \phi}</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math></th>
+<th>半衰期</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5</td>
+<td>1.0 期</td>
+</tr>
+<tr>
+<td>0.9</td>
+<td>6.6 期</td>
+</tr>
+<tr>
+<td>0.99</td>
+<td>69 期</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 越接近 1，序列的记忆越长。利率和波动率的日度数据，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 通常非常接近 1。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="同一组冲击下，φ 为 0.5 和 0.95 的 AR(1) 序列" data-plot="58,616,46,296,1,200" data-x="时间|0|" data-y="2|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="271.0" x2="616" y2="271.0"/>
+<text class="fg-tick" x="50" y="275.0" text-anchor="end">-8</text>
+<line class="fg-grid" x1="58" y1="221.0" x2="616" y2="221.0"/>
+<text class="fg-tick" x="50" y="225.0" text-anchor="end">-4</text>
+<line class="fg-grid" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<text class="fg-tick" x="50" y="175.0" text-anchor="end">0</text>
+<line class="fg-grid" x1="58" y1="121.0" x2="616" y2="121.0"/>
+<text class="fg-tick" x="50" y="125.0" text-anchor="end">4</text>
+<line class="fg-grid" x1="58" y1="71.0" x2="616" y2="71.0"/>
+<text class="fg-tick" x="50" y="75.0" text-anchor="end">8</text>
+<line class="fg-ref" x1="58" y1="171.0" x2="616" y2="171.0"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">1</text>
+<line class="fg-axis" x1="195.4" y1="296" x2="195.4" y2="300"/>
+<text class="fg-tick" x="195.4" y="314" text-anchor="middle">50</text>
+<line class="fg-axis" x1="335.6" y1="296" x2="335.6" y2="300"/>
+<text class="fg-tick" x="335.6" y="314" text-anchor="middle">100</text>
+<line class="fg-axis" x1="475.8" y1="296" x2="475.8" y2="300"/>
+<text class="fg-tick" x="475.8" y="314" text-anchor="middle">150</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">200</text>
+<path class="fg-line fg-s2" d="M58.0,161.3 L60.8,145.3 L63.6,156.0 L66.4,167.5 L69.2,163.0 L72.0,141.7 L74.8,137.8 L77.6,153.5 L80.4,163.5 L83.2,164.2 L86.0,152.5 L88.8,153.2 L91.6,158.1 L94.5,161.2 L97.3,159.2 L100.1,168.6 L102.9,168.3 L105.7,164.8 L108.5,144.6 L111.3,146.2 L114.1,135.2 L116.9,149.3 L119.7,139.4 L122.5,138.6 L125.3,146.5 L128.1,147.6 L130.9,137.3 L133.7,142.6 L136.5,131.0 L139.3,114.0 L142.1,96.5 L144.9,80.0 L147.7,99.7 L150.5,98.7 L153.3,110.2 L156.1,101.2 L158.9,103.4 L161.7,103.6 L164.6,100.9 L167.4,111.2 L170.2,112.6 L173.0,123.9 L175.8,100.3 L178.6,109.0 L181.4,111.5 L184.2,135.6 L187.0,155.1 L189.8,165.7 L192.6,155.7 L195.4,146.6 L198.2,143.9 L201.0,152.7 L203.8,130.5 L206.6,144.6 L209.4,156.0 L212.2,150.3 L215.0,163.1 L217.8,159.8 L220.6,148.0 L223.4,149.6 L226.2,145.2 L229.0,145.6 L231.8,154.6 L234.7,194.0 L237.5,207.3 L240.3,205.2 L243.1,223.2 L245.9,227.0 L248.7,221.2 L251.5,201.9 L254.3,216.7 L257.1,220.5 L259.9,214.8 L262.7,205.7 L265.5,220.5 L268.3,194.7 L271.1,203.1 L273.9,187.7 L276.7,188.9 L279.5,182.5 L282.3,160.9 L285.1,152.2 L287.9,151.1 L290.7,164.1 L293.5,172.0 L296.3,189.1 L299.1,162.9 L301.9,182.0 L304.8,212.8 L307.6,190.0 L310.4,172.8 L313.2,176.8 L316.0,165.7 L318.8,175.7 L321.6,182.1 L324.4,174.9 L327.2,169.4 L330.0,174.7 L332.8,154.1 L335.6,145.4 L338.4,144.5 L341.2,160.0 L344.0,158.4 L346.8,162.6 L349.6,163.5 L352.4,153.5 L355.2,161.1 L358.0,157.9 L360.8,148.3 L363.6,144.6 L366.4,117.1 L369.2,141.0 L372.1,142.8 L374.9,158.5 L377.7,159.6 L380.5,128.6 L383.3,150.6 L386.1,154.9 L388.9,147.2 L391.7,146.9 L394.5,136.3 L397.3,157.0 L400.1,145.2 L402.9,158.0 L405.7,173.4 L408.5,165.9 L411.3,159.9 L414.1,169.1 L416.9,179.1 L419.7,180.8 L422.5,180.1 L425.3,181.4 L428.1,193.2 L430.9,220.6 L433.7,201.5 L436.5,197.5 L439.3,211.3 L442.2,228.4 L445.0,233.9 L447.8,235.6 L450.6,258.6 L453.4,236.5 L456.2,227.7 L459.0,228.6 L461.8,221.1 L464.6,215.5 L467.4,199.9 L470.2,196.3 L473.0,179.1 L475.8,159.2 L478.6,163.5 L481.4,169.2 L484.2,180.1 L487.0,182.3 L489.8,190.5 L492.6,189.2 L495.4,184.3 L498.2,176.7 L501.0,190.6 L503.8,175.9 L506.6,179.4 L509.4,180.1 L512.3,185.9 L515.1,209.8 L517.9,204.5 L520.7,224.7 L523.5,208.0 L526.3,205.5 L529.1,184.2 L531.9,175.3 L534.7,166.2 L537.5,148.8 L540.3,150.3 L543.1,132.0 L545.9,135.4 L548.7,133.8 L551.5,143.9 L554.3,138.3 L557.1,131.5 L559.9,139.6 L562.7,156.9 L565.5,157.9 L568.3,153.2 L571.1,155.9 L573.9,168.6 L576.7,177.6 L579.5,180.4 L582.4,212.5 L585.2,217.6 L588.0,197.2 L590.8,211.7 L593.6,212.3 L596.4,189.1 L599.2,179.2 L602.0,167.2 L604.8,169.1 L607.6,185.6 L610.4,148.9 L613.2,146.2 L616.0,144.3" data-name="φ = 0.95：偏离后很久才回来" data-v="0.78,2.06,1.20,0.28,0.64,2.35,2.65,1.40,0.60,0.54,1.48,1.43,1.03,0.78,0.94,0.19,0.22,0.50,2.11,1.98,2.86,1.74,2.53,2.59,1.96,1.87,2.69,2.27,3.20,4.56,5.96,7.28,5.70,5.79,4.86,5.58,5.41,5.39,5.61,4.78,4.67,3.77,5.66,4.96,4.76,2.83,1.27,0.42,1.22,1.95,2.17,1.46,3.24,2.11,1.20,1.65,0.63,0.89,1.84,1.71,2.06,2.04,1.31,-1.84,-2.91,-2.73,-4.17,-4.48,-4.02,-2.47,-3.65,-3.96,-3.50,-2.77,-3.96,-1.89,-2.57,-1.33,-1.43,-0.92,0.81,1.50,1.59,0.55,-0.08,-1.45,0.65,-0.88,-3.35,-1.52,-0.15,-0.46,0.43,-0.37,-0.89,-0.31,0.12,-0.30,1.36,2.05,2.12,0.88,1.01,0.68,0.60,1.40,0.79,1.05,1.82,2.11,4.31,2.40,2.25,1.00,0.91,3.39,1.63,1.29,1.90,1.93,2.77,1.12,2.06,1.04,-0.19,0.41,0.89,0.15,-0.64,-0.78,-0.73,-0.83,-1.77,-3.96,-2.44,-2.12,-3.22,-4.60,-5.03,-5.17,-7.00,-5.24,-4.54,-4.61,-4.01,-3.56,-2.31,-2.02,-0.65,0.94,0.60,0.14,-0.73,-0.90,-1.56,-1.46,-1.06,-0.46,-1.57,-0.40,-0.67,-0.73,-1.19,-3.10,-2.68,-4.29,-2.96,-2.76,-1.06,-0.34,0.39,1.77,1.66,3.12,2.85,2.98,2.17,2.61,3.16,2.51,1.13,1.05,1.42,1.21,0.19,-0.53,-0.75,-3.32,-3.72,-2.10,-3.26,-3.30,-1.45,-0.66,0.30,0.15,-1.17,1.77,1.99,2.14"/>
+<path class="fg-line fg-s1" d="M58.0,161.3 L60.8,149.7 L63.6,169.8 L66.4,181.1 L69.2,171.3 L72.0,149.5 L74.8,154.9 L77.6,177.0 L80.4,183.2 L83.2,177.4 L86.0,162.1 L88.8,166.3 L91.6,172.7 L94.5,174.3 L97.3,170.2 L100.1,179.3 L102.9,174.8 L105.7,169.2 L108.5,149.6 L111.3,160.6 L114.1,153.6 L116.9,174.5 L119.7,161.8 L122.5,164.1 L125.3,173.7 L128.1,172.3 L130.9,160.2 L133.7,169.2 L136.5,157.1 L139.3,145.0 L142.1,137.7 L144.9,134.1 L147.7,167.7 L150.5,164.8 L153.3,175.8 L156.1,161.4 L158.9,164.9 L161.7,164.8 L164.6,161.8 L167.4,173.2 L170.2,170.5 L173.0,179.1 L175.8,149.1 L178.6,165.2 L181.4,167.5 L184.2,190.4 L187.0,198.4 L189.8,194.5 L192.6,172.5 L195.4,161.9 L198.2,162.5 L201.0,174.2 L203.8,149.4 L206.6,172.4 L209.4,181.7 L212.2,170.0 L215.0,182.2 L217.8,172.9 L220.6,159.6 L223.4,165.7 L226.2,162.9 L229.0,166.0 L231.8,176.3 L234.7,212.2 L237.5,206.1 L240.3,188.2 L243.1,199.3 L245.9,191.6 L248.7,178.3 L251.5,157.8 L254.3,180.8 L257.1,181.9 L259.9,173.3 L262.7,165.2 L265.5,184.7 L268.3,154.5 L271.1,172.4 L273.9,157.8 L276.7,166.5 L279.5,163.3 L282.3,146.1 L285.1,149.4 L287.9,158.1 L290.7,176.5 L293.5,181.4 L296.3,193.3 L299.1,156.8 L301.9,182.6 L304.8,208.2 L307.6,168.9 L310.4,153.7 L313.2,166.4 L316.0,157.9 L318.8,174.2 L321.6,179.3 L324.4,168.5 L327.2,164.5 L330.0,172.9 L332.8,151.5 L335.6,151.7 L338.4,159.2 L341.2,179.3 L344.0,173.0 L346.8,175.5 L349.6,173.8 L352.4,162.1 L355.2,173.2 L358.0,168.4 L360.8,159.4 L363.6,160.4 L366.4,136.9 L369.2,175.1 L372.1,173.4 L374.9,186.5 L377.7,179.2 L380.5,143.5 L383.3,177.2 L386.1,177.3 L388.9,165.7 L391.7,166.8 L394.5,157.2 L397.3,183.0 L400.1,164.5 L402.9,179.3 L405.7,189.9 L408.5,173.1 L411.3,165.8 L414.1,177.1 L416.9,183.9 L419.7,179.6 L422.5,175.1 L425.3,174.8 L428.1,185.2 L430.9,206.6 L433.7,172.2 L436.5,169.1 L439.3,185.2 L442.2,197.3 L445.0,192.5 L447.8,186.6 L450.6,205.0 L453.4,170.3 L456.2,165.1 L459.0,171.8 L461.8,166.8 L464.6,165.8 L467.4,155.0 L470.2,160.8 L473.0,150.0 L475.8,141.1 L478.6,159.7 L481.4,170.7 L484.2,181.6 L487.0,179.0 L489.8,183.8 L492.6,177.0 L495.4,170.0 L498.2,163.6 L501.0,181.5 L503.8,162.6 L506.6,170.4 L509.4,171.9 L512.3,177.6 L515.1,199.0 L517.9,181.6 L520.7,198.2 L523.5,170.6 L526.3,170.1 L529.1,151.0 L531.9,152.7 L534.7,153.0 L537.5,144.4 L540.3,158.1 L543.1,145.2 L545.9,159.5 L548.7,161.9 L551.5,174.7 L554.3,165.9 L557.1,160.0 L559.9,171.6 L562.7,187.1 L565.5,179.3 L568.3,169.8 L571.1,172.2 L573.9,183.6 L576.7,186.1 L579.5,181.7 L582.4,208.9 L585.2,197.1 L588.0,166.0 L590.8,184.3 L593.6,180.3 L596.4,154.5 L599.2,153.8 L602.0,150.8 L604.8,162.6 L607.6,183.2 L610.4,141.2 L613.2,152.2 L616.0,158.5" data-name="φ = 0.5：很快回到均值" data-v="0.78,1.71,0.10,-0.81,-0.03,1.72,1.29,-0.48,-0.97,-0.51,0.71,0.37,-0.14,-0.26,0.07,-0.67,-0.30,0.14,1.71,0.83,1.39,-0.28,0.73,0.56,-0.22,-0.10,0.86,0.15,1.11,2.08,2.66,2.95,0.26,0.50,-0.38,0.77,0.49,0.50,0.74,-0.18,0.04,-0.65,1.75,0.46,0.28,-1.55,-2.19,-1.88,-0.12,0.73,0.68,-0.25,1.72,-0.11,-0.86,0.08,-0.90,-0.15,0.91,0.42,0.65,0.40,-0.43,-3.29,-2.81,-1.38,-2.27,-1.65,-0.59,1.06,-0.78,-0.88,-0.18,0.46,-1.09,1.32,-0.11,1.05,0.36,0.62,1.99,1.73,1.03,-0.44,-0.83,-1.79,1.13,-0.93,-2.97,0.17,1.38,0.37,1.05,-0.25,-0.66,0.20,0.52,-0.16,1.56,1.54,0.94,-0.66,-0.16,-0.36,-0.22,0.72,-0.18,0.21,0.93,0.85,2.73,-0.33,-0.19,-1.24,-0.65,2.20,-0.49,-0.51,0.43,0.34,1.11,-0.96,0.52,-0.66,-1.51,-0.16,0.42,-0.49,-1.03,-0.69,-0.33,-0.31,-1.13,-2.85,-0.10,0.15,-1.13,-2.10,-1.72,-1.25,-2.72,0.05,0.47,-0.06,0.34,0.42,1.28,0.81,1.68,2.40,0.91,0.02,-0.85,-0.64,-1.02,-0.48,0.08,0.59,-0.84,0.67,0.04,-0.07,-0.53,-2.24,-0.85,-2.17,0.03,0.07,1.60,1.46,1.44,2.13,1.04,2.06,0.92,0.73,-0.29,0.41,0.88,-0.05,-1.29,-0.67,0.10,-0.10,-1.01,-1.21,-0.86,-3.03,-2.09,0.40,-1.07,-0.74,1.32,1.38,1.61,0.67,-0.98,2.39,1.50,1.00"/>
+<line class="fg-line fg-s2" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">φ = 0.95：偏离后很久才回来</text>
+<line class="fg-line fg-s1" x1="266" y1="12" x2="284" y2="12"/>
+<text class="fg-lab" x="290" y="16">φ = 0.5：很快回到均值</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">时间 t</text>
+<text class="fg-tick" x="8" y="34">序列的取值</text>
+</svg>
+<figcaption>图 1　用同一组随机冲击生成的两条 AR(1) 序列（模拟数据）：蓝线 φ = 0.5，橙线 φ = 0.95。把鼠标移到图上可以读数。</figcaption>
+</figure>
+<p>图 1 展示了“记忆长短”的差别。两条序列受到的冲击完全相同，φ = 0.5 的序列紧贴着均值上下抖动；φ = 0.95 的序列一旦偏离，要过很久才回来，摆幅也大得多（方差公式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>ϕ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sigma^2/(1-\phi^2)</annotation></semantics></math> 里，φ 越接近 1 分母越小）。</p>
+<h3 id="5-ma1-各项性质的推导">5. MA(1) 各项性质的推导</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>μ</mi><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub><mo>+</mo><mi>θ</mi><mspace width="0.167em"></mspace><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">Y_t = \mu + \varepsilon_t + \theta\,\varepsilon_{t-1}</annotation></semantics></math></p>
+<p><strong>方差</strong>：两个冲击不相关，方差直接相加：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>0</mn></msub><mo>=</mo><msup><mi>σ</mi><mn>2</mn></msup><mo>+</mo><msup><mi>θ</mi><mn>2</mn></msup><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>θ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\gamma_0 = \sigma^2 + \theta^2\sigma^2 = (1 + \theta^2)\sigma^2</annotation></semantics></math>。</p>
+<p><strong>一阶自协方差</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_t</annotation></semantics></math> 含有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\varepsilon_t</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{t-1}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math> 含有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{t-1}</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{t-2}</annotation></semantics></math>。两者共有的只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{t-1}</annotation></semantics></math>，在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_t</annotation></semantics></math> 中系数是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>，在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math> 中系数是 1，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>γ</mi><mn>1</mn></msub><mo>=</mo><mi>θ</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\gamma_1 = \theta\sigma^2</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mi>θ</mi><msup><mi>σ</mi><mn>2</mn></msup></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>θ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><msup><mi>σ</mi><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mfrac><mi>θ</mi><mrow><mn>1</mn><mo>+</mo><msup><mi>θ</mi><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\rho_1 = \frac{\theta\sigma^2}{(1 + \theta^2)\sigma^2} = \frac{\theta}{1 + \theta^2}</annotation></semantics></math></p>
+<p><strong>二阶及以上</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_t</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-2}</annotation></semantics></math> 没有任何共同的冲击，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho_2 = 0</annotation></semantics></math>。这就是 MA(1) 的 ACF 在 1 阶之后截尾的原因。</p>
+<p><strong>为什么 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ρ</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\rho_1</annotation></semantics></math> 的绝对值最大只有 0.5</strong>：把几个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> 代进去看：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math></th>
+<th>0.25</th>
+<th>0.5</th>
+<th>0.8</th>
+<th>1</th>
+<th>1.25</th>
+<th>2</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><mi>θ</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>θ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\rho_1 = \theta/(1 + \theta^2)</annotation></semantics></math></td>
+<td>0.235</td>
+<td>0.400</td>
+<td>0.488</td>
+<td>0.500</td>
+<td>0.488</td>
+<td>0.400</td>
+<td>0.235</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> 很小时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_t</annotation></semantics></math> 里旧冲击的分量很小，相邻两期的共同成分少；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> 很大时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_t</annotation></semantics></math> 几乎全是旧冲击 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{t-1}</annotation></semantics></math>，而 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math> 里 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{t-1}</annotation></semantics></math> 只是它的一小部分（主要成分是更早的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{t-2}</annotation></semantics></math>），共同成分占的比重同样小。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\theta = 1</annotation></semantics></math> 时新旧冲击各占一半，相邻两期的重叠最多，也只有 0.5。</p>
+<p>表里还有一个现象：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>θ</mi></mrow><annotation encoding="application/x-tex">1/\theta</annotation></semantics></math> 给出同一个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ρ</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\rho_1</annotation></semantics></math>（0.8 和 1.25，0.5 和 2）。只看自相关，分不清是哪一个。所以约定取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>θ</mi><mo stretchy="false" form="postfix">|</mo><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lvert \theta \rvert &lt; 1</annotation></semantics></math> 的那个，也就是下一节说的可逆条件，这样模型才是唯一确定的。</p>
+<p><strong>MA(1) 的预测为什么只能管一步</strong>：例 2 的模型 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>ε</mi><mi>t</mi></msub><mo>+</mo><mn>0.8</mn><mspace width="0.167em"></mspace><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">Y_t = \varepsilon_t + 0.8\,\varepsilon_{t-1}</annotation></semantics></math>，假设刚刚发生的冲击是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mi>t</mi></msub><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\varepsilon_t = 2</annotation></semantics></math>。</p>
+<ul>
+<li>下一期：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>ε</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>+</mo><mn>0.8</mn><mspace width="0.167em"></mspace><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_{t+1} = \varepsilon_{t+1} + 0.8\,\varepsilon_t</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{t+1}</annotation></semantics></math> 还没发生，期望为 0；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\varepsilon_t</annotation></semantics></math> 已知。预测值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>1.6</mn></mrow><annotation encoding="application/x-tex">0.8 \times 2 = 1.6</annotation></semantics></math>。</li>
+<li>再下一期：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>2</mn></mrow></msub><mo>=</mo><msub><mi>ε</mi><mrow><mi>t</mi><mo>+</mo><mn>2</mn></mrow></msub><mo>+</mo><mn>0.8</mn><mspace width="0.167em"></mspace><msub><mi>ε</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">Y_{t+2} = \varepsilon_{t+2} + 0.8\,\varepsilon_{t+1}</annotation></semantics></math>，两个冲击都还没发生，预测值为 0，也就是均值。</li>
+</ul>
+<p><strong>行情数据里的 MA(1)：买卖价反弹</strong>：成交价在买一价和卖一价之间来回跳，即使中间价没动，逐笔的价格变动也会呈现负的一阶自相关，这叫买卖价反弹（bid-ask bounce）。例如连续 10 次价格变动（单位：最小报价单位）为</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mo>−</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mo>+</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mo>+</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mo>−</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mo>−</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mo>+</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">+1,\ -1,\ +1,\ +1,\ -1,\ 0,\ -1,\ +1,\ 0,\ -1</annotation></semantics></math></p>
+<p>均值为 0，平方和为 8；相邻两项的乘积依次为 −1、−1、+1、−1、0、0、−1、0、0，和为 −3，所以样本一阶自相关系数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>3</mn><mi>/</mi><mn>8</mn><mo>=</mo><mi>−</mi><mn>0.375</mn></mrow><annotation encoding="application/x-tex">-3/8 = -0.375</annotation></semantics></math>。隔一项的乘积之和为 −1，二阶自相关系数为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>8</mn><mo>=</mo><mi>−</mi><mn>0.125</mn></mrow><annotation encoding="application/x-tex">-1/8 = -0.125</annotation></semantics></math>，小得多。一阶明显为负、二阶起接近 0，正是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\theta &lt; 0</annotation></semantics></math> 的 MA(1) 的形状。（这里只有 10 个数，仅用来演示样本自相关系数的算法，实际判断要用足够长的序列。）它的含义是：这种“可预测性”来自成交在买卖两侧的跳动，不是真实的价格趋势，用成交价计算高频波动率也会因此被高估，所以高频研究通常改用中间价。</p>
+<h3 id="6-ar-和-ma-的直观区别">6. AR 和 MA 的直观区别</h3>
+<ul>
+<li>AR：今天的值依赖于<strong>过去的值</strong>。冲击通过“值传值”一直传递下去，影响逐渐衰减但永不完全消失。</li>
+<li>MA：今天的值依赖于<strong>过去的冲击</strong>。一个冲击只在有限的几期内起作用，之后彻底消失。</li>
+</ul>
+<p>把 AR(1) 反复代入自身：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>−</mo><mi>μ</mi><mo>=</mo><msub><mi>ε</mi><mi>t</mi></msub><mo>+</mo><mi>ϕ</mi><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msup><mi>ϕ</mi><mn>2</mn></msup><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub><mo>+</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">Y_t - \mu = \varepsilon_t + \phi\varepsilon_{t-1} + \phi^2\varepsilon_{t-2} + \dots</annotation></semantics></math></p>
+<p>AR(1) 等价于一个无穷阶的 MA。反过来，MA(1) 在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>θ</mi><mo stretchy="false" form="postfix">|</mo><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lvert \theta \rvert &lt; 1</annotation></semantics></math>（称为可逆，invertible）时等价于一个无穷阶的 AR。所以 AR 的 PACF 截尾而 ACF 拖尾，MA 正好相反。</p>
+<p><strong>怎样理解偏自相关</strong>：AR(1) 中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_t</annotation></semantics></math> 与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-2}</annotation></semantics></math> 是相关的（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>2</mn></msub><mo>=</mo><msup><mi>ϕ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\rho_2 = \phi^2</annotation></semantics></math>），但这种相关完全是经过 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math> 传递的：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-2}</annotation></semantics></math> 影响 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math> 再影响 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_t</annotation></semantics></math>，两者之间没有直接的联系。偏自相关问的是：已经知道 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-1}</annotation></semantics></math> 之后，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t-2}</annotation></semantics></math> 还能不能提供额外的信息。它相当于在回归 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>c</mi><mo>+</mo><msub><mi>b</mi><mn>1</mn></msub><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub><mo>+</mo><mi>…</mi><mo>+</mo><msub><mi>b</mi><mi>h</mi></msub><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>h</mi></mrow></msub></mrow><annotation encoding="application/x-tex">Y_t = c + b_1 Y_{t-1} + b_2 Y_{t-2} + \dots + b_h Y_{t-h}</annotation></semantics></math> 中最后一个系数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>b</mi><mi>h</mi></msub><annotation encoding="application/x-tex">b_h</annotation></semantics></math>，和 <a href="qa08.html">QA 8</a> 里“其他变量不变”的偏效应是同一个意思。</p>
+<p>第 1 阶的偏自相关等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ρ</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\rho_1</annotation></semantics></math>（中间没有别的期可剔除）。第 2 阶有一个现成的公式：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">PACF</mtext><mn>2</mn></msub><mo>=</mo><mfrac><mrow><msub><mi>ρ</mi><mn>2</mn></msub><mo>−</mo><msubsup><mi>ρ</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mrow><mn>1</mn><mo>−</mo><msubsup><mi>ρ</mi><mn>1</mn><mn>2</mn></msubsup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{PACF}_2 = \frac{\rho_2 - \rho_1^2}{1 - \rho_1^2}</annotation></semantics></math></p>
+<p>分子的含义是：如果相关只靠中间那一期传递，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ρ</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\rho_2</annotation></semantics></math> 应该正好是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>ρ</mi><mn>1</mn><mn>2</mn></msubsup><annotation encoding="application/x-tex">\rho_1^2</annotation></semantics></math>；实际的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ρ</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\rho_2</annotation></semantics></math> 比它多出来（或少掉）的部分，才是隔两期的直接联系。把本章的三个模型代进去：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ρ</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\rho_1</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ρ</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\rho_2</annotation></semantics></math></th>
+<th>第 2 阶偏自相关</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AR(1)，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">\phi = 0.6</annotation></semantics></math></td>
+<td>0.6</td>
+<td>0.36</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.36</mn><mo>−</mo><mn>0.36</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.36</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(0.36 - 0.36)/(1 - 0.36) = 0</annotation></semantics></math></td>
+<td>1 阶之后截尾</td>
+</tr>
+<tr>
+<td>AR(2)，下一节的算例</td>
+<td>0.625</td>
+<td>0.5125</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.5125</mn><mo>−</mo><mn>0.3906</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.3906</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">(0.5125 - 0.3906)/(1 - 0.3906) = 0.2</annotation></semantics></math></td>
+<td>正好等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ϕ</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\phi_2</annotation></semantics></math>，2 阶之后才截尾</td>
+</tr>
+<tr>
+<td>MA(1)，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">\theta = 0.8</annotation></semantics></math></td>
+<td>0.488</td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>−</mo><mn>0.238</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.238</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>0.312</mn></mrow><annotation encoding="application/x-tex">(0 - 0.238)/(1 - 0.238) = -0.312</annotation></semantics></math></td>
+<td>ACF 已经截尾，PACF 却不为 0</td>
+</tr>
+</tbody>
+</table></div>
+<p>AR(p) 的 PACF 在 p 阶之后为 0，是因为模型本身就说 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mi>t</mi></msub><annotation encoding="application/x-tex">Y_t</annotation></semantics></math> 只直接依赖最近 p 期，更早的值在控制了这 p 期之后没有额外信息；第 p 阶的偏自相关正好等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ϕ</mi><mi>p</mi></msub><annotation encoding="application/x-tex">\phi_p</annotation></semantics></math>。MA(1) 的 PACF 不截尾，是因为它等价于无穷阶的 AR，每一阶滞后都有直接的系数，只是越来越小。</p>
+<figure class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" class="fg" role="img" aria-label="AR(1) 和 MA(1) 的自相关函数" data-plot="58,616,46,296,1,8" data-x="滞后|0|" data-y="3|">
+<style>
+.fg{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:12px}
+.fg-grid{stroke:#e7e7e7;stroke-width:1}
+.fg-axis{stroke:#c2c2c2;stroke-width:1}
+.fg-ref,.fg-hair{stroke:#666666;stroke-width:1}
+.fg-tick{fill:#666666}
+.fg-lab{fill:#191919;paint-order:stroke;stroke:#ffffff;stroke-width:3px;stroke-linejoin:round}
+.fg-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fg-s1{stroke:#257de0}.fg-s2{stroke:#f47230}.fg-s3{stroke:#00b894}
+.fg-f1{fill:#257de0}.fg-f2{fill:#f47230}.fg-f3{fill:#00b894}
+.fg-wash{fill-opacity:.1;stroke:none}
+.fg-tail{fill-opacity:.45;stroke:none}
+.fg-bar{fill-opacity:.6;stroke:none}
+.fg-dot{stroke:#ffffff;stroke-width:2}
+.fg-cloud{fill:#666666;fill-opacity:.3}
+.fg-box{fill:#f6f7f9;stroke:#c2c2c2;stroke-width:1}
+.fg-box-on{fill:#e8f0fc;stroke:#257de0;stroke-width:2}
+@media (prefers-color-scheme:dark){
+.fg-grid{stroke:#303030}.fg-axis{stroke:#474747}
+.fg-ref,.fg-hair{stroke:#9c9c9c}
+.fg-tick{fill:#9c9c9c}.fg-lab{fill:#efefef;stroke:#15181c}
+.fg-s1{stroke:#338ced}.fg-s2{stroke:#e76624}.fg-s3{stroke:#00a888}
+.fg-f1{fill:#338ced}.fg-f2{fill:#e76624}.fg-f3{fill:#00a888}
+.fg-dot{stroke:#15181c}.fg-cloud{fill:#9c9c9c}
+.fg-box{fill:#1c2026;stroke:#474747}.fg-box-on{fill:#1d2b42;stroke:#338ced}
+.fg-box+text{stroke:none}
+}
+</style>
+<line class="fg-grid" x1="58" y1="264.8" x2="616" y2="264.8"/>
+<text class="fg-tick" x="50" y="268.8" text-anchor="end">0.0</text>
+<line class="fg-grid" x1="58" y1="202.2" x2="616" y2="202.2"/>
+<text class="fg-tick" x="50" y="206.2" text-anchor="end">0.2</text>
+<line class="fg-grid" x1="58" y1="139.8" x2="616" y2="139.8"/>
+<text class="fg-tick" x="50" y="143.8" text-anchor="end">0.4</text>
+<line class="fg-grid" x1="58" y1="77.2" x2="616" y2="77.2"/>
+<text class="fg-tick" x="50" y="81.2" text-anchor="end">0.6</text>
+<line class="fg-ref" x1="58" y1="264.8" x2="616" y2="264.8"/>
+<line class="fg-axis" x1="58" y1="296" x2="616" y2="296"/>
+<line class="fg-axis" x1="58.0" y1="296" x2="58.0" y2="300"/>
+<text class="fg-tick" x="58.0" y="314" text-anchor="middle">1</text>
+<line class="fg-axis" x1="137.7" y1="296" x2="137.7" y2="300"/>
+<text class="fg-tick" x="137.7" y="314" text-anchor="middle">2</text>
+<line class="fg-axis" x1="217.4" y1="296" x2="217.4" y2="300"/>
+<text class="fg-tick" x="217.4" y="314" text-anchor="middle">3</text>
+<line class="fg-axis" x1="297.1" y1="296" x2="297.1" y2="300"/>
+<text class="fg-tick" x="297.1" y="314" text-anchor="middle">4</text>
+<line class="fg-axis" x1="376.9" y1="296" x2="376.9" y2="300"/>
+<text class="fg-tick" x="376.9" y="314" text-anchor="middle">5</text>
+<line class="fg-axis" x1="456.6" y1="296" x2="456.6" y2="300"/>
+<text class="fg-tick" x="456.6" y="314" text-anchor="middle">6</text>
+<line class="fg-axis" x1="536.3" y1="296" x2="536.3" y2="300"/>
+<text class="fg-tick" x="536.3" y="314" text-anchor="middle">7</text>
+<line class="fg-axis" x1="616.0" y1="296" x2="616.0" y2="300"/>
+<text class="fg-tick" x="616.0" y="314" text-anchor="middle">8</text>
+<path class="fg-line fg-s1" d="M58.0,77.2 L137.7,152.2 L217.4,197.2 L297.1,224.2 L376.9,240.4 L456.6,250.2 L536.3,256.0 L616.0,259.5" data-name="AR(1)，φ = 0.6：逐渐衰减" data-v="0.600,0.360,0.216,0.130,0.078,0.047,0.028,0.017"/>
+<path class="fg-line fg-s2" d="M58.0,126.9 L137.7,264.8 L217.4,264.8 L297.1,264.8 L376.9,264.8 L456.6,264.8 L536.3,264.8 L616.0,264.8" data-name="MA(1)，θ = 0.6：1 阶后截尾" data-v="0.441,0.000,0.000,0.000,0.000,0.000,0.000,0.000"/>
+<circle class="fg-dot fg-f1" cx="58.0" cy="77.2" r="4"/>
+<circle class="fg-dot fg-f1" cx="137.7" cy="152.2" r="4"/>
+<circle class="fg-dot fg-f1" cx="217.4" cy="197.2" r="4"/>
+<circle class="fg-dot fg-f1" cx="297.1" cy="224.2" r="4"/>
+<circle class="fg-dot fg-f1" cx="376.9" cy="240.4" r="4"/>
+<circle class="fg-dot fg-f1" cx="456.6" cy="250.2" r="4"/>
+<circle class="fg-dot fg-f1" cx="536.3" cy="256.0" r="4"/>
+<circle class="fg-dot fg-f1" cx="616.0" cy="259.5" r="4"/>
+<circle class="fg-dot fg-f2" cx="58.0" cy="126.9" r="4"/>
+<circle class="fg-dot fg-f2" cx="137.7" cy="264.8" r="4"/>
+<circle class="fg-dot fg-f2" cx="217.4" cy="264.8" r="4"/>
+<circle class="fg-dot fg-f2" cx="297.1" cy="264.8" r="4"/>
+<circle class="fg-dot fg-f2" cx="376.9" cy="264.8" r="4"/>
+<circle class="fg-dot fg-f2" cx="456.6" cy="264.8" r="4"/>
+<circle class="fg-dot fg-f2" cx="536.3" cy="264.8" r="4"/>
+<circle class="fg-dot fg-f2" cx="616.0" cy="264.8" r="4"/>
+<line class="fg-line fg-s1" x1="58" y1="12" x2="76" y2="12"/>
+<text class="fg-lab" x="82" y="16">AR(1)，φ = 0.6：逐渐衰减</text>
+<line class="fg-line fg-s2" x1="257" y1="12" x2="275" y2="12"/>
+<text class="fg-lab" x="281" y="16">MA(1)，θ = 0.6：1 阶后截尾</text>
+<text class="fg-tick" x="337" y="334" text-anchor="middle">滞后阶数 h</text>
+<text class="fg-tick" x="8" y="34">自相关系数</text>
+</svg>
+<figcaption>图 2　AR(1)（φ = 0.6）和 MA(1)（θ = 0.6）的自相关函数。AR(1) 的自相关系数按 0.6、0.36、0.216……逐渐衰减；MA(1) 只有 1 阶不为 0（0.6/1.36 = 0.44），之后截尾。把鼠标移到图上可以读数。</figcaption>
+</figure>
+<h3 id="7-一般情形arp-和-maq">7. 一般情形：AR(p) 和 MA(q)</h3>
+<p><strong>AR(p)</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>δ</mi><mo>+</mo><msub><mi>ϕ</mi><mn>1</mn></msub><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ϕ</mi><mn>2</mn></msub><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub><mo>+</mo><mi>…</mi><mo>+</mo><msub><mi>ϕ</mi><mi>p</mi></msub><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>p</mi></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta + \phi_1 Y_{t-1} + \phi_2 Y_{t-2} + \dots + \phi_p Y_{t-p} + \varepsilon_t</annotation></semantics></math></p>
+<ul>
+<li>长期均值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>δ</mi><mrow><mn>1</mn><mo>−</mo><msub><mi>ϕ</mi><mn>1</mn></msub><mo>−</mo><msub><mi>ϕ</mi><mn>2</mn></msub><mo>−</mo><mi>…</mi><mo>−</mo><msub><mi>ϕ</mi><mi>p</mi></msub></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\mu = \dfrac{\delta}{1 - \phi_1 - \phi_2 - \dots - \phi_p}</annotation></semantics></math></li>
+<li>平稳的必要条件：各系数之和小于 1。</li>
+<li>ACF 逐渐衰减（可能带振荡），PACF 在 p 阶之后截尾。</li>
+<li>AR(2) 的前两阶自相关由下面的方程组（Yule-Walker 方程）决定：</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><mfrac><msub><mi>ϕ</mi><mn>1</mn></msub><mrow><mn>1</mn><mo>−</mo><msub><mi>ϕ</mi><mn>2</mn></msub></mrow></mfrac><mo>,</mo><mspace width="1.0em"></mspace><msub><mi>ρ</mi><mn>2</mn></msub><mo>=</mo><msub><mi>ϕ</mi><mn>1</mn></msub><msub><mi>ρ</mi><mn>1</mn></msub><mo>+</mo><msub><mi>ϕ</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\rho_1 = \frac{\phi_1}{1 - \phi_2},\quad \rho_2 = \phi_1\rho_1 + \phi_2</annotation></semantics></math></p>
+<p>算例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mn>1.5</mn><mo>+</mo><mn>0.5</mn><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><mn>0.2</mn><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = 1.5 + 0.5\,Y_{t-1} + 0.2\,Y_{t-2} + \varepsilon_t</annotation></semantics></math>。</p>
+<ul>
+<li>均值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.5</mn><mo>−</mo><mn>0.2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">1.5/(1 - 0.5 - 0.2) = 5</annotation></semantics></math></li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><mn>0.5</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.625</mn></mrow><annotation encoding="application/x-tex">\rho_1 = 0.5/(1 - 0.2) = 0.625</annotation></semantics></math></li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>2</mn></msub><mo>=</mo><mn>0.5</mn><mo>×</mo><mn>0.625</mn><mo>+</mo><mn>0.2</mn><mo>=</mo><mn>0.5125</mn></mrow><annotation encoding="application/x-tex">\rho_2 = 0.5 \times 0.625 + 0.2 = 0.5125</annotation></semantics></math></li>
+</ul>
+<p><strong>Yule-Walker 方程是怎么来的</strong>：做法和 AR(1) 的自相关推导一样。把 AR(2) 写成对均值的偏离，两边同乘 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mi>h</mi></mrow></msub><mo>−</mo><mi>μ</mi></mrow><annotation encoding="application/x-tex">Y_{t-h} - \mu</annotation></semantics></math> 再取期望，新冲击 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\varepsilon_t</annotation></semantics></math> 与过去的值不相关，那一项为 0，于是对任何 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h \ge 1</annotation></semantics></math> 都有</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mi>h</mi></msub><mo>=</mo><msub><mi>ϕ</mi><mn>1</mn></msub><mspace width="0.167em"></mspace><msub><mi>ρ</mi><mrow><mi>h</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ϕ</mi><mn>2</mn></msub><mspace width="0.167em"></mspace><msub><mi>ρ</mi><mrow><mi>h</mi><mo>−</mo><mn>2</mn></mrow></msub></mrow><annotation encoding="application/x-tex">\rho_h = \phi_1\,\rho_{h-1} + \phi_2\,\rho_{h-2}</annotation></semantics></math></p>
+<ul>
+<li>取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">h = 1</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><msub><mi>ϕ</mi><mn>1</mn></msub><msub><mi>ρ</mi><mn>0</mn></msub><mo>+</mo><msub><mi>ϕ</mi><mn>2</mn></msub><msub><mi>ρ</mi><mrow><mi>−</mi><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">\rho_1 = \phi_1\rho_0 + \phi_2\rho_{-1}</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>0</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho_0 = 1</annotation></semantics></math>，而自相关只取决于间隔的长短，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mrow><mi>−</mi><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>ρ</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">\rho_{-1} = \rho_1</annotation></semantics></math>，得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><msub><mi>ϕ</mi><mn>1</mn></msub><mo>+</mo><msub><mi>ϕ</mi><mn>2</mn></msub><msub><mi>ρ</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">\rho_1 = \phi_1 + \phi_2\rho_1</annotation></semantics></math>，解出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><msub><mi>ϕ</mi><mn>1</mn></msub><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>ϕ</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\rho_1 = \phi_1/(1 - \phi_2)</annotation></semantics></math>。</li>
+<li>取 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">h = 2</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>2</mn></msub><mo>=</mo><msub><mi>ϕ</mi><mn>1</mn></msub><msub><mi>ρ</mi><mn>1</mn></msub><mo>+</mo><msub><mi>ϕ</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\rho_2 = \phi_1\rho_1 + \phi_2</annotation></semantics></math>。</li>
+<li>更高阶照此递推，例如上面的算例 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>3</mn></msub><mo>=</mo><mn>0.5</mn><mo>×</mo><mn>0.5125</mn><mo>+</mo><mn>0.2</mn><mo>×</mo><mn>0.625</mn><mo>=</mo><mn>0.381</mn></mrow><annotation encoding="application/x-tex">\rho_3 = 0.5 \times 0.5125 + 0.2 \times 0.625 = 0.381</annotation></semantics></math>。</li>
+</ul>
+<p>自相关系数自己也服从和原序列同样的递推关系，所以 AR 模型的 ACF 是逐渐衰减的，不会突然变成 0。</p>
+<p><strong>MA(q)</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>μ</mi><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub><mo>+</mo><msub><mi>θ</mi><mn>1</mn></msub><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><mi>…</mi><mo>+</mo><msub><mi>θ</mi><mi>q</mi></msub><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mi>q</mi></mrow></msub></mrow><annotation encoding="application/x-tex">Y_t = \mu + \varepsilon_t + \theta_1\varepsilon_{t-1} + \dots + \theta_q\varepsilon_{t-q}</annotation></semantics></math></p>
+<ul>
+<li>均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>，方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msubsup><mi>θ</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>…</mi><mo>+</mo><msubsup><mi>θ</mi><mi>q</mi><mn>2</mn></msubsup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sigma^2(1 + \theta_1^2 + \dots + \theta_q^2)</annotation></semantics></math>，总是平稳。</li>
+<li>ACF 在 q 阶之后截尾，PACF 逐渐衰减。</li>
+<li>预测：超过 q 步之后，所有已知的冲击都不再起作用，预测值就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>。</li>
+</ul>
+<p><strong>季节性</strong>：季度数据常在模型里加入第 4 阶滞后，如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mi>δ</mi><mo>+</mo><msub><mi>ϕ</mi><mn>4</mn></msub><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>4</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = \delta + \phi_4 Y_{t-4} + \varepsilon_t</annotation></semantics></math>。它的 ACF 在第 4、8、12 阶出现峰值，其他阶接近 0。</p>
+<h3 id="8-怎么判断样本自相关系数是否显著">8. 怎么判断样本自相关系数是否显著</h3>
+<p>如果序列是白噪声，样本自相关系数近似服从均值 0、标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msqrt><mi>T</mi></msqrt></mrow><annotation encoding="application/x-tex">1/\sqrt{T}</annotation></semantics></math> 的正态分布。所以 95% 的置信带是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mfrac><mn>1.96</mn><msqrt><mi>T</mi></msqrt></mfrac></mrow><annotation encoding="application/x-tex">\pm\frac{1.96}{\sqrt{T}}</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">T = 100</annotation></semantics></math> 时是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><mn>0.196</mn></mrow><annotation encoding="application/x-tex">\pm 0.196</annotation></semantics></math>。软件画出的 ACF 图上那两条水平虚线就是它。某一阶的自相关系数超出虚线，说明它显著不为 0。</p>
+<p>逐阶看会有多重检验的问题（看 20 阶，平均会有 1 阶碰巧超出），所以还要用 Box-Pierce 或 Ljung-Box 统计量做联合检验。</p>
+<p><strong>为什么 Q 统计量服从卡方分布</strong>：白噪声下每个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><annotation encoding="application/x-tex">\hat{\rho}_i</annotation></semantics></math> 近似服从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>1</mn><mi>/</mi><mi>T</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(0,\ 1/T)</annotation></semantics></math>，乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>T</mi></msqrt><annotation encoding="application/x-tex">\sqrt{T}</annotation></semantics></math> 就是标准正态变量，而且不同阶之间近似独立。Box-Pierce 统计量可以写成</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mrow><mi>B</mi><mi>P</mi></mrow></msub><mo>=</mo><mi>T</mi><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>h</mi></munderover><msubsup><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mi>i</mi><mn>2</mn></msubsup><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>h</mi></munderover><msup><mrow><mo stretchy="true" form="prefix">(</mo><msqrt><mi>T</mi></msqrt><mspace width="0.167em"></mspace><msub><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">Q_{BP} = T\sum_{i=1}^{h}\hat{\rho}_i^2 = \sum_{i=1}^{h}\left(\sqrt{T}\,\hat{\rho}_i\right)^2</annotation></semantics></math></p>
+<p>也就是 h 个标准正态变量的平方和，按 <a href="qa03.html">QA 3</a> 的定义，这正是自由度为 h 的卡方分布。把各阶平方后相加，正负不会抵消，任何一阶偏离 0 都会把 Q 推高，所以只在右尾拒绝。</p>
+<p>Ljung-Box 统计量把每一项的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 换成了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>+</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo>−</mo><mi>i</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(T+2)/(T-i)</annotation></semantics></math>，这个系数略大于 T。原因是小样本下 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mi>i</mi></msub><annotation encoding="application/x-tex">\hat{\rho}_i</annotation></semantics></math> 的方差比 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">1/T</annotation></semantics></math> 略小，Box-Pierce 统计量会系统性偏小，这样修正之后更接近卡方分布。例 3 中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">T = 100</annotation></semantics></math>，两项的系数分别是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>102</mn><mi>/</mi><mn>99</mn><mo>=</mo><mn>103.0</mn></mrow><annotation encoding="application/x-tex">100 \times 102/99 = 103.0</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>102</mn><mi>/</mi><mn>98</mn><mo>=</mo><mn>104.1</mn></mrow><annotation encoding="application/x-tex">100 \times 102/98 = 104.1</annotation></semantics></math>，所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mrow><mi>L</mi><mi>B</mi></mrow></msub><mo>=</mo><mn>5.16</mn></mrow><annotation encoding="application/x-tex">Q_{LB} = 5.16</annotation></semantics></math> 略大于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mrow><mi>B</mi><mi>P</mi></mrow></msub><mo>=</mo><mn>5.0</mn></mrow><annotation encoding="application/x-tex">Q_{BP} = 5.0</annotation></semantics></math>；样本量很大时两者几乎相同。</p>
+<h3 id="9-预测的不确定性">9. 预测的不确定性</h3>
+<p>AR(1) 的 h 步预测误差的方差：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>ϕ</mi><mn>2</mn></msup><mo>+</mo><msup><mi>ϕ</mi><mn>4</mn></msup><mo>+</mo><mi>…</mi><mo>+</mo><msup><mi>ϕ</mi><mrow><mn>2</mn><mo stretchy="false" form="prefix">(</mo><mi>h</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\sigma^2\left(1 + \phi^2 + \phi^4 + \dots + \phi^{2(h-1)}\right)</annotation></semantics></math></p>
+<p>算例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>0.6</mn></mrow><annotation encoding="application/x-tex">\phi = 0.6</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = 4</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>预测步数</th>
+<th>预测误差的方差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>4.00</td>
+</tr>
+<tr>
+<td>2</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.36</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5.44</mn></mrow><annotation encoding="application/x-tex">4 \times (1 + 0.36) = 5.44</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>很长</td>
+<td>趋于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.36</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>6.25</mn></mrow><annotation encoding="application/x-tex">4/(1 - 0.36) = 6.25</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>这个公式是怎么来的</strong>：一步之后的实际值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>δ</mi><mo>+</mo><mi>ϕ</mi><msub><mi>Y</mi><mi>t</mi></msub><mo>+</mo><msub><mi>ε</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">Y_{t+1} = \delta + \phi Y_t + \varepsilon_{t+1}</annotation></semantics></math>，预测值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>+</mo><mi>ϕ</mi><msub><mi>Y</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">\delta + \phi Y_t</annotation></semantics></math>，两者之差只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">\varepsilon_{t+1}</annotation></semantics></math>，方差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>。两步之后，把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">Y_{t+1}</annotation></semantics></math> 代入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>2</mn></mrow></msub><mo>=</mo><mi>δ</mi><mo>+</mo><mi>ϕ</mi><msub><mi>Y</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mrow><mi>t</mi><mo>+</mo><mn>2</mn></mrow></msub></mrow><annotation encoding="application/x-tex">Y_{t+2} = \delta + \phi Y_{t+1} + \varepsilon_{t+2}</annotation></semantics></math>，实际值与预测值之差是</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ε</mi><mrow><mi>t</mi><mo>+</mo><mn>2</mn></mrow></msub><mo>+</mo><mi>ϕ</mi><mspace width="0.167em"></mspace><msub><mi>ε</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">\varepsilon_{t+2} + \phi\,\varepsilon_{t+1}</annotation></semantics></math></p>
+<p>第一步的冲击经过一期，还剩 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 倍。两个冲击不相关，方差相加得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>ϕ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sigma^2(1 + \phi^2)</annotation></semantics></math>。每多预测一步，就多一个还没发生的冲击，而更早的冲击按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math> 的幂次衰减，所以括号里是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ϕ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\phi^2</annotation></semantics></math> 的等比数列，极限是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>ϕ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">1/(1 - \phi^2)</annotation></semantics></math>。</p>
+<p>有了方差就可以给预测值配上区间。例 1 中当前值为 8，假设冲击服从正态分布：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>预测步数</th>
+<th>预测值</th>
+<th>预测误差的标准差</th>
+<th>95% 预测区间</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>6.8</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt{4} = 2</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.8</mn><mo>±</mo><mn>3.92</mn><mo>=</mo><mo stretchy="false" form="prefix">[</mo><mn>2.88</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>10.72</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">6.8 \pm 3.92 = [2.88,\ 10.72]</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>2</td>
+<td>6.08</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>5.44</mn></msqrt><mo>=</mo><mn>2.33</mn></mrow><annotation encoding="application/x-tex">\sqrt{5.44} = 2.33</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.08</mn><mo>±</mo><mn>4.57</mn><mo>=</mo><mo stretchy="false" form="prefix">[</mo><mn>1.51</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>10.65</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">6.08 \pm 4.57 = [1.51,\ 10.65]</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>很长</td>
+<td>5</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>6.25</mn></msqrt><mo>=</mo><mn>2.5</mn></mrow><annotation encoding="application/x-tex">\sqrt{6.25} = 2.5</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>±</mo><mn>4.90</mn><mo>=</mo><mo stretchy="false" form="prefix">[</mo><mn>0.10</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>9.90</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">5 \pm 4.90 = [0.10,\ 9.90]</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>区间的中心向长期均值靠拢，宽度逐渐放大到一个固定的上限。风险管理里预测未来一段时间的利率、利差或波动率的可能范围，用的就是这个思路；<a href="vrm03.html">VRM 3</a> 中用 GARCH(1,1) 预测未来方差时，预测值随期限向长期方差靠拢，是同一种均值回复。</p>
+<p>预测得越远越不准，但不确定性有上限，就是序列本身的方差。这是平稳序列的特点：预测很远的未来时，最好的猜测是长期均值，误差就是序列的自然波动。下一章的随机游走没有这个上限。</p>
+<h3 id="10-建模的三个步骤">10. 建模的三个步骤</h3>
+<p>这套流程叫 Box-Jenkins 方法：</p>
+<ol type="1">
+<li><strong>识别</strong>：画 ACF 和 PACF，初步判断是 AR、MA 还是 ARMA，以及阶数。</li>
+<li><strong>估计</strong>：估计几个候选模型，用 AIC 或 BIC 比较。</li>
+<li><strong>诊断</strong>：检查残差是不是白噪声（ACF 图、Ljung-Box 检验）。如果残差还有自相关，说明模型没有抓住全部规律，回到第一步。</li>
+</ol>
+<p><strong>用数字看 AIC 和 BIC 的分歧</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">T = 100</annotation></semantics></math>，比较两个候选模型（k 按核心概念第 8 节的定义，是参数个数）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>模型</th>
+<th>k</th>
+<th>残差方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup><annotation encoding="application/x-tex">\hat{\sigma}^2</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><msup><mover><mi>σ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">T\ln\hat{\sigma}^2</annotation></semantics></math></th>
+<th>AIC</th>
+<th>BIC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AR(1)</td>
+<td>1</td>
+<td>4.00</td>
+<td>138.63</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>138.63</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>140.63</mn></mrow><annotation encoding="application/x-tex">138.63 + 2 = 140.63</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>138.63</mn><mo>+</mo><mn>4.61</mn><mo>=</mo><mn>143.23</mn></mrow><annotation encoding="application/x-tex">138.63 + 4.61 = 143.23</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>AR(2)</td>
+<td>2</td>
+<td>3.88</td>
+<td>135.58</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>135.58</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>139.58</mn></mrow><annotation encoding="application/x-tex">135.58 + 4 = 139.58</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>135.58</mn><mo>+</mo><mn>9.21</mn><mo>=</mo><mn>144.79</mn></mrow><annotation encoding="application/x-tex">135.58 + 9.21 = 144.79</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>多一个参数，残差方差下降了 3%，拟合项减少 3.05。AIC 对多出来的这个参数只罚 2，认为划算，选 AR(2)；BIC 罚 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>100</mn><mo>=</mo><mn>4.61</mn></mrow><annotation encoding="application/x-tex">\ln 100 = 4.61</annotation></semantics></math>，认为不划算，选 AR(1)。</p>
+<p><strong>怎样理解这两个准则</strong>：加参数一定会让残差方差变小（和回归里 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 只增不减是一个道理），所以不能只比拟合程度，必须给参数个数“定价”。AIC 和 BIC 的差别只在定价高低：AIC 每个参数固定收 2，BIC 每个参数收 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">\ln T</annotation></semantics></math>，样本越大收得越多。它们的作用与 <a href="qa08.html">QA 8</a> 的调整后 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 相同，只是惩罚更重。实务中两者结论一致时最放心；不一致时，看重预测效果的倾向于 AIC，看重模型简洁的倾向于 BIC。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　AR(1) 的均值、方差和预测</strong></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mn>2</mn><mo>+</mo><mn>0.6</mn><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = 2 + 0.6\,Y_{t-1} + \varepsilon_t</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = 4</annotation></semantics></math>，当前值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">Y_t = 8</annotation></semantics></math>。</p>
+<ul>
+<li>长期均值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">2 / (1 - 0.6) = 5</annotation></semantics></math></li>
+<li>方差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.36</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>6.25</mn></mrow><annotation encoding="application/x-tex">4 / (1 - 0.36) = 6.25</annotation></semantics></math></li>
+<li>一步预测：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>0.6</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>6.8</mn></mrow><annotation encoding="application/x-tex">2 + 0.6 \times 8 = 6.8</annotation></semantics></math></li>
+<li>两步预测：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>0.6</mn><mo>×</mo><mn>6.8</mn><mo>=</mo><mn>6.08</mn></mrow><annotation encoding="application/x-tex">2 + 0.6 \times 6.8 = 6.08</annotation></semantics></math></li>
+</ul>
+<p>当前值 8 高于均值 5，预测值逐步向 5 回落。</p>
+<p><strong>例 2　MA(1) 的自相关</strong></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>ε</mi><mi>t</mi></msub><mo>+</mo><mn>0.8</mn><mspace width="0.167em"></mspace><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">Y_t = \varepsilon_t + 0.8\,\varepsilon_{t-1}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\sigma^2 = 4</annotation></semantics></math>。</p>
+<ul>
+<li>方差：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.64</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>4</mn><mo>=</mo><mn>6.56</mn></mrow><annotation encoding="application/x-tex">(1 + 0.64) \times 4 = 6.56</annotation></semantics></math></li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><mn>0.8</mn><mi>/</mi><mn>1.64</mn><mo>=</mo><mn>0.488</mn></mrow><annotation encoding="application/x-tex">\rho_1 = 0.8 / 1.64 = 0.488</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho_2 = 0</annotation></semantics></math></li>
+</ul>
+<p><strong>例 3　自相关检验</strong></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">T = 100</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mn>1</mn></msub><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">\hat{\rho}_1 = 0.2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>ρ</mi><mo accent="true">̂</mo></mover><mn>2</mn></msub><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">\hat{\rho}_2 = 0.1</annotation></semantics></math>，检验前两阶。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mrow><mi>B</mi><mi>P</mi></mrow></msub><mo>=</mo><mn>100</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>0.04</mn><mo>+</mo><mn>0.01</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5.0</mn></mrow><annotation encoding="application/x-tex">Q_{BP} = 100 \times (0.04 + 0.01) = 5.0</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mrow><mi>L</mi><mi>B</mi></mrow></msub><mo>=</mo><mn>100</mn><mo>×</mo><mn>102</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>0.04</mn><mn>99</mn></mfrac><mo>+</mo><mfrac><mn>0.01</mn><mn>98</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>5.16</mn></mrow><annotation encoding="application/x-tex">Q_{LB} = 100 \times 102 \times \left(\frac{0.04}{99} + \frac{0.01}{98}\right) = 5.16</annotation></semantics></math></p>
+<p>自由度为 2 的卡方分布在 5% 水平下的临界值是 5.99，两个统计量都小于它，不能拒绝“没有自相关”。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>AR(1) 的长期均值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ϕ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\delta / (1 - \phi)</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>。</li>
+<li>AR(1) 方差的分母是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mi>ϕ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1 - \phi^2</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>ϕ</mi></mrow><annotation encoding="application/x-tex">1 - \phi</annotation></semantics></math>。</li>
+<li>MA(1) 的一阶自相关是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><msup><mi>θ</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\theta / (1 + \theta^2)</annotation></semantics></math>，不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>；它的绝对值最大只有 0.5。</li>
+<li>ACF 和 PACF 的形状不要记反：AR 的 PACF 截尾，MA 的 ACF 截尾。</li>
+<li>MA 模型总是平稳的，平稳条件只针对 AR 部分。</li>
+<li>AIC 和 BIC 越小越好；BIC 选出的模型不会比 AIC 选出的大。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 以下哪项<strong>不是</strong>协方差平稳的条件？</p>
+<ul>
+<li>A. 均值不随时间变化</li>
+<li>B. 方差有限且不随时间变化</li>
+<li>C. 序列服从正态分布</li>
+<li>D. 自协方差只取决于时间间隔</li>
+</ul>
+<p><strong>2.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mn>1.5</mn><mo>+</mo><mn>0.7</mn><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = 1.5 + 0.7\,Y_{t-1} + \varepsilon_t</annotation></semantics></math>。该序列的长期均值是：</p>
+<ul>
+<li>A. 1.5</li>
+<li>B. 2.14</li>
+<li>C. 2.94</li>
+<li>D. 5.0</li>
+</ul>
+<p><strong>3.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mn>1</mn><mo>+</mo><mn>0.5</mn><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = 1 + 0.5\,Y_{t-1} + \varepsilon_t</annotation></semantics></math>，当前值为 4。两步之后的预测值是：</p>
+<ul>
+<li>A. 2.0</li>
+<li>B. 2.5</li>
+<li>C. 3.0</li>
+<li>D. 4.0</li>
+</ul>
+<p><strong>4.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><msub><mi>ε</mi><mi>t</mi></msub><mo>+</mo><mn>0.8</mn><mspace width="0.167em"></mspace><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><annotation encoding="application/x-tex">Y_t = \varepsilon_t + 0.8\,\varepsilon_{t-1}</annotation></semantics></math>。一阶和二阶自相关系数分别最接近：</p>
+<ul>
+<li>A. 0.80，0.64</li>
+<li>B. 0.49，0.24</li>
+<li>C. 0.49，0</li>
+<li>D. 0.80，0</li>
+</ul>
+<p><strong>5.</strong> 某序列的 ACF 逐渐衰减，PACF 在第 2 阶之后截尾。最合适的模型是：</p>
+<ul>
+<li>A. MA(2)</li>
+<li>B. AR(2)</li>
+<li>C. ARMA(2,2)</li>
+<li>D. 白噪声</li>
+</ul>
+<p><strong>6.</strong> 关于 AIC 和 BIC，以下哪项正确？</p>
+<ul>
+<li>A. 两者都是越大越好</li>
+<li>B. AIC 对参数个数的惩罚通常比 BIC 更重</li>
+<li>C. BIC 倾向于选择比 AIC 更小的模型</li>
+<li>D. 两者只衡量拟合程度，不惩罚参数个数</li>
+</ul>
+<p><strong>7.</strong> 用 400 个观测值计算样本自相关系数。在白噪声的原假设下，95% 置信带最接近：</p>
+<ul>
+<li>A. ±0.005</li>
+<li>B. ±0.049</li>
+<li>C. ±0.098</li>
+<li>D. ±0.196</li>
+</ul>
+<p><strong>8.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mn>2</mn><mo>+</mo><mn>0.5</mn><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><mn>0.3</mn><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = 2 + 0.5\,Y_{t-1} + 0.3\,Y_{t-2} + \varepsilon_t</annotation></semantics></math>。该序列的长期均值是：</p>
+<ul>
+<li>A. 2.0</li>
+<li>B. 2.5</li>
+<li>C. 4.0</li>
+<li>D. 10.0</li>
+</ul>
+<p><strong>9.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mn>1</mn><mo>+</mo><mn>0.8</mn><mspace width="0.167em"></mspace><msub><mi>Y</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">Y_t = 1 + 0.8\,Y_{t-1} + \varepsilon_t</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ε</mi><mi>t</mi></msub><annotation encoding="application/x-tex">\varepsilon_t</annotation></semantics></math> 的方差为 9。该序列的方差和二阶自相关系数分别是：</p>
+<ul>
+<li>A. 25，0.64</li>
+<li>B. 45，0.64</li>
+<li>C. 25，0.80</li>
+<li>D. 45，0.80</li>
+</ul>
+<p><strong>10.</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>t</mi></msub><mo>=</mo><mn>5</mn><mo>+</mo><msub><mi>ε</mi><mi>t</mi></msub><mo>+</mo><mn>0.4</mn><mspace width="0.167em"></mspace><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><mn>0.3</mn><mspace width="0.167em"></mspace><msub><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>2</mn></mrow></msub></mrow><annotation encoding="application/x-tex">Y_t = 5 + \varepsilon_t + 0.4\,\varepsilon_{t-1} + 0.3\,\varepsilon_{t-2}</annotation></semantics></math>。站在当前时点，三步之后的预测值是：</p>
+<ul>
+<li>A. 0</li>
+<li>B. 5</li>
+<li>C. 取决于最近两期冲击的大小</li>
+<li>D. 8.5</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 协方差平稳只对均值、方差和自协方差提要求，不要求正态。</p>
+<p><strong>2. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.7</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5.0</mn></mrow><annotation encoding="application/x-tex">1.5 / (1 - 0.7) = 5.0</annotation></semantics></math>。</p>
+<p><strong>3. B。</strong> 一步：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>0.5</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">1 + 0.5 \times 4 = 3</annotation></semantics></math>；两步：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>0.5</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>2.5</mn></mrow><annotation encoding="application/x-tex">1 + 0.5 \times 3 = 2.5</annotation></semantics></math>。长期均值是 2，预测值在向它靠拢。</p>
+<p><strong>4. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>1</mn></msub><mo>=</mo><mn>0.8</mn><mi>/</mi><mn>1.64</mn><mo>=</mo><mn>0.488</mn></mrow><annotation encoding="application/x-tex">\rho_1 = 0.8 / 1.64 = 0.488</annotation></semantics></math>；MA(1) 的 ACF 在 1 阶之后为 0。A 是 AR(1) 的形状。</p>
+<p><strong>5. B。</strong> PACF 在 p 阶后截尾、ACF 衰减是 AR(p) 的特征。</p>
+<p><strong>6. C。</strong> BIC 的惩罚项是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>T</mi></mrow><annotation encoding="application/x-tex">k \ln T</annotation></semantics></math>，样本量不太小时大于 AIC 的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">2k</annotation></semantics></math>。</p>
+<p><strong>7. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.96</mn><mi>/</mi><msqrt><mn>400</mn></msqrt><mo>=</mo><mn>0.098</mn></mrow><annotation encoding="application/x-tex">1.96/\sqrt{400} = 0.098</annotation></semantics></math>。</p>
+<p><strong>8. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.5</mn><mo>−</mo><mn>0.3</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">2/(1 - 0.5 - 0.3) = 10</annotation></semantics></math>。C 只减了第一个系数。</p>
+<p><strong>9. A。</strong> 方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>9</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.64</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">= 9/(1 - 0.64) = 25</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ρ</mi><mn>2</mn></msub><mo>=</mo><msup><mn>0.8</mn><mn>2</mn></msup><mo>=</mo><mn>0.64</mn></mrow><annotation encoding="application/x-tex">\rho_2 = 0.8^2 = 0.64</annotation></semantics></math>。B 的分母用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>ϕ</mi></mrow><annotation encoding="application/x-tex">1 - \phi</annotation></semantics></math>。</p>
+<p><strong>10. B。</strong> MA(2) 的记忆只有两期，超过两步的预测值等于均值 5。一步和两步的预测才取决于最近的冲击。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa09.html">上一章：QA 9　回归诊断</a><a class="next" href="qa11.html">下一章：QA 11　非平稳时间序列</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

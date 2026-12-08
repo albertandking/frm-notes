@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 10　金融远期与期货定价（Pricing Financial Forwards and Futures）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp10.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html" class="current" aria-current="page">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-10-金融远期与期货定价pricing-financial-forwards-and-futures">FMP 10　金融远期与期货定价（Pricing Financial Forwards and Futures）</h1>
+<p>建议用时：3.75 小时（读讲义 135 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>金融资产作为投资资产的特点，投资资产与消费资产的区别。</li>
+<li>卖空（short selling）的运作，计算有股息时卖空的净损益。</li>
+<li>用无套利论证推导远期价格，并在价格偏离时构造套利。</li>
+<li>三种情形下的远期价格：资产无收益、有已知金额的收益、有已知收益率。</li>
+<li>区分远期价格与远期合约的价值，计算合约存续期内的价值。</li>
+<li>远期价格与期货价格的关系。</li>
+<li>股指期货的定价和指数套利（index arbitrage）。</li>
+<li>用利率平价给外汇远期定价。</li>
+</ol>
+<p>考试重点是三个远期价格公式和远期合约价值的计算。每道题都要先看清两件事：利率是按年复利还是连续复利，资产的收益是金额还是收益率。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：远期价格应当定在多少。答案是现货价格加上把资产持有到交割日的净成本，偏离了就有人套利。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>哪些资产能这样定价，套利要用到什么</td>
+<td>资产分类（第 1 节），卖空（第 2 节），假设与符号（第 3 节）</td>
+</tr>
+<tr>
+<td>现在签约，价格定多少</td>
+<td>三个公式（第 4 节）；股指和外汇是它的应用（第 7、8 节）</td>
+</tr>
+<tr>
+<td>以前签的合约现在值多少</td>
+<td>第 5 节</td>
+</tr>
+<tr>
+<td>期货价格与远期价格是否相同</td>
+<td>第 6 节</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="1-金融资产投资资产与消费资产">1. 金融资产、投资资产与消费资产</h3>
+<ul>
+<li><strong>投资资产</strong>（investment asset）：至少有一部分市场参与者纯粹为了投资而持有的资产，如股票、债券、黄金。</li>
+<li><strong>消费资产</strong>（consumption asset）：主要为了消费或生产而持有的资产，如原油、铜、玉米。</li>
+</ul>
+<p>金融资产（股票、债券、股指、外汇）都是投资资产。这个区分的意义在于：投资资产的远期价格可以用无套利论证精确确定；消费资产只能得到上界（FMP 11）。</p>
+<h3 id="2-卖空">2. 卖空</h3>
+<p>卖空是卖出自己并不持有的资产：</p>
+<ol type="1">
+<li>经纪商从其他客户的账户里借来股票，在市场上卖出，卖空者得到卖出款。</li>
+<li>持仓期间，股票发放的股息由卖空者支付给出借方。</li>
+<li>将来卖空者买回股票归还，了结头寸。</li>
+<li>卖空者要在经纪商处存入保证金，价格上涨时可能被追加。如果经纪商借不到股票了，卖空者会被迫提前平仓（short squeeze）。</li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">卖空的净损益</mtext><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">卖出价</mtext><mo>−</mo><mtext mathvariant="normal">买回价</mtext><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mtext mathvariant="normal">股数</mtext><mo>−</mo><mtext mathvariant="normal">期间支付的股息</mtext></mrow><annotation encoding="application/x-tex">\text{卖空的净损益} = (\text{卖出价} - \text{买回价}) \times \text{股数} - \text{期间支付的股息}</annotation></semantics></math></p>
+<p>卖空者在价格下跌时盈利。它的现金流与买入股票的投资者正好相反。</p>
+<p><strong>它在回答什么</strong>：远期价格偏低时，套利要先卖出现货。卖空让手里没有这种资产的人也能卖。</p>
+<p><strong>小例子</strong>：以 10 美元卖空 100 股，期间每股派息 0.5 美元，后来以 8 美元买回，净损益是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>10</mn><mo>−</mo><mn>8</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>100</mn><mo>−</mo><mn>0.5</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>150</mn></mrow><annotation encoding="application/x-tex">(10 - 8) \times 100 - 0.5 \times 100 = 150</annotation></semantics></math> 美元。另一个算例见“深入理解”第 10 节。</p>
+<h3 id="3-假设与符号">3. 假设与符号</h3>
+<p>推导定价公式时假设：没有交易成本；所有交易利润适用同样的税率；可以按同一个无风险利率借入和贷出；一有套利机会就会被利用。这些假设不必对所有人成立，只要对少数大型机构成立就够了。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>符号</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math></td>
+<td>标的资产当前的现货价格</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mn>0</mn></msub><annotation encoding="application/x-tex">F_0</annotation></semantics></math></td>
+<td>当前的远期（期货）价格</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math></td>
+<td>距交割日的时间（年）</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> / <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math></td>
+<td>期限为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 的无风险利率，按年复利 / 连续复利</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math></td>
+<td>合约期内资产收益的现值</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> / <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math></td>
+<td>资产的收益率，按年复利 / 连续复利</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math></td>
+<td>已签订的远期合约的交割价格</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-远期价格的三个公式">4. 远期价格的三个公式</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情形</th>
+<th>按年复利</th>
+<th>连续复利</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>无收益</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">F_0 = S_0(1 + R)^T</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">F_0 = S_0\,e^{rT}</annotation></semantics></math></td>
+<td>不付息股票、零息债券</td>
+</tr>
+<tr>
+<td>已知金额的收益，现值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>I</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">F_0 = (S_0 - I)(1 + R)^T</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>I</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">F_0 = (S_0 - I)\,e^{rT}</annotation></semantics></math></td>
+<td>付息债券、有确定股息的股票</td>
+</tr>
+<tr>
+<td>已知收益率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mrow><mo stretchy="true" form="prefix">(</mo><mstyle displaystyle="true"><mfrac><mrow><mn>1</mn><mo>+</mo><mi>R</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>Q</mi></mrow></mfrac></mstyle><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">F_0 = S_0\left(\dfrac{1 + R}{1 + Q}\right)^T</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">F_0 = S_0\,e^{(r - q)T}</annotation></semantics></math></td>
+<td>股票指数、外汇</td>
+</tr>
+</tbody>
+</table></div>
+<p>统一的理解：远期价格等于现货价格加上持有资产到交割日的净成本。融资成本使远期价格升高，持有期间的收益使远期价格降低。</p>
+<p><strong>怎么读这张表</strong>：以按年复利为例，三行是一层层加上去的。</p>
+<ul>
+<li>第一行：想在交割日拥有资产，可以今天借 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 买下来，到期还本付息 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">S_0(1 + R)^T</annotation></semantics></math>。利息是持有的成本，所以乘上去。</li>
+<li>第二行：持有现货的人期间能收到收益，买远期的人收不到，远期价格要相应便宜，所以先从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 里减去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>。</li>
+<li>第三行：收益按比例支付，减法变成了除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>Q</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">(1 + Q)^T</annotation></semantics></math>；连续复利时是指数上减 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>。</li>
+</ul>
+<p><strong>小例子</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">S_0 = 100</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>10</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R = 10\%</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">T = 1</annotation></semantics></math>。无收益时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mn>110</mn></mrow><annotation encoding="application/x-tex">F_0 = 110</annotation></semantics></math>；期间收益的现值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">I = 5</annotation></semantics></math> 时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mn>95</mn><mo>×</mo><mn>1.10</mn><mo>=</mo><mn>104.5</mn></mrow><annotation encoding="application/x-tex">F_0 = 95 \times 1.10 = 104.5</annotation></semantics></math>；收益率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mn>10</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">Q = 10\%</annotation></semantics></math> 时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mn>100</mn><mo>×</mo><mn>1.10</mn><mi>/</mi><mn>1.10</mn><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">F_0 = 100 \times 1.10/1.10 = 100</annotation></semantics></math>，利息和收益正好相抵。套利的步骤见“深入理解”第 2 节，后两种情形见第 3、4 节和例 1。</p>
+<h3 id="5-远期合约的价值">5. 远期合约的价值</h3>
+<p><strong>远期价格</strong>是使合约价值为零的交割价格，随市场变化；<strong>交割价格</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 在签约时确定，此后不变。签约时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><msub><mi>F</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">K = F_0</annotation></semantics></math>，合约价值为零。之后远期价格变了，合约就有了正的或负的价值。</p>
+<p>设现在距交割还有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 年，当前的远期价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mn>0</mn></msub><annotation encoding="application/x-tex">F_0</annotation></semantics></math>。<strong>多头</strong>的价值：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mfrac><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow></mfrac><mspace width="2.0em"></mspace><mtext mathvariant="normal">或</mtext><mspace width="2.0em"></mspace><mi>V</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>F</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">V = \frac{F_0 - K}{(1 + R)^T} \qquad\text{或}\qquad V = (F_0 - K)\,e^{-rT}</annotation></semantics></math></p>
+<p>空头的价值是它的相反数。</p>
+<p>把三种情形的远期价格代入，得到用现货价格表示的形式（多头）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情形</th>
+<th>按年复利</th>
+<th>连续复利</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>无收益</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mstyle displaystyle="true"><mfrac><mi>K</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">S_0 - \dfrac{K}{(1 + R)^T}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0 - K e^{-rT}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>已知收益现值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>I</mi><mo>−</mo><mstyle displaystyle="true"><mfrac><mi>K</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">S_0 - I - \dfrac{K}{(1 + R)^T}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>I</mi><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0 - I - K e^{-rT}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>已知收益率</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><msub><mi>S</mi><mn>0</mn></msub><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>Q</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow></mfrac></mstyle><mo>−</mo><mstyle displaystyle="true"><mfrac><mi>K</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">\dfrac{S_0}{(1 + Q)^T} - \dfrac{K}{(1 + R)^T}</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0 e^{-qT} - K e^{-rT}</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>到期时（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">T = 0</annotation></semantics></math>）多头的价值就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T - K</annotation></semantics></math>。</p>
+<p><strong>怎么读第一个公式</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">F_0 - K</annotation></semantics></math> 是手里这份合约的买入价比现在新签一份便宜多少。这个好处到交割日才拿到，所以要折现。</p>
+<p><strong>小例子</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">K = 100</annotation></semantics></math>，现在的远期价格是 110，距交割 1 年，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>10</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">R = 10\%</annotation></semantics></math>，多头的价值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>110</mn><mo>−</mo><mn>100</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>1.10</mn><mo>=</mo><mn>9.09</mn></mrow><annotation encoding="application/x-tex">(110 - 100)/1.10 = 9.09</annotation></semantics></math>。完整算例见“深入理解”第 5 节和例 2，价格与价值的对比见第 6 节。</p>
+<h3 id="6-远期价格与期货价格">6. 远期价格与期货价格</h3>
+<ul>
+<li>如果无风险利率恒定，或者是时间的已知函数，同一到期日的远期价格与期货价格在理论上相等。</li>
+<li>利率随机变动时，两者有细微差别，方向取决于标的资产价格与利率的相关性：</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>标的资产价格与利率</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>正相关</td>
+<td>期货价格略高于远期价格</td>
+</tr>
+<tr>
+<td>负相关</td>
+<td>期货价格略低于远期价格</td>
+</tr>
+<tr>
+<td>不相关</td>
+<td>两者相等</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>期限只有几个月的合约，差别小到可以忽略；期限很长的合约（如长期利率期货）差别可能明显。</li>
+<li>实际中的差别还来自税收、交易成本、保证金的处理方式、对手方信用风险和流动性。</li>
+</ul>
+<p>差别来自逐日盯市：期货的盈亏每天结算，要按当天的利率再投资或融资。正相关时为什么是期货价格更高，见“深入理解”第 7 节。</p>
+<h3 id="7-股指期货与指数套利">7. 股指期货与指数套利</h3>
+<p>把股票指数看成一种支付已知收益率的资产，收益率是指数的股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">F_0 = S_0\,e^{(r - q)T}</annotation></semantics></math></p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>&gt;</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">r &gt; q</annotation></semantics></math> 时期货价格高于指数，期限越长越高；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>&lt;</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">r &lt; q</annotation></semantics></math> 时相反。</li>
+<li><strong>指数套利</strong>：期货价格偏离上式时的套利交易。
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>&gt;</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">F_0 &gt; S_0 e^{(r - q)T}</annotation></semantics></math>：卖出期货，买入指数成分股。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>&lt;</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">F_0 &lt; S_0 e^{(r - q)T}</annotation></semantics></math>：买入期货，卖空（或卖出）指数成分股。</li>
+</ul></li>
+<li>指数套利通常用程序化交易（program trading）同时买卖一篮子股票。</li>
+</ul>
+<p><strong>怎么读这个公式</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 是借钱买入一篮子成分股的融资成本，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> 是持有期间收到的股息，两者相减是净持有成本。算例和现实中的障碍见“深入理解”第 8 节和例 3。</p>
+<h3 id="8-外汇远期">8. 外汇远期</h3>
+<p>把外币看成一种支付已知收益率的资产，收益率是外币的无风险利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>f</mi></msub><annotation encoding="application/x-tex">r_f</annotation></semantics></math>。以“1 单位外币值多少本币”报价时：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><msub><mi>r</mi><mi>f</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow></msup><mspace width="2.0em"></mspace><mtext mathvariant="normal">或</mtext><mspace width="2.0em"></mspace><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mi>R</mi></mrow><mrow><mn>1</mn><mo>+</mo><msub><mi>R</mi><mi>f</mi></msub></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">F_0 = S_0\,e^{(r - r_f)T} \qquad\text{或}\qquad F_0 = S_0\left(\frac{1 + R}{1 + R_f}\right)^T</annotation></semantics></math></p>
+<p>这就是 FMP 9 的抛补利率平价：外币相当于基础货币 XXX，本币相当于报价货币 YYY。</p>
+<p>持有外币能赚外币的利息，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>f</mi></msub><annotation encoding="application/x-tex">r_f</annotation></semantics></math> 的角色与股息率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> 相同。算例见“深入理解”第 9 节。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-远期价格不是对未来价格的预测">1. 远期价格不是对未来价格的预测</h3>
+<p>初学者容易把远期价格理解成“市场认为将来的价格”。对投资资产来说，这个理解是错的。远期价格是由今天的现货价格和利率通过套利关系锁定的，与任何人对未来的看法都没有直接关系。</p>
+<p>道理是：想在一年后拥有一股股票，有两个办法。</p>
+<ul>
+<li>办法一：签一份一年期远期合约，一年后付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mn>0</mn></msub><annotation encoding="application/x-tex">F_0</annotation></semantics></math> 拿到股票。</li>
+<li>办法二：今天借钱买入股票，持有一年，一年后还本付息 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_0(1 + R)</annotation></semantics></math>。</li>
+</ul>
+<p>两个办法在一年后的结果完全相同（手里有一股股票），付出的钱也必须相同，否则可以买便宜的、卖贵的。所以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F_0 = S_0(1 + R)</annotation></semantics></math>。</p>
+<p>办法二叫做“合成远期”：用现货加借款复制出远期的现金流。整章的公式都是这个思路的变形，区别只在持有资产的这一年里，有没有额外的收益要算进去。</p>
+<h3 id="2-完整算例无收益资产的两个方向的套利">2. 完整算例：无收益资产的两个方向的套利</h3>
+<p>某股票现价 50 美元，一年内不付股息，1 年期无风险利率为 5%（按年复利）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mn>50</mn><mo>×</mo><mn>1.05</mn><mo>=</mo><mn>52.50</mn></mrow><annotation encoding="application/x-tex">F_0 = 50 \times 1.05 = 52.50</annotation></semantics></math></p>
+<p><strong>情形一：市场上的远期价格是 54 美元，偏高</strong>。买入现货、卖出远期（cash-and-carry）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>现在</th>
+<th>1 年后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>借入 50 美元</td>
+<td>+50</td>
+<td>−52.50</td>
+</tr>
+<tr>
+<td>买入股票</td>
+<td>−50</td>
+<td>用于交割</td>
+</tr>
+<tr>
+<td>卖出远期</td>
+<td>0</td>
+<td>+54</td>
+</tr>
+<tr>
+<td>净现金流</td>
+<td>0</td>
+<td>+1.50</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>情形二：市场上的远期价格是 51 美元，偏低</strong>。卖空现货、买入远期（reverse cash-and-carry）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>现在</th>
+<th>1 年后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>卖空股票</td>
+<td>+50</td>
+<td>用远期买到的股票归还</td>
+</tr>
+<tr>
+<td>存入 50 美元</td>
+<td>−50</td>
+<td>+52.50</td>
+</tr>
+<tr>
+<td>买入远期</td>
+<td>0</td>
+<td>−51</td>
+</tr>
+<tr>
+<td>净现金流</td>
+<td>0</td>
+<td>+1.50</td>
+</tr>
+</tbody>
+</table></div>
+<p>两种情形都是零投入、无风险、有正的收益。套利交易会推动价格回到 52.50 美元。</p>
+<p>情形二里的卖空者不一定真的要“借股票来卖”：已经持有这只股票的投资者卖出股票、买入远期，效果一样。所以即使卖空受到限制，只要有足够多的人持有这种资产并愿意在价格有利时卖出，下界仍然成立。这正是投资资产与消费资产的差别所在。</p>
+<p><strong>期限和复利方式的影响</strong>：</p>
+<ul>
+<li>6 个月、按年复利 5%：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>×</mo><msup><mn>1.05</mn><mn>0.5</mn></msup><mo>=</mo><mn>51.23</mn></mrow><annotation encoding="application/x-tex">50 \times 1.05^{0.5} = 51.23</annotation></semantics></math></li>
+<li>6 个月、连续复利 5%：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>×</mo><msup><mi>e</mi><mrow><mn>0.05</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>51.27</mn></mrow><annotation encoding="application/x-tex">50 \times e^{0.05 \times 0.5} = 51.27</annotation></semantics></math></li>
+</ul>
+<p>差别不大，但选项通常正是按这种差别设计的。</p>
+<h3 id="3-有已知金额收益的资产">3. 有已知金额收益的资产</h3>
+<p>资产在合约期内支付确定金额的收益（股息、债券利息）。买入现货并持有的人能拿到这些收益，买入远期的人拿不到。所以远期价格要相应降低。</p>
+<p>推导：买入现货的成本是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math>，但其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>（收益的现值）的部分会以收益的形式提前收回，真正需要融资到交割日的只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">S_0 - I</annotation></semantics></math>。</p>
+<p><strong>算例</strong>。股票现价 50 美元，3 个月后和 9 个月后各付 1 美元股息，无风险利率 5%（按年复利），求 1 年期远期价格。</p>
+<p><strong>第一步，股息的现值</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mn>1</mn><msup><mn>1.05</mn><mn>0.25</mn></msup></mfrac><mo>+</mo><mfrac><mn>1</mn><msup><mn>1.05</mn><mn>0.75</mn></msup></mfrac><mo>=</mo><mn>0.9879</mn><mo>+</mo><mn>0.9641</mn><mo>=</mo><mn>1.9519</mn></mrow><annotation encoding="application/x-tex">I = \frac{1}{1.05^{0.25}} + \frac{1}{1.05^{0.75}} = 0.9879 + 0.9641 = 1.9519</annotation></semantics></math></p>
+<p><strong>第二步，远期价格</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>50</mn><mo>−</mo><mn>1.9519</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>1.05</mn><mo>=</mo><mn>50.45</mn></mrow><annotation encoding="application/x-tex">F_0 = (50 - 1.9519) \times 1.05 = 50.45</annotation></semantics></math></p>
+<p><strong>换一个角度验证</strong>：先算不考虑股息的远期价格 52.50 美元，再减去股息在交割日的终值。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>52.50</mn><mo>−</mo><mn>1</mn><mo>×</mo><msup><mn>1.05</mn><mn>0.75</mn></msup><mo>−</mo><mn>1</mn><mo>×</mo><msup><mn>1.05</mn><mn>0.25</mn></msup><mo>=</mo><mn>52.50</mn><mo>−</mo><mn>1.0373</mn><mo>−</mo><mn>1.0123</mn><mo>=</mo><mn>50.45</mn></mrow><annotation encoding="application/x-tex">52.50 - 1 \times 1.05^{0.75} - 1 \times 1.05^{0.25} = 52.50 - 1.0373 - 1.0123 = 50.45</annotation></semantics></math></p>
+<p>两种算法结果相同。“现货价格减收益现值，再算终值”与“现货价格的终值减收益的终值”是一回事。</p>
+<p>注意只计入合约期内的收益。交割日之后才支付的股息与远期价格无关。</p>
+<h3 id="4-有已知收益率的资产">4. 有已知收益率的资产</h3>
+<p>收益不是固定金额，而是按资产价值的一定比例连续支付，如股指的股息率、外币的利率。</p>
+<p>推导（连续复利）：收益率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> 的资产，如果把收益不断再投资于资产本身，持有的数量会按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>q</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{qT}</annotation></semantics></math> 增长。所以要在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 时拥有 1 单位资产，今天只需买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-qT}</annotation></semantics></math> 单位，成本是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0 e^{-qT}</annotation></semantics></math>。把这笔成本融资到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>−</mi><mi>q</mi><mi>T</mi></mrow></msup><mo>×</mo><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">F_0 = S_0\,e^{-qT} \times e^{rT} = S_0\,e^{(r - q)T}</annotation></semantics></math></p>
+<p><strong>算例</strong>。股指现为 4,000 点，无风险利率 5%，股息率 2%，期限 6 个月。</p>
+<ul>
+<li>连续复利：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mn>4</mn><mo>,</mo><mn>000</mn><mo>×</mo><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>−</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>4</mn><mo>,</mo><mn>060.45</mn></mrow><annotation encoding="application/x-tex">F_0 = 4{,}000 \times e^{(0.05 - 0.02) \times 0.5} = 4{,}060.45</annotation></semantics></math></li>
+<li>按年复利：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mn>4</mn><mo>,</mo><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>1.05</mn><mi>/</mi><mn>1.02</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>0.5</mn></msup><mo>=</mo><mn>4</mn><mo>,</mo><mn>058.40</mn></mrow><annotation encoding="application/x-tex">F_0 = 4{,}000 \times (1.05/1.02)^{0.5} = 4{,}058.40</annotation></semantics></math></li>
+</ul>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>−</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">r - q</annotation></semantics></math> 叫做净持有成本。它是正的，期货价格就高于现货；股息率超过利率时，期货价格低于现货。</p>
+<h3 id="5-完整算例远期合约在存续期内的价值">5. 完整算例：远期合约在存续期内的价值</h3>
+<p>沿用第 2 节的股票。某投资者签了 1 年期远期合约的多头，交割价格 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>52.50</mn></mrow><annotation encoding="application/x-tex">K = 52.50</annotation></semantics></math> 美元。6 个月后，股价涨到 58 美元，利率仍为 5%（按年复利），距交割还有 0.5 年。</p>
+<p><strong>方法一：用新的远期价格</strong>。</p>
+<p>现在签同一交割日的远期合约，远期价格是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>58</mn><mo>×</mo><msup><mn>1.05</mn><mn>0.5</mn></msup><mo>=</mo><mn>59.43</mn></mrow><annotation encoding="application/x-tex">F = 58 \times 1.05^{0.5} = 59.43</annotation></semantics></math></p>
+<p>原合约让他能以 52.50 美元买入，比现在的市场条件便宜 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>59.43</mn><mo>−</mo><mn>52.50</mn><mo>=</mo><mn>6.93</mn></mrow><annotation encoding="application/x-tex">59.43 - 52.50 = 6.93</annotation></semantics></math> 美元。这个好处在交割日才实现，折现到今天：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mfrac><mrow><mn>59.43</mn><mo>−</mo><mn>52.50</mn></mrow><msup><mn>1.05</mn><mn>0.5</mn></msup></mfrac><mo>=</mo><mn>6.77</mn></mrow><annotation encoding="application/x-tex">V = \frac{59.43 - 52.50}{1.05^{0.5}} = 6.77</annotation></semantics></math></p>
+<p><strong>方法二：用现货价格</strong>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>S</mi><mo>−</mo><mfrac><mi>K</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow></mfrac><mo>=</mo><mn>58</mn><mo>−</mo><mfrac><mn>52.50</mn><msup><mn>1.05</mn><mn>0.5</mn></msup></mfrac><mo>=</mo><mn>58</mn><mo>−</mo><mn>51.23</mn><mo>=</mo><mn>6.77</mn></mrow><annotation encoding="application/x-tex">V = S - \frac{K}{(1 + R)^T} = 58 - \frac{52.50}{1.05^{0.5}} = 58 - 51.23 = 6.77</annotation></semantics></math></p>
+<p>两种方法相同。多头的价值是 +6.77 美元，对手方（空头）的价值是 −6.77 美元。</p>
+<p><strong>为什么方法一成立</strong>。持有原合约多头的人，可以再签一份同一交割日的空头合约，交割价格为当前的远期价格 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>。两份合约在交割日的资产收付相抵，净得到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>−</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">F - K</annotation></semantics></math> 的现金，这笔钱是确定的，按无风险利率折现就是原合约今天的价值。</p>
+<p>这个结论对三种情形都适用：不管资产有没有收益，只要知道当前的远期价格 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>，价值就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>F</mi><mo>−</mo><mi>K</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(F - K)</annotation></semantics></math> 的现值。资产有收益时，收益的影响已经包含在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> 里了。</p>
+<h3 id="6-价格与价值的对比">6. 价格与价值的对比</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>远期价格</th>
+<th>远期合约的价值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>含义</td>
+<td>现在签约、将来交割所约定的价格</td>
+<td>一份已经存在的合约对持有人值多少钱</td>
+</tr>
+<tr>
+<td>签约时</td>
+<td>等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>0</mn></msub><annotation encoding="application/x-tex">S_0</annotation></semantics></math> 加上净持有成本</td>
+<td>零</td>
+</tr>
+<tr>
+<td>之后</td>
+<td>随现货价格和利率变化</td>
+<td>远期价格偏离 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 时不为零，多头和空头的价值互为相反数</td>
+</tr>
+<tr>
+<td>到期时</td>
+<td>收敛到现货价格 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>T</mi></msub><annotation encoding="application/x-tex">S_T</annotation></semantics></math></td>
+<td>多头为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T - K</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>期货合约因为逐日盯市，每天结算后价值都回到零，盈亏已经进了保证金账户。远期合约的盈亏则累积在合约的价值里，到期才结算，这部分累积的价值正是对手方信用风险的敞口。</p>
+<h3 id="7-为什么利率与资产价格的相关性会让期货价格偏离远期价格">7. 为什么利率与资产价格的相关性会让期货价格偏离远期价格</h3>
+<p>差别来自逐日盯市。考虑期货多头，并假设标的资产价格与利率<strong>正相关</strong>：</p>
+<ul>
+<li>资产价格上涨时，期货多头当天收到盈利；这时利率往往也高，盈利可以按较高的利率再投资。</li>
+<li>资产价格下跌时，期货多头当天要补亏损；这时利率往往也低，融资成本较低。</li>
+</ul>
+<p>期货多头在两头都占便宜，远期多头没有这个好处（盈亏到期才结算，与中间的利率无关）。既然期货多头更有利，买方愿意付出略高的价格，所以期货价格高于远期价格。</p>
+<p>负相关时逻辑相反，期货多头在两头都吃亏，期货价格低于远期价格。</p>
+<p>典型的例子在利率类合约上：利率期货的标的价格与利率天然高度相关，期货利率与远期利率之间的这个差别叫凸性调整。对股指、外汇、商品的短期合约，考试和实务中都把期货价格与远期价格当作相等。</p>
+<h3 id="8-指数套利的算例与现实障碍">8. 指数套利的算例与现实障碍</h3>
+<p>股指为 4,000 点，无风险利率 5%，股息率 2%（均为连续复利），3 个月期货的理论价格是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mn>4</mn><mo>,</mo><mn>000</mn><mo>×</mo><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.05</mn><mo>−</mo><mn>0.02</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.25</mn></mrow></msup><mo>=</mo><mn>4</mn><mo>,</mo><mn>030.11</mn></mrow><annotation encoding="application/x-tex">F_0 = 4{,}000 \times e^{(0.05 - 0.02) \times 0.25} = 4{,}030.11</annotation></semantics></math></p>
+<p>如果期货的市场价格是 4,050 点，高于理论值：卖出期货，同时借钱买入指数成分股。到期时期货价格收敛到指数，套利者每份合约锁定约 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>,</mo><mn>050</mn><mo>−</mo><mn>4</mn><mo>,</mo><mn>030.11</mn><mo>=</mo><mn>19.89</mn></mrow><annotation encoding="application/x-tex">4{,}050 - 4{,}030.11 = 19.89</annotation></semantics></math> 个指数点的利润。</p>
+<p>现实中的障碍：</p>
+<ul>
+<li>要同时买卖几百只股票，有交易成本和冲击成本，所以期货价格在理论值上下的一个小区间内波动都不会引发套利。</li>
+<li>股息率是估计值，各月的股息并不均匀。</li>
+<li>卖空股票有成本和限制，所以期货价格偏低时的套利更难做。</li>
+<li>市场剧烈波动时，下单和成交有延迟。</li>
+</ul>
+<p>1987 年 10 月 19 日美国股市暴跌，交易系统不堪重负，股票的报价和成交严重滞后，指数套利无法进行。当天收盘时，标普 500 指数期货的价格比指数本身低了大约 10%。平时靠套利维系的定价关系，在最需要它的时候断开了。</p>
+<h3 id="9-外汇远期的例子">9. 外汇远期的例子</h3>
+<p>某外币的即期汇率为 1 单位外币值 0.8000 美元，美元的无风险利率为 3%，外币的无风险利率为 5%（均为连续复利），求 2 年期远期汇率。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mn>0.8000</mn><mo>×</mo><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.03</mn><mo>−</mo><mn>0.05</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>2</mn></mrow></msup><mo>=</mo><mn>0.7686</mn></mrow><annotation encoding="application/x-tex">F_0 = 0.8000 \times e^{(0.03 - 0.05) \times 2} = 0.7686</annotation></semantics></math></p>
+<p>外币利率高，持有外币的人能赚到更多利息，相当于股息率高于融资利率，所以远期价格低于现货价格，外币远期贴水。结论与 FMP 9 一致。</p>
+<h3 id="10-卖空的算例">10. 卖空的算例</h3>
+<p>某投资者 4 月以每股 120 美元卖空 500 股，5 月该股票每股派息 1 美元，7 月以每股 100 美元买回平仓。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>现金流</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4 月：卖出股票</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>500</mn><mo>×</mo><mn>120</mn><mo>=</mo><mi>+</mi><mn>60</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">+500 \times 120 = +60{,}000</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>5 月：支付股息</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>500</mn><mo>×</mo><mn>1</mn><mo>=</mo><mi>−</mi><mn>500</mn></mrow><annotation encoding="application/x-tex">-500 \times 1 = -500</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>7 月：买回股票</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>500</mn><mo>×</mo><mn>100</mn><mo>=</mo><mi>−</mi><mn>50</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">-500 \times 100 = -50{,}000</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>净损益</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>9</mn><mo>,</mo><mn>500</mn></mrow><annotation encoding="application/x-tex">+9{,}500</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>如果是买入 500 股的投资者，现金流正好全部反号，净损益为 −9,500 美元。</p>
+<p>卖空者支付股息这一点，解释了为什么资产有收益时远期价格要降低：在反向套利（卖空现货、买入远期）中，卖空者要把收益付出去，所以他愿意为远期支付的价格相应更低。</p>
+<h3 id="11-与其他章节的联系">11. 与其他章节的联系</h3>
+<ul>
+<li><strong>FMP 8</strong>：基差等于现货价格减期货价格，由本章公式可知，它大致等于负的净持有成本，并随到期日临近收敛为零。</li>
+<li><strong>FMP 9</strong>：外汇远期公式就是抛补利率平价。</li>
+<li><strong>FMP 11</strong>：商品的定价在本章公式的基础上加入存储成本和便利收益。</li>
+<li><strong>期权部分</strong>：看涨看跌平价关系、二叉树里的风险中性概率，用的都是同样的“复制加无套利”的思路；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0 - Ke^{-rT}</annotation></semantics></math> 这个式子会反复出现。</li>
+<li><strong>风险管理实务</strong>：银行每天要对未到期的远期合约估值，本章的价值公式就是估值方法；正的价值是对交易对手的信用风险敞口。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　付息债券的远期价格</strong></p>
+<p>某债券现价 950 美元，4 个月后支付利息 30 美元。无风险利率为 5%（连续复利，各期限相同）。求 10 个月期远期价格。</p>
+<p>利息的现值：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mn>30</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn><mo>×</mo><mn>4</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>=</mo><mn>29.50</mn></mrow><annotation encoding="application/x-tex">I = 30 \times e^{-0.05 \times 4/12} = 29.50</annotation></semantics></math></p>
+<p>远期价格：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>950</mn><mo>−</mo><mn>29.50</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><msup><mi>e</mi><mrow><mn>0.05</mn><mo>×</mo><mn>10</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>=</mo><mn>959.66</mn></mrow><annotation encoding="application/x-tex">F_0 = (950 - 29.50) \times e^{0.05 \times 10/12} = 959.66</annotation></semantics></math></p>
+<p>如果忽略利息，会得到 990.42 美元，高估了约 31 美元。</p>
+<p><strong>例 2　有收益率资产的远期合约价值</strong></p>
+<p>某投资者持有一份股指远期合约的多头，交割价格为 4,100 点。现在指数为 4,200 点，距交割还有 6 个月，无风险利率 5%，股息率 2%（均为连续复利）。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mn>4</mn><mo>,</mo><mn>200</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>−</mo><mn>4</mn><mo>,</mo><mn>100</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>4</mn><mo>,</mo><mn>158.21</mn><mo>−</mo><mn>3</mn><mo>,</mo><mn>998.77</mn><mo>=</mo><mn>159.44</mn></mrow><annotation encoding="application/x-tex">V = 4{,}200 \times e^{-0.02 \times 0.5} - 4{,}100 \times e^{-0.05 \times 0.5} = 4{,}158.21 - 3{,}998.77 = 159.44</annotation></semantics></math></p>
+<p>验证：当前远期价格 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>4</mn><mo>,</mo><mn>200</mn><mo>×</mo><msup><mi>e</mi><mrow><mn>0.03</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>4</mn><mo>,</mo><mn>263.47</mn></mrow><annotation encoding="application/x-tex">F = 4{,}200 \times e^{0.03 \times 0.5} = 4{,}263.47</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>,</mo><mn>263.47</mn><mo>−</mo><mn>4</mn><mo>,</mo><mn>100</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.025</mn></mrow></msup><mo>=</mo><mn>159.44</mn></mrow><annotation encoding="application/x-tex">V = (4{,}263.47 - 4{,}100) \times e^{-0.025} = 159.44</annotation></semantics></math>。</p>
+<p>注意价值不是简单的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>,</mo><mn>200</mn><mo>−</mo><mn>4</mn><mo>,</mo><mn>100</mn><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">4{,}200 - 4{,}100 = 100</annotation></semantics></math>：指数要按股息率折现（持有远期拿不到这 6 个月的股息），交割价格要按无风险利率折现（6 个月后才付款）。</p>
+<p><strong>例 3　指数套利</strong></p>
+<p>股指为 5,000 点，无风险利率 4%，股息率 1%（均为连续复利）。6 个月期货的市场价格为 5,050 点。</p>
+<p>理论价格：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mn>5</mn><mo>,</mo><mn>000</mn><mo>×</mo><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.04</mn><mo>−</mo><mn>0.01</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>5</mn><mo>,</mo><mn>075.57</mn></mrow><annotation encoding="application/x-tex">F_0 = 5{,}000 \times e^{(0.04 - 0.01) \times 0.5} = 5{,}075.57</annotation></semantics></math></p>
+<p>市场价格低于理论价格，期货便宜：买入期货，卖空指数成分股，把卖空所得按无风险利率存入。到期时每份合约的利润为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>,</mo><mn>075.57</mn><mo>−</mo><mn>5</mn><mo>,</mo><mn>050</mn><mo>=</mo><mn>25.57</mn></mrow><annotation encoding="application/x-tex">5{,}075.57 - 5{,}050 = 25.57</annotation></semantics></math> 个指数点。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>先看复利方式。按年复利用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>R</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>T</mi></msup></mrow><annotation encoding="application/x-tex">(1 + R)^T</annotation></semantics></math>，连续复利用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{rT}</annotation></semantics></math>，混用是最常见的丢分原因。</li>
+<li>已知金额的收益要先<strong>折现</strong>成现值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>，再从现货价格中减去；不能直接减股息的面额。</li>
+<li>已知收益率的公式里是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>−</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">r - q</annotation></semantics></math>。把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> 加上去，或者漏掉 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>，都是典型的干扰项。</li>
+<li>远期价格和远期合约的价值是两回事。签约时价值为零，远期价格不为零。</li>
+<li>算合约价值时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>−</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">F - K</annotation></semantics></math> 要<strong>折现</strong>；空头的价值是多头的相反数，注意题目问的是哪一方。</li>
+<li>标的资产价格与利率正相关时，是<strong>期货</strong>价格高于远期价格，不要记反。</li>
+<li>卖空者要<strong>支付</strong>持仓期间的股息，计算净损益时要扣除。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某不付股息的股票现价为 80 美元，无风险利率为 6%（连续复利）。9 个月期远期价格最接近：</p>
+<ul>
+<li>A. 76.48 美元</li>
+<li>B. 80.00 美元</li>
+<li>C. 83.68 美元</li>
+<li>D. 84.95 美元</li>
+</ul>
+<p><strong>2.</strong> 某债券现价为 900 美元，6 个月后支付利息 40 美元。无风险利率为 4%（按年复利）。1 年期远期价格最接近：</p>
+<ul>
+<li>A. 894.40 美元</li>
+<li>B. 895.21 美元</li>
+<li>C. 896.00 美元</li>
+<li>D. 936.00 美元</li>
+</ul>
+<p><strong>3.</strong> 某股票指数为 3,000 点，无风险利率为 4%，指数的股息率为 1.5%（均为连续复利）。4 个月期货的理论价格最接近：</p>
+<ul>
+<li>A. 2,975 点</li>
+<li>B. 3,025 点</li>
+<li>C. 3,040 点</li>
+<li>D. 3,056 点</li>
+</ul>
+<p><strong>4.</strong> 某投资者持有一份不付股息股票的远期合约多头，交割价格为 105 美元。现在股价为 110 美元，距交割还有 6 个月，无风险利率为 4%（连续复利）。该多头头寸的价值最接近：</p>
+<ul>
+<li>A. −7.08 美元</li>
+<li>B. 4.90 美元</li>
+<li>C. 5.00 美元</li>
+<li>D. 7.08 美元</li>
+</ul>
+<p><strong>5.</strong> 某公司持有一份远期合约的<strong>空头</strong>，交割价格为 60 美元，距交割还有 2 年。当前同一交割日的远期价格为 62 美元，无风险利率为 5%（按年复利）。该空头头寸的价值最接近：</p>
+<ul>
+<li>A. −2.00 美元</li>
+<li>B. −1.81 美元</li>
+<li>C. 1.81 美元</li>
+<li>D. 2.00 美元</li>
+</ul>
+<p><strong>6.</strong> 某投资者以每股 50 美元卖空 200 股，持仓期间该股票每股派息 2 美元，之后以每股 45 美元买回平仓。忽略交易成本和利息，净损益是：</p>
+<ul>
+<li>A. −600 美元</li>
+<li>B. 600 美元</li>
+<li>C. 1,000 美元</li>
+<li>D. 1,400 美元</li>
+</ul>
+<p><strong>7.</strong> 某不付股息的股票现价为 100 美元，1 年期无风险利率为 5%（按年复利）。市场上 1 年期远期价格为 103 美元。忽略交易成本，以下哪项是正确的套利策略？</p>
+<ul>
+<li>A. 借入 100 美元买入股票，同时卖出远期，到期获利 3 美元</li>
+<li>B. 卖空股票并把所得存入，同时买入远期，到期获利 2 美元</li>
+<li>C. 借入 100 美元买入股票，同时卖出远期，到期获利 2 美元</li>
+<li>D. 卖空股票并把所得存入，同时卖出远期，到期获利 5 美元</li>
+</ul>
+<p><strong>8.</strong> 某资产的价格与利率高度正相关。与同一到期日的远期价格相比，期货价格在理论上：</p>
+<ul>
+<li>A. 更高，因为期货多头的盈利可以在利率较高时再投资</li>
+<li>B. 更低，因为期货多头的盈利只能在利率较低时再投资</li>
+<li>C. 相同，因为两者的交割日相同</li>
+<li>D. 无法判断，取决于保证金水平</li>
+</ul>
+<p><strong>9.</strong> 某外币的即期汇率为 1 单位外币值 0.8000 美元。美元的无风险利率为 3%，该外币的无风险利率为 5%（均为连续复利）。2 年期远期汇率最接近：</p>
+<ul>
+<li>A. 0.7686</li>
+<li>B. 0.7842</li>
+<li>C. 0.8000</li>
+<li>D. 0.8326</li>
+</ul>
+<p><strong>10.</strong> 关于远期价格和远期合约的价值，以下哪项正确？</p>
+<ul>
+<li>A. 签约时远期合约的价值等于远期价格</li>
+<li>B. 签约时远期合约的价值为零；之后标的资产价格上涨，多头的价值变为正</li>
+<li>C. 远期合约的交割价格每天随市场变动</li>
+<li>D. 到期时多头的价值为零</li>
+</ul>
+<p><strong>11.</strong> 股指期货的市场价格低于按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mi>r</mi><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S_0 e^{(r - q)T}</annotation></semantics></math> 算出的理论价格。忽略交易成本，指数套利者应该：</p>
+<ul>
+<li>A. 买入期货，买入指数成分股</li>
+<li>B. 卖出期货，买入指数成分股</li>
+<li>C. 买入期货，卖空指数成分股</li>
+<li>D. 卖出期货，卖空指数成分股</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80</mn><mo>×</mo><msup><mi>e</mi><mrow><mn>0.06</mn><mo>×</mo><mn>0.75</mn></mrow></msup><mo>=</mo><mn>80</mn><mo>×</mo><msup><mi>e</mi><mn>0.045</mn></msup><mo>=</mo><mn>83.68</mn></mrow><annotation encoding="application/x-tex">80 \times e^{0.06 \times 0.75} = 80 \times e^{0.045} = 83.68</annotation></semantics></math> 美元。D 把期限当成了 1 年；A 把指数的符号弄反了（那是折现）。</p>
+<p><strong>2. B。</strong> 利息的现值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mn>40</mn><mi>/</mi><msup><mn>1.04</mn><mn>0.5</mn></msup><mo>=</mo><mn>39.22</mn></mrow><annotation encoding="application/x-tex">I = 40/1.04^{0.5} = 39.22</annotation></semantics></math> 美元；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mn>0</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>900</mn><mo>−</mo><mn>39.22</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>1.04</mn><mo>=</mo><mn>895.21</mn></mrow><annotation encoding="application/x-tex">F_0 = (900 - 39.22) \times 1.04 = 895.21</annotation></semantics></math> 美元。A 没有把利息折现，直接算 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>900</mn><mo>−</mo><mn>40</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>1.04</mn></mrow><annotation encoding="application/x-tex">(900 - 40) \times 1.04</annotation></semantics></math>；C 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>900</mn><mo>×</mo><mn>1.04</mn><mo>−</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">900 \times 1.04 - 40</annotation></semantics></math>，没有把利息从付息日复利到交割日；D 完全忽略了利息。</p>
+<p><strong>3. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>,</mo><mn>000</mn><mo>×</mo><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.04</mn><mo>−</mo><mn>0.015</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>4</mn><mi>/</mi><mn>12</mn></mrow></msup><mo>=</mo><mn>3</mn><mo>,</mo><mn>025.1</mn></mrow><annotation encoding="application/x-tex">3{,}000 \times e^{(0.04 - 0.015) \times 4/12} = 3{,}025.1</annotation></semantics></math> 点。C 漏掉了股息率；D 把股息率加了上去；A 把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>−</mo><mi>q</mi></mrow><annotation encoding="application/x-tex">r - q</annotation></semantics></math> 的符号弄反了。</p>
+<p><strong>4. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mn>110</mn><mo>−</mo><mn>105</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>110</mn><mo>−</mo><mn>102.92</mn><mo>=</mo><mn>7.08</mn></mrow><annotation encoding="application/x-tex">V = 110 - 105 \times e^{-0.04 \times 0.5} = 110 - 102.92 = 7.08</annotation></semantics></math> 美元。C 没有对交割价格折现；B 是把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>110</mn><mo>−</mo><mn>105</mn></mrow><annotation encoding="application/x-tex">110 - 105</annotation></semantics></math> 整体折现，但 110 是今天的现货价格，不该折现；A 是空头的价值。</p>
+<p><strong>5. B。</strong> 多头的价值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>62</mn><mo>−</mo><mn>60</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><msup><mn>1.05</mn><mn>2</mn></msup><mo>=</mo><mn>1.81</mn></mrow><annotation encoding="application/x-tex">(62 - 60)/1.05^2 = 1.81</annotation></semantics></math> 美元，空头的价值是它的相反数 −1.81 美元。远期价格上涨对空头不利。C 是多头的价值；A 和 D 没有折现。</p>
+<p><strong>6. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>50</mn><mo>−</mo><mn>45</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>200</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>200</mn><mo>=</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>−</mo><mn>400</mn><mo>=</mo><mn>600</mn></mrow><annotation encoding="application/x-tex">(50 - 45) \times 200 - 2 \times 200 = 1{,}000 - 400 = 600</annotation></semantics></math> 美元。C 忘了扣除卖空者要支付的股息；D 把股息当成了收入。</p>
+<p><strong>7. B。</strong> 理论远期价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>1.05</mn><mo>=</mo><mn>105</mn></mrow><annotation encoding="application/x-tex">100 \times 1.05 = 105</annotation></semantics></math> 美元，市场价格 103 美元偏低，应买入远期、卖空现货。卖空所得 100 美元存 1 年变成 105 美元，按 103 美元通过远期买回股票归还，获利 2 美元。A 和 C 的方向相反，会锁定亏损 2 美元。</p>
+<p><strong>8. A。</strong> 正相关时，期货多头在价格上涨、收到盈利的时候利率也高，可以高利率再投资；价格下跌、需要补亏的时候利率也低，融资便宜。期货多头占优，所以期货价格略高于远期价格。</p>
+<p><strong>9. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8000</mn><mo>×</mo><msup><mi>e</mi><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.03</mn><mo>−</mo><mn>0.05</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>2</mn></mrow></msup><mo>=</mo><mn>0.8000</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn></mrow></msup><mo>=</mo><mn>0.7686</mn></mrow><annotation encoding="application/x-tex">0.8000 \times e^{(0.03 - 0.05) \times 2} = 0.8000 \times e^{-0.04} = 0.7686</annotation></semantics></math>。D 把利差的符号弄反了；B 把期限当成了 1 年。外币利率较高，外币远期贴水，结果应低于即期汇率。</p>
+<p><strong>10. B。</strong> 签约时交割价格定为当时的远期价格，合约价值为零。之后标的价格上涨，远期价格高于交割价格，多头的价值为正。C 错：交割价格签约后不变，变的是市场上的远期价格。D 错：到期时多头的价值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T - K</annotation></semantics></math>。</p>
+<p><strong>11. C。</strong> 期货便宜就买期货，同时卖空现货（成分股），把所得按无风险利率存入。到期时期货价格收敛到指数，锁定差价。B 是期货价格<strong>高于</strong>理论价格时的做法。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp09.html">上一章：FMP 9　外汇市场</a><a class="next" href="fmp11.html">下一章：FMP 11　商品远期与期货</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

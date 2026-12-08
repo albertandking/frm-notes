@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA 8　多元回归（Regression with Multiple Explanatory Variables）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="qa08.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html" class="current" aria-current="page">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="qa-8-多元回归regression-with-multiple-explanatory-variables">QA 8　多元回归（Regression with Multiple Explanatory Variables）</h1>
+<p>建议用时：3 小时（读讲义 90 分钟，做题 90 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>解释多元回归系数的含义。</li>
+<li>区分 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 和调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>。</li>
+<li>用 t 检验检验单个系数，用 F 检验检验多个系数的联合假设。</li>
+<li>理解 t 检验和 F 检验结论不一致的情形。</li>
+</ol>
+<p>考试重点是调整后 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 的计算和性质、F 统计量的计算，以及“加入变量后 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 只增不减”这个结论。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：Y 往往同时受几个因素影响，这一章把上一章的一条直线扩展到多个解释变量，把各个因素的影响分开来看。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有多个解释变量时，每个系数是什么意思</td>
+<td>偏效应（第 1 节）</td>
+</tr>
+<tr>
+<td>变量个数不同的模型，怎样比较拟合程度</td>
+<td>调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>（第 2 节）</td>
+</tr>
+<tr>
+<td>某一个变量有没有用</td>
+<td>t 检验（第 3 节）</td>
+</tr>
+<tr>
+<td>几个变量合起来有没有用</td>
+<td>F 检验（第 4 节）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="1-模型和系数的含义">1. 模型和系数的含义</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mi>i</mi></msub><mo>=</mo><mi>α</mi><mo>+</mo><msub><mi>β</mi><mn>1</mn></msub><msub><mi>X</mi><mrow><mn>1</mn><mi>i</mi></mrow></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><msub><mi>X</mi><mrow><mn>2</mn><mi>i</mi></mrow></msub><mo>+</mo><mi>…</mi><mo>+</mo><msub><mi>β</mi><mi>k</mi></msub><msub><mi>X</mi><mrow><mi>k</mi><mi>i</mi></mrow></msub><mo>+</mo><msub><mi>ε</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">Y_i = \alpha + \beta_1 X_{1i} + \beta_2 X_{2i} + \dots + \beta_k X_{ki} + \varepsilon_i</annotation></semantics></math></p>
+<p><strong>它在回答什么</strong>：面积大的房子卧室通常也多。只用卧室数解释房价，系数里混进了面积的功劳；把面积也放进回归，卧室数的系数回答的就是“面积相同的两套房子，多一间卧室贵多少”。</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>β</mi><mi>j</mi></msub><annotation encoding="application/x-tex">\beta_j</annotation></semantics></math> 是<strong>偏效应</strong>（partial effect）：其他解释变量保持不变时，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>j</mi></msub><annotation encoding="application/x-tex">X_j</annotation></semantics></math> 变动 1 个单位引起的 Y 的平均变动。</li>
+<li>多元回归的系数一般不等于分别做一元回归得到的系数，除非解释变量之间不相关。</li>
+<li>理解方式：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>β</mi><mo accent="true">̂</mo></mover><mn>1</mn></msub><annotation encoding="application/x-tex">\hat{\beta}_1</annotation></semantics></math> 相当于先把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 中能被其他变量解释的部分剔除，再用剩下的部分去解释 Y。</li>
+</ul>
+<p><strong>小例子</strong>：估计结果是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><mn>3</mn><msub><mi>X</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\hat{Y} = 1 + 2X_1 + 3X_2</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 不变、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 增加 1，Y 的预测值增加 2；两个变量各增加 1，预测值增加 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">2 + 3 = 5</annotation></semantics></math>。</p>
+<p>为什么只放一个变量会出错，见“深入理解”第 1 节；“其他变量不变”在计算上是怎么做到的，第 2 节用一组能得出上面这个方程的数据演示。</p>
+<p><strong>假设</strong>：在一元回归的假设之外，增加一条——解释变量之间不存在完全共线性（perfect collinearity），即没有哪个解释变量是其他解释变量的精确线性组合。</p>
+<p><strong>金融应用</strong>：多因子模型。例如 Fama-French 三因子模型用市场、规模（SMB）、价值（HML）三个因子的收益解释组合的超额收益，各系数就是组合对各因子的暴露。</p>
+<h3 id="2-r2-和调整后的-r2">2. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 和调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math></h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>R</mi><mi>S</mi><mi>S</mi></mrow><mrow><mi>T</mi><mi>S</mi><mi>S</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">R^2 = 1 - \frac{RSS}{TSS}</annotation></semantics></math></p>
+<p>加入新的解释变量后，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> <strong>只增不减</strong>，哪怕新变量毫无意义。所以不能用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 比较变量个数不同的模型。</p>
+<p>调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>（adjusted <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>）对变量个数做了惩罚：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>R</mi><mo accent="true">‾</mo></mover><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mrow><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac></mrow><annotation encoding="application/x-tex">\bar{R}^2 = 1 - (1 - R^2)\,\frac{n - 1}{n - k - 1}</annotation></semantics></math></p>
+<p>其中 n 是样本量，k 是解释变量个数（不含截距）。</p>
+<p><strong>怎么读这个公式</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1 - R^2</annotation></semantics></math> 是没被解释的比例。公式把它乘上一个大于 1 的系数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(n-1)/(n-k-1)</annotation></semantics></math> 再从 1 里减掉，变量越多，系数越大，扣得越多。样本量远大于变量个数时系数接近 1，两种 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 几乎相同。</p>
+<p><strong>小例子</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">k = 4</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>21</mn></mrow><annotation encoding="application/x-tex">n = 21</annotation></semantics></math> 时系数是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mi>/</mi><mn>16</mn><mo>=</mo><mn>1.25</mn></mrow><annotation encoding="application/x-tex">20/16 = 1.25</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>R</mi><mo accent="true">‾</mo></mover><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.5</mn><mo>×</mo><mn>1.25</mn><mo>=</mo><mn>0.375</mn></mrow><annotation encoding="application/x-tex">\bar{R}^2 = 1 - 0.5 \times 1.25 = 0.375</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>201</mn></mrow><annotation encoding="application/x-tex">n = 201</annotation></semantics></math> 时系数是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mi>/</mi><mn>196</mn><mo>=</mo><mn>1.02</mn></mrow><annotation encoding="application/x-tex">200/196 = 1.02</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>R</mi><mo accent="true">‾</mo></mover><mn>2</mn></msup><mo>=</mo><mn>0.49</mn></mrow><annotation encoding="application/x-tex">\bar{R}^2 = 0.49</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 为什么只增不减、t 的门槛为什么是 1，见“深入理解”第 5 节；计算见例 1。</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>R</mi><mo accent="true">‾</mo></mover><mn>2</mn></msup><mo>≤</mo><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\bar{R}^2 \le R^2</annotation></semantics></math>。</li>
+<li>加入新变量后 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mover><mi>R</mi><mo accent="true">‾</mo></mover><mn>2</mn></msup><annotation encoding="application/x-tex">\bar{R}^2</annotation></semantics></math> 可能上升也可能下降；当且仅当新变量的 t 统计量绝对值大于 1 时上升。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mover><mi>R</mi><mo accent="true">‾</mo></mover><mn>2</mn></msup><annotation encoding="application/x-tex">\bar{R}^2</annotation></semantics></math> 可以是负数。</li>
+</ul>
+<p>回归标准误：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><mi>R</mi><mo>=</mo><msqrt><mfrac><mrow><mi>R</mi><mi>S</mi><mi>S</mi></mrow><mrow><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn></mrow></mfrac></msqrt></mrow><annotation encoding="application/x-tex">SER = \sqrt{\frac{RSS}{n - k - 1}}</annotation></semantics></math></p>
+<h3 id="3-单个系数的-t-检验">3. 单个系数的 t 检验</h3>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><msub><mover><mi>β</mi><mo accent="true">̂</mo></mover><mi>j</mi></msub><mo>−</mo><msub><mi>β</mi><mrow><mi>j</mi><mo>,</mo><mn>0</mn></mrow></msub></mrow><mrow><mi>S</mi><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msub><mover><mi>β</mi><mo accent="true">̂</mo></mover><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">t = \frac{\hat{\beta}_j - \beta_{j,0}}{SE(\hat{\beta}_j)}</annotation></semantics></math></p>
+<p>做法与一元回归相同，自由度为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - k - 1</annotation></semantics></math>。</p>
+<p>与 <a href="qa07.html">QA 7</a> 相比只有两处不同：每多估计一个系数，自由度少 1；结论要带上“其他变量不变”。一张三因子回归结果表怎么读，见“深入理解”第 3 节。</p>
+<h3 id="4-联合假设的-f-检验">4. 联合假设的 F 检验</h3>
+<p><strong>它在回答什么</strong>：t 检验一次只问一个系数。有些问题是关于一组系数的，例如“这个模型到底有没有解释力”“这两个变量能不能一起去掉”，这时用 F 检验。</p>
+<p><strong>整体显著性检验</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><msub><mi>β</mi><mn>1</mn></msub><mo>=</mo><msub><mi>β</mi><mn>2</mn></msub><mo>=</mo><mi>…</mi><mo>=</mo><msub><mi>β</mi><mi>k</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_0: \beta_1 = \beta_2 = \dots = \beta_k = 0</annotation></semantics></math>，备择假设是至少一个不为 0。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mi>E</mi><mi>S</mi><mi>S</mi><mi>/</mi><mi>k</mi></mrow><mrow><mi>R</mi><mi>S</mi><mi>S</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><msup><mi>R</mi><mn>2</mn></msup><mi>/</mi><mi>k</mi></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">F = \frac{ESS / k}{RSS / (n - k - 1)} = \frac{R^2 / k}{(1 - R^2) / (n - k - 1)}</annotation></semantics></math></p>
+<p>服从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F(k,\ n-k-1)</annotation></semantics></math> 分布。F 检验总是单尾的，统计量大于临界值就拒绝。</p>
+<p><strong>怎么读这个公式</strong>：分子是模型解释的部分，摊到每个解释变量上；分母是没解释的部分，摊到每个自由度上。F 远大于 1，说明平均每个变量带来的解释力远超过噪声的水平。</p>
+<p><strong>小例子</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">n = 48</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k = 2</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.5</annotation></semantics></math>。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>0.5</mn><mi>/</mi><mn>2</mn></mrow><mrow><mn>0.5</mn><mi>/</mi><mn>45</mn></mrow></mfrac></mstyle><mo>=</mo><mn>22.5</mn></mrow><annotation encoding="application/x-tex">F = \dfrac{0.5/2}{0.5/45} = 22.5</annotation></semantics></math>，远大于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>45</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F(2, 45)</annotation></semantics></math> 在 5% 水平下的临界值 3.20（见例 2），拒绝“两个斜率都为 0”。</p>
+<p><strong>检验 q 个约束</strong>：比较受约束模型（restricted，把被检验的变量去掉）和无约束模型（unrestricted）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>R</mi></msub><mo>−</mo><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>q</mi></mrow><mrow><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><msub><mi>k</mi><mi>U</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">F = \frac{(RSS_R - RSS_U) / q}{RSS_U / (n - k_U - 1)}</annotation></semantics></math></p>
+<p>服从 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>q</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>n</mi><mo>−</mo><msub><mi>k</mi><mi>U</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F(q,\ n - k_U - 1)</annotation></semantics></math> 分布。思路是：如果去掉这些变量后残差平方和明显变大，说明它们有解释力。</p>
+<p>计算见例 2；F 统计量为什么是这个形式、两种写法为什么是一回事，见“深入理解”第 4 节。</p>
+<p><strong>为什么不用多个 t 检验代替 F 检验</strong></p>
+<ul>
+<li>逐个做 t 检验有多重检验问题，整体的第一类错误概率会超过 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>。</li>
+<li>t 检验没有考虑系数估计量之间的相关性。</li>
+</ul>
+<p><strong>t 和 F 结论不一致的情形</strong></p>
+<ul>
+<li>F 显著而每个 t 都不显著：解释变量之间高度相关（多重共线性），合起来有解释力，但分不清各自的贡献。</li>
+<li>个别 t 显著而 F 不显著：较少见，通常是加入了太多无关变量稀释了 F 检验。</li>
+</ul>
+<p>第一种情形的数字例子（两个 t 都只有 1.67，合起来却高度显著）见“深入理解”第 4 节。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么一个解释变量不够">1. 为什么一个解释变量不够</h3>
+<p>Y 往往同时受多个因素影响，而这些因素之间又相互关联。只用一个解释变量做回归，这个变量会把与它相关的其他因素的功劳也算到自己头上。</p>
+<p>例子：用基金收益只对市场收益做回归，得到的截距（阿尔法）显著为正，看起来基金经理有选股能力。但如果这只基金重仓小盘股，而样本期内小盘股恰好跑赢大盘，这个“阿尔法”其实是承担规模风险的回报。加入规模因子后，阿尔法可能就消失了。</p>
+<p>多元回归的作用就是把各个因素的影响分开，每个系数回答的是：在其他因素都不变的情况下，这一个因素变动的影响。</p>
+<h3 id="2-其他变量不变是怎么做到的">2. “其他变量不变”是怎么做到的</h3>
+<p>数据里其他变量并不是真的不变。多元回归在计算上等价于下面三步：</p>
+<ol type="1">
+<li>用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 对其他解释变量做回归，取残差。这个残差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 中与其他变量无关的那部分。</li>
+<li>用 Y 对其他解释变量做回归，取残差。</li>
+<li>用第二步的残差对第一步的残差做一元回归，斜率就是多元回归中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 的系数。</li>
+</ol>
+<p>由此可以得出两个结论：</p>
+<ul>
+<li>如果 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 和其他解释变量完全不相关，第一步什么也剔不掉，多元回归的系数就等于一元回归的系数。</li>
+<li>如果 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 几乎可以由其他变量预测出来，第一步的残差所剩无几，估计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 的系数时可用的信息很少，标准误就很大。这就是下一章的多重共线性。</li>
+</ul>
+<p><strong>用数字看这三步</strong>：5 组数据，两个解释变量。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math></th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math></td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>3</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math></td>
+<td>4</td>
+<td>6</td>
+<td>6</td>
+<td>13</td>
+<td>21</td>
+</tr>
+</tbody>
+</table></div>
+<p>对这组数据做多元回归，结果是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>Y</mi><mo accent="true">̂</mo></mover><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><mn>3</mn><msub><mi>X</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\hat{Y} = 1 + 2X_1 + 3X_2</annotation></semantics></math>。下面用三步法把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 的系数 3 重新算出来（这里要剔除的“其他变量”是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math>）。</p>
+<p>第一步，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 做一元回归：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>X</mi><mo accent="true">‾</mo></mover><mn>1</mn></msub><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\bar{X}_1 = 3</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>X</mi><mo accent="true">‾</mo></mover><mn>2</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\bar{X}_2 = 1</annotation></semantics></math>，离差乘积之和为 7，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 的离差平方和为 10，斜率为 0.7，截距为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>0.7</mn><mo>×</mo><mn>3</mn><mo>=</mo><mi>−</mi><mn>1.1</mn></mrow><annotation encoding="application/x-tex">1 - 0.7 \times 3 = -1.1</annotation></semantics></math>。残差是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 中与 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 无关的部分：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 的残差</th>
+<th>0.4</th>
+<th>−0.3</th>
+<th>0</th>
+<th>−0.7</th>
+<th>0.6</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div>
+<p>第二步，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> 对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 做一元回归：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>Y</mi><mo accent="true">‾</mo></mover><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">\bar{Y} = 10</annotation></semantics></math>，离差乘积之和为 41，斜率为 4.1，截距为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>−</mo><mn>4.1</mn><mo>×</mo><mn>3</mn><mo>=</mo><mi>−</mi><mn>2.3</mn></mrow><annotation encoding="application/x-tex">10 - 4.1 \times 3 = -2.3</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> 的残差</th>
+<th>2.2</th>
+<th>0.1</th>
+<th>−4.0</th>
+<th>−1.1</th>
+<th>2.8</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table></div>
+<p>第三步，用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> 的残差对 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 的残差做一元回归（两组残差的均值都是 0）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>0.4</mn><mo>×</mo><mn>2.2</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.3</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.1</mn><mo>+</mo><mn>0</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.7</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1.1</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>0.6</mn><mo>×</mo><mn>2.8</mn></mrow><mrow><msup><mn>0.4</mn><mn>2</mn></msup><mo>+</mo><msup><mn>0.3</mn><mn>2</mn></msup><mo>+</mo><mn>0</mn><mo>+</mo><msup><mn>0.7</mn><mn>2</mn></msup><mo>+</mo><msup><mn>0.6</mn><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mfrac><mn>3.3</mn><mn>1.1</mn></mfrac><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\frac{0.4 \times 2.2 + (-0.3) \times 0.1 + 0 + (-0.7) \times (-1.1) + 0.6 \times 2.8}{0.4^2 + 0.3^2 + 0 + 0.7^2 + 0.6^2} = \frac{3.3}{1.1} = 3</annotation></semantics></math></p>
+<p>正是多元回归中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 的系数。</p>
+<p>这个算例还说明了三件事：</p>
+<ul>
+<li>只用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 做一元回归，斜率是 4.1 而不是 2。多出来的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.1</mn><mo>=</mo><mn>3</mn><mo>×</mo><mn>0.7</mn></mrow><annotation encoding="application/x-tex">2.1 = 3 \times 0.7</annotation></semantics></math>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 每增加 1，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 平均跟着增加 0.7，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 对 Y 的影响（系数 3）被记到了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 头上。这就是下一章的遗漏变量偏差。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 自身的离差平方和是 6，剔除 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>1</mn></msub><annotation encoding="application/x-tex">X_1</annotation></semantics></math> 之后只剩 1.1，不到原来的五分之一。估计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math> 的系数时真正用得上的只有这一小部分变动，所以两个解释变量相关性越高，系数估计越不精确。</li>
+<li>“其他变量不变”并不需要数据里真有这样的观测值，回归是用“剔除之后剩下的变动”在统计上做到这一点的。</li>
+</ul>
+<h3 id="3-完整算例读一张回归结果表">3. 完整算例：读一张回归结果表</h3>
+<p>用 64 个月的数据，把某基金的超额收益对三个因子做回归，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.70</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.70</annotation></semantics></math>：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>变量</th>
+<th>系数</th>
+<th>标准误</th>
+<th>t 统计量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>截距</td>
+<td>0.20</td>
+<td>0.15</td>
+<td>1.33</td>
+</tr>
+<tr>
+<td>市场因子</td>
+<td>1.10</td>
+<td>0.10</td>
+<td>11.00</td>
+</tr>
+<tr>
+<td>规模因子</td>
+<td>0.40</td>
+<td>0.16</td>
+<td>2.50</td>
+</tr>
+<tr>
+<td>价值因子</td>
+<td>−0.10</td>
+<td>0.12</td>
+<td>−0.83</td>
+</tr>
+</tbody>
+</table></div>
+<p>自由度为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>64</mn><mo>−</mo><mn>3</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">64 - 3 - 1 = 60</annotation></semantics></math>，双尾 5% 的 t 临界值是 2.00。</p>
+<p><strong>逐个系数看</strong></p>
+<ul>
+<li>截距：t = 1.33，不显著。控制三个因子后，没有证据表明基金有超额收益。</li>
+<li>市场因子：t = 11.0，高度显著。</li>
+<li>规模因子：t = 2.5，在 5% 水平下显著；1% 水平的临界值约为 2.66，不显著。系数为正，说明基金偏向小盘股。</li>
+<li>价值因子：t = −0.83，不显著，基金在价值和成长风格上没有明显倾向。</li>
+</ul>
+<p><strong>检验市场贝塔是否等于 1</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><mn>1.10</mn><mo>−</mo><mn>1</mn></mrow><mn>0.10</mn></mfrac><mo>=</mo><mn>1.0</mn></mrow><annotation encoding="application/x-tex">t = \frac{1.10 - 1}{0.10} = 1.0</annotation></semantics></math></p>
+<p>不能拒绝。表里给的 11.0 检验的是“系数是否等于 0”，换一个原假设就要重新算。</p>
+<p><strong>规模因子系数的 95% 置信区间</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.40</mn><mo>±</mo><mn>2.00</mn><mo>×</mo><mn>0.16</mn><mo>=</mo><mo stretchy="false" form="prefix">[</mo><mn>0.08</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0.72</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">0.40 \pm 2.00 \times 0.16 = [0.08,\ 0.72]</annotation></semantics></math></p>
+<p><strong>调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math></strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>R</mi><mo accent="true">‾</mo></mover><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.30</mn><mo>×</mo><mfrac><mn>63</mn><mn>60</mn></mfrac><mo>=</mo><mn>0.685</mn></mrow><annotation encoding="application/x-tex">\bar{R}^2 = 1 - 0.30 \times \frac{63}{60} = 0.685</annotation></semantics></math></p>
+<p><strong>整体显著性</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mn>0.70</mn><mi>/</mi><mn>3</mn></mrow><mrow><mn>0.30</mn><mi>/</mi><mn>60</mn></mrow></mfrac><mo>=</mo><mn>46.7</mn></mrow><annotation encoding="application/x-tex">F = \frac{0.70/3}{0.30/60} = 46.7</annotation></semantics></math></p>
+<p>远大于临界值，三个因子合起来有解释力。</p>
+<p><strong>要不要去掉规模因子和价值因子</strong></p>
+<p>假设只用市场因子时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.64</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.64</annotation></semantics></math>。去掉两个变量就是加了两个约束，用 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 形式的 F 统计量：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><msubsup><mi>R</mi><mi>U</mi><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>R</mi><mi>R</mi><mn>2</mn></msubsup><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>q</mi></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>U</mi><mn>2</mn></msubsup><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><msub><mi>k</mi><mi>U</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.70</mn><mo>−</mo><mn>0.64</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><mrow><mn>0.30</mn><mi>/</mi><mn>60</mn></mrow></mfrac><mo>=</mo><mn>6.0</mn></mrow><annotation encoding="application/x-tex">F = \frac{(R_U^2 - R_R^2)/q}{(1 - R_U^2)/(n - k_U - 1)} = \frac{(0.70 - 0.64)/2}{0.30/60} = 6.0</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>60</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F(2, 60)</annotation></semantics></math> 在 5% 水平下的临界值约为 3.15，拒绝“两个系数都为 0”。虽然价值因子单独不显著，但两个因子合在一起显著，应保留。</p>
+<h3 id="4-f-检验的两种写法是一回事">4. F 检验的两种写法是一回事</h3>
+<p>因为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mi>R</mi><mi>S</mi><mi>S</mi><mi>/</mi><mi>T</mi><mi>S</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">R^2 = 1 - RSS/TSS</annotation></semantics></math>，而受约束和无约束模型的 TSS 相同，所以</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>R</mi></msub><mo>−</mo><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>q</mi></mrow><mrow><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><msub><mi>k</mi><mi>U</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><msubsup><mi>R</mi><mi>U</mi><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>R</mi><mi>R</mi><mn>2</mn></msubsup><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>q</mi></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>U</mi><mn>2</mn></msubsup><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><msub><mi>k</mi><mi>U</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">\frac{(RSS_R - RSS_U)/q}{RSS_U/(n - k_U - 1)} = \frac{(R_U^2 - R_R^2)/q}{(1 - R_U^2)/(n - k_U - 1)}</annotation></semantics></math></p>
+<p>题目给残差平方和就用左边，给 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 就用右边。整体显著性检验是它的特例：受约束模型只有截距，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>R</mi><mi>R</mi><mn>2</mn></msubsup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">R_R^2 = 0</annotation></semantics></math>，约束个数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">q = k</annotation></semantics></math>。</p>
+<p>只检验一个系数时，F 统计量等于 t 统计量的平方，两种检验的结论完全一致。例如上表中规模因子的 t 为 2.5，单独检验它的 F 统计量就是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2.5</mn><mn>2</mn></msup><mo>=</mo><mn>6.25</mn></mrow><annotation encoding="application/x-tex">2.5^2 = 6.25</annotation></semantics></math>。</p>
+<p><strong>为什么 F 统计量是这个形式</strong>：分子和分母都是“每个自由度对应的平方和”。</p>
+<ul>
+<li>分母 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><msub><mi>k</mi><mi>U</mi></msub><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">RSS_U/(n - k_U - 1)</annotation></semantics></math> 就是无约束模型的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">SER^2</annotation></semantics></math>，是对误差方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math> 的估计，代表噪声的水平。</li>
+<li>分子 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>R</mi></msub><mo>−</mo><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">(RSS_R - RSS_U)/q</annotation></semantics></math> 是去掉这 q 个变量后，残差平方和平均每个变量增加了多少。</li>
+</ul>
+<p>下一节会讲到，哪怕加进去的是毫无关系的变量，RSS 也会碰巧下降一点。可以证明，原假设成立（这些变量确实无用）时，每个变量碰巧带来的 RSS 下降平均正好是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>σ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\sigma^2</annotation></semantics></math>。所以原假设下分子和分母估计的是同一个量，F 在 1 附近；如果这些变量真有解释力，分子会远大于噪声水平，F 远大于 1。F 检验问的就是：这些变量带来的拟合改善，是不是明显超过了无用变量碰巧能带来的改善。因为只有“F 很大”才是不利于原假设的证据，所以它总是单尾检验。</p>
+<p>第 3 节的算例里，分母是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.30</mn><mi>/</mi><mn>60</mn><mo>=</mo><mn>0.005</mn></mrow><annotation encoding="application/x-tex">0.30/60 = 0.005</annotation></semantics></math>，分子是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.06</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>0.03</mn></mrow><annotation encoding="application/x-tex">0.06/2 = 0.03</annotation></semantics></math>，两个因子平均每个带来的改善是噪声水平的 6 倍。</p>
+<p><strong>为什么不能用两个 t 检验代替</strong>：先看第一类错误。即使两个系数都为 0，两个检验各有 5% 的概率碰巧显著；如果两个检验独立，“至少一个显著”的概率是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msup><mn>0.95</mn><mn>2</mn></msup><mo>=</mo><mn>9.75</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 - 0.95^2 = 9.75\%</annotation></semantics></math>，三个检验就是 14.3%。以“只要有一个 t 显著就拒绝”为规则，实际的显著性水平远高于 5%。</p>
+<p>再看反方向：两个 t 都不显著，联合起来却可能高度显著。用数字看：两个解释变量是 2 年期和 3 年期收益率的变动，两者高度正相关。估计结果是两个系数都为 1.0，标准误都是 0.6，两个系数估计量之间的相关系数为 −0.9。</p>
+<ul>
+<li>单独看：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>1.0</mn><mi>/</mi><mn>0.6</mn><mo>=</mo><mn>1.67</mn><mo>&lt;</mo><mn>1.96</mn></mrow><annotation encoding="application/x-tex">t = 1.0/0.6 = 1.67 &lt; 1.96</annotation></semantics></math>，两个都不显著。</li>
+<li>看两个系数之和：估计值为 2.0，方差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.36</mn><mo>+</mo><mn>0.36</mn><mo>+</mo><mn>2</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>0.9</mn><mo stretchy="false" form="postfix">)</mo><mo>×</mo><mn>0.6</mn><mo>×</mo><mn>0.6</mn><mo>=</mo><mn>0.072</mn></mrow><annotation encoding="application/x-tex">0.36 + 0.36 + 2 \times (-0.9) \times 0.6 \times 0.6 = 0.072</annotation></semantics></math>，标准误为 0.268，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>2.0</mn><mi>/</mi><mn>0.268</mn><mo>=</mo><mn>7.45</mn></mrow><annotation encoding="application/x-tex">t = 2.0/0.268 = 7.45</annotation></semantics></math>，高度显著。</li>
+</ul>
+<p>估计量之间负相关的意思是：数据分不清功劳归谁，一个系数估高了，另一个就会估低，但两者的总和被数据牢牢钉住了。所以“两个系数都为 0”（总和也为 0）明显与数据矛盾，F 检验会拒绝；而逐个做 t 检验只看每个系数自己的标准误，看不到这层关系。这就是核心概念里说的“t 检验没有考虑系数估计量之间的相关性”。</p>
+<h3 id="5-调整后的-r2-在惩罚什么">5. 调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 在惩罚什么</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 只增不减的原因：多一个变量，OLS 就多一个可以调整的参数，残差平方和不可能变大，最差也是给新变量的系数取 0。哪怕加进去的是随机数，也能碰巧“解释”一点点波动。</p>
+<p>调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 把残差平方和除以它的自由度 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - k - 1</annotation></semantics></math>。加入新变量后，RSS 变小，但自由度也少了 1，两者相抵之后才知道净效果。新变量的 t 统计量绝对值大于 1 时，RSS 的下降幅度足以抵消自由度的损失。</p>
+<p>注意门槛是 1，不是 1.96。调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 上升只说明新变量“有一点用”，不代表它在统计上显著。</p>
+<p><strong>怎样理解调整后 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 的公式</strong>：把公式换一种写法，</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>R</mi><mo accent="true">‾</mo></mover><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>R</mi><mi>S</mi><mi>S</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi>T</mi><mi>S</mi><mi>S</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>S</mi><mi>E</mi><msup><mi>R</mi><mn>2</mn></msup></mrow><msubsup><mi>s</mi><mi>Y</mi><mn>2</mn></msubsup></mfrac></mrow><annotation encoding="application/x-tex">\bar{R}^2 = 1 - \frac{RSS/(n - k - 1)}{TSS/(n - 1)} = 1 - \frac{SER^2}{s_Y^2}</annotation></semantics></math></p>
+<p>分子是残差的方差估计，分母是 Y 的样本方差，两者都是除以各自自由度之后的“无偏”版本；普通的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 相当于分子、分母都除以 n。分母与模型无关，所以调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 上升，当且仅当回归标准误 SER 下降。比较两个模型的调整后 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>，和比较它们的 SER 是一回事。</p>
+<p><strong>用数字看门槛</strong>：第 3 节的回归（64 个月、3 个因子、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.70</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.70</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>R</mi><mo accent="true">‾</mo></mover><mn>2</mn></msup><mo>=</mo><mn>0.685</mn></mrow><annotation encoding="application/x-tex">\bar{R}^2 = 0.685</annotation></semantics></math>）再加入第四个变量，自由度从 60 降到 59。按新的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 分三种情况：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>加入后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math></th>
+<th>新变量的 t 统计量（绝对值）</th>
+<th>调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math></th>
+<th>与原来的 0.685 相比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.702</td>
+<td>0.63</td>
+<td>0.682</td>
+<td>下降</td>
+</tr>
+<tr>
+<td>0.705</td>
+<td>1.00</td>
+<td>0.685</td>
+<td>不变</td>
+</tr>
+<tr>
+<td>0.720</td>
+<td>2.05</td>
+<td>0.701</td>
+<td>上升</td>
+</tr>
+</tbody>
+</table></div>
+<p>表中的 t 值由“单个约束时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F = t^2</annotation></semantics></math>”算出，例如第一行 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>0.702</mn><mo>−</mo><mn>0.70</mn></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.702</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>59</mn></mrow></mfrac></mstyle><mo>=</mo><mn>0.396</mn></mrow><annotation encoding="application/x-tex">t^2 = \dfrac{0.702 - 0.70}{(1 - 0.702)/59} = 0.396</annotation></semantics></math>。三种情况下 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 都上升了，但只有 t 的绝对值超过 1 时调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 才上升；要在 5% 水平下显著，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 得升到 0.72 左右。</p>
+<p>样本量小、变量多而 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 又很低时，调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 可以是负数，这只表示模型几乎没有解释力。</p>
+<h3 id="6-虚拟变量和交互项">6. 虚拟变量和交互项</h3>
+<p>多元回归里可以加入虚拟变量，让不同组有不同的截距。例如在基金回归中加入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>（熊市取 1）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mi>α</mi><mo>+</mo><mi>β</mi><msub><mi>R</mi><mi>m</mi></msub><mo>+</mo><mi>γ</mi><mi>D</mi><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">R = \alpha + \beta R_m + \gamma D + \varepsilon</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>γ</mi><annotation encoding="application/x-tex">\gamma</annotation></semantics></math> 是熊市相对于牛市的截距差。</p>
+<p>如果想让斜率也不同，再加入交互项（interaction term）<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>×</mo><msub><mi>R</mi><mi>m</mi></msub></mrow><annotation encoding="application/x-tex">D \times R_m</annotation></semantics></math>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mi>α</mi><mo>+</mo><mi>β</mi><msub><mi>R</mi><mi>m</mi></msub><mo>+</mo><mi>γ</mi><mi>D</mi><mo>+</mo><mi>δ</mi><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mo>×</mo><msub><mi>R</mi><mi>m</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">R = \alpha + \beta R_m + \gamma D + \delta (D \times R_m) + \varepsilon</annotation></semantics></math></p>
+<p>牛市的贝塔是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>，熊市的贝塔是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>+</mo><mi>δ</mi></mrow><annotation encoding="application/x-tex">\beta + \delta</annotation></semantics></math>。检验 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\delta = 0</annotation></semantics></math> 就是在检验贝塔在两种市场状态下是否相同。</p>
+<p><strong>用数字看</strong>：假设估计结果是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0.1</mn></mrow><annotation encoding="application/x-tex">\alpha = 0.1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>0.9</mn></mrow><annotation encoding="application/x-tex">\beta = 0.9</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>=</mo><mi>−</mi><mn>0.3</mn></mrow><annotation encoding="application/x-tex">\gamma = -0.3</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>=</mo><mn>0.4</mn></mrow><annotation encoding="application/x-tex">\delta = 0.4</annotation></semantics></math>（收益以百分数计）。把 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 0</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D = 1</annotation></semantics></math> 分别代入，一个方程变成两条直线：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>市场状态</th>
+<th>代入后的方程</th>
+<th>截距</th>
+<th>贝塔</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>牛市（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">D = 0</annotation></semantics></math>）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>0.1</mn><mo>+</mo><mn>0.9</mn><mspace width="0.167em"></mspace><msub><mi>R</mi><mi>m</mi></msub></mrow><annotation encoding="application/x-tex">R = 0.1 + 0.9\,R_m</annotation></semantics></math></td>
+<td>0.1</td>
+<td>0.9</td>
+</tr>
+<tr>
+<td>熊市（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D = 1</annotation></semantics></math>）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.1</mn><mo>−</mo><mn>0.3</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>0.9</mn><mo>+</mo><mn>0.4</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>R</mi><mi>m</mi></msub><mo>=</mo><mi>−</mi><mn>0.2</mn><mo>+</mo><mn>1.3</mn><mspace width="0.167em"></mspace><msub><mi>R</mi><mi>m</mi></msub></mrow><annotation encoding="application/x-tex">R = (0.1 - 0.3) + (0.9 + 0.4)\,R_m = -0.2 + 1.3\,R_m</annotation></semantics></math></td>
+<td>−0.2</td>
+<td>1.3</td>
+</tr>
+</tbody>
+</table></div>
+<p>市场下跌 2% 时，按熊市的方程，基金平均下跌 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.2</mn><mo>+</mo><mn>1.3</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>2.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">-0.2 + 1.3 \times (-2) = -2.8\%</annotation></semantics></math>；如果误用牛市的贝塔，会以为只跌 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.1</mn><mo>+</mo><mn>0.9</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>1.7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.1 + 0.9 \times (-2) = -1.7\%</annotation></semantics></math>。贝塔在下跌时变大，正是风险管理最关心的情形：平时估计出的敏感度，在最需要它的时候低估了损失。</p>
+<p><strong>为什么分 m 组只能放 m−1 个虚拟变量</strong>：上面两种市场状态只用了一个虚拟变量，没有再加一个“牛市取 1”的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>D</mi><mo>′</mo></msup><annotation encoding="application/x-tex">D&#39;</annotation></semantics></math>。原因是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>+</mo><msup><mi>D</mi><mo>′</mo></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">D + D&#39; = 1</annotation></semantics></math> 对每个观测值都成立，而截距对应的正是一个恒为 1 的变量，三者之间有精确的线性关系，违反了“不存在完全共线性”的假设，OLS 无法分清截距和两个虚拟变量各自的系数。这叫虚拟变量陷阱（dummy variable trap）。没有放进去的那一组是基准组，它的均值由截距代表，其他组的系数都是相对于基准组的差。</p>
+<p>在行情数据里，虚拟变量常用来处理日内规律。成交量和波动率在开盘和收盘前后明显高于盘中，把成交量对“开盘后半小时”“收盘前半小时”两个虚拟变量做回归（盘中为基准组），系数就是这两个时段相对于盘中的平均差异；再加入其他解释变量时，它们的系数就是剔除了日内规律之后的效应。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 和整体 F 检验</strong></p>
+<p>60 个月的数据，3 个解释变量，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.40</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.40</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>R</mi><mo accent="true">‾</mo></mover><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.60</mn><mo>×</mo><mfrac><mn>59</mn><mn>56</mn></mfrac><mo>=</mo><mn>0.368</mn></mrow><annotation encoding="application/x-tex">\bar{R}^2 = 1 - 0.60 \times \frac{59}{56} = 0.368</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mn>0.40</mn><mi>/</mi><mn>3</mn></mrow><mrow><mn>0.60</mn><mi>/</mi><mn>56</mn></mrow></mfrac><mo>=</mo><mn>12.44</mn></mrow><annotation encoding="application/x-tex">F = \frac{0.40 / 3}{0.60 / 56} = 12.44</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>,</mo><mn>56</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F(3, 56)</annotation></semantics></math> 在 5% 水平下的临界值约为 2.77，拒绝“所有斜率为 0”的原假设。</p>
+<p><strong>例 2　检验两个约束</strong></p>
+<p>样本量 50。无约束模型有 4 个解释变量，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">RSS_U = 100</annotation></semantics></math>；去掉其中 2 个变量后，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>R</mi></msub><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">RSS_R = 120</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>120</mn><mo>−</mo><mn>100</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><mrow><mn>100</mn><mi>/</mi><mn>45</mn></mrow></mfrac><mo>=</mo><mn>4.5</mn></mrow><annotation encoding="application/x-tex">F = \frac{(120 - 100) / 2}{100 / 45} = 4.5</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>45</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">F(2, 45)</annotation></semantics></math> 在 5% 水平下的临界值约为 3.20，拒绝“这两个变量的系数都为 0”的原假设，应保留它们。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>调整后 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 的公式里是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1 - R^2)</annotation></semantics></math> 乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(n-1)/(n-k-1)</annotation></semantics></math>，自由度的分子分母不要写反。</li>
+<li>k 不包含截距。有的教材把截距算进参数个数，自由度写成 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">n - k</annotation></semantics></math>，做题时看清定义。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 上升不说明新变量有用，要看调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 或 t 检验。</li>
+<li>F 检验是单尾检验，不存在“双尾 F 检验”。</li>
+<li>受约束模型的 RSS 一定不小于无约束模型的 RSS，分子不会是负数。</li>
+<li>多元回归系数的解释一定要带上“其他变量不变”。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 30 个观测值，4 个解释变量，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.50</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.50</annotation></semantics></math>。调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 是：</p>
+<ul>
+<li>A. 0.42</li>
+<li>B. 0.45</li>
+<li>C. 0.50</li>
+<li>D. 0.57</li>
+</ul>
+<p><strong>2.</strong> 在回归中加入一个新的解释变量后，以下哪项一定成立？</p>
+<ul>
+<li>A. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 和调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 都上升</li>
+<li>B. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 不会下降，调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 可能上升也可能下降</li>
+<li>C. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 可能下降，调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 不会下降</li>
+<li>D. 两者都可能下降</li>
+</ul>
+<p><strong>3.</strong> 100 个观测值，5 个解释变量，回归解释的平方和为 300，残差平方和为 700。整体显著性检验的 F 统计量最接近：</p>
+<ul>
+<li>A. 0.43</li>
+<li>B. 8.06</li>
+<li>C. 8.57</li>
+<li>D. 40.3</li>
+</ul>
+<p><strong>4.</strong> 回归的整体 F 检验高度显著，但每个解释变量的 t 统计量都不显著。最可能的原因是：</p>
+<ul>
+<li>A. 样本量太大</li>
+<li>B. 误差项存在异方差</li>
+<li>C. 解释变量之间高度相关</li>
+<li>D. 模型遗漏了重要变量</li>
+</ul>
+<p><strong>5.</strong> 50 个观测值，4 个解释变量，残差平方和为 180。回归标准误是：</p>
+<ul>
+<li>A. 1.90</li>
+<li>B. 1.94</li>
+<li>C. 2.00</li>
+<li>D. 4.00</li>
+</ul>
+<p><strong>6.</strong> 用三因子模型做回归，规模因子的系数估计值为 0.30。正确的解释是：</p>
+<ul>
+<li>A. 规模因子收益上升 1%，组合收益平均上升 0.30%</li>
+<li>B. 在市场因子和价值因子收益不变的情况下，规模因子收益上升 1%，组合超额收益平均上升 0.30%</li>
+<li>C. 组合 30% 的波动由规模因子解释</li>
+<li>D. 组合与规模因子的相关系数为 0.30</li>
+</ul>
+<p><strong>7.</strong> 大样本多元回归中，某解释变量的系数估计值为 0.40，标准误为 0.16。检验该系数是否为 0（双尾），以下哪项正确？</p>
+<ul>
+<li>A. 在 5% 和 1% 水平下都显著</li>
+<li>B. 在 5% 水平下显著，在 1% 水平下不显著</li>
+<li>C. 在 5% 水平下不显著，在 1% 水平下显著</li>
+<li>D. 在 5% 和 1% 水平下都不显著</li>
+</ul>
+<p><strong>8.</strong> 106 个观测值。无约束模型有 5 个解释变量，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.50</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.50</annotation></semantics></math>；去掉其中 3 个变量后，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.44</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.44</annotation></semantics></math>。检验这 3 个变量的系数是否同时为 0 的 F 统计量是：</p>
+<ul>
+<li>A. 0.12</li>
+<li>B. 2.0</li>
+<li>C. 4.0</li>
+<li>D. 12.0</li>
+</ul>
+<p><strong>9.</strong> 多元回归中某个系数的 t 统计量为 −2.2。只检验这一个系数是否为 0 的 F 统计量是：</p>
+<ul>
+<li>A. −4.84</li>
+<li>B. 1.48</li>
+<li>C. 2.20</li>
+<li>D. 4.84</li>
+</ul>
+<p><strong>10.</strong> 25 个观测值，4 个解释变量，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.10</mn></mrow><annotation encoding="application/x-tex">R^2 = 0.10</annotation></semantics></math>。调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 是：</p>
+<ul>
+<li>A. −0.08</li>
+<li>B. 0.00</li>
+<li>C. 0.08</li>
+<li>D. 0.10</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>0.5</mn><mo>×</mo><mn>29</mn><mi>/</mi><mn>25</mn><mo>=</mo><mn>0.42</mn></mrow><annotation encoding="application/x-tex">1 - 0.5 \times 29/25 = 0.42</annotation></semantics></math>。</p>
+<p><strong>2. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 只增不减；调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 只有在新变量的 t 统计量绝对值大于 1 时才上升。</p>
+<p><strong>3. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>300</mn><mi>/</mi><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>700</mn><mi>/</mi><mn>94</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>60</mn><mi>/</mi><mn>7.447</mn><mo>=</mo><mn>8.06</mn></mrow><annotation encoding="application/x-tex">(300/5) / (700/94) = 60 / 7.447 = 8.06</annotation></semantics></math>。C 的分母用了 n 而不是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mi>k</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n - k - 1</annotation></semantics></math>。</p>
+<p><strong>4. C。</strong> 这是多重共线性的典型表现。</p>
+<p><strong>5. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>180</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>50</mn><mo>−</mo><mn>4</mn><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></msqrt><mo>=</mo><msqrt><mn>4</mn></msqrt><mo>=</mo><mn>2.0</mn></mrow><annotation encoding="application/x-tex">\sqrt{180 / (50 - 4 - 1)} = \sqrt{4} = 2.0</annotation></semantics></math>。D 是没开方的结果。</p>
+<p><strong>6. B。</strong> 多元回归系数是偏效应，必须说明其他变量保持不变。</p>
+<p><strong>7. B。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0.40</mn><mi>/</mi><mn>0.16</mn><mo>=</mo><mn>2.5</mn></mrow><annotation encoding="application/x-tex">t = 0.40/0.16 = 2.5</annotation></semantics></math>，大于 1.96，小于 2.576。</p>
+<p><strong>8. C。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.50</mn><mo>−</mo><mn>0.44</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>3</mn></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.50</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>106</mn><mo>−</mo><mn>5</mn><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>0.02</mn><mn>0.005</mn></mfrac></mstyle><mo>=</mo><mn>4.0</mn></mrow><annotation encoding="application/x-tex">F = \dfrac{(0.50 - 0.44)/3}{(1 - 0.50)/(106 - 5 - 1)} = \dfrac{0.02}{0.005} = 4.0</annotation></semantics></math>。</p>
+<p><strong>9. D。</strong> 单个约束时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mn>4.84</mn></mrow><annotation encoding="application/x-tex">F = t^2 = 4.84</annotation></semantics></math>。F 统计量不会是负数。</p>
+<p><strong>10. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>0.90</mn><mo>×</mo><mn>24</mn><mi>/</mi><mn>20</mn><mo>=</mo><mi>−</mi><mn>0.08</mn></mrow><annotation encoding="application/x-tex">1 - 0.90 \times 24/20 = -0.08</annotation></semantics></math>。样本小、变量多、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 低时，调整后的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> 可以为负。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="qa07.html">上一章：QA 7　线性回归</a><a class="next" href="qa09.html">下一章：QA 9　回归诊断</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMP 15　奇异期权（Exotic Options）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="fmp15.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html" class="current" aria-current="page">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="fmp-15-奇异期权exotic-options">FMP 15　奇异期权（Exotic Options）</h1>
+<p>建议用时：3.25 小时（读讲义 120 分钟，做题 75 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>奇异期权与普通期权的区别，以及奇异产品产生的原因。</li>
+<li>怎样把任何衍生品变成零成本产品；标准美式期权可以怎样变成非标准美式期权。</li>
+<li>各类奇异期权的定义和到期收益：缺口期权、远期开始期权、复合期权、选择者期权、障碍期权、二元期权、回望期权、亚式期权、交换期权、篮子期权。</li>
+<li>每种奇异期权与普通期权相比是贵还是便宜，原因是什么。</li>
+<li>波动率互换和方差互换的收益及两者的区别。</li>
+<li>奇异期权对冲的难点，以及静态期权复制的基本思路。</li>
+</ol>
+<p>考试重点是各类期权收益的定义和计算、障碍期权的敲入—敲出平价、“谁比普通期权贵、谁便宜”的定性比较、二元期权与普通期权的关系。本章以概念辨析为主，计算都很简单，难点在于种类多、名称容易混。奇异期权的定价公式不要求掌握。</p>
+<h2 id="核心概念">核心概念</h2>
+<p><strong>本章主线</strong>：每一种奇异期权都是在普通期权的某一项条款上做了改动。读的时候先找它改了哪一项，再问持有人的权利比普通期权多了还是少了：权利多了就更贵，少了就更便宜。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>答案在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>什么是奇异期权，“零成本”是怎么做出来的</td>
+<td>第 1、2 节</td>
+</tr>
+<tr>
+<td>改了行权的时间或行权价</td>
+<td>非标准美式（第 3 节）、缺口（第 4 节）、远期开始（第 5 节）</td>
+</tr>
+<tr>
+<td>标的换成另一个期权，或让持有人事后选方向</td>
+<td>复合（第 6 节）、选择者（第 7 节）</td>
+</tr>
+<tr>
+<td>收益取决于价格走过的路径</td>
+<td>障碍（第 8 节）、回望（第 10 节）、亚式（第 11 节）</td>
+</tr>
+<tr>
+<td>收益不连续</td>
+<td>二元（第 9 节）</td>
+</tr>
+<tr>
+<td>标的不止一个资产，或者是波动率本身</td>
+<td>多资产期权（第 12 节）、波动率互换和方差互换（第 13 节）</td>
+</tr>
+</tbody>
+</table></div>
+<p>第 14 节把它们按“是否路径依赖、比普通期权贵还是便宜”再排一遍。“深入理解”第 2 节用同一条价格路径算出了各种期权的收益，可以和本节对照着读。</p>
+<h3 id="1-奇异期权与普通期权">1. 奇异期权与普通期权</h3>
+<p><strong>普通期权</strong>（plain vanilla option）指标准的欧式和美式看涨、看跌期权：条款标准化，在交易所或场外市场大量交易，报价公开。</p>
+<p><strong>奇异期权</strong>（exotic option）是条款不标准的期权，由金融机构为客户量身设计，大多在场外交易。它在全部衍生品交易中占比不大，但利润率远高于普通产品，所以对交易商很重要。</p>
+<p>奇异产品产生的原因：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>原因</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>满足真实的对冲需求</td>
+<td>例如企业每个月都有外汇收入，关心的是全年的平均汇率，亚式期权比普通期权更合适</td>
+</tr>
+<tr>
+<td>税务、会计、法律或监管上的考虑</td>
+<td>产品结构能带来更有利的处理方式</td>
+</tr>
+<tr>
+<td>表达对市场的特定看法</td>
+<td>例如认为汇率会上涨但不会超过某个水平</td>
+</tr>
+<tr>
+<td>降低成本</td>
+<td>加入敲出条款等，使期权比普通期权便宜</td>
+</tr>
+<tr>
+<td>包装</td>
+<td>有时产品被设计得看起来比实际更有吸引力，客户不易看清其中的风险和成本</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：前四个原因是客户真实的需要，最后一个是风险管理人员要警惕的。为什么做风险管理要懂奇异期权，见“深入理解”第 1 节。</p>
+<h3 id="2-组合产品和零成本结构">2. 组合产品和零成本结构</h3>
+<p><strong>组合产品</strong>（package）是由普通看涨、看跌期权和远期、现金、标的资产拼成的组合。上一章的牛市价差、蝶式价差、跨式等都是组合产品。</p>
+<p>交易商常把组合设计成<strong>期初零成本</strong>，例如领口策略中买入的看跌期权和卖出的看涨期权权利金相等。</p>
+<p>任何衍生品都可以变成零成本产品：把权利金推迟到到期时支付。如果期权今天的价格是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>，期限为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>，改为到期时支付：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>c</mi><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup></mrow><annotation encoding="application/x-tex">A = c\,e^{rT}</annotation></semantics></math></p>
+<p>持有人到期时的净收益是期权收益减去 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>。期初不用付钱，但到期时不管期权是否实值都要付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>，这时产品的损益形状就和远期类似：可能赚，也可能亏。</p>
+<p><strong>小例子</strong>：期权今天值 10 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>r</mi><mi>T</mi></mrow></msup><mo>=</mo><mn>1.05</mn></mrow><annotation encoding="application/x-tex">e^{rT} = 1.05</annotation></semantics></math>，改成到期支付就是 10.50 元。到期时期权收益 30 元，净得 19.50 元；期权作废，净付 10.50 元。带表的算例见“深入理解”第 9 节，零成本结构出问题的案例见第 13 节。</p>
+<h3 id="3-非标准美式期权">3. 非标准美式期权</h3>
+<p>标准美式期权在到期前任何时间都可以按固定的行权价行权。场外市场上有几种变化：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>变化</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>百慕大期权（Bermudan option）</td>
+<td>只能在到期前的若干个特定日期行权，介于欧式和美式之间</td>
+</tr>
+<tr>
+<td>锁定期（lockout period）</td>
+<td>期权存续的前一段时间内不能行权</td>
+</tr>
+<tr>
+<td>行权价随时间变化</td>
+<td>例如行权价逐年提高</td>
+</tr>
+</tbody>
+</table></div>
+<p>公司发行的认股权证常常同时具有这些特征。价值排序：欧式 ≤ 百慕大 ≤ 美式。</p>
+<p><strong>怎么读这个排序</strong>：可以行权的日子越多，权利越大，价格越高。</p>
+<h3 id="4-缺口期权">4. 缺口期权</h3>
+<p><strong>缺口期权</strong>（gap option）有两个行权价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 是<strong>触发价</strong>，决定期权是否产生收益；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 是<strong>结算价</strong>，决定收益的金额。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>到期收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>缺口看涨</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_T &gt; K_2</annotation></semantics></math> 时为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">S_T - K_1</annotation></semantics></math>，否则为 0</td>
+</tr>
+<tr>
+<td>缺口看跌</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&lt;</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_T &lt; K_2</annotation></semantics></math> 时为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">K_1 - S_T</annotation></semantics></math>，否则为 0</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>=</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">K_1 = K_2</annotation></semantics></math> 时就是普通期权。</li>
+<li>缺口看涨期权 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>&gt;</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 &gt; K_1</annotation></semantics></math> 时，收益在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>=</mo><msub><mi>K</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">S_T = K_2</annotation></semantics></math> 处从 0 跳到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>−</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 - K_1</annotation></semantics></math>；它比行权价为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 的普通看涨期权便宜，因为少了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 之间的收益。</li>
+<li>缺口看涨期权 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>&lt;</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 &lt; K_1</annotation></semantics></math> 时，在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>&lt;</mo><msub><mi>S</mi><mi>T</mi></msub><mo>&lt;</mo><msub><mi>K</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">K_2 &lt; S_T &lt; K_1</annotation></semantics></math> 的区间里收益是<strong>负的</strong>，持有人要倒贴。</li>
+</ul>
+<p><strong>与普通期权相比</strong>：普通期权“有没有收益”和“收益是多少”用同一个行权价，缺口期权把这两件事拆给了两个价格。</p>
+<p><strong>小例子</strong>：缺口看涨期权，结算价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">K_1 = 100</annotation></semantics></math>，触发价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>=</mo><mn>110</mn></mrow><annotation encoding="application/x-tex">K_2 = 110</annotation></semantics></math>。到期股价 105 没过触发价，收益为 0；到期股价 112，收益是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>112</mn><mo>−</mo><mn>100</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">112 - 100 = 12</annotation></semantics></math>。算例和它在保险里的应用见“深入理解”第 5 节，缺口看跌见例 4。</p>
+<h3 id="5-远期开始期权">5. 远期开始期权</h3>
+<p><strong>远期开始期权</strong>（forward start option）是现在付权利金、但在未来某个时刻 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 才开始生效的期权，通常约定在生效时为平值，即行权价等于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 时的股价。</p>
+<ul>
+<li>典型例子：公司承诺未来授予员工平值的股票期权。</li>
+<li>对无股息股票，生效时为平值的远期开始期权，今天的价值等于一份今天生效、存续时间相同的平值期权的价值。</li>
+<li><strong>棘轮期权</strong>（cliquet option）是一串首尾相接的远期开始期权，每一期的行权价在期初重新设定为当时的股价。</li>
+</ul>
+<p><strong>与普通期权相比</strong>：权利没有增减，只是行权价现在还不知道，要到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 才按当时的股价定下来。第二条结论的理由见“深入理解”第 7 节。</p>
+<h3 id="6-复合期权">6. 复合期权</h3>
+<p><strong>复合期权</strong>（compound option）是“期权的期权”，标的是另一个期权。它有两个行权价和两个到期日。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>持有人在第一个到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 的权利</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>看涨的看涨（call on call）</td>
+<td>有权支付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math>，<strong>买入</strong>一份看涨期权（行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math>，到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math>）</td>
+</tr>
+<tr>
+<td>看涨的看跌（call on put）</td>
+<td>有权支付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math>，买入一份看跌期权</td>
+</tr>
+<tr>
+<td>看跌的看涨（put on call）</td>
+<td>有权以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> <strong>卖出</strong>一份看涨期权</td>
+</tr>
+<tr>
+<td>看跌的看跌（put on put）</td>
+<td>有权以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 卖出一份看跌期权</td>
+</tr>
+</tbody>
+</table></div>
+<p>以看涨的看涨为例：在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math>，只有当标的期权的价值高于 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 时才行权。复合期权期初的权利金比直接买标的期权低得多，适合“未来可能需要、也可能不需要期权”的场合。</p>
+<p><strong>小例子</strong>：标的期权现在卖 10 元。花 2 元买一份看涨的看涨，约定 3 个月后可以再付 9 元买入它。到时不需要，只损失 2 元；需要，一共付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>11</mn></mrow><annotation encoding="application/x-tex">2 + 9 = 11</annotation></semantics></math> 元，比现在直接买贵 1 元，这 1 元是“可以不买”的价钱。业务场景见“深入理解”第 7 节。</p>
+<h3 id="7-选择者期权">7. 选择者期权</h3>
+<p><strong>选择者期权（chooser option，又叫 as-you-like-it option）</strong>：持有人在未来某个时刻 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 可以选择让它成为看涨期权还是看跌期权。在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 时刻它的价值是：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>c</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(c,\ p)</annotation></semantics></math></p>
+<p>其中 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> 是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 时刻两种标的期权的价值。</p>
+<p>如果两种期权都是欧式、行权价同为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>、到期日同为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math>，标的股票不付股息，那么选择者期权等价于以下组合：</p>
+<ul>
+<li>一份行权价为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>、到期日为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 的看涨期权；</li>
+<li>一份行权价为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">Ke^{-r(T_2 - T_1)}</annotation></semantics></math>、到期日为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 的看跌期权。</li>
+</ul>
+<p>选择者期权比单独的看涨或看跌期权都贵；选择时点 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 越晚越贵。如果 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub><mo>=</mo><msub><mi>T</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">T_1 = T_2</annotation></semantics></math>，它就是跨式组合。</p>
+<p><strong>与普通期权相比</strong>：多了一项“看过一段行情再选方向”的权利，所以更贵。等价组合的推导和算例见“深入理解”第 6 节。</p>
+<h3 id="8-障碍期权">8. 障碍期权</h3>
+<p><strong>障碍期权</strong>（barrier option）的收益取决于标的价格在存续期内是否触及某个障碍水平 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>。</p>
+<ul>
+<li><strong>敲出（knock-out）</strong>：价格触及障碍，期权<strong>作废</strong>。</li>
+<li><strong>敲入（knock-in）</strong>：价格触及障碍，期权才<strong>生效</strong>。</li>
+<li><strong>向下（down）</strong>：障碍低于期初价格，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>&lt;</mo><msub><mi>S</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">H &lt; S_0</annotation></semantics></math>；<strong>向上（up）</strong>：障碍高于期初价格，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>&gt;</mo><msub><mi>S</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">H &gt; S_0</annotation></semantics></math>。</li>
+</ul>
+<p>看涨和看跌各有四种，共八种：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>名称</th>
+<th>英文</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>向下敲出</td>
+<td>down-and-out</td>
+<td>价格跌到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> 时作废</td>
+</tr>
+<tr>
+<td>向下敲入</td>
+<td>down-and-in</td>
+<td>价格跌到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> 时才生效</td>
+</tr>
+<tr>
+<td>向上敲出</td>
+<td>up-and-out</td>
+<td>价格涨到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> 时作废</td>
+</tr>
+<tr>
+<td>向上敲入</td>
+<td>up-and-in</td>
+<td>价格涨到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> 时才生效</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这些名字</strong>：每个名字回答两个问题。“向上”还是“向下”，说的是障碍在现价的哪一边；“敲出”还是“敲入”，说的是碰到障碍之后期权作废还是生效。</p>
+<p><strong>敲入—敲出平价</strong>：障碍、行权价、到期日都相同时，敲入期权和敲出期权必有一个在到期时有效，所以：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">普通期权</mtext><mo>=</mo><mtext mathvariant="normal">敲入期权</mtext><mo>+</mo><mtext mathvariant="normal">敲出期权</mtext></mrow><annotation encoding="application/x-tex">\text{普通期权} = \text{敲入期权} + \text{敲出期权}</annotation></semantics></math></p>
+<p>例如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><msub><mi>c</mi><mtext mathvariant="normal">向下敲入</mtext></msub><mo>+</mo><msub><mi>c</mi><mtext mathvariant="normal">向下敲出</mtext></msub></mrow><annotation encoding="application/x-tex">c = c_{\text{向下敲入}} + c_{\text{向下敲出}}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><msub><mi>p</mi><mtext mathvariant="normal">向上敲入</mtext></msub><mo>+</mo><msub><mi>p</mi><mtext mathvariant="normal">向上敲出</mtext></msub></mrow><annotation encoding="application/x-tex">p = p_{\text{向上敲入}} + p_{\text{向上敲出}}</annotation></semantics></math>。</p>
+<p><strong>小例子</strong>：普通看涨期权值 10 元，条款相同的向上敲出看涨期权值 3 元，向上敲入看涨期权就值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>−</mo><mn>3</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">10 - 3 = 7</annotation></semantics></math> 元。另一组数字见例 1。</p>
+<p>其他性质：</p>
+<ul>
+<li>障碍期权的价格<strong>不高于</strong>对应的普通期权，这是它吸引人的主要原因。</li>
+<li>观察频率：障碍可以连续观察，也可以按日、按周观察。观察越频繁，越容易触及障碍，敲出期权越便宜，敲入期权越贵。</li>
+<li>波动率的影响不一定为正。波动率上升使敲出期权更容易被敲出，向上敲出看涨期权的价值可能<strong>随波动率上升而下降</strong>。普通期权不会出现这种情况。</li>
+<li>障碍期权是路径依赖（path-dependent）的：收益不仅取决于到期价格，还取决于价格走过的路径。</li>
+</ul>
+<p><strong>与普通期权相比</strong>：敲出期权少了“碰到障碍之后”的权利，敲入期权少了“碰到障碍之前”的权利，买方用放弃的这一部分换来较低的权利金。谁会这样做、哪些特例可以直接判断、波动率的影响为什么可能反过来，见“深入理解”第 3 节。</p>
+<h3 id="9-二元期权">9. 二元期权</h3>
+<p><strong>二元期权</strong>（binary option，又叫 digital option）的收益不连续，只有“全有”和“全无”两种结果。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>到期收益</th>
+<th>价值（无股息，BSM 框架下）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>现金或无价值看涨（cash-or-nothing call）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &gt; K</annotation></semantics></math> 时支付固定金额 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>，否则为 0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q e^{-rT} N(d_2)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>现金或无价值看跌（cash-or-nothing put）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&lt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &lt; K</annotation></semantics></math> 时支付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>，否则为 0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q e^{-rT} N(-d_2)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>资产或无价值看涨（asset-or-nothing call）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &gt; K</annotation></semantics></math> 时支付一股股票（价值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>T</mi></msub><annotation encoding="application/x-tex">S_T</annotation></semantics></math>），否则为 0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_0 N(d_1)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>资产或无价值看跌（asset-or-nothing put）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&lt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &lt; K</annotation></semantics></math> 时支付一股股票，否则为 0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_0 N(-d_1)</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 是风险中性世界里到期时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &gt; K</annotation></semantics></math> 的概率。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>2</mn></msub><annotation encoding="application/x-tex">d_2</annotation></semantics></math> 的算法属于“估值与风险模型”的内容，这里只需知道价值公式的结构。</li>
+<li>普通欧式看涨期权可以拆成两个二元期权：<strong>买入</strong>一份资产或无价值看涨，<strong>卖出</strong>一份 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">Q = K</annotation></semantics></math> 的现金或无价值看涨。</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">c = S_0 N(d_1) - K e^{-rT} N(d_2)</annotation></semantics></math></p>
+<ul>
+<li>同样，普通欧式看跌期权 ＝ 买入 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">Q = K</annotation></semantics></math> 的现金或无价值看跌 − 资产或无价值看跌。</li>
+</ul>
+<p><strong>怎么读价值一列</strong>：每个公式都是“支付的东西乘以支付的概率”，支付现金的还要折现。</p>
+<p><strong>小例子</strong>：到期股价高于行权价就付 100 元，风险中性概率是 60%，折现因子是 0.95，价值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>0.95</mn><mo>×</mo><mn>0.6</mn><mo>=</mo><mn>57</mn></mrow><annotation encoding="application/x-tex">100 \times 0.95 \times 0.6 = 57</annotation></semantics></math> 元。带 BSM 数字的拆分算例和对冲的难点见“深入理解”第 4 节，另见例 3。</p>
+<h3 id="10-回望期权">10. 回望期权</h3>
+<p><strong>回望期权</strong>（lookback option）的收益取决于存续期内标的价格达到过的最高价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi mathvariant="normal">max</mi></msub><annotation encoding="application/x-tex">S_{\max}</annotation></semantics></math> 或最低价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi mathvariant="normal">min</mi></msub><annotation encoding="application/x-tex">S_{\min}</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>到期收益</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>浮动回望看涨（floating lookback call）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>S</mi><mi mathvariant="normal">min</mi></msub></mrow><annotation encoding="application/x-tex">S_T - S_{\min}</annotation></semantics></math></td>
+<td>按期内最低价买入</td>
+</tr>
+<tr>
+<td>浮动回望看跌（floating lookback put）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi mathvariant="normal">max</mi></msub><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">S_{\max} - S_T</annotation></semantics></math></td>
+<td>按期内最高价卖出</td>
+</tr>
+<tr>
+<td>固定回望看涨（fixed lookback call）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi mathvariant="normal">max</mi></msub><mo>−</mo><mi>K</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(S_{\max} - K,\ 0)</annotation></semantics></math></td>
+<td>普通看涨期权，但把到期价换成期内最高价</td>
+</tr>
+<tr>
+<td>固定回望看跌（fixed lookback put）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo>−</mo><msub><mi>S</mi><mi mathvariant="normal">min</mi></msub><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(K - S_{\min},\ 0)</annotation></semantics></math></td>
+<td>普通看跌期权，但把到期价换成期内最低价</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>浮动回望期权的收益不会为负，到期时一定“行权”。</li>
+<li>回望期权让持有人事后按最有利的价格成交，所以<strong>比普通期权贵</strong>。</li>
+<li>观察越频繁，观察到的极值越极端，期权越值钱。</li>
+</ul>
+<p><strong>小例子</strong>：期初价格 100，之后三个月末的价格是 90、120、114，期权在第 3 个月末到期。浮动回望看涨的收益是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>114</mn><mo>−</mo><mn>90</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">114 - 90 = 24</annotation></semantics></math>，浮动回望看跌是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>120</mn><mo>−</mo><mn>114</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">120 - 114 = 6</annotation></semantics></math>；行权价 100 的普通看涨只有 14。从行情数据的角度看，回望期权按区间的最高价或最低价结算。它为什么贵见“深入理解”第 8 节，另见例 2。</p>
+<h3 id="11-亚式期权">11. 亚式期权</h3>
+<p><strong>亚式期权</strong>（Asian option）的收益取决于存续期内标的价格的平均值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mtext mathvariant="normal">avg</mtext></msub><annotation encoding="application/x-tex">S_{\text{avg}}</annotation></semantics></math>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>到期收益</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>平均价格看涨（average price call）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mtext mathvariant="normal">avg</mtext></msub><mo>−</mo><mi>K</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(S_{\text{avg}} - K,\ 0)</annotation></semantics></math></td>
+<td>用平均价代替到期价</td>
+</tr>
+<tr>
+<td>平均价格看跌（average price put）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo>−</mo><msub><mi>S</mi><mtext mathvariant="normal">avg</mtext></msub><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(K - S_{\text{avg}},\ 0)</annotation></semantics></math></td>
+<td>同上</td>
+</tr>
+<tr>
+<td>平均行权价看涨（average strike call）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>S</mi><mtext mathvariant="normal">avg</mtext></msub><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(S_T - S_{\text{avg}},\ 0)</annotation></semantics></math></td>
+<td>用平均价代替行权价</td>
+</tr>
+<tr>
+<td>平均行权价看跌（average strike put）</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mtext mathvariant="normal">avg</mtext></msub><mo>−</mo><msub><mi>S</mi><mi>T</mi></msub><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(S_{\text{avg}} - S_T,\ 0)</annotation></semantics></math></td>
+<td>同上</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>平均价格的波动小于到期价格的波动，所以平均价格期权<strong>比普通期权便宜</strong>。</li>
+<li>适合在一段时间内持续有现金流的企业；也不容易受到期日前后价格操纵的影响。</li>
+<li>平均值可以是算术平均或几何平均，常见的是算术平均。</li>
+</ul>
+<p><strong>小例子</strong>：沿用上一节的三个月末价格 90、120、114，平均价是 108。行权价 100 的平均价格看涨收益是 8，普通看涨是 14；平均行权价看涨的收益是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>114</mn><mo>−</mo><mn>108</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">114 - 108 = 6</annotation></semantics></math>。亚式期权按区间的均价结算。它为什么便宜、谁需要它，见“深入理解”第 8 节。</p>
+<h3 id="12-涉及多个资产的期权">12. 涉及多个资产的期权</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>到期收益</th>
+<th>相关性的影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交换期权（exchange option）</td>
+<td>有权放弃资产 U、换取资产 V：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>V</mi><mi>T</mi></msub><mo>−</mo><msub><mi>U</mi><mi>T</mi></msub><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(V_T - U_T,\ 0)</annotation></semantics></math></td>
+<td>两个资产的相关性越<strong>高</strong>，价格差的波动越小，期权越<strong>便宜</strong></td>
+</tr>
+<tr>
+<td>篮子期权（basket option）</td>
+<td>取决于一篮子资产的总价值，如 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mo>∑</mo><msub><mi>w</mi><mi>i</mi></msub><msub><mi>S</mi><mrow><mi>i</mi><mo>,</mo><mi>T</mi></mrow></msub><mo>−</mo><mi>K</mi><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(\sum w_i S_{i,T} - K,\ 0)</annotation></semantics></math></td>
+<td>资产之间的相关性越<strong>高</strong>，篮子的波动越大，期权越<strong>贵</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>交换期权的例子：换股收购中，目标公司股东有权用自己的股票换收购方的股票。</li>
+<li>篮子期权通常比分别买入每个资产的期权便宜，因为篮子内部的分散化降低了波动。</li>
+<li>这类涉及两个以上风险资产的期权统称彩虹期权（rainbow option）。</li>
+</ul>
+<p><strong>怎么读这张表</strong>：两种期权对相关性的反应相反。交换期权看两个资产之差，同涨同跌时差不怎么动；篮子期权看几个资产之和，同涨同跌时和动得更厉害。见“深入理解”第 10 节。</p>
+<h3 id="13-波动率互换和方差互换">13. 波动率互换和方差互换</h3>
+<p>这两种产品让投资者直接交易波动率本身，而不必通过期权组合。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>波动率互换（volatility swap）</th>
+<th>方差互换（variance swap）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交换的内容</td>
+<td>一段时间内的已实现波动率与事先约定的固定波动率</td>
+<td>已实现方差与事先约定的固定方差</td>
+</tr>
+<tr>
+<td>固定方（多头）的收益</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mtext mathvariant="normal">vol</mtext></msub><mo>×</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>σ</mi><mi>R</mi></msub><mo>−</mo><msub><mi>K</mi><mtext mathvariant="normal">vol</mtext></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">L_{\text{vol}} \times (\sigma_R - K_{\text{vol}})</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mtext mathvariant="normal">var</mtext></msub><mo>×</mo><mo stretchy="false" form="prefix">(</mo><msubsup><mi>σ</mi><mi>R</mi><mn>2</mn></msubsup><mo>−</mo><msub><mi>K</mi><mtext mathvariant="normal">var</mtext></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">L_{\text{var}} \times (\sigma_R^2 - K_{\text{var}})</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>定价和对冲</td>
+<td>较难</td>
+<td>较容易：可以用一组不同行权价的普通期权复制</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>R</mi></msub><annotation encoding="application/x-tex">\sigma_R</annotation></semantics></math> 是合约期内按日收益率算出的年化已实现波动率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> 是名义本金。</li>
+<li>多头在已实现波动率（方差）高于约定水平时获利。</li>
+<li>方差互换的收益对方差是线性的，对波动率是凸的：波动率大幅上升时多头赚得更多。</li>
+</ul>
+<p><strong>小例子</strong>：波动率互换，约定波动率 20%，名义本金为每 1 个波动率点 1 万元。已实现波动率是 23%，多头收到 3 万元；是 18%，多头付出 2 万元。方差互换的算例和凸性的含义见“深入理解”第 11 节。</p>
+<h3 id="14-路径依赖性的汇总">14. 路径依赖性的汇总</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期权</th>
+<th>是否路径依赖</th>
+<th>与对应的普通期权相比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>缺口期权</td>
+<td>否</td>
+<td>视两个行权价的关系而定</td>
+</tr>
+<tr>
+<td>远期开始期权</td>
+<td>否</td>
+<td>—</td>
+</tr>
+<tr>
+<td>复合期权</td>
+<td>否（只看 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 时标的期权的价值）</td>
+<td>期初权利金更低</td>
+</tr>
+<tr>
+<td>选择者期权</td>
+<td>否</td>
+<td>更贵</td>
+</tr>
+<tr>
+<td>二元期权</td>
+<td>否</td>
+<td>收益不连续，无法直接比较</td>
+</tr>
+<tr>
+<td>障碍期权</td>
+<td>是</td>
+<td>更便宜（或相等）</td>
+</tr>
+<tr>
+<td>回望期权</td>
+<td>是</td>
+<td>更贵</td>
+</tr>
+<tr>
+<td>亚式期权</td>
+<td>是</td>
+<td>平均价格期权更便宜</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>怎么读这张表</strong>：贵还是便宜，都回到“权利比普通期权多了还是少了”。回望期权和选择者期权多了权利，更贵；障碍期权少了权利，更便宜；平均价格期权的权利没有少，但平均价的波动比到期价小，也更便宜。各类期权对冲起来有多难，见“深入理解”第 12 节。</p>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么要学奇异期权">1. 为什么要学奇异期权</h3>
+<p>对风险管理人员来说，奇异期权的重要性不在于交易量，而在于三点：</p>
+<ul>
+<li>它们常常嵌在别的产品里。结构化存款、保本票据、可转债、累计期权合约，拆开来看都是普通期权加若干奇异期权。看不懂组成部分，就看不懂产品的风险。</li>
+<li>它们的风险特征与普通期权差别很大。障碍附近的价值突变、二元期权到期前的对冲困难，都是普通期权没有的问题。</li>
+<li>它们没有公开报价，估值依赖模型，模型风险和估值争议都更突出。</li>
+</ul>
+<p>学习每一种奇异期权时，问三个问题就够了：收益怎么算？谁会需要它？比普通期权贵还是便宜，为什么？</p>
+<h3 id="2-一条价格路径看清各种收益">2. 一条价格路径，看清各种收益</h3>
+<p>某股票期初价格 50 元。之后 5 个月的月末价格依次为 48、52、61、64、60 元，期权在第 5 个月末到期。假设平均值、最高价和最低价都按这 5 个月末价格计算：</p>
+<ul>
+<li>到期价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>=</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">S_T = 60</annotation></semantics></math></li>
+<li>平均价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mtext mathvariant="normal">avg</mtext></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>48</mn><mo>+</mo><mn>52</mn><mo>+</mo><mn>61</mn><mo>+</mo><mn>64</mn><mo>+</mo><mn>60</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>5</mn><mo>=</mo><mn>57</mn></mrow><annotation encoding="application/x-tex">S_{\text{avg}} = (48 + 52 + 61 + 64 + 60)/5 = 57</annotation></semantics></math></li>
+<li>最高价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi mathvariant="normal">max</mi></msub><mo>=</mo><mn>64</mn></mrow><annotation encoding="application/x-tex">S_{\max} = 64</annotation></semantics></math>，最低价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi mathvariant="normal">min</mi></msub><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">S_{\min} = 48</annotation></semantics></math></li>
+</ul>
+<p>取行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">K = 52</annotation></semantics></math>，各种看涨类期权的到期收益：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期权</th>
+<th>计算</th>
+<th>收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>普通看涨</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>−</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">60 - 52</annotation></semantics></math></td>
+<td>8</td>
+</tr>
+<tr>
+<td>平均价格看涨</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>57</mn><mo>−</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">57 - 52</annotation></semantics></math></td>
+<td>5</td>
+</tr>
+<tr>
+<td>平均行权价看涨</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>−</mo><mn>57</mn></mrow><annotation encoding="application/x-tex">60 - 57</annotation></semantics></math></td>
+<td>3</td>
+</tr>
+<tr>
+<td>浮动回望看涨</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>−</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">60 - 48</annotation></semantics></math></td>
+<td>12</td>
+</tr>
+<tr>
+<td>固定回望看涨</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>64</mn><mo>−</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">64 - 52</annotation></semantics></math></td>
+<td>12</td>
+</tr>
+<tr>
+<td>向下敲出看涨，障碍 49</td>
+<td>第 1 个月末价格 48 低于 49，已敲出</td>
+<td>0</td>
+</tr>
+<tr>
+<td>向下敲入看涨，障碍 49</td>
+<td>已敲入，按普通看涨计算</td>
+<td>8</td>
+</tr>
+<tr>
+<td>向上敲出看涨，障碍 65</td>
+<td>最高价 64，未触及障碍</td>
+<td>8</td>
+</tr>
+<tr>
+<td>向上敲入看涨，障碍 65</td>
+<td>未敲入</td>
+<td>0</td>
+</tr>
+<tr>
+<td>现金或无价值看涨，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">Q = 10</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>&gt;</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">60 &gt; 52</annotation></semantics></math></td>
+<td>10</td>
+</tr>
+<tr>
+<td>资产或无价值看涨</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>&gt;</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">60 &gt; 52</annotation></semantics></math>，得到一股</td>
+<td>60</td>
+</tr>
+<tr>
+<td>缺口看涨，结算价 52，触发价 58</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>&gt;</mo><mn>58</mn></mrow><annotation encoding="application/x-tex">60 &gt; 58</annotation></semantics></math>，收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>−</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">60 - 52</annotation></semantics></math></td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+<p>看跌类期权（同样 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">K = 52</annotation></semantics></math>）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期权</th>
+<th>计算</th>
+<th>收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>普通看跌</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>52</mn><mo>−</mo><mn>60</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(52 - 60,\ 0)</annotation></semantics></math></td>
+<td>0</td>
+</tr>
+<tr>
+<td>浮动回望看跌</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>64</mn><mo>−</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">64 - 60</annotation></semantics></math></td>
+<td>4</td>
+</tr>
+<tr>
+<td>固定回望看跌</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>52</mn><mo>−</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">52 - 48</annotation></semantics></math></td>
+<td>4</td>
+</tr>
+<tr>
+<td>平均行权价看跌</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>57</mn><mo>−</mo><mn>60</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(57 - 60,\ 0)</annotation></semantics></math></td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>几点观察：</p>
+<ul>
+<li>两个障碍 49 的期权收益之和是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">0 + 8 = 8</annotation></semantics></math>，两个障碍 65 的期权收益之和是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>+</mo><mn>0</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">8 + 0 = 8</annotation></semantics></math>，都等于普通看涨的收益。这就是敲入—敲出平价。</li>
+<li>在这条路径上，回望期权的收益都高于对应的普通期权：普通看跌一文不值，回望看跌仍有 4 元。</li>
+<li>向下敲出看涨在第 1 个月就作废了，后来股价涨到 60 元也与它无关。路径依赖的含义就在这里：到期价相同，路径不同，结果可以完全不同。</li>
+</ul>
+<h3 id="3-障碍期权">3. 障碍期权</h3>
+<p><strong>为什么便宜</strong>。敲出期权在某些路径上会中途作废，敲入期权在某些路径上始终不生效，它们的收益在任何情况下都不超过普通期权，所以价格不会更高。买方放弃的是自己认为不太会发生、或者不需要保护的那些情形。</p>
+<p>例如，一家进口商担心外币升值，想买入外币看涨期权。如果它认为外币即使升值也不会超过某个水平，可以买入向上敲出看涨期权，权利金低很多。代价是：外币真的大幅升值、最需要保护的时候，期权恰恰消失了。</p>
+<p><strong>用平价计算</strong>。某普通看涨期权价格为 5.00 元，条款相同的向下敲出看涨期权价格为 3.80 元。向下敲入看涨期权的价格是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5.00</mn><mo>−</mo><mn>3.80</mn><mo>=</mo><mn>1.20</mn></mrow><annotation encoding="application/x-tex">5.00 - 3.80 = 1.20</annotation></semantics></math> 元。</p>
+<p><strong>几个可以直接判断的特例</strong>（连续观察障碍）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期权</th>
+<th>条件</th>
+<th>结论</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>向上敲出看涨</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>≤</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">H \leq K</annotation></semantics></math></td>
+<td>价值为 0</td>
+<td>要实值必须先涨过 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>，那时已被敲出</td>
+</tr>
+<tr>
+<td>向上敲入看涨</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>≤</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">H \leq K</annotation></semantics></math></td>
+<td>等于普通看涨</td>
+<td>只要到期实值，就一定已经敲入</td>
+</tr>
+<tr>
+<td>向下敲出看跌</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>≥</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">H \geq K</annotation></semantics></math></td>
+<td>价值为 0</td>
+<td>要实值必须先跌过 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>，那时已被敲出</td>
+</tr>
+<tr>
+<td>向下敲入看跌</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>≥</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">H \geq K</annotation></semantics></math></td>
+<td>等于普通看跌</td>
+<td>只要到期实值，就一定已经敲入</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>波动率的影响</strong>。对普通期权，波动率上升总是好事。对敲出期权有两个相反的效应：波动率上升使到期时大幅实值的可能性增大，也使中途触及障碍的可能性增大。对向上敲出看涨期权，实值的方向和敲出的方向相同，股价越涨越接近作废，第二个效应可能占上风，期权价值随波动率上升而下降。</p>
+<p><strong>对冲的难点</strong>。股价在障碍附近时，期权的价值会随股价的微小变动而突变（从有价值跳到 0），对冲比率极不稳定。</p>
+<h3 id="4-二元期权">4. 二元期权</h3>
+<p><strong>与普通期权的关系</strong>。普通看涨期权到期时，如果 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">S_T &gt; K</annotation></semantics></math>，持有人得到一股股票（价值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>T</mi></msub><annotation encoding="application/x-tex">S_T</annotation></semantics></math>），同时付出 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>。前一半是“资产或无价值看涨”的收益，后一半是卖出一份 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">Q = K</annotation></semantics></math> 的“现金或无价值看涨”的收益。</p>
+<p>算例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mo>=</mo><mn>52</mn></mrow><annotation encoding="application/x-tex">S_0 = 52</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">K = 50</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 4\%</annotation></semantics></math>（连续复利），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">T = 0.5</annotation></semantics></math> 年，波动率 25%，无股息。由 BSM 模型算得 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.6640</mn></mrow><annotation encoding="application/x-tex">N(d_1) = 0.6640</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5974</mn></mrow><annotation encoding="application/x-tex">N(d_2) = 0.5974</annotation></semantics></math>。</p>
+<ul>
+<li>资产或无价值看涨：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>52</mn><mo>×</mo><mn>0.6640</mn><mo>=</mo><mn>34.53</mn></mrow><annotation encoding="application/x-tex">52 \times 0.6640 = 34.53</annotation></semantics></math> 元</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">Q = 50</annotation></semantics></math> 的现金或无价值看涨：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn></mrow></msup><mo>×</mo><mn>0.5974</mn><mo>=</mo><mn>29.28</mn></mrow><annotation encoding="application/x-tex">50 \times e^{-0.02} \times 0.5974 = 29.28</annotation></semantics></math> 元</li>
+<li>普通看涨期权：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>34.53</mn><mo>−</mo><mn>29.28</mn><mo>=</mo><mn>5.25</mn></mrow><annotation encoding="application/x-tex">34.53 - 29.28 = 5.25</annotation></semantics></math> 元</li>
+</ul>
+<p>同样条件下，到期时 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>&gt;</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">S_T &gt; 50</annotation></semantics></math> 就支付 100 元的现金或无价值看涨期权，价值为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.02</mn></mrow></msup><mo>×</mo><mn>0.5974</mn><mo>=</mo><mn>58.56</mn></mrow><annotation encoding="application/x-tex">100 \times e^{-0.02} \times 0.5974 = 58.56</annotation></semantics></math> 元。可以这样理解：支付金额 100 元，乘以（风险中性的）支付概率 59.74%，再折现。</p>
+<p><strong>对冲的难点</strong>。临近到期而股价恰好在行权价附近时，股价变动一分钱，收益就在 0 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> 之间跳变，对冲几乎无法进行。实务中交易商常用一个行权价很接近的牛市价差来近似二元期权并据此对冲。</p>
+<h3 id="5-缺口期权的算例">5. 缺口期权的算例</h3>
+<p>缺口看涨期权，结算价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">K_1 = 50</annotation></semantics></math> 元，触发价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>=</mo><mn>55</mn></mrow><annotation encoding="application/x-tex">K_2 = 55</annotation></semantics></math> 元。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>是否超过触发价 55</th>
+<th>收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>53</td>
+<td>否</td>
+<td>0</td>
+</tr>
+<tr>
+<td>55</td>
+<td>否（需严格大于）</td>
+<td>0</td>
+</tr>
+<tr>
+<td>58</td>
+<td>是</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>58</mn><mo>−</mo><mn>50</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">58 - 50 = 8</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>对比行权价 50 元的普通看涨期权：股价 53 元时收益 3 元，缺口期权为 0。缺口期权少了 50～55 元之间的收益，所以更便宜。</p>
+<p>如果反过来，结算价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>=</mo><mn>57</mn></mrow><annotation encoding="application/x-tex">K_1 = 57</annotation></semantics></math> 元，触发价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">K_2 = 50</annotation></semantics></math> 元：到期股价 52 元时，超过了触发价，收益为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>52</mn><mo>−</mo><mn>57</mn><mo>=</mo><mi>−</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">52 - 57 = -5</annotation></semantics></math> 元，持有人要付钱。这种结构的权利金更低，甚至可能为负。</p>
+<p>缺口期权在保险里很常见。例如一份保单规定损失超过 5 万元时才赔付，一旦触发则全额赔付（而不是只赔超过的部分），这就是缺口期权的结构。</p>
+<h3 id="6-选择者期权为什么能拆成一个看涨加一个看跌">6. 选择者期权为什么能拆成一个看涨加一个看跌</h3>
+<p>在选择时刻 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math>，持有人比较看涨和看跌的价值，选较大者：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>c</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(c,\ p)</annotation></semantics></math>。</p>
+<p>两个期权是同行权价、同到期日的欧式期权，在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 时刻满足平价关系（剩余期限为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">T_2 - T_1</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mn>1</mn></msub><annotation encoding="application/x-tex">S_1</annotation></semantics></math> 为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 时刻的股价）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mi>c</mi><mo>+</mo><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></msup><mo>−</mo><msub><mi>S</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">p = c + Ke^{-r(T_2 - T_1)} - S_1</annotation></semantics></math></p>
+<p>代入：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>c</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>c</mi><mo>+</mo><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></msup><mo>−</mo><msub><mi>S</mi><mn>1</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\max(c,\ p) = c + \max\!\left(0,\ Ke^{-r(T_2 - T_1)} - S_1\right)</annotation></semantics></math></p>
+<p>第一项是一份行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>、到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 的看涨期权。第二项是一份在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 到期、行权价为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">Ke^{-r(T_2 - T_1)}</annotation></semantics></math> 的看跌期权的收益。</p>
+<p>算例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">K = 50</annotation></semantics></math> 元，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">T_1 = 0.5</annotation></semantics></math> 年，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">T_2 = 1</annotation></semantics></math> 年，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">r = 4\%</annotation></semantics></math>（连续复利）。选择者期权等价于：一份行权价 50 元、1 年期的看涨期权，加一份行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><msup><mi>e</mi><mrow><mi>−</mi><mn>0.04</mn><mo>×</mo><mn>0.5</mn></mrow></msup><mo>=</mo><mn>49.01</mn></mrow><annotation encoding="application/x-tex">50e^{-0.04 \times 0.5} = 49.01</annotation></semantics></math> 元、半年期的看跌期权。</p>
+<p>这个分解说明选择者期权比单独的看涨期权贵（多了一份看跌），但不会比同行权价、同到期日的跨式贵（跨式同时持有看涨和看跌，选择者期权只能二选一：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>c</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mi>c</mi><mo>+</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">\max(c,\ p) \leq c + p</annotation></semantics></math>）。</p>
+<h3 id="7-复合期权和远期开始期权的用途">7. 复合期权和远期开始期权的用途</h3>
+<p><strong>复合期权</strong>。一家公司参加海外项目投标，3 个月后才知道是否中标。中标的话需要对冲一年的汇率风险，不中标则不需要。现在就买一年期的外汇期权，权利金很贵，不中标就浪费了。买入“看涨的看涨”复合期权，现在只付一小笔权利金；3 个月后中标了再行权，付 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 得到那份外汇期权，没中标就让它作废。</p>
+<p>注意总成本：如果最终行权，复合期权的权利金加上 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math>，会高于当初直接买入标的期权的价格。复合期权是为“可能不需要”这一灵活性付费。</p>
+<p><strong>远期开始期权</strong>。公司承诺明年年初授予高管一批平值期权，行权价到时候才知道。对公司来说，今天就已经承担了一项义务，这项义务就是一个远期开始期权。</p>
+<p>为什么它的价值等于今天的一份平值期权：平值期权的价值与股价成正比（股价翻倍，平值期权的价值也翻倍）。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 时刻平值期权的价值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 时股价的一个固定比例，而未来股价的现值就是今天的股价（无股息时），所以这项承诺今天的价值等于今天股价的同一比例，也就是今天的平值期权的价值。</p>
+<h3 id="8-亚式期权为什么便宜回望期权为什么贵">8. 亚式期权为什么便宜，回望期权为什么贵</h3>
+<p><strong>亚式期权</strong>。平均值把价格的波动“抹平”了：某一天的极端价格在平均值里只占一小部分。平均价格的波动率低于到期价格的波动率，而波动率越低期权越便宜。</p>
+<p>谁需要它：一家航空公司每个月都要买航油，全年的成本取决于全年的平均油价，而不是 12 月 31 日那天的油价。买一份以全年平均油价为标的的亚式看涨期权，对冲得更准，而且比买 12 份普通期权便宜。</p>
+<p>此外，亚式期权越接近到期越容易对冲：平均值里已经确定的部分越来越多，剩余的不确定性越来越小。</p>
+<p><strong>回望期权</strong>。浮动回望看涨期权让持有人按期内的最低价买入，相当于事后“完美择时”。它的收益永远不低于平值的普通看涨期权（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>S</mi><mi mathvariant="normal">min</mi></msub><mo>≥</mo><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><msub><mi>S</mi><mn>0</mn></msub><mo>,</mo><mspace width="0.222em"></mspace><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_T - S_{\min} \geq \max(S_T - S_0,\ 0)</annotation></semantics></math>），所以更贵。实务中因为太贵，用得不多。</p>
+<h3 id="9-零成本结构的算例">9. 零成本结构的算例</h3>
+<p>一份 1 年期看涨期权，行权价 50 元，今天的价格是 4 元，无风险利率 5%（连续复利）。把它改成零成本产品：期初不付钱，到期时支付</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mn>4</mn><mo>×</mo><msup><mi>e</mi><mn>0.05</mn></msup><mo>=</mo><mn>4.21</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">A = 4 \times e^{0.05} = 4.21 \text{ 元}</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>到期股价</th>
+<th>期权收益</th>
+<th>到期支付</th>
+<th>净收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>45</td>
+<td>0</td>
+<td>−4.21</td>
+<td>−4.21</td>
+</tr>
+<tr>
+<td>50</td>
+<td>0</td>
+<td>−4.21</td>
+<td>−4.21</td>
+</tr>
+<tr>
+<td>54.21</td>
+<td>4.21</td>
+<td>−4.21</td>
+<td>0</td>
+</tr>
+<tr>
+<td>60</td>
+<td>10</td>
+<td>−4.21</td>
+<td>5.79</td>
+</tr>
+</tbody>
+</table></div>
+<p>“零成本”不等于“零风险”或“免费”。客户只是把付款推迟了，到期时可能要净付出。销售材料里强调“无需支付期权费”的产品，往往是用客户卖出的某种期权抵掉了买入期权的成本，客户实际上承担了卖出期权的风险。</p>
+<h3 id="10-相关性对多资产期权的影响">10. 相关性对多资产期权的影响</h3>
+<p><strong>交换期权</strong>的收益取决于两个资产价格之差。两个资产的相关性越高，它们越同涨同跌，价差的波动越小，期权越便宜。极端情况下两个资产完全相关且波动率相同，价差几乎不变，期权只值内在价值。</p>
+<p><strong>篮子期权</strong>的收益取决于组合的总价值。相关性越高，分散化效果越差，组合的波动越大，期权越贵。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>相关性上升</th>
+<th>价差的波动</th>
+<th>篮子的波动</th>
+<th>交换期权</th>
+<th>篮子期权</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td>下降</td>
+<td>上升</td>
+<td>更便宜</td>
+<td>更贵</td>
+</tr>
+</tbody>
+</table></div>
+<p>多资产期权的价值对相关性很敏感，而相关性难以估计，在市场危机中又会突然上升，这是这类产品主要的模型风险来源。</p>
+<h3 id="11-波动率互换和方差互换的算例">11. 波动率互换和方差互换的算例</h3>
+<p>方差通常以“波动率点的平方”为单位：波动率 20% 对应方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>20</mn><mn>2</mn></msup><mo>=</mo><mn>400</mn></mrow><annotation encoding="application/x-tex">20^2 = 400</annotation></semantics></math>。</p>
+<p><strong>方差互换</strong>：名义本金为每 1 个方差点 5,000 元，约定波动率 20%（方差 400）。</p>
+<ul>
+<li>已实现波动率 25%（方差 625）：多头收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>,</mo><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>625</mn><mo>−</mo><mn>400</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>,</mo><mn>125</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">5{,}000 \times (625 - 400) = 1{,}125{,}000</annotation></semantics></math> 元</li>
+<li>已实现波动率 15%（方差 225）：多头收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>,</mo><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>225</mn><mo>−</mo><mn>400</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>875</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">5{,}000 \times (225 - 400) = -875{,}000</annotation></semantics></math> 元</li>
+</ul>
+<p><strong>波动率互换</strong>：名义本金为每 1 个波动率点 200,000 元，约定波动率 20%。</p>
+<ul>
+<li>已实现波动率 25%：多头收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mo>,</mo><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>25</mn><mo>−</mo><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">200{,}000 \times (25 - 20) = 1{,}000{,}000</annotation></semantics></math> 元</li>
+<li>已实现波动率 15%：多头收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mo>,</mo><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>15</mn><mo>−</mo><mn>20</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">200{,}000 \times (15 - 20) = -1{,}000{,}000</annotation></semantics></math> 元</li>
+</ul>
+<p>这两份合约在约定水平附近的敏感度相同（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>200</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">5{,}000 \times 2 \times 20 = 200{,}000</annotation></semantics></math> 元/波动率点），但波动率同样偏离 5 个点时，方差互换的多头赚得更多（112.5 万元对 100 万元）、亏得更少（87.5 万元对 100 万元）。这就是方差互换对波动率的凸性。对空头来说正好相反：波动率飙升时，方差互换空头的亏损会加速扩大。</p>
+<h3 id="12-对冲动态对冲和静态复制">12. 对冲：动态对冲和静态复制</h3>
+<p>对冲期权有两种思路：</p>
+<ul>
+<li><strong>动态对冲</strong>：持有标的资产的头寸，随价格变动不断调整（delta 对冲，“估值与风险模型”里会学）。</li>
+<li><strong>静态期权复制（static options replication）</strong>：找一个由流动性好的普通期权构成的组合，使它在某条“边界”上的价值与奇异期权相同。边界通常由到期日和障碍水平组成。如果两个组合在边界上的价值处处相同，那么在边界以内的价值也相同。卖出这个复制组合就对冲了奇异期权；一旦触及边界，就把对冲组合平仓。</li>
+</ul>
+<p>静态复制的好处是建立之后不需要频繁调仓。这对障碍期权尤其有用，因为它在障碍附近的对冲比率剧烈变化，动态对冲的成本高、误差大。</p>
+<p>各类奇异期权的对冲难度：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期权</th>
+<th>对冲难度</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>亚式期权</td>
+<td>相对容易</td>
+<td>越接近到期，平均值越确定，敏感度逐渐下降</td>
+</tr>
+<tr>
+<td>障碍期权</td>
+<td>难</td>
+<td>障碍附近价值突变，对冲比率不连续</td>
+</tr>
+<tr>
+<td>二元期权</td>
+<td>难</td>
+<td>到期前在行权价附近收益跳变</td>
+</tr>
+<tr>
+<td>回望期权</td>
+<td>较难</td>
+<td>价值依赖期内极值，需随新的极值调整</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="13-案例2008-年的累计期权合约">13. 案例：2008 年的累计期权合约</h3>
+<p>2008 年金融危机前后，亚洲许多企业和个人投资者因为一种叫累计期权（accumulator）的产品遭受巨额亏损。以外汇版本为例，典型条款是：</p>
+<ul>
+<li>客户在一两年内每天（或每月）以低于市价的固定价格买入一定数量的外币，看起来像“打折买入”。</li>
+<li>汇率涨到某个水平以上时，合约<strong>敲出</strong>终止，客户的盈利到此为止。</li>
+<li>汇率跌到买入价以下时，合约不仅继续，客户还必须按<strong>加倍</strong>的数量买入。</li>
+</ul>
+<p>拆开看，客户买入了一串向上敲出的看涨期权，同时卖出了数量加倍的向上敲出看跌期权，两者的权利金相抵，所以期初“零成本”。结果是盈利有限（一赚钱就敲出），亏损却被放大且没有下限。2008 年下半年澳元等货币急跌，中信泰富因澳元累计期权合约亏损超过一百亿港元；韩国大量中小出口企业也因结构类似的敲入敲出外汇合约（KIKO）陷入困境。</p>
+<p>教训：零成本结构里一定藏着客户卖出的期权；敲出条款保护的往往是交易商而不是客户；评估结构化产品要把它拆成各个组成部分，逐一看最坏情形。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　障碍期权的平价</strong></p>
+<p>某股票的普通欧式看跌期权价格为 4.60 元。障碍水平、行权价和到期日都相同的向下敲入看跌期权价格为 3.90 元。</p>
+<p>向下敲出看跌期权的价格：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.60</mn><mo>−</mo><mn>3.90</mn><mo>=</mo><mn>0.70</mn></mrow><annotation encoding="application/x-tex">4.60 - 3.90 = 0.70</annotation></semantics></math> 元。</p>
+<p>向下敲出看跌期权很便宜，因为看跌期权在股价下跌时才有价值，而股价一跌到障碍就作废了，能获利的范围很窄。</p>
+<p><strong>例 2　亚式期权和回望期权的收益</strong></p>
+<p>某商品在 4 个季度末的价格分别为 80、90、100、94 元，期初价格 85 元。平均值和极值都按 4 个季度末价格计算。行权价 86 元。</p>
+<ul>
+<li>平均价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>80</mn><mo>+</mo><mn>90</mn><mo>+</mo><mn>100</mn><mo>+</mo><mn>94</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>4</mn><mo>=</mo><mn>91</mn></mrow><annotation encoding="application/x-tex">(80 + 90 + 100 + 94)/4 = 91</annotation></semantics></math> 元；到期价 94 元；最高价 100 元；最低价 80 元</li>
+<li>普通看涨：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>94</mn><mo>−</mo><mn>86</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">94 - 86 = 8</annotation></semantics></math> 元</li>
+<li>平均价格看涨：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>91</mn><mo>−</mo><mn>86</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">91 - 86 = 5</annotation></semantics></math> 元</li>
+<li>平均行权价看涨：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>94</mn><mo>−</mo><mn>91</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">94 - 91 = 3</annotation></semantics></math> 元</li>
+<li>浮动回望看涨：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>94</mn><mo>−</mo><mn>80</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">94 - 80 = 14</annotation></semantics></math> 元</li>
+<li>浮动回望看跌：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>94</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">100 - 94 = 6</annotation></semantics></math> 元</li>
+<li>固定回望看涨：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>86</mn><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">100 - 86 = 14</annotation></semantics></math> 元</li>
+</ul>
+<p><strong>例 3　现金或无价值期权的价值</strong></p>
+<p>现金或无价值看跌期权：到期时股价低于 40 元则支付 1,000 元。无风险利率 3%（连续复利），期限 1 年，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.65</mn></mrow><annotation encoding="application/x-tex">N(d_2) = 0.65</annotation></semantics></math>。</p>
+<p>看跌期权被触发的风险中性概率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mn>0.65</mn><mo>=</mo><mn>0.35</mn></mrow><annotation encoding="application/x-tex">N(-d_2) = 1 - 0.65 = 0.35</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">价值</mtext><mo>=</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.03</mn></mrow></msup><mo>×</mo><mn>0.35</mn><mo>=</mo><mn>339.66</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{价值} = 1{,}000 \times e^{-0.03} \times 0.35 = 339.66 \text{ 元}</annotation></semantics></math></p>
+<p><strong>例 4　缺口看跌期权</strong></p>
+<p>缺口看跌期权，结算价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>1</mn></msub><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">K_1 = 100</annotation></semantics></math> 元，触发价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mn>2</mn></msub><mo>=</mo><mn>95</mn></mrow><annotation encoding="application/x-tex">K_2 = 95</annotation></semantics></math> 元。</p>
+<ul>
+<li>到期股价 97 元：没有低于触发价，收益为 0（普通看跌期权此时有 3 元收益）。</li>
+<li>到期股价 92 元：低于触发价，收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>92</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">100 - 92 = 8</annotation></semantics></math> 元。</li>
+</ul>
+<p>收益在 95 元处从 0 跳到 5 元。它比行权价 100 元的普通看跌期权便宜。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>亚式期权分两类：平均价格期权用平均价代替<strong>到期价</strong>，平均行权价期权用平均价代替<strong>行权价</strong>。题目里要看清是哪一种。</li>
+<li>障碍期权便宜，回望期权贵，平均价格亚式期权便宜，选择者期权贵。不要一概认为“奇异期权更贵”。</li>
+<li>敲入加敲出等于普通期权，前提是障碍、行权价、到期日和期权类型（看涨或看跌）都相同。向下敲入看涨加向上敲出看涨不等于普通看涨。</li>
+<li>波动率上升不一定使障碍期权升值，敲出期权可能贬值。</li>
+<li>缺口期权的收益用结算价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 计算，是否有收益由触发价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 决定，两者不要用反。</li>
+<li>现金或无价值看涨的价值是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>T</mi></mrow></msup><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Qe^{-rT}N(d_2)</annotation></semantics></math>，用的是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_2)</annotation></semantics></math> 并且要折现；资产或无价值看涨是 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>0</mn></msub><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_0N(d_1)</annotation></semantics></math>，不折现。</li>
+<li>相关性上升使篮子期权变贵、交换期权变便宜，方向相反。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某普通欧式看涨期权的价格为 6.40 元。障碍水平、行权价和到期日都相同的向上敲出看涨期权价格为 2.10 元。对应的向上敲入看涨期权的价格是：</p>
+<ul>
+<li>A. 4.30 元</li>
+<li>B. 5.35 元</li>
+<li>C. 6.40 元</li>
+<li>D. 8.50 元</li>
+</ul>
+<p><strong>2.</strong> 与条款相同的普通欧式看涨期权相比，平均价格看涨期权（亚式期权）通常更便宜，主要原因是：</p>
+<ul>
+<li>A. 亚式期权只能在到期日行权</li>
+<li>B. 平均价格的波动率低于到期价格的波动率</li>
+<li>C. 亚式期权的行权价更高</li>
+<li>D. 亚式期权有被敲出的可能</li>
+</ul>
+<p><strong>3.</strong> 某股票在 4 个月的月末价格依次为 40、44、50、46 元，期权在第 4 个月末到期，平均价按这 4 个价格计算。行权价为 42 元的平均价格看涨期权的到期收益是：</p>
+<ul>
+<li>A. 1 元</li>
+<li>B. 3 元</li>
+<li>C. 4 元</li>
+<li>D. 8 元</li>
+</ul>
+<p><strong>4.</strong> 某股票在期权存续期内的最低价为 38 元，最高价为 55 元，到期价为 47 元。浮动回望看涨期权的到期收益是：</p>
+<ul>
+<li>A. 0 元</li>
+<li>B. 8 元</li>
+<li>C. 9 元</li>
+<li>D. 17 元</li>
+</ul>
+<p><strong>5.</strong> 某缺口看涨期权的结算价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>1</mn></msub><annotation encoding="application/x-tex">K_1</annotation></semantics></math> 为 40 元，触发价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>2</mn></msub><annotation encoding="application/x-tex">K_2</annotation></semantics></math> 为 45 元。到期时股价为 47 元。该期权的到期收益是：</p>
+<ul>
+<li>A. 0 元</li>
+<li>B. 2 元</li>
+<li>C. 5 元</li>
+<li>D. 7 元</li>
+</ul>
+<p><strong>6.</strong> 某现金或无价值看涨期权在到期时股价高于行权价的情况下支付 50 元。无风险利率为 5%（连续复利），期限 1 年，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.48</mn></mrow><annotation encoding="application/x-tex">N(d_1) = 0.48</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.40</mn></mrow><annotation encoding="application/x-tex">N(d_2) = 0.40</annotation></semantics></math>。该期权的价值最接近：</p>
+<ul>
+<li>A. 19.02 元</li>
+<li>B. 20.00 元</li>
+<li>C. 21.03 元</li>
+<li>D. 22.83 元</li>
+</ul>
+<p><strong>7.</strong> 某选择者期权允许持有人在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 时刻选择持有看涨期权还是看跌期权，两者均为欧式，行权价为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>，到期日为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math>，标的股票不付股息。该选择者期权等价于：</p>
+<ul>
+<li>A. 行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>、到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 的看涨期权，加行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>、到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 的看跌期权</li>
+<li>B. 行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>、到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 的看涨期权，加行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>、到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 的看跌期权</li>
+<li>C. 行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>、到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 的看涨期权，加行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">Ke^{-r(T_2 - T_1)}</annotation></semantics></math>、到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 的看跌期权</li>
+<li>D. 行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">Ke^{-r(T_2 - T_1)}</annotation></semantics></math>、到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math> 的看涨期权，加行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>、到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 的看跌期权</li>
+</ul>
+<p><strong>8.</strong> 关于障碍期权，以下哪项说法正确？</p>
+<ul>
+<li>A. 障碍期权的价格通常高于条款相同的普通期权</li>
+<li>B. 障碍的观察频率越高，敲出期权的价值越低</li>
+<li>C. 向上敲出看涨期权的价值一定随波动率上升而上升</li>
+<li>D. 向下敲入看跌期权与向下敲出看跌期权的价格之和等于普通看涨期权的价格</li>
+</ul>
+<p><strong>9.</strong> 某方差互换的名义本金为每 1 个方差点 2,000 元，约定波动率为 18%（方差 324）。合约期内已实现波动率为 22%。方差互换多头的收益是：</p>
+<ul>
+<li>A. −320,000 元</li>
+<li>B. 8,000 元</li>
+<li>C. 320,000 元</li>
+<li>D. 968,000 元</li>
+</ul>
+<p><strong>10.</strong> 某公司承诺一年后向管理层授予一批股票期权，行权价定为授予日当天的股价。从今天来看，公司的这项承诺最接近哪种奇异期权？</p>
+<ul>
+<li>A. 复合期权</li>
+<li>B. 选择者期权</li>
+<li>C. 回望期权</li>
+<li>D. 远期开始期权</li>
+</ul>
+<p><strong>11.</strong> 其他条件不变，标的资产之间的相关性上升，对篮子看涨期权和交换期权价值的影响分别是：</p>
+<ul>
+<li>A. 上升，上升</li>
+<li>B. 上升，下降</li>
+<li>C. 下降，上升</li>
+<li>D. 下降，下降</li>
+</ul>
+<p><strong>12.</strong> 某 2 年期期权今天的价格为 6 元，无风险利率为 5%（连续复利）。交易商把它改造成期初零成本的产品，权利金改在到期时支付。到期时应支付的金额最接近：</p>
+<ul>
+<li>A. 5.43 元</li>
+<li>B. 6.00 元</li>
+<li>C. 6.60 元</li>
+<li>D. 6.63 元</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. A。</strong> 敲入加敲出等于普通期权：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.40</mn><mo>−</mo><mn>2.10</mn><mo>=</mo><mn>4.30</mn></mrow><annotation encoding="application/x-tex">6.40 - 2.10 = 4.30</annotation></semantics></math> 元。D 把两者相加了；C 是普通期权的价格，敲入期权不会与它相等，除非敲出期权一文不值。</p>
+<p><strong>2. B。</strong> 平均值平滑了价格波动，标的（平均价）的波动率更低，期权更便宜。A 说的是欧式期权的共同特征，不是便宜的原因；D 是障碍期权的特征。</p>
+<p><strong>3. B。</strong> 平均价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>40</mn><mo>+</mo><mn>44</mn><mo>+</mo><mn>50</mn><mo>+</mo><mn>46</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>4</mn><mo>=</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">(40 + 44 + 50 + 46)/4 = 45</annotation></semantics></math> 元，收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>45</mn><mo>−</mo><mn>42</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">45 - 42 = 3</annotation></semantics></math> 元。C 是普通看涨期权的收益（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>46</mn><mo>−</mo><mn>42</mn></mrow><annotation encoding="application/x-tex">46 - 42</annotation></semantics></math>）；A 是平均行权价看涨期权的收益（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>46</mn><mo>−</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">46 - 45</annotation></semantics></math>）；D 用了最高价（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>−</mo><mn>42</mn></mrow><annotation encoding="application/x-tex">50 - 42</annotation></semantics></math>），那是固定回望看涨。</p>
+<p><strong>4. C。</strong> 浮动回望看涨的收益是到期价减最低价：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>47</mn><mo>−</mo><mn>38</mn><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">47 - 38 = 9</annotation></semantics></math> 元。B 是浮动回望看跌的收益（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>−</mo><mn>47</mn></mrow><annotation encoding="application/x-tex">55 - 47</annotation></semantics></math>）；D 是最高价减最低价。</p>
+<p><strong>5. D。</strong> 到期价 47 元高于触发价 45 元，期权产生收益，金额按结算价计算：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>47</mn><mo>−</mo><mn>40</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">47 - 40 = 7</annotation></semantics></math> 元。B 把触发价当成了结算价（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>47</mn><mo>−</mo><mn>45</mn></mrow><annotation encoding="application/x-tex">47 - 45</annotation></semantics></math>）。</p>
+<p><strong>6. A。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn></mrow></msup><mo>×</mo><mn>0.40</mn><mo>=</mo><mn>19.02</mn></mrow><annotation encoding="application/x-tex">50 \times e^{-0.05} \times 0.40 = 19.02</annotation></semantics></math> 元。B 没有折现；C 算成了终值；D 误用了 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>d</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">N(d_1)</annotation></semantics></math>（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>×</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>0.05</mn></mrow></msup><mo>×</mo><mn>0.48</mn></mrow><annotation encoding="application/x-tex">50 \times e^{-0.05} \times 0.48</annotation></semantics></math>）。</p>
+<p><strong>7. C。</strong> 在 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math> 时刻 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>c</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>c</mi><mo>+</mo><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></msup><mo>−</mo><msub><mi>S</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\max(c,\ p) = c + \max(0,\ Ke^{-r(T_2 - T_1)} - S_1)</annotation></semantics></math>。前一项是到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>2</mn></msub><annotation encoding="application/x-tex">T_2</annotation></semantics></math>、行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> 的看涨期权，后一项是到期日 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>T</mi><mn>1</mn></msub><annotation encoding="application/x-tex">T_1</annotation></semantics></math>、行权价 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>T</mi><mn>2</mn></msub><mo>−</mo><msub><mi>T</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">Ke^{-r(T_2 - T_1)}</annotation></semantics></math> 的看跌期权。A 是跨式组合，只有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub><mo>=</mo><msub><mi>T</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">T_1 = T_2</annotation></semantics></math> 时才与选择者期权相同。</p>
+<p><strong>8. B。</strong> 观察越频繁，越容易被观察到触及障碍，敲出期权越不值钱。障碍期权不比普通期权贵（A 错）；波动率上升可能使向上敲出看涨期权贬值（C 错）；两个看跌障碍期权之和等于普通<strong>看跌</strong>期权（D 错）。</p>
+<p><strong>9. C。</strong> 已实现方差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>22</mn><mn>2</mn></msup><mo>=</mo><mn>484</mn></mrow><annotation encoding="application/x-tex">22^2 = 484</annotation></semantics></math>。收益 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>2</mn><mo>,</mo><mn>000</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>484</mn><mo>−</mo><mn>324</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>320</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">= 2{,}000 \times (484 - 324) = 320{,}000</annotation></semantics></math> 元。B 用波动率之差（4 个点）乘以方差名义本金，把方差互换当成了波动率互换；D 没有减去约定方差。</p>
+<p><strong>10. D。</strong> 期权在未来才生效，行权价等于生效时的股价（平值），这是远期开始期权。</p>
+<p><strong>11. B。</strong> 相关性上升使篮子的波动增大，篮子期权升值；使两个资产的价差波动减小，交换期权贬值。</p>
+<p><strong>12. D。</strong> <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>×</mo><msup><mi>e</mi><mrow><mn>0.05</mn><mo>×</mo><mn>2</mn></mrow></msup><mo>=</mo><mn>6.63</mn></mrow><annotation encoding="application/x-tex">6 \times e^{0.05 \times 2} = 6.63</annotation></semantics></math> 元。C 用了单利（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>×</mo><mn>1.10</mn></mrow><annotation encoding="application/x-tex">6 \times 1.10</annotation></semantics></math>）；A 把权利金折现了，方向反了；B 没有考虑推迟支付的利息。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="fmp14.html">上一章：FMP 14　期权交易策略</a><a class="next" href="fmp16.html">下一章：FMP 16　利率的性质</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

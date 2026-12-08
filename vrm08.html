@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRM 8　压力测试（Stress Testing）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="vrm08.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html" class="current" aria-current="page">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="vrm-8-压力测试stress-testing">VRM 8　压力测试（Stress Testing）</h1>
+<p>建议用时：2.5 小时（读讲义 90 分钟，做题 60 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>压力测试的含义和用途，它与 VaR、预期亏损（ES）的区别和互补关系。</li>
+<li>压力 VaR、压力 ES 与压力测试的区别。</li>
+<li>情景的来源：历史情景、对关键变量施压、假设情景；核心变量与外围变量；连锁反应。</li>
+<li>反向压力测试（reverse stress testing）的做法和用途。</li>
+<li>监管压力测试：美国的 CCAR 和 DFAST 等，监管情景的特点。</li>
+<li>压力测试的治理：董事会、高级管理层的职责，政策、流程与文件，验证与独立审查，内部审计。</li>
+<li>巴塞尔委员会的压力测试原则。</li>
+</ol>
+<p>本章以概念为主。考试重点是压力测试与 VaR/ES 的对比、各类情景的优缺点、反向压力测试的定义、各治理角色的职责划分（特别是董事会与高管、验证与内部审计的区别）。计算只涉及把情景冲击换算成损失和资本充足率。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-什么是压力测试">1. 什么是压力测试</h3>
+<p><strong>压力测试</strong>（stress testing）是评估金融机构在极端但可能发生的情景下会受到多大影响的方法。它回答的问题是：如果发生某种严重的不利情况，机构会损失多少，资本和流动性够不够。</p>
+<p>压力测试的用途：</p>
+<ul>
+<li>发现统计模型看不到的脆弱之处。</li>
+<li>检验资本和流动性是否充足，支持资本规划。</li>
+<li>帮助董事会和管理层设定风险偏好和限额。</li>
+<li>满足监管要求。</li>
+</ul>
+<h3 id="2-压力测试与-vares-的比较">2. 压力测试与 VaR、ES 的比较</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>VaR / ES</th>
+<th>压力测试</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>回答的问题</td>
+<td>在给定置信水平下，损失有多大</td>
+<td>如果某个特定情景发生，损失有多大</td>
+</tr>
+<tr>
+<td>情景数量</td>
+<td>很多（历史模拟法用几百到上千个历史情景，或一个完整的分布）</td>
+<td>很少，每个情景都很严重</td>
+</tr>
+<tr>
+<td>是否有概率</td>
+<td>有，结果对应明确的置信水平</td>
+<td>通常没有，情景不附带概率</td>
+</tr>
+<tr>
+<td>视角</td>
+<td>向后看：依赖历史数据，假设未来像过去</td>
+<td>向前看：可以包含历史上没有发生过的事件</td>
+</tr>
+<tr>
+<td>期限</td>
+<td>短，通常 1 天到 10 天</td>
+<td>长，通常几个季度到几年</td>
+</tr>
+<tr>
+<td>结果</td>
+<td>一个数字</td>
+<td>各情景下的损失、资本、流动性等的完整画面</td>
+</tr>
+<tr>
+<td>主要弱点</td>
+<td>样本期内没有发生的事反映不出来</td>
+<td>情景靠主观选择，可能漏掉真正要紧的</td>
+</tr>
+</tbody>
+</table></div>
+<p>两者互补。VaR 和 ES 描述“正常范围内的坏情况”，压力测试描述“超出历史经验的坏情况”。</p>
+<h3 id="3-压力-var-和压力-es">3. 压力 VaR 和压力 ES</h3>
+<p><strong>压力 VaR</strong>（stressed VaR）和<strong>压力 ES</strong>（stressed ES）仍然是 VaR 和 ES，只是计算时用的历史数据不是最近一段时间，而是专门挑选的一段对当前组合最不利的时期（如 2008 年前后的 250 个交易日）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>压力 VaR / 压力 ES</th>
+<th>压力测试</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据</td>
+<td>历史上某个压力时期的全部市场变动</td>
+<td>一个或几个具体的情景</td>
+</tr>
+<tr>
+<td>结果的性质</td>
+<td>压力时期损失分布的一个分位数（或尾部均值）</td>
+<td>特定情景的全部后果</td>
+</tr>
+<tr>
+<td>期限</td>
+<td>短（如 10 天）</td>
+<td>长得多</td>
+</tr>
+<tr>
+<td>是否限于历史</td>
+<td>是</td>
+<td>否，可以是假设的情景</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-情景的来源">4. 情景的来源</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>做法</th>
+<th>优点</th>
+<th>缺点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>历史情景</td>
+<td>重演历史上的危机：把当时各市场变量的变动加到今天的组合上</td>
+<td>真实发生过，容易让人信服；变量间的关系是现成的</td>
+<td>历史不会原样重演；当年不存在的产品和风险无法覆盖</td>
+</tr>
+<tr>
+<td>对关键变量施压</td>
+<td>让一个或几个关键变量发生大幅变动，其余不变</td>
+<td>简单，便于理解敏感度</td>
+<td>忽略了变量之间的联动，不是一个完整的情景</td>
+</tr>
+<tr>
+<td>假设情景</td>
+<td>管理层和专家设想未来可能发生的事件，推演其影响</td>
+<td>前瞻，可针对本机构的弱点量身定做</td>
+<td>主观；管理层可能认为“不会发生”而不重视</td>
+</tr>
+</tbody>
+</table></div>
+<p>常用的历史情景：1987 年 10 月股市崩盘、1994 年债券市场大跌、1998 年俄罗斯违约与长期资本管理公司危机、2001 年“9·11”事件、2007～2009 年全球金融危机。有时会把历史变动放大，例如假设所有变量的变动是当年的 1.5 倍。</p>
+<p>对关键变量施压的常见设定：收益率曲线平移 100 个基点；股指变动 10%；主要货币汇率变动 6%，其他货币变动 20%；隐含波动率变动为当前水平的 20%。</p>
+<p>情景不应机械地沿用。业务结构和经济环境变了，情景也要更新。</p>
+<h3 id="5-核心变量外围变量与连锁反应">5. 核心变量、外围变量与连锁反应</h3>
+<p>一个假设情景通常只对少数<strong>核心变量</strong>（core variables）给出明确的冲击，如 GDP、失业率、股指、利率。组合的价值还取决于大量其他变量，即<strong>外围变量</strong>（peripheral variables）。</p>
+<ul>
+<li>简单的做法是让外围变量保持不变，但这不现实。</li>
+<li>更好的做法是用回归（数量分析讲过）估计外围变量与核心变量的关系，由核心变量的冲击推出外围变量的变动。回归最好用压力时期的数据，因为危机中变量之间的关系与平时不同。</li>
+</ul>
+<p><strong>连锁反应</strong>（knock-on effects）：最初的冲击引发市场参与者的反应，反应又造成新的冲击。例如价格下跌迫使杠杆投资者抛售，抛售使价格进一步下跌、流动性枯竭。只算初始冲击会严重低估损失。</p>
+<h3 id="6-反向压力测试">6. 反向压力测试</h3>
+<p>普通压力测试从情景出发，求结果。<strong>反向压力测试</strong>从结果出发，求情景：先设定一个灾难性的结果（如资本耗尽、无法偿付到期债务），再寻找什么样的情景组合会导致这个结果，然后评估这些情景有多大可能发生。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>普通压力测试</th>
+<th>反向压力测试</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>起点</td>
+<td>给定情景</td>
+<td>给定结果（通常是机构倒闭）</td>
+</tr>
+<tr>
+<td>求什么</td>
+<td>情景下的损失</td>
+<td>导致该结果的情景</td>
+</tr>
+<tr>
+<td>主要作用</td>
+<td>衡量已知情景下的承受能力</td>
+<td>发现事先没想到的脆弱之处和隐含假设</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-监管压力测试">7. 监管压力测试</h3>
+<p>危机之后，监管机构要求大型银行定期按监管给定的情景做压力测试。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>测试</th>
+<th>地区</th>
+<th>要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CCAR（综合资本分析与审查）</td>
+<td>美国</td>
+<td>针对大型银行（最初为合并资产 500 亿美元以上）；除了量化结果，还审查银行的资本规划流程；不达标的银行分红和回购受限</td>
+</tr>
+<tr>
+<td>DFAST（《多德—弗兰克法案》压力测试）</td>
+<td>美国</td>
+<td>覆盖范围更广（最初为合并资产 100 亿美元以上）；情景与 CCAR 相同，但资本行动采用标准化假设</td>
+</tr>
+<tr>
+<td>欧洲银行管理局、英国审慎监管局等的压力测试</td>
+<td>欧盟、英国</td>
+<td>做法类似，由监管机构设定统一情景</td>
+</tr>
+</tbody>
+</table></div>
+<p>美国监管情景的特点：</p>
+<ul>
+<li>通常包括基准（baseline）、不利（adverse）、严重不利（severely adverse）几种情景。</li>
+<li>每种情景给出几十个宏观和市场变量在未来 9 个季度的路径：GDP、失业率、房价、股指、利率、利差等。</li>
+<li>银行要算出每个季度的损失、收入和资本比率，在整个期间内资本比率都要高于监管最低要求。</li>
+</ul>
+<p>监管压力测试的优点是各银行用同一情景，结果可比，并且公开披露能增强市场信心。缺点是所有银行都为同一种情景做准备，可能形成新的系统性盲区；所以银行还必须设计针对自身业务的情景。</p>
+<h3 id="8-治理谁负责什么">8. 治理：谁负责什么</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>角色</th>
+<th>职责</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>董事会</td>
+<td>对压力测试承担<strong>最终责任</strong>；监督整个框架；了解主要的假设和局限，提出质询；把结果用于风险偏好、资本和战略决策</td>
+</tr>
+<tr>
+<td>高级管理层</td>
+<td>负责<strong>执行</strong>：建立和落实压力测试的政策与流程；配备足够的人员和资源；确保情景的范围和严重程度适当；审阅和质疑结果；定期向董事会报告；确保结果被用于决策</td>
+</tr>
+<tr>
+<td>验证与独立审查</td>
+<td>由不负责开发和运行压力测试的人员，对模型、假设、数据、结果做客观的、批判性的评估</td>
+</tr>
+<tr>
+<td>内部审计</td>
+<td>评估整个压力测试体系的完整性和可靠性；检查人员是否胜任、政策是否被遵守、缺陷是否得到整改；独立向董事会报告。它不亲自做压力测试，也不必独立验证每一个模型</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>政策与流程</strong>应成文，内容包括：压力测试的目的、频率和方法；各方的角色和职责；情景如何选择；结果如何使用；对第三方模型和数据的要求。</p>
+<p><strong>文件记录</strong>应包括方法、关键假设、结果、局限和不确定性。它保证做法的连续性，便于审查，也是监管检查的依据。</p>
+<h3 id="9-巴塞尔委员会的压力测试原则">9. 巴塞尔委员会的压力测试原则</h3>
+<p>2007～2009 年危机暴露出银行压力测试的缺陷：情景太温和、只在各业务条线内部做而没有全行视角、高层不参与、结果不影响决策。巴塞尔委员会 2009 年发布了一套原则，2018 年修订为更精炼的版本，要点如下：</p>
+<ol type="1">
+<li>压力测试框架应有明确、成文、经正式批准的目标。</li>
+<li>应有有效的治理结构，角色和职责清晰。</li>
+<li>压力测试应作为风险管理工具使用，并为业务决策提供依据。</li>
+<li>应覆盖所有重大和相关的风险，情景要足够严重。</li>
+<li>资源和组织架构应足以支撑框架的目标。</li>
+<li>应有准确、足够细的数据和稳健的信息系统支持。</li>
+<li>模型和方法应与用途相称。</li>
+<li>模型、结果和框架应接受质询并定期审查。</li>
+<li>压力测试的做法和结果应在机构内部和跨辖区的监管者之间沟通。</li>
+</ol>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么有了-var-还需要压力测试">1. 为什么有了 VaR 还需要压力测试</h3>
+<p>VaR 和 ES 的输入是历史数据。如果过去几年市场平静，算出的 VaR 就小，银行据此可以承担更多风险；危机恰恰往往在长时间的平静之后到来。VaR 越让人放心的时候，可能正是风险在积累的时候。</p>
+<p><strong>算例</strong>。某基金持有 4 亿美元的美国股票组合，1 天 99% VaR 为 1,000 万美元。假设收益率服从正态分布，日波动率是多少？1987 年 10 月 19 日那样的行情意味着什么？</p>
+<p><strong>第一步，由 VaR 反推日波动率</strong>。99% 对应 2.326 倍标准差：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mfrac><mn>10</mn><mrow><mn>2.326</mn><mo>×</mo><mn>400</mn></mrow></mfrac><mo>=</mo><mn>1.075</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\sigma = \frac{10}{2.326 \times 400} = 1.075\%</annotation></semantics></math></p>
+<p><strong>第二步，重演 1987 年</strong>。那一天标普 500 指数下跌约 20.5%：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">损失</mtext><mo>=</mo><mn>400</mn><mo>×</mo><mn>20.5</mn><mi>%</mi><mo>=</mo><mn>82</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> 百万美元</mtext></mrow></mrow><annotation encoding="application/x-tex">\text{损失} = 400 \times 20.5\% = 82 \text{ 百万美元}</annotation></semantics></math></p>
+<p>是 1 天 VaR 的 8.2 倍，也远超按平方根法则换算的 10 天 VaR（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>×</mo><msqrt><mn>10</mn></msqrt><mo>=</mo><mn>31.6</mn></mrow><annotation encoding="application/x-tex">10 \times \sqrt{10} = 31.6</annotation></semantics></math> 百万美元）。</p>
+<p><strong>第三步，这是多少个标准差</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>20.5</mn><mi>%</mi></mrow><mrow><mn>1.075</mn><mi>%</mi></mrow></mfrac><mo>≈</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">\frac{20.5\%}{1.075\%} \approx 19</annotation></semantics></math></p>
+<p>在正态分布下，19 个标准差的事件概率小到宇宙诞生以来都不该发生一次。但它确实发生了。这说明两点：真实的收益率分布尾部比正态分布厚得多（数量分析讲过峰度）；VaR 模型给出的“1% 的概率损失超过 1,000 万美元”完全没有告诉我们超过之后会亏多少。</p>
+<p>压力测试不问概率，直接问：“如果 1987 年重演，我们亏 8,200 万美元，承受得了吗？”这个问题的答案对管理层更有用。</p>
+<h3 id="2-压力测试没有概率优点还是缺点">2. 压力测试没有概率：优点还是缺点</h3>
+<p>没有概率是压力测试最常受到的批评。管理层看到“某情景下损失 5 亿美元”，自然会问“这有多大可能发生”。如果答案是“不知道”，他们很容易认为不会发生，然后把报告放到一边。</p>
+<p>这也是它的优点：不必假装知道极端事件的概率。极端事件的概率本来就无法从有限的历史数据中可靠地估计出来。</p>
+<p>折中的做法是给压力情景赋予主观概率，把它们与历史模拟法的情景合并，算出一个综合的 VaR。</p>
+<p><strong>算例</strong>。某银行用 500 个历史情景做历史模拟，最差的五个情景的损失依次为 180、150、130、120、110（百万美元）。按第 5 差的损失取 99% VaR，结果为 110 百万美元。</p>
+<p>风险委员会另外设计了两个压力情景，损失分别为 240 和 160 百万美元，各赋予 0.5% 的概率。500 个历史情景平分其余 99% 的概率，每个 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.99</mn><mi>/</mi><mn>500</mn><mo>=</mo><mn>0.198</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.99/500 = 0.198\%</annotation></semantics></math>。</p>
+<p>把所有情景按损失从大到小排列，累加概率：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>损失</th>
+<th>来源</th>
+<th>概率</th>
+<th>累计概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>240</td>
+<td>压力情景</td>
+<td>0.500%</td>
+<td>0.500%</td>
+</tr>
+<tr>
+<td>180</td>
+<td>历史情景</td>
+<td>0.198%</td>
+<td>0.698%</td>
+</tr>
+<tr>
+<td>160</td>
+<td>压力情景</td>
+<td>0.500%</td>
+<td>1.198%</td>
+</tr>
+<tr>
+<td>150</td>
+<td>历史情景</td>
+<td>0.198%</td>
+<td>1.396%</td>
+</tr>
+</tbody>
+</table></div>
+<p>累计概率在损失为 160 的情景处首次达到 1%，所以 99% VaR 为 160 百万美元，比只用历史情景的 110 百万美元高出近一半。</p>
+<p>这种做法让压力测试的结果直接进入日常的风险度量和资本计算，而不只是一份单独的报告。</p>
+<h3 id="3-把情景换算成损失一个算例">3. 把情景换算成损失：一个算例</h3>
+<p>某银行的交易组合有三类敞口。风险委员会设计的情景是“全球股市暴跌、信用利差飙升、资金涌入国债避险”。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>敞口</th>
+<th>敏感度</th>
+<th>情景冲击</th>
+<th>损益（百万美元）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>股票</td>
+<td>多头 5 亿美元</td>
+<td>股指下跌 30%</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>500</mn><mo>×</mo><mn>30</mn><mi>%</mi><mo>=</mo><mi>−</mi><mn>150</mn></mrow><annotation encoding="application/x-tex">-500 \times 30\% = -150</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>公司债</td>
+<td>利差每扩大 1 个基点损失 20 万美元</td>
+<td>利差扩大 200 个基点</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.2</mn><mo>×</mo><mn>200</mn><mo>=</mo><mi>−</mi><mn>40</mn></mrow><annotation encoding="application/x-tex">-0.2 \times 200 = -40</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>国债</td>
+<td>利率每下降 1 个基点盈利 15 万美元</td>
+<td>利率下降 100 个基点</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.15</mn><mo>×</mo><mn>100</mn><mo>=</mo><mi>+</mi><mn>15</mn></mrow><annotation encoding="application/x-tex">+0.15 \times 100 = +15</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>合计</td>
+<td></td>
+<td></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>175</mn></mrow><annotation encoding="application/x-tex">-175</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>几点说明：</p>
+<ul>
+<li>国债头寸在这个情景下是赚钱的。完整的情景要把各变量的变动方向配对，不能假设所有头寸同时亏损，也不能漏掉对冲头寸的收益。</li>
+<li>这里用的是线性敏感度。冲击很大时，期权等非线性头寸要重新估值，而不能用希腊字母近似（前面讲 VaR 的章节讨论过线性近似的局限）。</li>
+<li>这只是初始冲击的损失。如果银行需要在下跌的市场里卖出头寸，还要加上流动性成本；交易对手违约造成的损失也要另算。</li>
+</ul>
+<h3 id="4-历史情景熟悉的危机各自的教训">4. 历史情景：熟悉的危机，各自的教训</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>事件</th>
+<th>主要市场变动</th>
+<th>检验的风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1987 年 10 月</td>
+<td>美国股市单日下跌超过 20%</td>
+<td>股票及其衍生品；流动性突然消失</td>
+</tr>
+<tr>
+<td>1994 年</td>
+<td>美联储连续加息，债券收益率大幅上升</td>
+<td>利率风险，杠杆债券头寸</td>
+</tr>
+<tr>
+<td>1998 年</td>
+<td>俄罗斯违约，利差急剧扩大，流动性差的资产被抛售</td>
+<td>信用利差、流动性、拥挤的相对价值交易</td>
+</tr>
+<tr>
+<td>2001 年 9 月</td>
+<td>市场关闭数日后大跌，支付结算受阻</td>
+<td>操作风险与市场风险的叠加</td>
+</tr>
+<tr>
+<td>2007～2009 年</td>
+<td>房价下跌，证券化产品崩溃，银行间市场冻结</td>
+<td>信用、流动性、对手方风险同时爆发</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>历史情景的局限</strong>。1998 年长期资本管理公司的模型基于历史数据，认为它在全球各市场的头寸相关性很低。俄罗斯违约后，投资者同时逃向最安全、流动性最好的资产，该基金在各个市场的头寸同时亏损，历史上不相关的交易变得高度相关。原因是这些头寸有一个历史数据里看不到的共同点：它们都是“买入流动性差的资产、卖出流动性好的资产”，并且有许多其他机构持有相同的头寸。</p>
+<p>这个例子说明：下一次危机的形态往往与历史上的不同；危机中相关性会变。所以历史情景要与假设情景搭配使用。</p>
+<h3 id="5-假设情景怎么设计得可信">5. 假设情景怎么设计得“可信”</h3>
+<p>情景太温和没有意义，太极端又会被当成天方夜谭。2008 年之前，许多银行的压力情景里房价只下跌百分之几，因为“全国房价从未同时大幅下跌过”。危机后的反思是：情景的严重程度不应受历史上是否发生过的限制。</p>
+<p>让假设情景可信的办法：</p>
+<ul>
+<li><strong>高层参与</strong>。情景由风险委员会、首席经济学家和业务主管共同设计。管理层自己参与设想的情景，他们才会认真对待结果。</li>
+<li><strong>有完整的故事</strong>。不是一组孤立的数字，而是有因果链条的叙述：发生了什么事，如何传导到各个市场，持续多久。</li>
+<li><strong>针对自身弱点</strong>。一家集中做商业地产贷款的银行，情景应该包括商业地产价格大跌，而不是照搬别人的情景。</li>
+</ul>
+<p><strong>由核心变量推出外围变量的算例</strong>。某情景规定股指下跌 20%。银行还持有小盘股和高收益债。用压力时期的数据回归得到：</p>
+<ul>
+<li>小盘股指数的变动 ≈ 1.3 × 大盘股指的变动</li>
+<li>高收益债利差的变动 ≈ 大盘股指每下跌 1%，利差扩大 15 个基点</li>
+</ul>
+<p>于是外围变量的冲击为：小盘股指数下跌 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.3</mn><mo>×</mo><mn>20</mn><mi>%</mi><mo>=</mo><mn>26</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.3 \times 20\% = 26\%</annotation></semantics></math>；高收益债利差扩大 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>300</mn></mrow><annotation encoding="application/x-tex">15 \times 20 = 300</annotation></semantics></math> 个基点。</p>
+<p>如果用平静时期的数据回归，系数会小得多，低估外围变量在危机中的变动。</p>
+<h3 id="6-连锁反应初始冲击之后">6. 连锁反应：初始冲击之后</h3>
+<p>1998 年的过程是连锁反应的典型：</p>
+<ol type="1">
+<li>俄罗斯违约，持有俄罗斯资产的机构亏损。</li>
+<li>亏损的机构要追加保证金，被迫卖出其他资产（与俄罗斯无关的资产）。</li>
+<li>这些资产价格下跌，持有相同头寸的其他机构也出现亏损，同样被迫卖出。</li>
+<li>流动性差的资产无人接盘，价格跌幅远超基本面所能解释的程度。</li>
+</ol>
+<p>2007～2009 年的连锁反应范围更大：次级抵押贷款亏损，证券化产品估值下降，银行不知道彼此持有多少问题资产，拒绝相互拆借，资金市场冻结，没有问题资产的机构也因为借不到钱而陷入困境。</p>
+<p>压力测试如果只算第一步，会严重低估损失。把后续几步也纳入，需要判断：在这个情景下，其他市场参与者会怎么做，本机构被迫怎么做，资金来源是否还在。因此资本压力测试和流动性压力测试应当结合起来看：亏损会削弱融资能力，融资困难又迫使机构低价变卖资产、扩大亏损。</p>
+<h3 id="7-反向压力测试的算例">7. 反向压力测试的算例</h3>
+<p>某小型银行有 5,000 万美元的资本可用于吸收损失（超过监管最低要求的部分）。主要风险敞口是 2 亿美元的股票投资和 6 亿美元的贷款。问：什么样的情景会把这 5,000 万美元耗尽？</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情景</th>
+<th>股票下跌</th>
+<th>贷款损失率</th>
+<th>损失（百万美元）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只有股市下跌</td>
+<td>25%</td>
+<td>0</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mo>×</mo><mn>25</mn><mi>%</mi><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">200 \times 25\% = 50</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>只有贷款损失</td>
+<td>0</td>
+<td>8.33%</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>600</mn><mo>×</mo><mn>8.33</mn><mi>%</mi><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">600 \times 8.33\% = 50</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>两者同时发生</td>
+<td>15%</td>
+<td>3.33%</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>+</mo><mn>20</mn><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">30 + 20 = 50</annotation></semantics></math></td>
+</tr>
+</tbody>
+</table></div>
+<p>分别来看，股市下跌 25% 或贷款损失 8.33% 都很极端。但第三种组合，股市下跌 15% 加上贷款损失 3.33%，在一次普通的衰退中就可能出现。反向压力测试揭示的正是这种情况：单个风险看起来都可控，组合起来却足以致命。</p>
+<p>实际操作中，导致同一结果的情景有无穷多种，没有唯一的答案。做法是找出其中最可能发生的几种，分析它们需要哪些条件，再决定是否要调整业务或增加资本。它还迫使管理层思考平时不愿面对的问题：我们的商业模式在什么情况下行不通？</p>
+<h3 id="8-监管压力测试的算例与背景">8. 监管压力测试的算例与背景</h3>
+<p><strong>背景</strong>。2009 年初，美国银行体系的信心降到谷底，没有人知道各家银行的窟窿有多大。监管机构对 19 家最大的银行做了统一的压力测试并公布了结果：其中 10 家需要补充合计约 750 亿美元的资本。结果公布后，市场知道了最坏情况下的缺口，并且缺口有办法补上，恐慌缓解，银行得以重新从市场融资。这次测试成功之后，年度压力测试成为常规制度。</p>
+<p><strong>算例</strong>。某银行的普通股一级资本为 60 亿美元，风险加权资产为 500 亿美元。在监管给出的严重不利情景下，未来 9 个季度预计：</p>
+<ul>
+<li>贷款损失 28 亿美元</li>
+<li>交易损失 4 亿美元</li>
+<li>拨备前净收入 10 亿美元</li>
+<li>风险加权资产上升到 560 亿美元</li>
+<li>不分红、不回购</li>
+</ul>
+<p><strong>起点的资本充足率</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mi>/</mi><mn>500</mn><mo>=</mo><mn>12.0</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">60/500 = 12.0\%</annotation></semantics></math>。</p>
+<p><strong>压力后的资本</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>−</mo><mn>28</mn><mo>−</mo><mn>4</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">60 - 28 - 4 + 10 = 38</annotation></semantics></math> 亿美元。</p>
+<p><strong>压力后的资本充足率</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>38</mn><mn>560</mn></mfrac><mo>=</mo><mn>6.79</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\frac{38}{560} = 6.79\%</annotation></semantics></math></p>
+<p>如果监管要求的最低比率为 4.5%，银行通过测试，还有 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>38</mn><mo>−</mo><mn>4.5</mn><mi>%</mi><mo>×</mo><mn>560</mn><mo>=</mo><mn>12.8</mn></mrow><annotation encoding="application/x-tex">38 - 4.5\% \times 560 = 12.8</annotation></semantics></math> 亿美元的富余。如果银行计划在此期间分红 15 亿美元，压力后的资本只剩 23 亿美元，比率为 4.11%，低于最低要求，分红计划会被否决。</p>
+<p>这个算例显示了资本压力测试的三个特点：</p>
+<ul>
+<li>期限长，所以要考虑收入对损失的抵补，而不只是损失。</li>
+<li>分母也会变：压力下资产的风险权重上升，风险加权资产增加。</li>
+<li>结果直接约束银行的分红和回购。</li>
+</ul>
+<h3 id="9-治理为什么是考点">9. 治理为什么是考点</h3>
+<p>2008 年之前，许多银行其实做了压力测试，问题出在治理上：</p>
+<ul>
+<li>压力测试是风险部门的技术练习，董事会和高管不了解、不关心。</li>
+<li>各业务条线各做各的，没有人把全行的敞口加起来看。</li>
+<li>情景由想让结果好看的人来定，太温和。</li>
+<li>结果出来之后，不影响限额、资本和战略。</li>
+</ul>
+<p>所以危机后的监管重点从“有没有做”转向“谁负责、怎么用”。</p>
+<p><strong>区分董事会与高管</strong>。董事会管方向和监督：批准框架，了解关键假设，质疑结果，据此决定风险偏好。它不需要懂每个模型的细节，但要知道结果的局限。高管管执行：把框架变成具体的流程，配人配资源，确保质量，把结果报给董事会并落实到业务决策中。记忆的办法：董事会“监督并负最终责任”，高管“建立并执行”。</p>
+<p><strong>区分验证与内部审计</strong>。验证针对的是具体的模型和假设：这个模型在概念上是否合理，参数是否合适，结果是否稳健。压力情景很少发生，无法像 VaR 那样用回测检验，所以验证更多依靠敏感度分析、与其他模型比较和专家判断。内部审计针对的是整个体系的运行：流程是否被遵守，验证是否真的独立，人员是否有相应的能力，发现的问题是否得到整改。内部审计不负责做压力测试，它审查的是做压力测试的人和流程。</p>
+<p><strong>独立性</strong>。验证者不能是模型的开发者或使用者，这与 VRM 7 中前后台分离的道理相同：自己检查自己，查不出问题。</p>
+<h3 id="10-与其他章节的联系">10. 与其他章节的联系</h3>
+<ul>
+<li><strong>VRM 1～3（VaR 与 ES）</strong>：压力测试弥补 VaR 对历史数据的依赖；压力 VaR 是两者之间的折中。</li>
+<li><strong>VRM 5（国家风险）</strong>：主权违约、货币危机是常用的假设情景。</li>
+<li><strong>VRM 6（信用风险）</strong>：贷款损失的压力测试需要把宏观变量（失业率、房价）映射到 PD 和 LGD 上；危机时相关性上升正是模型低估风险的地方。</li>
+<li><strong>VRM 7（操作风险）</strong>：情景分析与压力测试的方法相通，都靠专家判断补足数据。</li>
+<li><strong>数量分析</strong>：用回归由核心变量推出外围变量；用厚尾分布解释为什么极端事件比正态分布预测的频繁。</li>
+<li><strong>风险管理基础</strong>：风险偏好、公司治理、金融灾难案例都与本章的治理部分呼应。</li>
+</ul>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　情景损失</strong></p>
+<p>某组合包括：股票多头 2 亿美元；一个外汇头寸，欧元兑美元每下跌 1%，损失 50 万美元；一个债券组合，收益率每上升 1 个基点，损失 8 万美元。情景为：股市下跌 10%，欧元兑美元下跌 6%，收益率曲线上移 100 个基点。求情景损失。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>敞口</th>
+<th>计算</th>
+<th>损失（百万美元）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>股票</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mo>×</mo><mn>10</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">200 \times 10\%</annotation></semantics></math></td>
+<td>20</td>
+</tr>
+<tr>
+<td>外汇</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>×</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">0.5 \times 6</annotation></semantics></math></td>
+<td>3</td>
+</tr>
+<tr>
+<td>债券</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.08</mn><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">0.08 \times 100</annotation></semantics></math></td>
+<td>8</td>
+</tr>
+<tr>
+<td>合计</td>
+<td></td>
+<td>31</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>例 2　判断测试的类型</strong></p>
+<p>某银行的风险部门提出这样一个问题：“什么样的市场情景会使我们的流动性储备在 30 天内耗尽？”然后寻找符合条件的情景并评估其可能性。</p>
+<p>这是反向压力测试：从设定的失败结果出发，倒推导致该结果的情景。如果问题是“假设批发融资市场关闭 30 天，我们的流动性储备还剩多少”，那就是普通的压力测试。</p>
+<p><strong>例 3　职责归属</strong></p>
+<p>以下工作各由谁负责？</p>
+<ul>
+<li>批准全行的压力测试框架，并根据结果调整风险偏好：董事会。</li>
+<li>确保压力测试团队有足够的人手，定期向董事会汇报结果：高级管理层。</li>
+<li>由未参与模型开发的团队评估信用损失模型的假设是否合理：验证与独立审查。</li>
+<li>检查压力测试的政策是否被遵守、验证发现的问题是否已整改，并直接向董事会报告：内部审计。</li>
+</ul>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>压力测试通常<strong>不给出概率</strong>；VaR 和 ES 才对应置信水平。</li>
+<li>压力 VaR 仍是 VaR：基于一段历史压力时期的数据，期限短，结果是分位数。它不等于压力测试。</li>
+<li>历史情景的优点是可信，缺点是不能覆盖没发生过的事；假设情景相反。</li>
+<li>反向压力测试是从<strong>结果</strong>倒推<strong>情景</strong>，不是“把情景反过来”或“测试有利情景”。</li>
+<li>董事会负最终责任并监督，高管负责执行。内部审计不亲自做压力测试，也不替代验证。</li>
+<li>监管情景是最低要求，不能代替银行针对自身业务设计的情景。</li>
+<li>计算压力后的资本充足率时，分子要加回期间的收入、减去损失和分红，分母要用压力后的风险加权资产。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 与 VaR 相比，压力测试的特点是：</p>
+<ul>
+<li>A. 给出损失的置信水平，期限通常为 1 天到 10 天</li>
+<li>B. 完全依赖最近一段时间的历史数据</li>
+<li>C. 关注少数极端情景的全部后果，通常不附带概率，期限较长</li>
+<li>D. 使用大量情景，每个情景的概率相等</li>
+</ul>
+<p><strong>2.</strong> 某组合包括：股票多头 5 亿美元；公司债头寸，信用利差每扩大 1 个基点损失 20 万美元；国债多头，利率每下降 1 个基点盈利 15 万美元。压力情景为：股指下跌 30%，信用利差扩大 200 个基点，国债利率下降 100 个基点。该情景下组合的损失是：</p>
+<ul>
+<li>A. 150 百万美元</li>
+<li>B. 175 百万美元</li>
+<li>C. 190 百万美元</li>
+<li>D. 205 百万美元</li>
+</ul>
+<p><strong>3.</strong> 与历史情景相比，假设情景的主要优点是：</p>
+<ul>
+<li>A. 变量之间的关系直接取自实际发生过的事件</li>
+<li>B. 不需要主观判断</li>
+<li>C. 更容易让管理层相信它会发生</li>
+<li>D. 可以覆盖历史上没有发生过、但针对机构当前弱点的事件</li>
+</ul>
+<p><strong>4.</strong> 以下哪项最准确地描述了反向压力测试？</p>
+<ul>
+<li>A. 先设定一个严重的结果（如资本耗尽），再寻找会导致这一结果的情景</li>
+<li>B. 把压力情景中各变量的变动方向反过来，测试有利情景下的盈利</li>
+<li>C. 用压力时期的历史数据计算 VaR</li>
+<li>D. 由监管机构代替银行设计情景并计算损失</li>
+</ul>
+<p><strong>5.</strong> 某银行的普通股一级资本为 60 亿美元，风险加权资产为 500 亿美元。在压力情景下，未来 9 个季度预计贷款损失 28 亿美元、交易损失 4 亿美元、拨备前净收入 10 亿美元，风险加权资产上升到 560 亿美元，期间不分红。压力后的普通股一级资本充足率最接近：</p>
+<ul>
+<li>A. 5.00%</li>
+<li>B. 6.79%</li>
+<li>C. 7.50%</li>
+<li>D. 7.60%</li>
+</ul>
+<p><strong>6.</strong> 关于压力测试治理中董事会和高级管理层的职责，以下哪项正确？</p>
+<ul>
+<li>A. 董事会负责日常运行压力测试模型，高级管理层负责最终审批</li>
+<li>B. 高级管理层对压力测试承担最终责任，董事会不需要了解关键假设</li>
+<li>C. 董事会和高级管理层都不需要参与，压力测试由风险部门独立完成</li>
+<li>D. 董事会承担最终责任并监督整个框架，高级管理层负责建立流程、配置资源并向董事会报告</li>
+</ul>
+<p><strong>7.</strong> 关于内部审计在压力测试中的作用，以下哪项正确？</p>
+<ul>
+<li>A. 评估整个压力测试体系的运行是否可靠，包括政策是否被遵守、人员是否胜任，并独立向董事会报告</li>
+<li>B. 负责设计压力情景并运行压力测试</li>
+<li>C. 必须亲自重新验证每一个压力测试模型</li>
+<li>D. 向负责压力测试的业务主管汇报，由其决定是否上报董事会</li>
+</ul>
+<p><strong>8.</strong> 关于美国的监管压力测试，以下哪项正确？</p>
+<ul>
+<li>A. 银行可以自行选择是否使用监管给定的情景</li>
+<li>B. 监管情景只包含一种基准情景</li>
+<li>C. 监管机构给出包括严重不利情景在内的几种情景，银行要测算多个季度内的损失、收入和资本比率</li>
+<li>D. 通过了监管压力测试的银行不需要再自行设计情景</li>
+</ul>
+<p><strong>9.</strong> 某基金持有 4 亿美元的股票组合，1 天 99% VaR 为 1,000 万美元，假设日收益率服从均值为零的正态分布（99% 对应 2.326 倍标准差）。如果股市单日下跌 20.5%，这相当于大约多少个日标准差？</p>
+<ul>
+<li>A. 2.3 个</li>
+<li>B. 19 个</li>
+<li>C. 8.2 个</li>
+<li>D. 35 个</li>
+</ul>
+<p><strong>10.</strong> 某银行用 500 个历史情景计算 VaR，损失最大的几个情景依次为 180、150、130、120、110（百万美元）。现在加入两个压力情景，损失分别为 240 和 160 百万美元，各赋予 0.5% 的概率，500 个历史情景平分其余 99% 的概率。把全部情景按损失从大到小排列并累加概率，99% VaR 是：</p>
+<ul>
+<li>A. 160 百万美元</li>
+<li>B. 110 百万美元</li>
+<li>C. 180 百万美元</li>
+<li>D. 240 百万美元</li>
+</ul>
+<p><strong>11.</strong> 关于压力测试的验证与独立审查，以下哪项正确？</p>
+<ul>
+<li>A. 应由开发模型的团队自行完成，因为他们最了解模型</li>
+<li>B. 压力测试模型可以像 VaR 模型一样，主要依靠回测来验证</li>
+<li>C. 验证只需在模型首次投入使用时做一次</li>
+<li>D. 应由不负责开发和运行压力测试的人员进行，并且由于压力事件稀少，更多依靠敏感度分析、模型比较和专家判断</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 压力测试考察少数严重情景下的全面影响，一般不给概率，期限以季度或年计。A 和 B 描述的是 VaR。D 描述的是历史模拟法。</p>
+<p><strong>2. B。</strong> 股票 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>500</mn><mo>×</mo><mn>30</mn><mi>%</mi><mo>=</mo><mi>−</mi><mn>150</mn></mrow><annotation encoding="application/x-tex">-500 \times 30\% = -150</annotation></semantics></math>；公司债 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>0.2</mn><mo>×</mo><mn>200</mn><mo>=</mo><mi>−</mi><mn>40</mn></mrow><annotation encoding="application/x-tex">-0.2 \times 200 = -40</annotation></semantics></math>；国债 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>0.15</mn><mo>×</mo><mn>100</mn><mo>=</mo><mi>+</mi><mn>15</mn></mrow><annotation encoding="application/x-tex">+0.15 \times 100 = +15</annotation></semantics></math>；合计 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>175</mn></mrow><annotation encoding="application/x-tex">-175</annotation></semantics></math> 百万美元。C 漏掉了国债的盈利；D 把国债的盈利当成了亏损；A 只算了股票。</p>
+<p><strong>3. D。</strong> 假设情景是前瞻的，可以针对当前的业务结构和新出现的风险。A 是历史情景的优点。B 错：假设情景恰恰最依赖主观判断。C 错：管理层更容易相信真实发生过的历史情景，假设情景常被认为“不会发生”。</p>
+<p><strong>4. A。</strong> 反向压力测试从结果出发倒推情景，用来发现隐藏的脆弱之处。B 是对“反向”一词的望文生义。C 描述的是压力 VaR。</p>
+<p><strong>5. B。</strong> 压力后的资本 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>60</mn><mo>−</mo><mn>28</mn><mo>−</mo><mn>4</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">= 60 - 28 - 4 + 10 = 38</annotation></semantics></math> 亿美元；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>38</mn><mi>/</mi><mn>560</mn><mo>=</mo><mn>6.79</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">38/560 = 6.79\%</annotation></semantics></math>。A 没有加回拨备前净收入（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>28</mn><mi>/</mi><mn>560</mn></mrow><annotation encoding="application/x-tex">28/560</annotation></semantics></math>）；C 漏掉了交易损失（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>42</mn><mi>/</mi><mn>560</mn></mrow><annotation encoding="application/x-tex">42/560</annotation></semantics></math>）；D 用了压力前的风险加权资产（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>38</mn><mi>/</mi><mn>500</mn></mrow><annotation encoding="application/x-tex">38/500</annotation></semantics></math>）。</p>
+<p><strong>6. D。</strong> 董事会负最终责任和监督之责，要了解关键假设并提出质询；高级管理层负责执行。A 和 B 把两者的职责对调了。</p>
+<p><strong>7. A。</strong> 内部审计审查的是整个体系和流程，保持独立并直接向董事会报告。B 错：做压力测试是风险和业务部门的事。C 错：内部审计要检查验证工作是否到位，但不必亲自验证每个模型。D 错：这样就失去了独立性。</p>
+<p><strong>8. C。</strong> 监管机构给出基准、严重不利等情景，每种情景包含几十个变量在 9 个季度内的路径，银行据此测算。A 错：监管情景是强制的。D 错：监管情景对所有银行相同，不能反映各家的特殊风险，银行还要有自己的情景。</p>
+<p><strong>9. B。</strong> 日标准差 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>10</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>2.326</mn><mo>×</mo><mn>400</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1.075</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 10/(2.326 \times 400) = 1.075\%</annotation></semantics></math>；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20.5</mn><mi>%</mi><mi>/</mi><mn>1.075</mn><mi>%</mi><mo>≈</mo><mn>19</mn></mrow><annotation encoding="application/x-tex">20.5\%/1.075\% \approx 19</annotation></semantics></math>。C 是损失相当于 VaR 的倍数（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>82</mn><mi>/</mi><mn>10</mn></mrow><annotation encoding="application/x-tex">82/10</annotation></semantics></math>），不是标准差的倍数；A 是 99% VaR 本身对应的倍数。</p>
+<p><strong>10. A。</strong> 每个历史情景的概率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.99</mn><mi>/</mi><mn>500</mn><mo>=</mo><mn>0.198</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.99/500 = 0.198\%</annotation></semantics></math>。从最大损失起累加：240（0.5%）、180（0.698%）、160（1.198%）。累计概率在 160 处首次达到 1%，所以 99% VaR 为 160 百万美元。B 是只用历史情景时的结果（第 5 差）；C 处累计概率只有 0.698%，还不到 1%。</p>
+<p><strong>11. D。</strong> 验证必须独立于模型的开发者和使用者。压力情景极少发生，没有足够的实际结果可供回测，所以要靠敏感度分析、基准模型比较和专家判断。C 错：验证应定期进行，业务或环境变化后也要重做。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm07.html">上一章：VRM 7　操作风险</a><a class="next" href="vrm09.html">下一章：VRM 9　定价惯例贴现与套利</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

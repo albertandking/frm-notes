@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRM 1　风险管理的基本要素（The Building Blocks of Risk Management）｜FRM 一级备考</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="frm01.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　11/17～11/22</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　11/23～11/29</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　11/30～12/6</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　12/7～12/13</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　12/14～12/20</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　12/21～12/27</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li class="nav-week">W7　12/28～1/3</li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li class="nav-week">W8　1/4～1/10</li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li class="nav-week">W9　1/11～1/17</li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W10　1/18～1/24</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li class="nav-week">W11　1/25～1/31</li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li class="nav-week">W12　2/1～2/7</li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W13　2/8～2/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li class="nav-week">W14　2/15～2/21</li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W15　2/22～2/28</li>
+<li><a href="frm01.html" class="current" aria-current="page">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li class="nav-week">W16　3/1～3/7</li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li class="nav-week">W17　3/8～3/14</li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="frm-1-风险管理的基本要素the-building-blocks-of-risk-management">FRM 1　风险管理的基本要素（The Building Blocks of Risk Management）</h1>
+<p>建议用时：3 小时（读讲义 110 分钟，做题 70 分钟）</p>
+<h2 id="本章要掌握什么">本章要掌握什么</h2>
+<ol type="1">
+<li>说明风险和风险管理的含义，描述风险管理流程的各个步骤。</li>
+<li>区分主要的风险类型：市场风险、信用风险、流动性风险、操作风险、业务与战略风险、声誉风险，并能把具体事件归类。</li>
+<li>区分预期损失（expected loss）、非预期损失（unexpected loss）和尾部损失，会算预期损失。</li>
+<li>解释“已知的未知”与“未知的未知”，以及奈特（Knight）对风险和不确定性的区分。</li>
+<li>了解风险度量工具的全貌：名义金额、敏感度、在险价值（VaR）、预期亏空、情景分析、压力测试、经济资本，各自回答什么问题、有什么局限。</li>
+<li>理解风险与收益的关系，会算风险调整后的资本回报率（RAROC）。</li>
+<li>理解风险加总（risk aggregation）和企业风险管理（enterprise risk management，ERM）的思路。</li>
+</ol>
+<p>考试重点是概念辨析和情景归类：给一个事件，判断属于哪类风险；预期损失由什么覆盖、非预期损失由什么覆盖；VaR 能说明什么、不能说明什么。计算集中在预期损失、RAROC 和简单的风险加总。</p>
+<h2 id="核心概念">核心概念</h2>
+<h3 id="1-风险和风险管理">1. 风险和风险管理</h3>
+<p>风险（risk）是结果偏离预期的可能性。金融里通常把它具体化为损失或收益的波动：真正危险的不是已经知道会发生的损失，而是损失可能比预想的大多少。</p>
+<p>风险管理不是把风险降到最低。金融机构靠承担风险赚钱，不承担风险就没有收益。风险管理要做的是：弄清楚自己承担了哪些风险、有多大，决定哪些留下、哪些去掉，保证留下的风险与机构的承受能力相称，并且有足够的回报。</p>
+<h3 id="2-风险管理流程">2. 风险管理流程</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>识别风险（identify）</td>
+<td>找出业务面临哪些风险，来自哪些风险因子</td>
+</tr>
+<tr>
+<td>分析和度量（analyze and measure）</td>
+<td>估计发生的可能性和损失的大小</td>
+</tr>
+<tr>
+<td>评估影响（assess）</td>
+<td>判断这些风险对盈利、资本和经营目标的影响，与风险偏好比较</td>
+</tr>
+<tr>
+<td>管理（manage）</td>
+<td>在四种处理方式里选择：规避、自留、缓释、转移</td>
+</tr>
+<tr>
+<td>监控和报告</td>
+<td>持续跟踪敞口和限额，情况变化时回到第一步</td>
+</tr>
+</tbody>
+</table></div>
+<p>四种处理方式：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>方式</th>
+<th>含义</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>规避（avoid）</td>
+<td>不做这项业务</td>
+<td>不向某个高风险国家放贷</td>
+</tr>
+<tr>
+<td>自留（retain / accept）</td>
+<td>承担风险，用定价、准备金和资本吸收损失</td>
+<td>银行持有贷款，自己承担违约风险</td>
+</tr>
+<tr>
+<td>缓释（mitigate）</td>
+<td>降低发生的概率或损失的程度</td>
+<td>要求抵押品，加强内部控制</td>
+</tr>
+<tr>
+<td>转移（transfer）</td>
+<td>把风险转给第三方</td>
+<td>买保险，用衍生品对冲，证券化</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-风险的分类">3. 风险的分类</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>风险</th>
+<th>定义</th>
+<th>子类和例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>市场风险（market risk）</td>
+<td>市场价格和利率变动造成损失</td>
+<td>利率风险、股票价格风险、汇率风险、商品价格风险</td>
+</tr>
+<tr>
+<td>信用风险（credit risk）</td>
+<td>交易对手不能或不愿履行合同义务</td>
+<td>违约风险、破产风险、评级下调风险（downgrade risk）、交易对手和结算风险</td>
+</tr>
+<tr>
+<td>流动性风险（liquidity risk）</td>
+<td>筹不到钱或卖不掉资产</td>
+<td>融资流动性风险（funding liquidity risk）：到期债务无法偿付或无法续借；市场流动性风险（market liquidity risk）：无法在不大幅压价的情况下变现</td>
+</tr>
+<tr>
+<td>操作风险（operational risk）</td>
+<td>内部流程、人员、系统不完善或失效，以及外部事件造成损失</td>
+<td>欺诈、越权交易、系统故障、网络攻击、模型错误、反洗钱违规、法律诉讼</td>
+</tr>
+<tr>
+<td>业务与战略风险（business and strategic risk）</td>
+<td>业务风险：需求、成本、竞争的日常波动影响盈利；战略风险：重大的长期决策失败</td>
+<td>贷款需求下滑；斥巨资进入的新市场没有做起来</td>
+</tr>
+<tr>
+<td>声誉风险（reputation risk）</td>
+<td>公众、客户、交易对手、监管对机构失去信任</td>
+<td>销售丑闻导致客户流失、融资成本上升</td>
+</tr>
+</tbody>
+</table></div>
+<p>几点说明：</p>
+<ul>
+<li>市场、信用、流动性、操作这四类是金融机构最主要的金融风险。</li>
+<li>按巴塞尔委员会的定义，操作风险包含法律风险，不包含战略风险和声誉风险。</li>
+<li>信用风险不只是违约。借款人还没违约但评级被下调，债券价格下跌，同样造成损失。</li>
+<li>风险之间会相互转化。一类风险的事件常常触发另一类风险，归类时看损失的根源。</li>
+</ul>
+<h3 id="4-预期损失非预期损失和尾部损失">4. 预期损失、非预期损失和尾部损失</h3>
+<p>单笔信用敞口的预期损失：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>L</mi><mo>=</mo><mi>P</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">EL = PD \times EAD \times LGD</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>符号</th>
+<th>名称</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">PD</annotation></semantics></math></td>
+<td>违约概率（probability of default）</td>
+<td>一定期限内（通常一年）违约的可能性</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">EAD</annotation></semantics></math></td>
+<td>违约风险敞口（exposure at default）</td>
+<td>违约发生时欠银行的金额</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mi>G</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">LGD</annotation></semantics></math></td>
+<td>违约损失率（loss given default）</td>
+<td>违约后收不回来的比例，等于 1 减回收率（recovery rate）</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>预期损失 EL</th>
+<th>非预期损失 UL</th>
+<th>尾部损失</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>含义</td>
+<td>长期平均来看每年会亏多少</td>
+<td>实际损失超出预期的部分，在一定置信水平之内</td>
+<td>超出该置信水平的极端损失</td>
+</tr>
+<tr>
+<td>性质</td>
+<td>可预见，是做生意的成本</td>
+<td>不可预见，是真正的“风险”</td>
+<td>发生概率极低，后果极重</td>
+</tr>
+<tr>
+<td>靠什么覆盖</td>
+<td>产品定价和损失准备金</td>
+<td>资本（经济资本）</td>
+<td>资本覆盖不了，靠压力测试、限额、应急计划来准备</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="5-已知与未知">5. 已知与未知</h3>
+<p>经济学家奈特在 1921 年区分了两个概念：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>风险（risk）</th>
+<th>不确定性（uncertainty）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>含义</td>
+<td>结果不确定，但概率分布已知或可以估计</td>
+<td>连概率分布都不知道，无法量化</td>
+</tr>
+<tr>
+<td>例子</td>
+<td>掷骰子；有多年历史数据的信用卡违约率</td>
+<td>一种全新金融产品在危机中的表现；地缘政治突变</td>
+</tr>
+<tr>
+<td>对应的工具</td>
+<td>统计模型、VaR</td>
+<td>情景分析、压力测试、留有余地、定性判断</td>
+</tr>
+</tbody>
+</table></div>
+<p>另一种常见的三分法：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>含义</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>已知的已知（known knowns）</td>
+<td>知道会发生，也能估计大小</td>
+<td>信用卡组合每年的平均坏账</td>
+</tr>
+<tr>
+<td>已知的未知（known unknowns）</td>
+<td>知道有这种风险，但说不准何时发生、有多大</td>
+<td>下一次经济衰退的时间和深度</td>
+</tr>
+<tr>
+<td>未知的未知（unknown unknowns）</td>
+<td>根本没有想到的风险</td>
+<td>事前没有任何人设想过的事件</td>
+</tr>
+</tbody>
+</table></div>
+<p>模型只能处理可以量化的那一部分。把无法量化的不确定性当作可以精确计量的风险，是风险管理中最危险的错误之一。</p>
+<h3 id="6-风险度量工具概览">6. 风险度量工具概览</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>回答什么问题</th>
+<th>局限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>名义金额（notional amount）</td>
+<td>头寸的面值有多大</td>
+<td>不反映风险大小，不同产品不可比</td>
+</tr>
+<tr>
+<td>敏感度：久期、希腊字母（Greeks）等</td>
+<td>某个风险因子变动一点，价值变动多少</td>
+<td>只对小幅变动准确；各风险因子的敏感度不能直接相加</td>
+</tr>
+<tr>
+<td>在险价值（value at risk，VaR）</td>
+<td>在给定置信水平和期限内，损失不会超过多少</td>
+<td>不说明超过之后会亏多少；依赖历史数据和分布假设</td>
+</tr>
+<tr>
+<td>预期亏空（expected shortfall，ES）</td>
+<td>损失超过 VaR 时，平均亏多少</td>
+<td>尾部数据少，估计误差大</td>
+</tr>
+<tr>
+<td>情景分析（scenario analysis）和压力测试（stress testing）</td>
+<td>如果发生某种极端但可能的情形，会亏多少</td>
+<td>不给出概率；结果取决于情景设计者的想象力</td>
+</tr>
+<tr>
+<td>经济资本（economic capital）</td>
+<td>要多少资本才能以很高的概率吸收非预期损失</td>
+<td>依赖模型和相关性假设</td>
+</tr>
+</tbody>
+</table></div>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">经济资本</mtext><mo>=</mo><mtext mathvariant="normal">高置信水平下的损失（VaR）</mtext><mo>−</mo><mtext mathvariant="normal">预期损失</mtext></mrow><annotation encoding="application/x-tex">\text{经济资本} = \text{高置信水平下的损失（VaR）} - \text{预期损失}</annotation></semantics></math></p>
+<h3 id="7-风险与收益raroc">7. 风险与收益：RAROC</h3>
+<p>承担风险应当得到补偿。问题是不同业务的风险不同，直接比较利润没有意义。RAROC（risk-adjusted return on capital）把收益按风险调整后再比较：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>A</mi><mi>R</mi><mi>O</mi><mi>C</mi><mo>=</mo><mfrac><mtext mathvariant="normal">税后的风险调整后预期收益</mtext><mtext mathvariant="normal">经济资本</mtext></mfrac></mrow><annotation encoding="application/x-tex">RAROC = \frac{\text{税后的风险调整后预期收益}}{\text{经济资本}}</annotation></semantics></math></p>
+<p>分子的常见算法是：预期收入 − 成本 − 预期损失，再扣税；更精细的做法还要加上经济资本本身的投资收益，并做内部资金转移定价的调整。分母是这项业务占用的经济资本。RAROC 高于股权资本成本（门槛收益率，hurdle rate）的业务才是在创造价值。</p>
+<h3 id="8-风险加总与企业风险管理">8. 风险加总与企业风险管理</h3>
+<p>风险加总是把不同头寸、不同业务、不同种类的风险合成一个总量，让董事会和管理层看到机构整体的风险。</p>
+<ul>
+<li>各部分风险不完全相关时，总风险小于各部分之和，差额是分散化效应。</li>
+<li>传统做法是各部门各管各的风险（“竖井”式管理，silo）。企业风险管理是在全机构层面统一识别、度量和管理所有风险，考虑风险之间的相互作用，并与战略和风险偏好挂钩。</li>
+</ul>
+<h2 id="深入理解">深入理解</h2>
+<h3 id="1-为什么这是第一章">1. 为什么这是第一章</h3>
+<p>这一章是整个 FRM 课程的地图。四大类风险各自对应后面的大块内容：市场风险和信用风险的度量在《估值与风险模型》里展开，流动性风险和操作风险在二级课程里深入。这里要建立的是共同语言：哪类事件算哪类风险，损失分成哪几层、各由什么来吸收，各种度量工具的用途和盲区。</p>
+<p>还要建立一个基本态度。风险管理者的工作不是说“不”，而是让机构在清楚自己承担了什么的前提下去承担风险。一家什么风险都不承担的银行没有收入；一家不知道自己承担了什么的银行迟早出事。</p>
+<h3 id="2-完整算例预期损失">2. 完整算例：预期损失</h3>
+<p>银行向一家企业发放 1000 万元贷款。估计一年内的违约概率为 2%；违约时贷款余额仍是 1000 万元；抵押品和清收可以收回 60%。</p>
+<ol type="1">
+<li>违约损失率 = 1 − 60% = 40%</li>
+<li>预期损失 = 2% × 1000 万 × 40% = 8 万元，相当于贷款金额的 0.8%</li>
+</ol>
+<p>这 0.8% 是放这笔贷款的成本，和资金成本、人工成本一样，要加进贷款利率里。如果银行的资金成本是 3%、运营成本是 1%，贷款利率至少要 4.8% 才不亏，再往上才是对风险的补偿和利润。</p>
+<p>收益率里的风险补偿可以这样拆。某公司债券收益率 6%，同期限国债 4%，利差 2%。如果该债券的违约概率是 2%、违约损失率 50%，预期损失是 1%。剩下的 1% 才是投资者承担非预期损失（以及流动性较差）得到的风险溢价。把 2% 的利差全部当作“多赚的”，是把成本当成了利润。</p>
+<h3 id="3-预期损失相同风险可以差很多">3. 预期损失相同，风险可以差很多</h3>
+<p>预期损失只说了平均数。看两个贷款组合，总金额都是 1 亿元，每笔贷款的违约概率都是 4%，违约损失率都是 80%，预期损失都是 4% × 1 亿 × 80% = 320 万元。</p>
+<ul>
+<li>组合甲：1 万笔信用卡贷款，每笔 1 万元，各笔违约相互独立。</li>
+<li>组合乙：10 笔商业地产贷款，每笔 1000 万元，各笔违约相互独立。</li>
+<li>组合丙：同样 10 笔商业地产贷款，但都在同一个城市，假设要么都不违约、要么一起违约。</li>
+</ul>
+<p>违约笔数服从二项分布，标准差为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mrow><mi>n</mi><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow></msqrt><annotation encoding="application/x-tex">\sqrt{np(1-p)}</annotation></semantics></math>（数量分析第 3 章讲过）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>组合</th>
+<th>违约笔数的标准差</th>
+<th>每笔违约的损失</th>
+<th>损失的标准差</th>
+<th>与预期损失之比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>甲</td>
+<td>√(10000 × 0.04 × 0.96) = 19.6 笔</td>
+<td>0.8 万元</td>
+<td>15.7 万元</td>
+<td>约 5%</td>
+</tr>
+<tr>
+<td>乙</td>
+<td>√(10 × 0.04 × 0.96) = 0.62 笔</td>
+<td>800 万元</td>
+<td>496 万元</td>
+<td>约 155%</td>
+</tr>
+<tr>
+<td>丙</td>
+<td>相当于 1 笔 1 亿元的贷款</td>
+<td>8000 万元</td>
+<td>√(0.04 × 0.96) × 8000 = 1568 万元</td>
+<td>约 490%</td>
+</tr>
+</tbody>
+</table></div>
+<p>甲的实际损失每年都在 320 万元上下小幅波动，几乎可以当作固定成本；乙的损失多数年份是 0，偶尔是 800 万或 1600 万；丙有 4% 的概率一次亏掉 8000 万。</p>
+<p>结论：</p>
+<ul>
+<li>预期损失由定价和准备金覆盖；损失围绕预期的波动（非预期损失）才需要资本，波动越大需要的资本越多。</li>
+<li>决定非预期损失大小的是集中度和相关性。单笔金额大（乙）、借款人之间高度相关（丙），都会放大非预期损失。信用卡业务坏账率高，但稳定可测；商业地产贷款平时坏账很少，出事时成片出事，历史上让银行倒闭的往往是后者。</li>
+</ul>
+<h3 id="4-var-能说什么不能说什么">4. VaR 能说什么，不能说什么</h3>
+<p>“某交易组合 1 天、99% 的 VaR 是 500 万元”，意思是：在正常市场条件下，未来一天有 99% 的把握损失不超过 500 万元；或者说，平均 100 个交易日里有 1 天损失会超过 500 万元，一年约 250 个交易日，大约 2～3 天。</p>
+<p>它没有说的事：</p>
+<ul>
+<li>超过 500 万元的那一天会亏多少。可能是 510 万，也可能是 5000 万。VaR 是一个分位数，不是最大损失。预期亏空回答的正是这个问题。</li>
+<li>市场不正常时会怎样。VaR 通常用最近几年的数据估计，如果这几年风平浪静，算出来的 VaR 很小，恰恰在风险积累得最多的时候给出最让人放心的数字。</li>
+</ul>
+<p>所以 VaR 要和压力测试配合使用：VaR 管“正常情况下的坏日子”，压力测试管“不正常的情况”。压力测试直接假设一个情景（例如股市下跌 30%、信用利差扩大 300 个基点、同时融资市场冻结），重新计算组合价值，不去管这个情景的概率是多少。</p>
+<p>名义金额为什么不够用，看一个对比：同样是 1 亿元面值的国债，2 年期的久期约 1.9，30 年期的久期约 18。利率上升 1 个百分点，前者大约亏 190 万元，后者大约亏 1800 万元。名义金额相同，风险差了近 10 倍。风险度量的发展顺序正是：名义金额、敏感度、VaR、再到压力测试和预期亏空，每一步都在弥补前一步的盲区。</p>
+<h3 id="5-不确定性与结构性变化2007-年的教训">5. 不确定性与结构性变化：2007 年的教训</h3>
+<p>2007 年之前，美国的评级模型和银行的风险模型在估计住房抵押贷款的违约率时，用的是此前几十年的数据。在这段历史里，全国范围的房价从未出现过同步的大幅下跌，各地区的违约大体上互不相关。于是把来自全国各地的次级贷款放进一个资产池，模型认为风险被充分分散了。</p>
+<p>2006 年起全国房价同时下跌，各地的违约率一起上升，相关性远高于模型的假设。这属于风险因子之间关系的结构性变化：数据所描述的那个世界已经不存在了，模型却还在按老规律计算。</p>
+<p>这件事对应奈特的区分。在稳定的环境里，违约是可以用历史频率估计的“风险”；环境本身发生变化时，问题变成了“不确定性”，历史数据不再有效。应对的办法不是更复杂的模型，而是：问一问模型依赖的假设在什么情况下会失效，用压力测试检验这些情况，对模型给出的精确数字保留余地。</p>
+<p>尾部风险还会演变成系统性危机。单个机构的风险管理是把别人的行为当作给定的；但当许多机构持有相似的头寸、用相似的模型和限额时，损失会触发大家同时抛售，价格进一步下跌，又触发新一轮抛售。每家机构各自“理性”的风控动作，加在一起制造了系统性的风险。</p>
+<h3 id="6-完整算例用-raroc-比较两项业务">6. 完整算例：用 RAROC 比较两项业务</h3>
+<p>银行有两项业务可选，门槛收益率（股权资本成本）为 12%，税率 25%（单位：万元）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>企业贷款</th>
+<th>自营交易</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>预期收入</td>
+<td>900</td>
+<td>1500</td>
+</tr>
+<tr>
+<td>成本</td>
+<td>300</td>
+<td>600</td>
+</tr>
+<tr>
+<td>预期损失</td>
+<td>200</td>
+<td>0</td>
+</tr>
+<tr>
+<td>占用的经济资本</td>
+<td>2000</td>
+<td>6000</td>
+</tr>
+</tbody>
+</table></div>
+<p>企业贷款：</p>
+<ol type="1">
+<li>风险调整后的税前收益 = 900 − 300 − 200 = 400</li>
+<li>税后 = 400 × (1 − 25%) = 300</li>
+<li>RAROC = 300 / 2000 = 15%</li>
+</ol>
+<p>自营交易：</p>
+<ol type="1">
+<li>税前收益 = 1500 − 600 − 0 = 900</li>
+<li>税后 = 900 × 0.75 = 675</li>
+<li>RAROC = 675 / 6000 = 11.25%</li>
+</ol>
+<p>自营交易的利润是贷款业务的两倍多，但它的收益波动大，要占用三倍的经济资本，RAROC 低于 12% 的门槛，按风险调整后是在损耗股东价值。只看利润的考核会让银行把资源投向自营交易，这正是危机前许多机构的实际情况。</p>
+<p>RAROC 把两层损失都考虑进去了：预期损失在分子里作为成本扣掉，非预期损失通过分母的经济资本体现。它的弱点是经济资本本身来自模型，模型低估了风险，RAROC 就虚高。</p>
+<h3 id="7-完整算例风险加总">7. 完整算例：风险加总</h3>
+<p>某银行有两个业务部门，各自的 VaR（同一置信水平和期限）为 300 万元和 400 万元。假设损失近似服从正态分布，合并的 VaR 可以按组合标准差的公式计算（数量分析第 4 章讲过）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>a</mi><msub><mi>R</mi><mtext mathvariant="normal">合计</mtext></msub><mo>=</mo><msqrt><mrow><mi>V</mi><mi>a</mi><msubsup><mi>R</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><mi>V</mi><mi>a</mi><msubsup><mi>R</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><mn>2</mn><mi>ρ</mi><mspace width="0.167em"></mspace><mi>V</mi><mi>a</mi><msub><mi>R</mi><mn>1</mn></msub><mspace width="0.167em"></mspace><mi>V</mi><mi>a</mi><msub><mi>R</mi><mn>2</mn></msub></mrow></msqrt></mrow><annotation encoding="application/x-tex">VaR_{\text{合计}} = \sqrt{VaR_1^2 + VaR_2^2 + 2\rho\,VaR_1\,VaR_2}</annotation></semantics></math></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>相关系数</th>
+<th>合并 VaR</th>
+<th>分散化效应（700 减合并 VaR）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>700 万元</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0.3</td>
+<td>567 万元</td>
+<td>133 万元</td>
+</tr>
+<tr>
+<td>0</td>
+<td>500 万元</td>
+<td>200 万元</td>
+</tr>
+</tbody>
+</table></div>
+<p>相关系数为 0.3 时：√(300² + 400² + 2 × 0.3 × 300 × 400) = √322000 = 567 万元。</p>
+<p>加总的难点有三个。第一，相关系数很难估准，而且危机中会升高，平时算出的分散化效应到了最需要的时候会缩水。第二，不同类型的风险度量口径不同：市场风险 VaR 按天算，信用风险和操作风险按年算，不能直接相加。第三，简单相加（相当于假设相关系数为 1）虽然保守，却会让机构持有过多资本，并掩盖哪些业务真正起到了分散作用。</p>
+<h3 id="8-风险会相互转化几个案例">8. 风险会相互转化：几个案例</h3>
+<p>现实里的损失事件很少只属于一类风险。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>事件</th>
+<th>经过</th>
+<th>涉及的风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>北岩银行（Northern Rock），2007 年</td>
+<td>这家英国银行的住房贷款大量依靠批发市场的短期融资和证券化。2007 年 8 月证券化市场冻结，它无法续借资金，向英格兰银行求助的消息传出后发生挤兑</td>
+<td>根源是融资流动性风险。它的贷款质量当时并没有明显恶化，资本也符合监管要求</td>
+</tr>
+<tr>
+<td>法国兴业银行，2008 年</td>
+<td>交易员凯维埃尔（Jérôme Kerviel）越权建立了巨额股指期货头寸，并用虚构的对冲交易掩盖，银行平仓时损失约 49 亿欧元</td>
+<td>亏损通过市场价格变动实现，但根源是越权和控制失效，属于操作风险</td>
+</tr>
+<tr>
+<td>孟加拉国央行，2016 年</td>
+<td>黑客侵入系统，通过 SWIFT 报文网络向纽约联储发出伪造的付款指令，8100 万美元被转走</td>
+<td>网络风险，属于操作风险</td>
+</tr>
+<tr>
+<td>大众汽车，2015 年</td>
+<td>柴油车排放测试作弊被揭露，股价数日内下跌约三分之一，此后的罚款、赔偿和召回费用累计约 300 亿欧元（公司 2020 年披露约 313 亿欧元）</td>
+<td>起点是合规和操作问题，随后演变成声誉风险和巨额法律损失</td>
+</tr>
+</tbody>
+</table></div>
+<p>这些案例的共同点是：损失的规模往往取决于次生的风险。一次操作事件引发声誉受损，声誉受损导致客户和资金流失，最后可能表现为流动性危机。这也是需要企业风险管理、而不能各部门各管一段的原因。</p>
+<p>还有一个贯穿各案例的因素是人。风险系统由人设计，限额由人执行，而人的利益不一定与机构一致：交易员想要更高的奖金，业务主管想做大规模，都可能倾向于低估或隐瞒风险。所以风险管理不只是模型问题，还是激励和治理问题，这是第 3 章的主题。</p>
+<h2 id="例题">例题</h2>
+<p><strong>例 1　预期损失与定价</strong></p>
+<p>银行发放一笔 500 万元的贷款，违约概率 3%，回收率 30%，违约时敞口等于贷款金额。</p>
+<ul>
+<li>违约损失率 = 1 − 30% = 70%</li>
+<li>预期损失 = 3% × 500 万 × 70% = 10.5 万元，占贷款金额的 2.1%</li>
+</ul>
+<p>贷款利率里至少要包含 2.1% 来覆盖预期损失。</p>
+<p><strong>例 2　事件归类</strong></p>
+<ul>
+<li>银行持有的 A 级公司债券被下调至 BBB 级，价格下跌：信用风险（评级下调风险）。</li>
+<li>市场利率上升，银行持有的国债价格下跌：市场风险（利率风险）。</li>
+<li>基金遭遇大额赎回，被迫低价抛售流动性差的债券：市场流动性风险；如果是因为借不到钱而无法支付赎回款，则是融资流动性风险。</li>
+<li>估值模型的公式有错，导致头寸长期被高估：模型风险，属于操作风险。</li>
+</ul>
+<p><strong>例 3　RAROC</strong></p>
+<p>某业务预期收入 1200 万元，成本 500 万元，预期损失 300 万元，税率 25%，占用经济资本 2500 万元。</p>
+<ul>
+<li>税后风险调整后收益 = (1200 − 500 − 300) × 0.75 = 300 万元</li>
+<li>RAROC = 300 / 2500 = 12%</li>
+</ul>
+<p>如果门槛收益率是 10%，这项业务创造价值；如果漏扣预期损失，会得到 (700 × 0.75) / 2500 = 21% 的虚高结果。</p>
+<p><strong>例 4　经济资本</strong></p>
+<p>某组合一年内的预期损失为 2 亿元，99.9% 置信水平下的损失为 11 亿元。经济资本 = 11 − 2 = 9 亿元。预期损失的 2 亿元应当已经由定价和准备金覆盖。</p>
+<h2 id="易错点">易错点</h2>
+<ol type="1">
+<li>风险管理的目标不是把风险降到最低或消除风险，而是让承担的风险与风险偏好相符并得到足够的回报。</li>
+<li>预期损失不是“风险”，它是成本，由定价和准备金覆盖；资本覆盖的是非预期损失。</li>
+<li>操作风险包含法律风险，不包含战略风险和声誉风险。越权交易造成的损失虽然通过市场价格实现，根源是操作风险。</li>
+<li>信用风险包括评级下调造成的损失，不只是违约。</li>
+<li>融资流动性风险是“借不到钱、还不上债”，市场流动性风险是“资产卖不掉或只能大幅折价卖”。</li>
+<li>VaR 是一个分位数，不是最大可能损失；它不说明超过 VaR 之后会亏多少。</li>
+<li>奈特意义上的“风险”可以用概率量化，“不确定性”不能。压力测试不给出情景发生的概率。</li>
+</ol>
+<section class="quiz">
+
+<h2 id="练习题">练习题</h2>
+<p><strong>1.</strong> 某银行的一名交易员越权建立了巨额股指期货头寸，并伪造交易记录掩盖亏损。头寸被发现并平仓时，银行损失数十亿元。这一损失的根源属于：</p>
+<ul>
+<li>A. 市场风险</li>
+<li>B. 信用风险</li>
+<li>C. 操作风险</li>
+<li>D. 战略风险</li>
+</ul>
+<p><strong>2.</strong> 某银行对一家企业的贷款敞口为 2000 万元，一年期违约概率为 1.5%，违约损失率为 45%。预期损失为：</p>
+<ul>
+<li>A. 13.5 万元</li>
+<li>B. 16.5 万元</li>
+<li>C. 30 万元</li>
+<li>D. 900 万元</li>
+</ul>
+<p><strong>3.</strong> 关于预期损失和非预期损失，以下哪项正确？</p>
+<ul>
+<li>A. 预期损失由经济资本覆盖，非预期损失由准备金覆盖</li>
+<li>B. 预期损失是经营成本，应反映在定价和准备金中；非预期损失由资本覆盖</li>
+<li>C. 两个组合的预期损失相同，则所需的经济资本也相同</li>
+<li>D. 非预期损失是指置信水平之外的极端尾部损失</li>
+</ul>
+<p><strong>4.</strong> 按照奈特的区分，以下哪种情形最接近“不确定性”而不是“风险”？</p>
+<ul>
+<li>A. 掷两枚骰子点数之和超过 10 的可能性</li>
+<li>B. 有二十年历史数据的信用卡组合明年的坏账率</li>
+<li>C. 寿险公司根据生命表估计的赔付金额</li>
+<li>D. 一种刚问世、从未经历过危机的结构化产品在市场崩溃时的表现</li>
+</ul>
+<p><strong>5.</strong> 某组合 1 天、99% 的 VaR 为 800 万元。以下哪种解释正确？</p>
+<ul>
+<li>A. 该组合一天内的最大可能损失是 800 万元</li>
+<li>B. 正常市场条件下，一天内损失超过 800 万元的概率约为 1%</li>
+<li>C. 一天内有 99% 的概率损失 800 万元</li>
+<li>D. 损失超过 800 万元时，平均损失为 800 万元</li>
+</ul>
+<p><strong>6.</strong> 某业务的预期收入为 800 万元，成本为 350 万元，预期损失为 150 万元，税率 25%，占用经济资本 1500 万元。RAROC 为：</p>
+<ul>
+<li>A. 30.0%</li>
+<li>B. 22.5%</li>
+<li>C. 15.0%</li>
+<li>D. 20.0%</li>
+</ul>
+<p><strong>7.</strong> 某银行两个部门的 VaR 分别为 600 万元和 800 万元，假设损失服从正态分布且两部门的损失不相关。全行的 VaR 为：</p>
+<ul>
+<li>A. 200 万元</li>
+<li>B. 700 万元</li>
+<li>C. 1400 万元</li>
+<li>D. 1000 万元</li>
+</ul>
+<p><strong>8.</strong> 某银行的资产质量良好，但主要依靠隔夜和一周的批发融资支持长期贷款。市场出现恐慌后，交易对手拒绝续借。该银行面临的主要是：</p>
+<ul>
+<li>A. 融资流动性风险</li>
+<li>B. 市场流动性风险</li>
+<li>C. 信用风险</li>
+<li>D. 战略风险</li>
+</ul>
+<p><strong>9.</strong> 关于风险管理流程，以下哪项不正确？</p>
+<ul>
+<li>A. 第一步是识别机构面临的风险</li>
+<li>B. 处理风险的方式包括规避、自留、缓释和转移</li>
+<li>C. 自留的风险不一定是小风险，关键在于这是经过权衡的决定</li>
+<li>D. 风险管理的最终目标是把机构承担的风险降到最低</li>
+</ul>
+<p><strong>10.</strong> 风险经理想评估“股市下跌 40% 且同时融资市场冻结”这种近年数据中没有出现过的情形对银行的影响。最合适的工具是：</p>
+<ul>
+<li>A. 压力测试</li>
+<li>B. 用过去两年数据估计的 VaR</li>
+<li>C. 头寸的名义金额汇总</li>
+<li>D. RAROC</li>
+</ul>
+<p><strong>11.</strong> 按巴塞尔委员会对操作风险的定义，以下哪项正确？</p>
+<ul>
+<li>A. 包含法律风险、战略风险和声誉风险</li>
+<li>B. 包含法律风险，不包含战略风险和声誉风险</li>
+<li>C. 不包含法律风险，包含声誉风险</li>
+<li>D. 只包含由外部事件造成的损失</li>
+</ul>
+</section>
+
+<details class="answers"><summary>答案与解析（点击展开）</summary>
+
+<p><strong>1. C。</strong> 损失虽然是通过股指变动实现的，但根源是越权交易和内部控制失效，属于操作风险中的内部欺诈。A 是最常见的误选：判断类别要看根源，而不是损失通过什么渠道体现。</p>
+<p><strong>2. A。</strong> 预期损失 = 1.5% × 2000 万 × 45% = 13.5 万元。B 误用了回收率 55%；C 漏乘违约损失率；D 漏乘违约概率。</p>
+<p><strong>3. B。</strong> A 把两者说反了。C 错在经济资本取决于非预期损失，而它由集中度和相关性决定，预期损失相同的组合所需资本可以相差很大。D 描述的是尾部损失，非预期损失是在置信水平之内、超出预期的部分。</p>
+<p><strong>4. D。</strong> A、B、C 的概率分布已知或可以用大量历史数据估计，属于可量化的风险。D 没有可用的历史数据，分布无从估计。</p>
+<p><strong>5. B。</strong> VaR 是分位数。A 错在 VaR 不是最大损失；C 把概率和金额的关系说错了；D 描述的是预期亏空的概念，而预期亏空一定大于 VaR。</p>
+<p><strong>6. C。</strong> 税后风险调整后收益 = (800 − 350 − 150) × 0.75 = 225 万元，RAROC = 225 / 1500 = 15%。D 没有扣税；B 漏扣了预期损失；A 既没扣预期损失也没扣税。</p>
+<p><strong>7. D。</strong> 相关系数为 0 时，合并 VaR = √(600² + 800²) = 1000 万元。C 是简单相加，只有完全正相关时才成立；A 是完全负相关的结果。</p>
+<p><strong>8. A。</strong> 无法续借短期资金、到期债务可能无法偿付，是融资流动性风险。B 是指资产无法以合理价格变现；题目说明资产质量良好，所以不是信用风险。</p>
+<p><strong>9. D。</strong> 风险管理不是把风险降到最低，承担风险是金融机构的收入来源；目标是让风险与风险偏好和回报相匹配。A、B、C 都正确。</p>
+<p><strong>10. A。</strong> 压力测试直接设定极端情景并重新估值，不依赖该情景在历史数据中出现过。B 的 VaR 基于近年数据，反映不了数据之外的情形；C 不反映风险；D 是业绩衡量指标。</p>
+<p><strong>11. B。</strong> 定义是“由不完善或有问题的内部流程、人员、系统以及外部事件造成损失的风险”，明确包含法律风险，排除战略风险和声誉风险。D 漏掉了内部流程、人员和系统。</p>
+</details>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="vrm16.html">上一章：VRM 16　期权的希腊字母</a><a class="next" href="frm02.html">下一章：FRM 2　企业如何管理金融风险</a></nav>
+<footer>页面生成于 2026-12-08 17:55。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

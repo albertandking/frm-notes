@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>估值与风险模型中英术语表｜FRM 一级备考</title>
+<script>try{var t=localStorage.getItem("frm-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="sheet-terms-vrm.html">
+<button class="nav-toggle" type="button" aria-expanded="false">目录</button>
+<button class="theme-toggle" type="button" data-mode="auto" aria-label="配色：自动（跟随系统）"><svg class="ic ic-auto" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"/></svg><svg class="ic ic-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="ic ic-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span class="lbl">自动</span></button>
+<nav class="sidebar" aria-label="目录">
+<a class="brand" href="index.html">FRM 一级备考</a>
+<ul>
+<li><a href="index.html">首页</a></li>
+<li><a href="intro.html">为什么学 FRM</a></li>
+<li><a href="roadmap.html">学习路线</a></li>
+<li><a href="plan.html">总计划</a></li>
+<li><a href="weekly.html">周计划</a></li>
+<li><a href="calculator.html">计算器教程</a></li>
+<li><a href="reading.html">延伸阅读</a></li>
+<li><a href="china.html">国内实务对照</a></li>
+<li><a href="cqf.html">CQF 简介与对照</a></li>
+<li><a href="careers.html">量化职业方向</a></li>
+</ul>
+<h2>数量分析</h2><ul>
+<li class="nav-week">W1　12/21～12/27</li>
+<li><a href="qa01.html">QA 1　概率基础</a></li>
+<li><a href="qa02.html">QA 2　随机变量</a></li>
+<li><a href="qa03.html">QA 3　常见单变量分布</a></li>
+<li><a href="qa04.html">QA 4　多元随机变量</a></li>
+<li class="nav-week">W2　12/28～1/3</li>
+<li><a href="qa05.html">QA 5　样本矩</a></li>
+<li><a href="qa06.html">QA 6　假设检验</a></li>
+<li><a href="qa07.html">QA 7　线性回归</a></li>
+<li><a href="qa08.html">QA 8　多元回归</a></li>
+<li class="nav-week">W3　1/4～1/10</li>
+<li><a href="qa09.html">QA 9　回归诊断</a></li>
+<li><a href="qa10.html">QA 10　平稳时间序列</a></li>
+<li><a href="qa11.html">QA 11　非平稳时间序列</a></li>
+<li><a href="qa12.html">QA 12　收益率波动率与相关性</a></li>
+<li class="nav-week">W4　1/11～1/17</li>
+<li><a href="qa13.html">QA 13　模拟与自助法</a></li>
+<li><a href="qa14.html">QA 14　机器学习方法</a></li>
+<li><a href="qa15.html">QA 15　机器学习与预测</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-qa.html">数量分析公式速查</a></li>
+<li><a href="sheet-terms-qa.html">数量分析中英术语表</a></li>
+<li><a href="test-qa.html">数量分析科目测验</a></li>
+<li><a href="test-qa-en.html">数量分析科目测验（英文版）</a></li>
+</ul>
+<h2>金融市场与产品</h2><ul>
+<li class="nav-week">W5　1/18～1/24</li>
+<li><a href="fmp01.html">FMP 1　银行</a></li>
+<li><a href="fmp02.html">FMP 2　保险公司与养老金计划</a></li>
+<li><a href="fmp03.html">FMP 3　基金管理</a></li>
+<li><a href="fmp04.html">FMP 4　衍生品导论</a></li>
+<li class="nav-week">W6　1/25～1/31</li>
+<li><a href="fmp05.html">FMP 5　交易所与场外市场</a></li>
+<li><a href="fmp06.html">FMP 6　中央清算</a></li>
+<li><a href="fmp07.html">FMP 7　期货市场</a></li>
+<li><a href="fmp08.html">FMP 8　期货套期保值</a></li>
+<li><a href="fmp09.html">FMP 9　外汇市场</a></li>
+<li class="nav-week">W7　2/1～2/7</li>
+<li><a href="fmp10.html">FMP 10　金融远期与期货定价</a></li>
+<li><a href="fmp11.html">FMP 11　商品远期与期货</a></li>
+<li><a href="fmp12.html">FMP 12　期权市场</a></li>
+<li><a href="fmp13.html">FMP 13　期权性质</a></li>
+<li class="nav-week">W8　2/8～2/14</li>
+<li><a href="fmp14.html">FMP 14　期权交易策略</a></li>
+<li><a href="fmp15.html">FMP 15　奇异期权</a></li>
+<li><a href="fmp16.html">FMP 16　利率的性质</a></li>
+<li><a href="fmp17.html">FMP 17　公司债券</a></li>
+<li class="nav-week">W9　2/15～2/21</li>
+<li><a href="fmp18.html">FMP 18　抵押贷款与抵押贷款支持证券</a></li>
+<li><a href="fmp19.html">FMP 19　利率期货</a></li>
+<li><a href="fmp20.html">FMP 20　互换</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-fmp.html">金融市场与产品公式速查</a></li>
+<li><a href="sheet-terms-fmp.html">金融市场与产品中英术语表</a></li>
+<li><a href="test-fmp.html">金融市场与产品科目测验</a></li>
+<li><a href="test-fmp-en.html">金融市场与产品科目测验（英文版）</a></li>
+</ul>
+<h2>估值与风险模型</h2><ul>
+<li class="nav-week">W9　2/15～2/21</li>
+<li><a href="vrm01.html">VRM 1　金融风险的度量</a></li>
+<li class="nav-week">W10　2/22～2/28</li>
+<li><a href="vrm02.html">VRM 2　VaR的计算与应用</a></li>
+<li><a href="vrm03.html">VRM 3　波动率的度量与监控</a></li>
+<li><a href="vrm04.html">VRM 4　外部与内部信用评级</a></li>
+<li><a href="vrm05.html">VRM 5　国家风险</a></li>
+<li class="nav-week">W11　3/1～3/7</li>
+<li><a href="vrm06.html">VRM 6　信用风险的度量</a></li>
+<li><a href="vrm07.html">VRM 7　操作风险</a></li>
+<li><a href="vrm08.html">VRM 8　压力测试</a></li>
+<li><a href="vrm09.html">VRM 9　定价惯例贴现与套利</a></li>
+<li><a href="vrm10.html">VRM 10　利率</a></li>
+<li class="nav-week">W12　3/8～3/14</li>
+<li><a href="vrm11.html">VRM 11　债券收益率与回报的计算</a></li>
+<li><a href="vrm12.html">VRM 12　久期凸性与DV01的应用</a></li>
+<li><a href="vrm13.html">VRM 13　非平行期限结构变动的建模与套期保值</a></li>
+<li><a href="vrm14.html">VRM 14　二叉树</a></li>
+<li class="nav-week">W13　3/15～3/21</li>
+<li><a href="vrm15.html">VRM 15　BSM模型</a></li>
+<li><a href="vrm16.html">VRM 16　期权的希腊字母</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-vrm.html">估值与风险模型公式速查</a></li>
+<li><a href="sheet-terms-vrm.html" class="current" aria-current="page">估值与风险模型中英术语表</a></li>
+<li><a href="test-vrm.html">估值与风险模型科目测验</a></li>
+<li><a href="test-vrm-en.html">估值与风险模型科目测验（英文版）</a></li>
+</ul>
+<h2>风险管理基础</h2><ul>
+<li class="nav-week">W13　3/15～3/21</li>
+<li><a href="frm01.html">FRM 1　风险管理的基本要素</a></li>
+<li><a href="frm02.html">FRM 2　企业如何管理金融风险</a></li>
+<li class="nav-week">W14　3/22～3/28</li>
+<li><a href="frm03.html">FRM 3　风险管理的治理</a></li>
+<li><a href="frm04.html">FRM 4　信用风险转移机制</a></li>
+<li><a href="frm05.html">FRM 5　现代投资组合理论与CAPM</a></li>
+<li><a href="frm06.html">FRM 6　套利定价理论与多因子模型</a></li>
+<li><a href="frm07.html">FRM 7　有效风险数据加总与风险报告原则</a></li>
+<li class="nav-week">W15　3/29～4/4</li>
+<li><a href="frm08.html">FRM 8　全面风险管理与未来趋势</a></li>
+<li><a href="frm09.html">FRM 9　金融灾难的教训</a></li>
+<li><a href="frm10.html">FRM 10　2007至2009年金融危机剖析</a></li>
+<li><a href="frm11.html">FRM 11　GARP行为准则</a></li>
+<li class="nav-week">复习与测验</li>
+<li><a href="sheet-frm.html">风险管理基础公式速查</a></li>
+<li><a href="sheet-terms-frm.html">风险管理基础中英术语表</a></li>
+<li><a href="test-frm.html">风险管理基础科目测验</a></li>
+<li><a href="test-frm-en.html">风险管理基础科目测验（英文版）</a></li>
+</ul>
+<h2>CQF 数学预备</h2><ul>
+<li><a href="math01.html">数学 1　微分与泰勒展开</a></li>
+<li><a href="math02.html">数学 2　积分与多元函数</a></li>
+<li><a href="math03.html">数学 3　微分方程与复数</a></li>
+<li><a href="math04.html">数学 4　线性代数</a></li>
+<li><a href="math05.html">数学 5　概率统计补充</a></li>
+<li class="nav-week">速查与摸底</li>
+<li><a href="sheet-math.html">数学公式速查</a></li>
+<li><a href="test-math.html">数学摸底测验</a></li>
+</ul>
+<h2>CQF 机器学习预备</h2><ul>
+<li><a href="ml01.html">机器学习 1　学习的数学框架</a></li>
+<li><a href="ml02.html">机器学习 2　梯度下降与线性模型</a></li>
+</ul>
+<h2>CQF 进阶专题</h2><ul>
+<li><a href="cqf01.html">专题 1　布朗运动与伊藤引理</a></li>
+<li><a href="cqf02.html">专题 2　BSM偏微分方程的推导</a></li>
+</ul>
+</nav>
+<main class="content">
+<article>
+<h1 id="估值与风险模型中英术语表">估值与风险模型中英术语表</h1>
+<p>考试用英文出题。这一页按章列出估值与风险模型的核心术语，英文写法以 GARP 学习目标和通行教材为准，中文与讲义一致。用法：读完一章后点页面上的“开始自测”，只看英文一列，先说出中文意思再点开核对；强化阶段每周过一遍。</p>
+<h2 id="vrm-1-金融风险的度量">VRM 1　金融风险的度量</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>mean-variance framework</td>
+<td>均值—方差框架</td>
+<td>用均值和标准差描述收益与风险，正态时够用</td>
+</tr>
+<tr>
+<td>efficient frontier</td>
+<td>有效前沿</td>
+<td>每个风险水平上收益最高的组合连成的曲线</td>
+</tr>
+<tr>
+<td>value at risk (VaR)</td>
+<td>在险价值</td>
+<td>给定置信水平和持有期下损失分布的分位数</td>
+</tr>
+<tr>
+<td>expected shortfall (ES)</td>
+<td>预期亏损</td>
+<td>损失超过 VaR 时的平均损失，又叫预期尾部损失</td>
+</tr>
+<tr>
+<td>coherent risk measure</td>
+<td>一致性风险度量</td>
+<td>满足四条公理的风险度量；ES 满足，VaR 不满足</td>
+</tr>
+<tr>
+<td>monotonicity</td>
+<td>单调性</td>
+<td>结果处处不比别人差，所需兜底资金不应更多</td>
+</tr>
+<tr>
+<td>translation invariance</td>
+<td>平移不变性</td>
+<td>加入一笔现金，风险度量正好减少同样金额</td>
+</tr>
+<tr>
+<td>positive homogeneity</td>
+<td>正齐次性</td>
+<td>头寸翻倍，风险也翻倍</td>
+</tr>
+<tr>
+<td>subadditivity</td>
+<td>次可加性</td>
+<td>合并后的风险不超过各部分风险之和</td>
+</tr>
+<tr>
+<td>spectral risk measure</td>
+<td>谱风险度量</td>
+<td>对各损失分位数加权平均，权重随损失增大而不减</td>
+</tr>
+<tr>
+<td>backtesting</td>
+<td>事后检验</td>
+<td>数一数实际损失超过 VaR 的天数，看是否与置信水平相符</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-2-var-的计算与应用">VRM 2　VaR 的计算与应用</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>linear portfolio</td>
+<td>线性组合</td>
+<td>价值是风险因子的线性函数，如股票、期货</td>
+</tr>
+<tr>
+<td>nonlinear portfolio</td>
+<td>非线性组合</td>
+<td>价值与风险因子呈非线性关系，如含期权的组合</td>
+</tr>
+<tr>
+<td>historical simulation</td>
+<td>历史模拟法</td>
+<td>用历史变动构造情景，按损失排序读出 VaR</td>
+</tr>
+<tr>
+<td>delta-normal approach</td>
+<td>delta-normal 法</td>
+<td>用敏感度和风险因子的正态分布计算 VaR</td>
+</tr>
+<tr>
+<td>diversification benefit</td>
+<td>分散化收益</td>
+<td>单独 VaR 之和与组合 VaR 的差额</td>
+</tr>
+<tr>
+<td>delta-gamma approximation</td>
+<td>delta-gamma 近似</td>
+<td>加入二阶项，修正期权用 delta 近似的偏差</td>
+</tr>
+<tr>
+<td>Monte Carlo simulation</td>
+<td>蒙特卡洛法</td>
+<td>随机生成大量情景，重估组合得出损失分布</td>
+</tr>
+<tr>
+<td>full revaluation</td>
+<td>完全重估值</td>
+<td>每个情景下用定价模型把组合重算一遍</td>
+</tr>
+<tr>
+<td>square-root-of-time rule</td>
+<td>平方根法则</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> 天 VaR 等于 1 天 VaR 乘以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>T</mi></msqrt><annotation encoding="application/x-tex">\sqrt{T}</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>worst-case scenario analysis</td>
+<td>最坏情景分析</td>
+<td>研究未来一段时间里最坏一天损失的分布</td>
+</tr>
+<tr>
+<td>correlation breakdown</td>
+<td>相关性失效</td>
+<td>危机时相关系数骤变，分散化收益消失</td>
+</tr>
+<tr>
+<td>stressed VaR</td>
+<td>压力 VaR</td>
+<td>用历史承压时期的数据对当前组合计算 VaR</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-3-波动率的度量与监控">VRM 3　波动率的度量与监控</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fat tails</td>
+<td>厚尾</td>
+<td>极端值出现的概率高于正态分布</td>
+</tr>
+<tr>
+<td>volatility clustering</td>
+<td>波动率聚集</td>
+<td>大的变动后面往往跟着大的变动</td>
+</tr>
+<tr>
+<td>unconditional distribution</td>
+<td>无条件分布</td>
+<td>不区分当前状态、各期合在一起的分布</td>
+</tr>
+<tr>
+<td>conditional distribution</td>
+<td>条件分布</td>
+<td>给定当前信息（如当前波动率）的分布</td>
+</tr>
+<tr>
+<td>regime switching</td>
+<td>状态转换</td>
+<td>市场在少数几个状态间切换，各状态参数不同</td>
+</tr>
+<tr>
+<td>exponentially weighted moving average (EWMA)</td>
+<td>指数加权移动平均</td>
+<td>权重随时间按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> 逐期衰减的方差估计</td>
+</tr>
+<tr>
+<td>decay factor</td>
+<td>衰减因子</td>
+<td>EWMA 中上一期方差的权重 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>GARCH(1,1) model</td>
+<td>GARCH(1,1) 模型</td>
+<td>在 EWMA 基础上加入长期方差这个锚</td>
+</tr>
+<tr>
+<td>long-run variance</td>
+<td>长期方差</td>
+<td>GARCH 方差最终回归的水平 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mi>L</mi></msub><annotation encoding="application/x-tex">V_L</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>persistence</td>
+<td>持续性</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>+</mo><mi>β</mi></mrow><annotation encoding="application/x-tex">\alpha + \beta</annotation></semantics></math>，越接近 1 冲击消退越慢</td>
+</tr>
+<tr>
+<td>mean reversion</td>
+<td>均值回归</td>
+<td>方差高于长期水平时下降，低于时上升</td>
+</tr>
+<tr>
+<td>implied volatility</td>
+<td>隐含波动率</td>
+<td>由期权市场价格反推出的波动率</td>
+</tr>
+<tr>
+<td>multivariate density estimation (MDE)</td>
+<td>多元密度估计</td>
+<td>按历史状态与今天的相似程度给数据加权</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-4-外部与内部信用评级">VRM 4　外部与内部信用评级</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>investment grade</td>
+<td>投资级</td>
+<td>标普 BBB（穆迪 Baa）及以上的评级</td>
+</tr>
+<tr>
+<td>speculative grade</td>
+<td>投机级</td>
+<td>标普 BB（穆迪 Ba）及以下的评级</td>
+</tr>
+<tr>
+<td>unconditional default probability</td>
+<td>无条件违约概率</td>
+<td>站在今天看，恰好在某一年违约的概率</td>
+</tr>
+<tr>
+<td>conditional default probability</td>
+<td>条件违约概率</td>
+<td>已知存活到某年初，该年内违约的概率</td>
+</tr>
+<tr>
+<td>hazard rate</td>
+<td>风险率</td>
+<td>瞬时的条件违约率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>，也叫违约强度</td>
+</tr>
+<tr>
+<td>recovery rate</td>
+<td>回收率</td>
+<td>违约后收回金额占债权金额的比例</td>
+</tr>
+<tr>
+<td>loss given default (LGD)</td>
+<td>违约损失率</td>
+<td>1 减回收率</td>
+</tr>
+<tr>
+<td>exposure at default (EAD)</td>
+<td>违约风险敞口</td>
+<td>违约时的债权金额</td>
+</tr>
+<tr>
+<td>expected loss (EL)</td>
+<td>预期损失</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>D</mi><mo>×</mo><mi>L</mi><mi>G</mi><mi>D</mi><mo>×</mo><mi>E</mi><mi>A</mi><mi>D</mi></mrow><annotation encoding="application/x-tex">PD \times LGD \times EAD</annotation></semantics></math>，平均会损失多少</td>
+</tr>
+<tr>
+<td>rating transition matrix</td>
+<td>评级迁移矩阵</td>
+<td>一段时期内各评级转为其他评级的概率表</td>
+</tr>
+<tr>
+<td>point-in-time (PIT)</td>
+<td>时点评级</td>
+<td>反映当前经济状况，随经济周期变动</td>
+</tr>
+<tr>
+<td>through-the-cycle (TTC)</td>
+<td>跨周期评级</td>
+<td>着眼整个经济周期，评级比较稳定</td>
+</tr>
+<tr>
+<td>procyclicality</td>
+<td>顺周期性</td>
+<td>评级或资本要求随经济周期同向放大波动</td>
+</tr>
+<tr>
+<td>Altman's Z-score</td>
+<td>奥特曼 Z 评分</td>
+<td>用财务比率的线性组合给违约风险打分</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-5-国家风险">VRM 5　国家风险</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>country risk</td>
+<td>国家风险</td>
+<td>一国整体经济、政治、法律环境带来的风险</td>
+</tr>
+<tr>
+<td>political risk</td>
+<td>政治风险</td>
+<td>政策连续性、腐败、暴力、征收等带来的风险</td>
+</tr>
+<tr>
+<td>sovereign default</td>
+<td>主权违约</td>
+<td>政府不能按约定偿还债务</td>
+</tr>
+<tr>
+<td>foreign currency debt</td>
+<td>外币债</td>
+<td>以外币计价的政府债务，不能靠印钞偿还</td>
+</tr>
+<tr>
+<td>local currency debt</td>
+<td>本币债</td>
+<td>以本币计价的政府债务，同样可能违约</td>
+</tr>
+<tr>
+<td>haircut</td>
+<td>削减本金</td>
+<td>主权债务重组中削减的本金部分</td>
+</tr>
+<tr>
+<td>sovereign ceiling</td>
+<td>主权上限</td>
+<td>企业评级通常不超过所在国的主权评级</td>
+</tr>
+<tr>
+<td>transfer risk</td>
+<td>转移风险</td>
+<td>外汇管制使企业有钱也换不成外币偿债</td>
+</tr>
+<tr>
+<td>sovereign credit spread</td>
+<td>主权信用利差</td>
+<td>主权硬通货债收益率减同期限无风险收益率</td>
+</tr>
+<tr>
+<td>sovereign credit default swap (sovereign CDS)</td>
+<td>主权 CDS</td>
+<td>以主权债务为参照的信用违约互换</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-6-信用风险的度量">VRM 6　信用风险的度量</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>economic capital</td>
+<td>经济资本</td>
+<td>银行按自己的模型估计、用于吸收非预期损失的资本</td>
+</tr>
+<tr>
+<td>regulatory capital</td>
+<td>监管资本</td>
+<td>按监管规则要求持有的资本</td>
+</tr>
+<tr>
+<td>unexpected loss (UL)</td>
+<td>非预期损失</td>
+<td>实际损失超过预期损失的部分，由资本吸收</td>
+</tr>
+<tr>
+<td>default correlation</td>
+<td>违约相关性</td>
+<td>不同借款人同时违约的倾向</td>
+</tr>
+<tr>
+<td>internal ratings-based approach (IRB)</td>
+<td>内部评级法</td>
+<td>允许银行用自己估计的参数计算信用风险资本</td>
+</tr>
+<tr>
+<td>Gaussian copula model</td>
+<td>高斯 copula 模型</td>
+<td>把各变量按百分位映射成相关的多元正态</td>
+</tr>
+<tr>
+<td>Vasicek model</td>
+<td>Vasicek 模型</td>
+<td>单因子模型，由 PD 和相关系数算 WCDR</td>
+</tr>
+<tr>
+<td>worst-case default rate (WCDR)</td>
+<td>最坏情形违约率</td>
+<td>给定置信水平下组合违约率的分位数</td>
+</tr>
+<tr>
+<td>CreditMetrics</td>
+<td>CreditMetrics</td>
+<td>模拟评级迁移和违约，得出信用损失分布</td>
+</tr>
+<tr>
+<td>Euler's theorem</td>
+<td>欧拉定理</td>
+<td>一次齐次的风险度量等于各单元风险贡献之和</td>
+</tr>
+<tr>
+<td>risk contribution</td>
+<td>风险贡献</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><mi>∂</mi><mi>F</mi><mi>/</mi><mi>∂</mi><msub><mi>x</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">x_i\,\partial F / \partial x_i</annotation></semantics></math>，各单元之和等于总风险</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-7-操作风险">VRM 7　操作风险</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>operational risk</td>
+<td>操作风险</td>
+<td>内部流程、人员、系统失效或外部事件造成损失的风险</td>
+</tr>
+<tr>
+<td>basic indicator approach (BIA)</td>
+<td>基本指标法</td>
+<td>以全行总收入为基础计算操作风险资本</td>
+</tr>
+<tr>
+<td>standardized approach (SA)</td>
+<td>标准法</td>
+<td>分业务线总收入乘以各自的 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math> 后加总</td>
+</tr>
+<tr>
+<td>advanced measurement approach (AMA)</td>
+<td>高级计量法</td>
+<td>银行用内部模型估计损失分布来定资本</td>
+</tr>
+<tr>
+<td>standardized measurement approach (SMA)</td>
+<td>新标准法</td>
+<td>取代旧三法，由业务指标和内部损失乘数算资本</td>
+</tr>
+<tr>
+<td>business indicator (BI)</td>
+<td>业务指标</td>
+<td>衡量业务规模的指标，比总收入更全面</td>
+</tr>
+<tr>
+<td>internal loss multiplier (ILM)</td>
+<td>内部损失乘数</td>
+<td>按历史损失相对业务规模调整资本</td>
+</tr>
+<tr>
+<td>loss frequency</td>
+<td>损失频率</td>
+<td>一定时期内损失事件的次数，常用泊松分布</td>
+</tr>
+<tr>
+<td>loss severity</td>
+<td>损失程度</td>
+<td>单次损失的金额，常用对数正态分布</td>
+</tr>
+<tr>
+<td>power law</td>
+<td>幂律</td>
+<td>尾部满足 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo>&gt;</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>K</mi><msup><mi>x</mi><mrow><mi>−</mi><mi>α</mi></mrow></msup></mrow><annotation encoding="application/x-tex">P(v &gt; x) = Kx^{-\alpha}</annotation></semantics></math>，估计极端损失</td>
+</tr>
+<tr>
+<td>scenario analysis</td>
+<td>情景分析</td>
+<td>数据缺乏时由专家估计罕见事件的频率和损失</td>
+</tr>
+<tr>
+<td>risk and control self-assessment (RCSA)</td>
+<td>风险与控制自评估</td>
+<td>业务部门自行评估风险和控制的有效性</td>
+</tr>
+<tr>
+<td>key risk indicator (KRI)</td>
+<td>关键风险指标</td>
+<td>可量化、领先的操作风险预警指标</td>
+</tr>
+<tr>
+<td>moral hazard</td>
+<td>道德风险</td>
+<td>投保后放松防范，使损失更可能发生</td>
+</tr>
+<tr>
+<td>adverse selection</td>
+<td>逆向选择</td>
+<td>风险高的机构更愿意投保</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-8-压力测试">VRM 8　压力测试</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stress testing</td>
+<td>压力测试</td>
+<td>评估极端但可能发生的情景下的损失</td>
+</tr>
+<tr>
+<td>stressed ES</td>
+<td>压力 ES</td>
+<td>用历史承压时期的数据计算的 ES</td>
+</tr>
+<tr>
+<td>historical scenario</td>
+<td>历史情景</td>
+<td>把历史危机中的市场变动加到今天的组合上</td>
+</tr>
+<tr>
+<td>hypothetical scenario</td>
+<td>假设情景</td>
+<td>管理层和专家设想未来可能发生的事件</td>
+</tr>
+<tr>
+<td>core variable</td>
+<td>核心变量</td>
+<td>情景中给出明确冲击的少数变量</td>
+</tr>
+<tr>
+<td>peripheral variable</td>
+<td>外围变量</td>
+<td>由核心变量推算出变动的其他变量</td>
+</tr>
+<tr>
+<td>knock-on effect</td>
+<td>连锁反应</td>
+<td>初始冲击引发市场反应，又造成新的冲击</td>
+</tr>
+<tr>
+<td>reverse stress testing</td>
+<td>反向压力测试</td>
+<td>从灾难性结果出发，倒推导致它的情景</td>
+</tr>
+<tr>
+<td>enterprise-wide stress testing</td>
+<td>全行压力测试</td>
+<td>同一情景驱动全行所有业务和风险类别</td>
+</tr>
+<tr>
+<td>internal audit</td>
+<td>内部审计</td>
+<td>独立评估整个压力测试体系，不亲自做测试</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-9-定价惯例贴现与套利">VRM 9　定价惯例、贴现与套利</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Treasury bill (T-bill)</td>
+<td>国库券</td>
+<td>1 年以内的美国国债，不付息，折价发行</td>
+</tr>
+<tr>
+<td>Treasury note (T-note)</td>
+<td>中期国债</td>
+<td>2～10 年的美国国债，每半年付息</td>
+</tr>
+<tr>
+<td>Treasury bond (T-bond)</td>
+<td>长期国债</td>
+<td>10 年以上的美国国债，每半年付息</td>
+</tr>
+<tr>
+<td>clean price</td>
+<td>净价</td>
+<td>不含应计利息的报价</td>
+</tr>
+<tr>
+<td>dirty price</td>
+<td>全价</td>
+<td>净价加应计利息，即买方实际支付的价格</td>
+</tr>
+<tr>
+<td>accrued interest (AI)</td>
+<td>应计利息</td>
+<td>上一付息日以来已累积、应归卖方的利息</td>
+</tr>
+<tr>
+<td>day-count convention</td>
+<td>计息日惯例</td>
+<td>规定计算应计利息时天数怎么数</td>
+</tr>
+<tr>
+<td>discount factor</td>
+<td>折现因子</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> 年后的 1 元在今天的价值 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">d(t)</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>law of one price</td>
+<td>一价定律</td>
+<td>现金流相同的资产价格必须相同</td>
+</tr>
+<tr>
+<td>replicating portfolio</td>
+<td>复制组合</td>
+<td>用几只债券凑出与目标相同的现金流</td>
+</tr>
+<tr>
+<td>STRIPS</td>
+<td>本息分离债券</td>
+<td>把国债的票息和本金拆开单独交易的零息债券</td>
+</tr>
+<tr>
+<td>C-STRIPS</td>
+<td>C-STRIPS</td>
+<td>由票息拆出的零息债券，同日到期的可互换</td>
+</tr>
+<tr>
+<td>P-STRIPS</td>
+<td>P-STRIPS</td>
+<td>由本金拆出的零息债券</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-10-利率">VRM 10　利率</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>continuous compounding</td>
+<td>连续复利</td>
+<td>复利频率趋于无穷时的极限</td>
+</tr>
+<tr>
+<td>spot rate</td>
+<td>即期利率</td>
+<td>期间无支付的投资对应的利率，也叫零息利率</td>
+</tr>
+<tr>
+<td>term structure</td>
+<td>期限结构</td>
+<td>即期利率随期限变化的曲线</td>
+</tr>
+<tr>
+<td>forward rate</td>
+<td>远期利率</td>
+<td>今天就能锁定的未来某段时间的利率</td>
+</tr>
+<tr>
+<td>par rate</td>
+<td>平价利率</td>
+<td>使债券价格恰好等于面值的票息率</td>
+</tr>
+<tr>
+<td>interest rate swap</td>
+<td>利率互换</td>
+<td>一方付固定利率、另一方付浮动利率，本金不交换</td>
+</tr>
+<tr>
+<td>swap rate</td>
+<td>互换利率</td>
+<td>互换的固定利率，即互换市场的平价利率</td>
+</tr>
+<tr>
+<td>overnight indexed swap (OIS)</td>
+<td>隔夜指数互换</td>
+<td>浮动端按隔夜利率计算的利率互换</td>
+</tr>
+<tr>
+<td>steepening</td>
+<td>变陡</td>
+<td>长短期利差扩大</td>
+</tr>
+<tr>
+<td>flattening</td>
+<td>变平</td>
+<td>长短期利差缩小</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-11-债券收益率与回报的计算">VRM 11　债券收益率与回报的计算</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gross realized return</td>
+<td>总已实现回报</td>
+<td>持有期内价格变动加票息，除以期初价格</td>
+</tr>
+<tr>
+<td>net realized return</td>
+<td>净已实现回报</td>
+<td>总已实现回报再扣除融资成本</td>
+</tr>
+<tr>
+<td>yield to maturity (YTM)</td>
+<td>到期收益率</td>
+<td>使全部现金流现值等于全价的单一折现率</td>
+</tr>
+<tr>
+<td>annuity</td>
+<td>年金</td>
+<td>期限内每期支付相同金额的现金流</td>
+</tr>
+<tr>
+<td>perpetuity</td>
+<td>永续年金</td>
+<td>永远每期支付相同金额的现金流</td>
+</tr>
+<tr>
+<td>pull to par</td>
+<td>向面值回归</td>
+<td>收益率不变时，价格随到期临近趋向面值</td>
+</tr>
+<tr>
+<td>coupon effect</td>
+<td>票息效应</td>
+<td>到期日相同而票息率不同，到期收益率就不同</td>
+</tr>
+<tr>
+<td>reinvestment risk</td>
+<td>再投资风险</td>
+<td>票息再投资的利率不确定带来的风险</td>
+</tr>
+<tr>
+<td>spread</td>
+<td>利差</td>
+<td>基准曲线上加的、使现值等于市价的常数</td>
+</tr>
+<tr>
+<td>zero-volatility spread (Z-spread)</td>
+<td>零波动率利差</td>
+<td>加在即期利率上、使现值等于市价的利差</td>
+</tr>
+<tr>
+<td>carry roll-down</td>
+<td>持有与下滑回报</td>
+<td>利率按预设情景、利差不变时随时间得到的盈亏</td>
+</tr>
+<tr>
+<td>realized forwards</td>
+<td>远期利率实现</td>
+<td>假设未来利率按今天的远期利率实现</td>
+</tr>
+<tr>
+<td>unchanged term structure</td>
+<td>期限结构不变</td>
+<td>假设利率期限结构保持不变</td>
+</tr>
+<tr>
+<td>unchanged yields</td>
+<td>收益率不变</td>
+<td>假设债券到期收益率保持不变</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-12-久期凸性与-dv01-的应用">VRM 12　久期、凸性与 DV01 的应用</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one-factor interest rate model</td>
+<td>单因子利率模型</td>
+<td>假设所有利率的变动由一个因子驱动</td>
+</tr>
+<tr>
+<td>parallel shift</td>
+<td>平行移动</td>
+<td>各期限利率变动相同的幅度</td>
+</tr>
+<tr>
+<td>dollar value of an 01 (DV01)</td>
+<td>DV01</td>
+<td>利率下降 1 个基点时价格上升的金额</td>
+</tr>
+<tr>
+<td>effective duration</td>
+<td>有效久期</td>
+<td>利率变动 1 个单位时价格变动的百分比，重新定价算出</td>
+</tr>
+<tr>
+<td>Macaulay duration</td>
+<td>麦考利久期</td>
+<td>以现金流现值占比为权重的平均回收时间</td>
+</tr>
+<tr>
+<td>modified duration</td>
+<td>修正久期</td>
+<td>收益率变动 1 个单位时价格变动的百分比</td>
+</tr>
+<tr>
+<td>dollar duration</td>
+<td>美元久期</td>
+<td>修正久期乘以价格</td>
+</tr>
+<tr>
+<td>convexity</td>
+<td>凸性</td>
+<td>价格—利率曲线的弯曲程度，二阶敏感度</td>
+</tr>
+<tr>
+<td>bullet portfolio</td>
+<td>子弹组合</td>
+<td>现金流集中在某一期限附近的组合</td>
+</tr>
+<tr>
+<td>barbell portfolio</td>
+<td>杠铃组合</td>
+<td>现金流集中在短端和长端两头的组合</td>
+</tr>
+<tr>
+<td>negative convexity</td>
+<td>负凸性</td>
+<td>利率下降时价格涨幅受限，凸性为负</td>
+</tr>
+<tr>
+<td>callable bond</td>
+<td>可赎回债券</td>
+<td>发行人可按约定价格提前赎回的债券</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-13-非平行期限结构变动的建模与套期保值">VRM 13　非平行期限结构变动的建模与套期保值</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>principal components analysis (PCA)</td>
+<td>主成分分析</td>
+<td>从利率变动中提取互不相关的少数因子</td>
+</tr>
+<tr>
+<td>level</td>
+<td>水平</td>
+<td>第一主成分，所有期限同方向、幅度相近地变动</td>
+</tr>
+<tr>
+<td>slope</td>
+<td>斜率</td>
+<td>第二主成分，短端和长端反方向变动</td>
+</tr>
+<tr>
+<td>curvature</td>
+<td>曲率</td>
+<td>第三主成分，两端同方向、中段反方向变动</td>
+</tr>
+<tr>
+<td>factor loading</td>
+<td>因子载荷</td>
+<td>因子变动一个单位时各期限利率的变动</td>
+</tr>
+<tr>
+<td>key rate</td>
+<td>关键利率</td>
+<td>人为选定的几个期限的利率，如 2、5、10、30 年</td>
+</tr>
+<tr>
+<td>key rate shift</td>
+<td>关键利率移动</td>
+<td>某关键利率上升，影响向相邻关键利率线性递减</td>
+</tr>
+<tr>
+<td>key rate 01 (KR01)</td>
+<td>关键利率 01</td>
+<td>某关键利率移动 1 个基点时价值下降的金额</td>
+</tr>
+<tr>
+<td>key rate duration</td>
+<td>关键利率久期</td>
+<td>同样移动下价值下降的百分比</td>
+</tr>
+<tr>
+<td>partial 01</td>
+<td>局部 01</td>
+<td>拟合曲线用的某个报价上调 1 个基点时的价值变动</td>
+</tr>
+<tr>
+<td>forward bucket 01</td>
+<td>远期分段 01</td>
+<td>某一期限段内远期利率全部上调 1 个基点时的价值变动</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-14-二叉树">VRM 14　二叉树</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>binomial tree</td>
+<td>二叉树</td>
+<td>每步标的价格只上涨或下跌两种可能的定价模型</td>
+</tr>
+<tr>
+<td>risk-neutral valuation</td>
+<td>风险中性定价</td>
+<td>假设投资者风险中性，用无风险利率折现期望收益</td>
+</tr>
+<tr>
+<td>risk-neutral probability</td>
+<td>风险中性概率</td>
+<td>风险中性世界里价格上涨的概率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math></td>
+</tr>
+<tr>
+<td>risk-neutral world</td>
+<td>风险中性世界</td>
+<td>所有资产期望收益率都等于无风险利率的世界</td>
+</tr>
+<tr>
+<td>delta</td>
+<td>delta</td>
+<td>对冲 1 份期权所需的标的数量，即价格敏感度</td>
+</tr>
+<tr>
+<td>early exercise</td>
+<td>提前行权</td>
+<td>美式期权在到期前行权，树上逐节点比较</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-15-bsm-模型">VRM 15　BSM 模型</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Black-Scholes-Merton model (BSM)</td>
+<td>BSM 模型</td>
+<td>欧式期权的解析定价公式</td>
+</tr>
+<tr>
+<td>lognormal distribution</td>
+<td>对数正态分布</td>
+<td>BSM 假设股价服从的分布，股价不会为负</td>
+</tr>
+<tr>
+<td>historical volatility</td>
+<td>历史波动率</td>
+<td>由历史对数收益率的标准差年化得到</td>
+</tr>
+<tr>
+<td>volatility smile</td>
+<td>波动率微笑</td>
+<td>隐含波动率随行权价变化呈曲线</td>
+</tr>
+<tr>
+<td>volatility skew</td>
+<td>波动率偏斜</td>
+<td>隐含波动率随行权价单调倾斜的形态</td>
+</tr>
+<tr>
+<td>warrant</td>
+<td>认股权证</td>
+<td>公司发行的、行权时增发新股的看涨期权</td>
+</tr>
+<tr>
+<td>dilution</td>
+<td>稀释</td>
+<td>权证行权增发新股使原股东的权益被摊薄</td>
+</tr>
+<tr>
+<td>Black's model</td>
+<td>Black 模型</td>
+<td>期货期权的定价公式</td>
+</tr>
+<tr>
+<td>Black's approximation</td>
+<td>Black 近似</td>
+<td>比较除息前与到期行权估计美式看涨期权</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vrm-16-期权的希腊字母">VRM 16　期权的希腊字母</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>英文</th>
+<th>中文</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>naked position</td>
+<td>裸头寸</td>
+<td>卖出期权后不做任何对冲</td>
+</tr>
+<tr>
+<td>covered position</td>
+<td>备兑头寸</td>
+<td>卖出期权的同时持有对应数量的标的</td>
+</tr>
+<tr>
+<td>stop-loss strategy</td>
+<td>止损策略</td>
+<td>标的价格穿过行权价时买入或卖出标的</td>
+</tr>
+<tr>
+<td>Greeks</td>
+<td>希腊字母</td>
+<td>期权价值对各个变量的敏感度</td>
+</tr>
+<tr>
+<td>delta hedging</td>
+<td>delta 对冲</td>
+<td>持有标的使组合 delta 为零</td>
+</tr>
+<tr>
+<td>delta neutral</td>
+<td>delta 中性</td>
+<td>组合的 delta 为零</td>
+</tr>
+<tr>
+<td>dynamic hedging</td>
+<td>动态对冲</td>
+<td>随标的价格变化不断调整对冲头寸</td>
+</tr>
+<tr>
+<td>gamma</td>
+<td>gamma</td>
+<td>delta 对标的价格的变化率</td>
+</tr>
+<tr>
+<td>gamma neutral</td>
+<td>gamma 中性</td>
+<td>组合的 gamma 为零，需用期权来调整</td>
+</tr>
+<tr>
+<td>vega</td>
+<td>vega</td>
+<td>期权价值对波动率的敏感度</td>
+</tr>
+<tr>
+<td>theta</td>
+<td>theta</td>
+<td>其他不变时期权价值随时间流逝的变化</td>
+</tr>
+<tr>
+<td>rho</td>
+<td>rho</td>
+<td>期权价值对利率的敏感度</td>
+</tr>
+<tr>
+<td>portfolio insurance</td>
+<td>组合保险</td>
+<td>用 delta 对冲合成看跌期权来保护组合</td>
+</tr>
+</tbody>
+</table></div>
+
+</article>
+<nav class="pager" aria-label="翻页"><a class="prev" href="sheet-vrm.html">上一页：估值与风险模型公式速查</a><a class="next" href="test-vrm.html">下一页：估值与风险模型科目测验</a></nav>
+<footer>页面生成于 2026-12-17 12:30。内容以 Markdown 源文件为准，修改后重新运行 tools/build_site.py。</footer>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>
